@@ -1,0 +1,5 @@
+/* HLV · Hiểu Luật, Vào Sân – màu bài viết (3.0.0). Nạp sau bai-viet.css */
+:root{--forest:#1D4E9E;--leaf:#C8502A;--wash:#eef2fa;--nha-nhan:#1D4E9E}
+@media (prefers-color-scheme:dark){:root{--forest:#6f9bea;--leaf:#ec7c54;--wash:#131d31}}
+.top .brand{font-family:"Barlow Condensed","Be Vietnam Pro",sans-serif;font-style:italic;font-weight:800;font-size:1.5rem}
+.chuoi-bai{padding:8px 0}

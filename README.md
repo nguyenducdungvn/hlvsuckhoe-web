@@ -1,3 +1,31 @@
+<img src="img/logo-hlv.svg" width="80" alt="HLV">
+
+# hlvsuckhoe.com – HLV · Hiểu Luật, Vào Sân
+
+Nhà thứ ba trong ba nhà **Hiểu → Làm → Chơi** (Hiểu: gieomamsuckhoe.com · Làm: bepcoky.com).
+Từ bản 3.0.0, trang chủ là **tổ hợp thể thao – văn hoá**: bấm một toà nhà thì toà đó toả ra.
+
+| Toà nhà | Địa chỉ | Bài viết |
+|---|---|---|
+| Sân bóng, Bể bơi, Sân golf | `#san-bong`, `#be-boi`, `#san-golf` | bong-da, boi-loi, golf |
+| Nhà thi đấu (cầu lông, pickleball) | `#nha-thi-dau` | – |
+| Đường chạy – Trước khi vào sân, NhịpKhỏe | `#duong-chay` | khoi-dong-va-gian-co |
+| Nhà hát | `#nha-hat` | nhac-co-dien, dem-guitar, sang-tac + 20 bài hát |
+| Phòng tranh, Sân khấu múa, Du lịch | `#phong-tranh`, `#san-khau`, `#du-lich` | hoi-hoa, ba-le, mua-dan-gian |
+| Khu trò chơi, Ga ra công nghệ | `#khu-tro-choi`, `#ga-ra` | Kiểm Đếm 1–2, Phân kim, Invisible Flaw, fsd-v15 |
+
+- Địa chỉ cũ của bản 2.x (`#am-nhac`, `#goc-the-thao`…) tự mở đúng toà mới; các góc sức khoẻ cũ (`#thien`, `#goc-an-toan`…) mở thông báo "đã chuyển sang Gieo Mầm".
+- `nha-chung/` – bộ khung dùng chung ba nhà (dải ba nhà, tờ lịch + thời tiết, bộ đếm, tim + chia sẻ, cà phê, phòng toả ra, nút lên đầu trang).
+- Bộ đếm giữ tên trang `home` nên số cộng dồn cũ được giữ nguyên.
+- 9 bài sức khoẻ trong `bai-viet/` vẫn để nguyên tới khi gieomamsuckhoe.com chạy; sau đó thay bằng trang chuyển hướng + quy tắc chuyển hướng Cloudflare.
+- Bản 2.9.0 (căn phòng mỗi ngày) vẫn còn trong lịch sử git và các tệp `css/home.css`, `js/home.js`.
+
+## Phiên bản (mới)
+- **3.0.0** (01/12/2026): tổ hợp thể thao – văn hoá 11 toà; nhận diện mới (sân cứng xanh, đất nện cam, `img/logo-hlv.svg`, `css/hlv-3.css`); 11 bài viết đổi nhận diện; bộ khung chung 1.1 (thêm thời tiết); Worker bộ đếm thêm trang gieomam, hlv, xuong và tên miền gieomamsuckhoe.com.
+
+---
+Ghi chép cũ của bản 2.x:
+
 <img src="img/logo.svg" width="80" alt="HLV Sức Khỏe">
 
 # hlvsuckhoe.com – Trang chủ HLV Sức Khỏe

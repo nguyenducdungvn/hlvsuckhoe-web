@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-<!-- HLV Sức Khỏe – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/fsd-v15.js -->
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/fsd-v15.js -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>FSD v15: khi chiếc xe cho bạn xem nó đang nghĩ gì – tự lái có giám sát | HLV Sức Khỏe</title>
+<title>FSD v15: khi chiếc xe cho bạn xem nó đang nghĩ gì – tự lái có giám sát | HLV · Hiểu Luật, Vào Sân</title>
 <meta name="description" content="Tesla FSD (Supervised) v15 có gì mới, con số “an toàn hơn 25 lần” nên hiểu thế nào, và vì sao người ngồi ghế giám sát vẫn phải tỉnh táo. Tự thử trên con đường mô phỏng: màn hình kiểu cũ và Reality View, quãng đường dừng xe, đo phản xạ của bạn.">
-<meta name="theme-color" content="#0f6a4b">
+<meta name="theme-color" content="#1D4E9E">
 <meta property="og:type" content="article">
 <meta property="og:title" content="FSD v15: khi chiếc xe cho bạn xem nó đang nghĩ gì">
 <meta property="og:description" content="So màn hình cũ với Reality View, liếc điện thoại 3 giây trên con đường mô phỏng, và tự đo phản xạ của người giám sát.">
@@ -15,26 +15,31 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="FSD v15: khi chiếc xe cho bạn xem nó đang nghĩ gì">
-<meta property="og:site_name" content="HLV Sức Khỏe">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/fsd-v15-xe-tu-lai-co-giam-sat.jpg">
 <link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/fsd-v15-xe-tu-lai-co-giam-sat.html">
-<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/bai-viet.css">
 <link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
 </head>
 <body>
 <div class="progress" id="progress" aria-hidden="true"></div>
 <header class="top">
   <div class="wrap nav">
-    <a class="brand" href="../"><img src="../img/logo.svg" alt="">HLV Sức Khỏe</a>
-    <a class="back" href="../#goc-cong-nghe">← Góc công nghệ</a>
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#ga-ra">← Ga ra công nghệ</a>
   </div>
 </header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav></div>
 
 <main class="wrap">
   <div class="hero">
@@ -65,13 +70,13 @@
     <div class="more"><a href="no-khi-gas-va-no-binh-gas.html"><b>Nổ khí gas hay nổ bình gas?</b><span>An toàn · căn bếp 3D</span></a><a href="thoat-nan-chay-chung-cu.html"><b>Thoát nạn khi cháy chung cư</b><span>An toàn · khói đi đường nào</span></a><a href="tho-4-7-8-truoc-khi-ngu.html"><b>Thở 4–7–8 trước khi ngủ</b><span>Giấc ngủ · ngủ đủ trước khi lái</span></a><a href="vong-xoan-ulam-so-nguyen-to.html"><b>Vòng xoắn Ulam: khi con mắt gặp số nguyên tố</b><span>Khoa học · toán học</span></a></div>
     <div class="src">
       <p>Nguồn (đúng tới 25/11/2026): Not a Tesla App – ghi chú phát hành 2026.38.6.11 (FSD 15) và bài “FSD v15 rolls out” · Electrek, 21/11/2026 “Tesla launches FSD v15…” · Forbes (Brad Templeton), 22/11/2026 “Tesla FSD V15 offers stunning visualizations that distract from 25x” · Digital Trends; Teslarati (ghi chú phát hành đầy đủ); Tesla Oracle (phát hành rộng tháng 12); Basenor (theo dõi đợt phát hành) · RDW cấp phép tại Hà Lan 4/2026 (Electrek, The Next Web, electrive) · EU hoãn bỏ phiếu tới tháng 12 (Electrek 25/9/2026; Reuters) · Đổi tên Tesla Assisted Driving (electrive 12/10/2026) · Giới hạn vượt tốc độ 10% (Electrek 3/11/2026) · Các nước có FSD và gói 99 USD/tháng (The Next Web) · Tesla Motors Việt Nam (Drive Tesla Canada 14/9/2026) · v14 Lite cho HW3, mục tiêu không giám sát quý II/2027 (DigitalToday) · WHO, Global status report on road safety 2023 (1,19 triệu người tử vong mỗi năm) · NTSB, báo cáo vụ Tempe 2018 (HAR-19/03) · L. Bainbridge (1983), “Ironies of automation”, Automatica · A. Eriksson &amp; N. Stanton (2017), “Takeover time in highly automated vehicles”, Human Factors · AASHTO (thời gian phản ứng 2,5 s cho tầm nhìn dừng xe). Vùng nhìn camera theo thông số Tesla công bố cho hệ camera đời trước (250 / 150 / 60 / 80 / 100 / 50 m), hệ AI4 có thể khác. Hệ số bám đường, khoảng cách máy phát hiện vật cản và mọi số trong mô phỏng là ví dụ giả định.</p>
-      <p>Minh họa trong bài do HLV Sức Khỏe tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV Sức Khỏe là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
     </div>
   </article>
 </main>
 
 <footer>
-  <div class="wrap"><a href="../">← Về trang chủ HLV Sức Khỏe</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
 </footer>
 
 <script>

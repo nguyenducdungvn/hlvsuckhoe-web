@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-<!-- HLV Sức Khỏe – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/hoi-hoa.js -->
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/hoi-hoa.js -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hội họa cho người mới: học cách nhìn ánh sáng | HLV Sức Khỏe</title>
+<title>Hội họa cho người mới: học cách nhìn ánh sáng | HLV · Hiểu Luật, Vào Sân</title>
 <meta name="description" content="Hội họa cho người chưa biết gì: cùng một cảnh bến sông vẽ theo Phục Hưng, Ấn tượng, Lập thể, Siêu thực; kính lúp soi nét cọ, tách lớp màu, đổi bố cục 1/3, tắt sáng–tối và nóng–lạnh để thấy tranh “đổ”.">
-<meta name="theme-color" content="#0f6a4b">
+<meta name="theme-color" content="#1D4E9E">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Hội họa: học cách nhìn ánh sáng">
 <meta property="og:description" content="Một cảnh vẽ theo bốn trường phái, kính lúp soi nét cọ, tắt tương phản để thấy tranh “đổ”.">
@@ -15,26 +15,31 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Hội họa: học cách nhìn ánh sáng">
-<meta property="og:site_name" content="HLV Sức Khỏe">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/hoi-hoa-cho-nguoi-moi.jpg">
 <link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/hoi-hoa-cho-nguoi-moi.html">
-<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/bai-viet.css">
 <link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
 </head>
 <body>
 <div class="progress" id="progress" aria-hidden="true"></div>
 <header class="top">
   <div class="wrap nav">
-    <a class="brand" href="../"><img src="../img/logo.svg" alt="">HLV Sức Khỏe</a>
-    <a class="back" href="../#goc-nghe-thuat">← Góc hội họa</a>
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#phong-tranh">← Phòng tranh</a>
   </div>
 </header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav></div>
 
 <main class="wrap">
   <div class="hero">
@@ -64,14 +69,14 @@
     <h3 style="margin-top:2em">Đọc tiếp</h3>
     <div class="more"><a href="nhac-co-dien-cho-nguoi-moi.html"><b>Nhạc cổ điển: nghệ thuật của thời gian</b><span>Nghệ thuật · âm nhạc</span></a><a href="sang-tac-bai-hat-cho-nguoi-moi.html"><b>Sáng tác bài hát: tám chữ đầu tiên</b><span>Nghệ thuật · âm nhạc</span></a><a href="ba-le-cho-nguoi-moi.html"><b>Ba lê: đối thoại với trọng lực</b><span>Nghệ thuật · múa</span></a><a href="mua-dan-gian-viet-nam.html"><b>Múa dân gian Việt: tay, nón và vòng xòe</b><span>Nghệ thuật · múa</span></a><a href="dem-guitar-bon-hop-am.html"><b>Đệm guitar bốn hợp âm</b><span>Nghệ thuật · âm nhạc</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
     <div class="src">
-      <p>Nguồn: Bộ Văn hóa Pháp – triển lãm thứ nhất 15/4–15/5/1874, 35 đại lộ Capucines · National Gallery of Art (Washington): 1874, khoảng 3.500 khách so với nửa triệu khách của Salon; Louis Leroy và chữ “ấn tượng” · Britannica: tám cuộc triển lãm Ấn tượng 1874–1886 · Salon Mùa Thu 1905 và chữ “fauves” của Louis Vauxcelles · Chevreul, định luật tương phản đồng thời (1839) · Alberti, <i>De pictura</i> (1435) · Ống màu thiếc (John Goffe Rand, 1841), xanh coban (1802), ultramarine tổng hợp (1828) · Chính sách ảnh mở của Met, Rijksmuseum, National Gallery of Art. Tranh minh họa do HLV Sức Khỏe tự vẽ bằng mã, không sao chép tác phẩm nào.</p>
-      <p>Minh họa trong bài do HLV Sức Khỏe tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV Sức Khỏe là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+      <p>Nguồn: Bộ Văn hóa Pháp – triển lãm thứ nhất 15/4–15/5/1874, 35 đại lộ Capucines · National Gallery of Art (Washington): 1874, khoảng 3.500 khách so với nửa triệu khách của Salon; Louis Leroy và chữ “ấn tượng” · Britannica: tám cuộc triển lãm Ấn tượng 1874–1886 · Salon Mùa Thu 1905 và chữ “fauves” của Louis Vauxcelles · Chevreul, định luật tương phản đồng thời (1839) · Alberti, <i>De pictura</i> (1435) · Ống màu thiếc (John Goffe Rand, 1841), xanh coban (1802), ultramarine tổng hợp (1828) · Chính sách ảnh mở của Met, Rijksmuseum, National Gallery of Art. Tranh minh họa do HLV tự vẽ bằng mã, không sao chép tác phẩm nào.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
     </div>
   </article>
 </main>
 
 <footer>
-  <div class="wrap"><a href="../">← Về trang chủ HLV Sức Khỏe</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
 </footer>
 
 <script>

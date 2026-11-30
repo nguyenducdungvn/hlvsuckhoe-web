@@ -25,7 +25,7 @@
  */
 
 // Những trang được phép đếm. Thêm trang mới thì thêm tên vào đây.
-const SITES = ['home', 'app', 'tho', 'thienvan', 'giadinh'];
+const SITES = ['home', 'app', 'tho', 'thienvan', 'giadinh', 'gieomam', 'hlv', 'xuong']; // 01/12/2026: thêm 3 trang mới
 
 // Những địa chỉ được phép gọi bộ đếm (chống trang lạ gọi ké).
 function allowedOrigin(origin) {
@@ -33,6 +33,7 @@ function allowedOrigin(origin) {
   try {
     const h = new URL(origin).hostname;
     return h === 'hlvsuckhoe.com' || h.endsWith('.hlvsuckhoe.com') ||
+           h === 'gieomamsuckhoe.com' || h.endsWith('.gieomamsuckhoe.com') ||
            h === 'localhost' || h === '127.0.0.1' || h.endsWith('.github.io');
   } catch (e) { return false; }
 }
