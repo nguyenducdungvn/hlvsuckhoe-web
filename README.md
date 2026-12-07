@@ -21,6 +21,7 @@ Từ bản 3.0.0, trang chủ là **tổ hợp thể thao – văn hoá**: bấm
 - Bản 2.9.0 (căn phòng mỗi ngày) vẫn còn trong lịch sử git và các tệp `css/home.css`, `js/home.js`.
 
 ## Phiên bản (mới)
+- **3.0.1** (07/12/2026): chữ của 10 bài tương tác được chép sẵn vào HTML (`tools/noi_dung_tinh.py`) để Google đọc được mà không cần chạy JavaScript; chạy lại script sau khi sửa `js/guides/*.js` hoặc chạy `tools/make_guides.py`.
 - **3.0.0** (01/12/2026): tổ hợp thể thao – văn hoá 11 toà; nhận diện mới (sân cứng xanh, đất nện cam, `img/logo-hlv.svg`, `css/hlv-3.css`); 11 bài viết đổi nhận diện; bộ khung chung 1.1 (thêm thời tiết); Worker bộ đếm thêm trang gieomam, hlv, xuong và tên miền gieomamsuckhoe.com.
 
 ---
