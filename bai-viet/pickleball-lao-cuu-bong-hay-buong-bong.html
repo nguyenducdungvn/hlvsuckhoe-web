@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/pickleball-nga.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pickleball: lao cứu bóng hay buông bóng? Bài học từ một cú ngã gãy xương đùi | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Sau cú ngã gãy xương đùi trên sân pickleball ở Hải Phòng (9/12/2026): luật hai lần nảy và vùng bếp tạo ra quả bóng ngắn thế nào, nửa giây lao cứu bóng dồn lực vào xương đùi ra sao, vai trò của loãng xương, cách đứng, cách dừng, cách buông bóng và sơ cứu khi nghi gãy xương.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Pickleball: lao cứu bóng hay buông bóng?">
+<meta property="og:description" content="Gãy xương đùi khi lao cứu bóng: do động tác, do xương yếu hay cả hai? Thử ba cách đỡ một quả bóng ngắn trên sân minh họa.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/pickleball-lao-cuu-bong-hay-buong-bong.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/pickleball-lao-cuu-bong-hay-buong-bong.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pickleball: lao cứu bóng hay buông bóng?">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/pickleball-lao-cuu-bong-hay-buong-bong.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/pickleball-lao-cuu-bong-hay-buong-bong.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nha-thi-dau">← Nhà thi đấu</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · An toàn · Chuyện đang nóng</span>
+    <h1>Pickleball: lao cứu bóng hay <em>buông</em> bóng?</h1>
+    <p class="dek">Chiều 9/12/2026, một pha lao người cứu bóng ngắn trên sân pickleball ở Hải Phòng kết thúc bằng một cái chân gãy. Bài này dùng một sân minh họa để thấy luật chơi tạo ra quả bóng ngắn thế nào, cú lao dồn lực vào xương đùi ra sao, và vì sao câu trả lời thường là: động tác và xương yếu cộng lại.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>10/12/2026</span><span>Đọc và thử 6–10 phút</span></div>
+    <div class="post-actions" data-slug="pickleball-lao-cuu-bong-hay-buong-bong"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Một quả bóng ngắn, ba cách đỡ</h2><p>Hình vẽ minh họa tự dựng, không phải người trong sự việc · cán cân Lực – Sức chịu là thang điểm định tính</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Cách đỡ</span><button type="button" data-move="lao" aria-pressed="true">🏃 Lao một bước dài</button><button type="button" data-move="buoc" aria-pressed="false">👟 Dừng bằng bước nhỏ</button><button type="button" data-move="buong" aria-pressed="false">✋ Buông bóng</button></div><div class="row"><span class="lab">Chỗ đứng</span><button type="button" data-pos="cuoi" aria-pressed="true">Cuối sân</button><button type="button" data-pos="giua" aria-pressed="false">Giữa sân</button><button type="button" data-pos="bep" aria-pressed="false">Sát vạch bếp</button></div><div class="row"><span class="lab">Xương</span><button type="button" data-bone="khoe" aria-pressed="true">Khỏe</button><button type="button" data-bone="thieu" aria-pressed="false">Thiếu xương</button><button type="button" data-bone="loang" aria-pressed="false">Loãng xương</button><button type="button" data-bone="ton" aria-pressed="false">Có tổn thương sẵn</button></div><div class="row"><span class="lab">Lớp đo</span><button type="button" data-layer="luc" aria-pressed="true">➜ Các lực</button><button type="button" data-layer="goc" aria-pressed="false">⊙ Trọng tâm, chân đế, góc gối</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="play" aria-pressed="false" class="hot">▶ Chạy lại pha bóng</button><button type="button" data-spd="1" aria-pressed="false">1×</button><button type="button" data-spd="0.5" aria-pressed="true">½×</button><button type="button" data-spd="0.25" aria-pressed="false">¼×</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Gãy xương đùi khi lao cứu bóng thường do hai thứ cộng lại: lực lớn từ cú lao (phanh bằng một bước, chân trụ kẹt, thân xoay, đổ người lên đùi đang gập) và sức chịu của xương (loãng xương, tổn thương sẵn). Người chơi: tiến lên gần vạch bếp, dừng bằng bước nhỏ, buông quả bóng ngoài tầm, khởi động kỹ; phụ nữ từ 45 tuổi hỏi bác sĩ về đo mật độ xương. Nghi gãy xương đùi: không kéo, không nắn, chèn giữ, gọi 115.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: nửa giây trên sân Lê Thanh Nghị</h2><p>Chiều 9/12/2026, trên một sân pickleball ở phường Lê Thanh Nghị (Hải Phòng), một chị đang đánh đôi thì bên kia thả một quả bóng ngắn sát lưới. Chị chạy từ cuối sân lên, lao người với bóng, đánh trả được – rồi mất thăng bằng, ngã chúi về phía trước và không đứng dậy được. Chân trái biến dạng. Khoảng 10 phút sau xe cấp cứu đến.</p><p>Một quả bóng ngắn, một bước lao, một cú ngã trên sân phẳng. Vì sao xương đùi – khúc xương to và chắc nhất cơ thể – lại có thể gãy? </p></section><section><h2>Vì sao môn “nhẹ nhàng” lại có cú ngã nặng</h2><p>Pickleball sân nhỏ, bóng nhựa nhẹ, vợt ngắn, dễ chơi – nên thu hút rất nhiều người trung niên và lớn tuổi mới quay lại vận động. Đó là điều tốt. Nhưng sân nhỏ không có nghĩa là động tác nhỏ: <b>chạy, phanh gấp, đổi hướng, với người</b> vẫn là những động tác thể thao thật sự.  </p></section><section><h2>Vào sân: đứng đúng chỗ, bước nhỏ, biết buông</h2><p><b>Bóng có thể mất, chân thì không.</b> Ba thói quen:</p><p>① <b>Đứng đúng chỗ:</b> tiến lên gần vạch bếp cùng đồng đội, để bóng ngắn chỉ còn một bước.<br>② <b>Bước nhỏ, dừng bằng 2–3 bước</b>, trọng tâm thấp, gối hơi gập, gối cùng hướng mũi chân.<br>③ <b>Biết buông:</b> quả bóng ngoài tầm thì để nó đi.  </p></section><section><h2>Hiểu luật: vì sao có quả bóng ngắn sát lưới</h2><p>Sát lưới mỗi bên có một vùng rộng 2,13 m gọi là <b>“bếp”</b> (vùng cấm vô lê): đứng trong đó thì không được đánh bóng khi bóng chưa nảy. Thêm luật <b>hai lần nảy</b>: quả giao bóng và quả trả giao bóng đều phải nảy rồi mới được đánh.</p><p>Hai luật này khiến người giỏi hay thả bóng <b>ngắn, thấp, rơi vào bếp</b> của đối phương. Ai đang đứng ở cuối sân sẽ phải chạy khoảng 4–5 m để lấy – và đó là lúc dễ lao người nhất.  </p></section><section><h2>Nửa giây lao cứu bóng: chuyện gì xảy ra với xương đùi</h2><p>Hãy tưởng tượng một cái cân. Một bên là <b>lực</b> dồn vào xương lúc lao và ngã. Bên kia là <b>sức chịu</b> của xương. Cân lệch về phía lực thì xương gãy.</p><p>Một cú lao dài làm lực tăng vọt: chân trước cắm xuống để phanh, thân người vẫn lao tới, người xoay theo cây vợt, rồi cả cơ thể đổ lên cái đùi đang gập.  </p></section><section><h2>Sức chịu của xương: thứ không ai nhìn thấy</h2><p>Cùng một cú ngã, xương khỏe có thể chịu được còn xương yếu thì gãy. Và <b>loãng xương không đau</b>: không có triệu chứng gì cho tới khi gãy.</p><p>Phụ nữ mất xương nhanh nhất quanh tuổi mãn kinh. Nếu bạn trên 45 tuổi và chưa từng đo mật độ xương, bạn thật ra không biết xương mình đang ở bên nào của cán cân.  </p></section><section><h2>Chuẩn bị cơ thể: khởi động, sức mạnh và “nuôi” xương</h2><p>✔ <b>Khởi động 10–15 phút</b>, nặng dần: chạy nhẹ, kích hoạt cơ mông, xoay khớp, vài lần đổi hướng nhanh dần.<br>✔ <b>Mỏi thì nghỉ:</b> cơ mỏi phản ứng chậm, lực dồn thẳng vào xương và dây chằng.<br>✔ <b>Giày sân</b> đế bằng, bám vừa phải; không dùng giày chạy bộ đế dày.<br>✔ Tập <b>sức mạnh chân và thăng bằng</b> 2–3 buổi mỗi tuần.</p></section><section><h2>Khi người chơi ngã không đứng dậy được</h2><p>Dấu hiệu nghi gãy xương đùi: nghe tiếng “rắc”, đau dữ dội, không đứng dậy được, đùi biến dạng hoặc chân ngắn lại, sưng nhanh.</p><p>① <b>Gọi 115</b>. Không tự bế, dìu lên xe máy.<br>② <b>Giữ nguyên tư thế</b>, không kéo thẳng, không nắn, không bảo “đứng thử xem”.<br>③ Chèn khăn, áo gấp hai bên đùi cho đỡ xê dịch.<br>④ Giữ ấm, trấn an, không cho ăn uống (có thể phải mổ).</p></section><section><h2>Thuật ngữ</h2><dl><dt>Bếp (vùng cấm vô lê)</dt><dd>Vùng 2,13 m sát lưới; đứng trong đó không được đánh bóng khi bóng chưa nảy.</dd><dt>Luật hai lần nảy</dt><dd>Quả giao bóng và quả trả giao bóng phải nảy rồi mới được đánh.</dd><dt>Loãng xương</dt><dd>Xương mất chất và rỗng dần, dễ gãy; không đau cho tới khi gãy.</dd><dt>Trọng tâm</dt><dd>Điểm mà khối lượng cơ thể coi như dồn vào đó.</dd></dl></section><section><h2>Lời kết: bóng có thể mất, chân thì không</h2><p>Quay lại pha bóng chiều 9/12. Một quả bóng ngắn, một người đứng ở cuối sân, một bước lao dài. Chúng ta không biết xương của chị ra sao – và cũng không cần biết để rút ra bài học cho mình: <b>đứng gần vạch bếp, dừng bằng bước nhỏ, buông quả bóng ngoài tầm, và biết xương mình</b>.  </p></section><div class="warn"><p><b>Cấp cứu: 115</b></p><ul><li>Nghi gãy xương đùi: không kéo thẳng, không nắn, không tự bế dìu lên xe; chèn giữ, giữ ấm, gọi 115.</li><li>Đau âm ỉ ở đùi hoặc háng kéo dài, nhất là khi đang dùng thuốc chống loãng xương nhiều năm: đi khám trước khi ra sân.</li><li>Bài viết là kiến thức phổ thông, không chẩn đoán cho người trong sự việc và không thay thế khám, điều trị của nhân viên y tế. Hình vẽ là minh họa tự dựng, không phải người thật; cán cân Lực – Sức chịu là thang điểm định tính, không phải công cụ dự đoán.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="pickleball-lao-cuu-bong-hay-buong-bong"></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a><a href="bong-da-cho-nguoi-moi.html"><b>Bóng đá: môn của khoảng trống</b><span>Thể thao · đồng đội</span></a><a href="golf-cho-nguoi-moi.html"><b>Golf: trò chơi của sự trung thực</b><span>Thể thao · cá nhân</span></a><a href="boi-loi-cho-nguoi-moi.html"><b>Bơi lội: làm bạn với nước</b><span>Thể thao · cá nhân</span></a></div>
+    <div class="src">
+      <p>Nguồn: sự việc ngày 9/12/2026 – <a href="https://znews.vn/nguoi-phu-nu-nga-bien-dang-chan-khi-choi-pickleball-post1702333.html" rel="noopener">Znews</a>, <a href="https://kenh14.vn/tay-vot-nu-gap-chan-thuong-nghiem-trong-sau-pha-cuu-bong-tren-san-pickleball-21526120920015639.chn" rel="noopener">Kenh14</a>, <a href="https://kenh14.vn/video-nguoi-phu-nu-hai-phong-gay-gap-dui-khi-choi-pickleball-khien-nguoi-xem-am-anh-bac-si-chi-ro-viec-can-lam-tranh-chan-thuong-the-thao-215261210003451529.chn" rel="noopener">Kenh14 (nhận định của bác sĩ)</a> · ca người mẫu gãy xương đùi năm 2025 – <a href="https://tuoitre.vn/tu-viec-mot-nguoi-mau-bi-gay-xuong-dui-khi-choi-pickleball-benh-vien-khuyen-cao-gi-20250405110651308.htm" rel="noopener">Tuổi Trẻ</a>, <a href="https://znews.vn/pickleball-nhe-nhang-vi-sao-ky-han-bi-gay-xuong-dui-post1543500.html" rel="noopener">Znews</a> · Gãy xương do pickleball ở Mỹ 2002–2022 – Ghattas và cộng sự, Orthop J Sports Med 2024 (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11179465/" rel="noopener">PMC11179465</a>) · Mật độ xương phụ nữ Việt quanh mãn kinh – Ho-Pham và cộng sự, Osteoporos Int 2023 (<a href="https://doi.org/10.1007/s00198-023-06757-z" rel="noopener">doi</a>) · Vỏ thân xương đùi và gãy do chấn thương nhẹ – Napoli và cộng sự, J Clin Endocrinol Metab 2012 (<a href="https://doi.org/10.1210/jc.2011-3256" rel="noopener">doi</a>) · Gãy xương đùi không điển hình khi dùng bisphosphonat lâu – Çakmak và cộng sự, Acta Orthop Traumatol Turc 2013 (<a href="https://doi.org/10.3944/aott.2013.2934" rel="noopener">doi</a>) · Ngã đập hông ở người cao tuổi – Hayes và cộng sự, Calcif Tissue Int 1993 (<a href="https://doi.org/10.1007/BF00298717" rel="noopener">doi</a>) · Đặc điểm gãy xương đùi theo tuổi – Yuan và cộng sự (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9483057" rel="noopener">PMC9483057</a>) · Cơ tính của xương – Morgan và cộng sự, Annu Rev Biomed Eng 2018 (<a href="https://doi.org/10.1146/annurev-bioeng-062117-121139" rel="noopener">doi</a>) · Dinh dưỡng cho người tập luyện – Thomas và cộng sự, Med Sci Sports Exerc 2016 (<a href="https://doi.org/10.1249/MSS.0000000000000852" rel="noopener">doi</a>) · Canxi – <a href="https://ods.od.nih.gov/factsheets/Calcium-Consumer/" rel="noopener">NIH ODS</a> · Kích thước sân, luật bếp và hai lần nảy – luật chính thức USA Pickleball. Sân, người và các con số trong minh họa là mô hình định tính để thấy xu hướng.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/pickleball-nga.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-pickleball-nga.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
