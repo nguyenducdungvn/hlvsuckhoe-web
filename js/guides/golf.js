@@ -90,3 +90,38 @@ window.GUIDE.deep = {
     ['Handicap tính thế nào (WHS)', '<div class="calc">Điểm chênh của một vòng = (113 / Slope Rating) × (Số gậy đã điều chỉnh − Course Rating − PCC)<br>Handicap Index = trung bình 8 điểm chênh tốt nhất trong 20 vòng gần nhất<br>Course Handicap = Handicap Index × (Slope / 113) + (Course Rating − Par)</div><p><b>Course Rating</b> là số gậy một người chơi giỏi (handicap 0) dự kiến đánh trên sân đó; <b>Slope</b> đo độ khó tăng thêm với người chơi kém hơn (113 là mức chuẩn); <b>PCC</b> là điều chỉnh khi thời tiết, sân bãi hôm ấy khác thường. Vì công thức dựa hoàn toàn vào điểm tự ghi, một người khai gian sẽ làm sai cả hệ thống – trung thực không chỉ là đạo đức mà là kỹ thuật.</p>']
   ]
 };
+/* Mục cố định "Phổ biến ở đâu – giải nào để xem" (quy tắc viết bài từ 9/12/2026) */
+window.GUIDE.where = {
+ "title": "Phổ biến ở đâu – giải nào để xem",
+ "t": [
+  "<p>Golf phổ biến nhất ở <b>Mỹ</b> – nơi có nhiều sân golf nhất thế giới – rồi đến Anh (Scotland là quê hương của golf), Nhật, Hàn Quốc, Canada, Úc.</p><p>Lý do: golf cần đất rộng, cỏ được chăm kỹ và khá tốn tiền, nên phát triển mạnh ở những nơi vừa có đất vừa có tầng lớp trung lưu đông.</p>",
+  "<p>Ở Scotland, golf từng chơi trên những dải đất cát ven biển không trồng trọt được – miễn phí, ai cũng chơi. Sang Mỹ và Nhật, golf gắn với câu lạc bộ, gặp gỡ làm ăn. Hàn Quốc trở thành cường quốc golf nữ sau năm 1998, khi Pak Se-ri vô địch US Women’s Open và truyền cảm hứng cho cả một thế hệ.</p><p>Ở Việt Nam, sân golf mọc nhiều ở ven đô và vùng du lịch biển; người chơi phần lớn là doanh nhân và khách du lịch golf.</p>",
+  "<p>Golf nam có bốn giải lớn nhất (“major”): The Masters (tháng 4, Augusta, Mỹ), PGA Championship (tháng 5), US Open (tháng 6), The Open (tháng 7, Anh). Golf nữ có năm major của LPGA. Ryder Cup – đồng đội châu Âu đấu Mỹ – được nhiều người coi là giải hấp dẫn nhất để xem vì đấu theo từng lỗ, từng cặp.</p>"
+ ],
+ "events": [
+  [
+   "The Masters",
+   "tháng 4 hằng năm",
+   "Augusta, Georgia, Mỹ",
+   "kênh YouTube chính thức của giải (tóm tắt từng ngày)"
+  ],
+  [
+   "The Open Championship",
+   "tháng 7 hằng năm",
+   "một sân ven biển ở Anh",
+   "kênh YouTube “The Open”"
+  ],
+  [
+   "US Open, PGA Championship",
+   "tháng 6 và tháng 5",
+   "Mỹ",
+   "kênh YouTube của USGA và PGA of America"
+  ],
+  [
+   "Ryder Cup",
+   "2 năm một lần; 13–19/9/2027",
+   "Adare Manor, Ireland",
+   "kênh YouTube “Ryder Cup”; trực tiếp trên đài và nền tảng có bản quyền tại Việt Nam (bản quyền đổi theo mùa – tìm “tên giải + bản quyền phát sóng”)"
+  ]
+ ]
+};

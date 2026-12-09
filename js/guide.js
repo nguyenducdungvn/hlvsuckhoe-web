@@ -61,6 +61,13 @@
       var note = L.notes && L.notes[k] ? '<p class="lens-note"><span aria-hidden="true">' + L.icon + '</span> ' + L.notes[k] + '</p>' : '';
       h += '<section class="gsec" id="k-' + k + '"><h2><span class="no">' + no(n++) + '</span>' + esc(b.title) + '<span class="tl">Tầng ' + tier + '</span></h2>' + note + pickT(b) + deep(k) + '</section>';
     });
+    // mục cố định "Phổ biến ở đâu – giải nào để xem" (GUIDE.where = {title, t[3], events:[[giải, khi nào, ở đâu, cách xem]]})
+    if (G.where) {
+      var W = G.where;
+      h += '<section class="gsec spine" id="pho-bien"><h2><span class="no">' + no(n++) + '</span>' + esc(W.title || 'Phổ biến ở đâu – giải nào để xem') + '</h2>' + pickT(W) +
+        (W.events && W.events.length ? '<div class="tbl-wrap" style="overflow-x:auto"><table class="mini"><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr>' +
+          W.events.map(function (e) { return '<tr><td><b>' + e[0] + '</b></td><td>' + e[1] + '</td><td>' + e[2] + '</td><td>' + e[3] + '</td></tr>'; }).join('') + '</table></div>' : '') + deep('where') + '</section>';
+    }
     h += '<section class="gsec spine" id="loi-ket"><h2><span class="no">' + no(n++) + '</span>' + esc(G.close.title || 'Lời kết') + '</h2>' + pickT(G.close) +
       (G.close.challenge ? '<div class="challenge"><b>Thử thách cho lần ' + esc(G.close.verb || 'xem') + ' tới</b>' + (G.close.challenge[tier - 1] || G.close.challenge[0]) + '</div>' : '') + '</section>';
     if (G.warn) h += '<div class="warn">' + G.warn + '</div>';

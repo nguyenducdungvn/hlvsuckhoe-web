@@ -15,6 +15,8 @@ M={
  'fsd-v15-xe-tu-lai-co-giam-sat':'Lái xe đường dài, kể cả khi xe tự lái, vẫn cần người tỉnh táo: góc <a href="'+G+'#an-toan" rel="noopener">An toàn ở Gieo Mầm Sức Khỏe</a>, và <a href="'+G+'bai-viet/tho-4-7-8-truoc-khi-ngu.html" rel="noopener">thở 4-7-8</a> để ngủ đủ trước chuyến đi.',
 }
 
+M['cau-long-cho-nguoi-moi'] = VD + ' Đánh cầu nhiều tuổi trung niên, gân và xương cần được chăm: góc <a href="'+G+'#than" rel="noopener">Thân ở Gieo Mầm</a>.'
+M['bong-chay-cho-nguoi-moi'] = VD + TRUNG
 M['co-tuong-cho-nguoi-moi'] = M['co-vua-cho-nguoi-moi'] = None  # đã có trong HTML
 
 def html(slug):

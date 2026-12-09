@@ -104,3 +104,38 @@ window.GUIDE.deep = {
     ['Số liệu: gãy thân xương đùi và mất máu', '<p>Gãy kín thân xương đùi ở người lớn có thể mất khoảng 1–1,5 lít máu vào trong đùi theo các tài liệu chấn thương – đủ để gây sốc ở người lớn tuổi hoặc người có bệnh nền. Vì vậy nạn nhân cần nằm yên, giữ ấm và được vận chuyển bằng xe cấp cứu, không tự chở.</p>']
   ]
 };
+/* Mục cố định "Phổ biến ở đâu – giải nào để xem" (quy tắc viết bài từ 9/12/2026) */
+window.GUIDE.where = {
+ "title": "Phổ biến ở đâu – giải nào để xem",
+ "t": [
+  "<p>Pickleball ra đời ở <b>Mỹ</b> năm 1965 và Mỹ vẫn là nơi chơi nhiều nhất: theo SFIA, năm 2025 có khoảng <b>24,3 triệu</b> người Mỹ chơi pickleball, tăng hơn 170% trong ba năm – môn thể thao tăng nhanh nhất nước Mỹ.</p><p>Lý do: sân nhỏ, vợt nhẹ, học vài buổi là chơi được, hợp cả người lớn tuổi lẫn người trẻ, và rất dễ kết bạn.</p>",
+  "<p>Từ 2024, Việt Nam trở thành một trong những nơi pickleball bùng nổ nhất châu Á: sân mọc ở khắp các thành phố, nhiều người chuyển từ tennis, cầu lông sang. Việt Nam cũng bắt đầu đăng cai giải lớn: PPA Tour Asia có chặng ở TP.HCM, và Pickleball World Cup 2026 tổ chức ở Đà Nẵng – lần đầu ở châu Á.</p>",
+  "<p>Ở Mỹ có hai hệ thống giải nhà nghề chính: PPA Tour (cá nhân, đánh đơn và đôi) và Major League Pickleball (đồng đội). Giải lâu đời nhất có tiếng là US Open Pickleball Championships ở Naples (Florida). Con số 24,3 triệu là người chơi ít nhất một lần trong năm; người chơi thường xuyên ít hơn nhiều.</p>"
+ ],
+ "events": [
+  [
+   "US Open Pickleball Championships",
+   "tháng 4 hằng năm",
+   "Naples, Florida, Mỹ",
+   "kênh YouTube của giải và của PPA Tour"
+  ],
+  [
+   "PPA Tour (và PPA Tour Asia)",
+   "quanh năm; chặng TP.HCM thường giữa năm",
+   "Mỹ; châu Á có chặng ở Việt Nam",
+   "kênh YouTube “PPA Tour” phát trực tiếp nhiều sân"
+  ],
+  [
+   "Pickleball World Cup",
+   "2026 lần đầu ở châu Á",
+   "Đà Nẵng, Việt Nam",
+   "trang của ban tổ chức và báo thể thao Việt Nam"
+  ],
+  [
+   "USA Pickleball National Championships",
+   "tháng 11 hằng năm",
+   "Mỹ",
+   "kênh YouTube của USA Pickleball"
+  ]
+ ]
+};

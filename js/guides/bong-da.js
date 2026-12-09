@@ -93,3 +93,44 @@ window.GUIDE.deep = {
     ['Từ vựng của nhà phân tích', '<dl class="terms"><dt>Chuyền phá tuyến</dt><dd>Đường chuyền đi qua một hàng cầu thủ đối phương.</dd><dt>Người thứ ba</dt><dd>A chuyền cho B, B chạm một chạm cho C đang chạy – C mới là người được tìm.</dd><dt>Phòng ngự dự phòng</dt><dd>Số cầu thủ đứng lại phía sau khi cả đội đang tấn công, để chống phản công.</dd><dt>Khối thấp</dt><dd>Cả đội lùi sâu, đứng gần vòng cấm nhà.</dd><dt>Hậu vệ biên bó vào trong</dt><dd>Hậu vệ biên vào đá như tiền vệ trung tâm khi đội có bóng.</dd><dt>Phòng ngự khu vực</dt><dd>Mỗi người giữ một vùng thay vì bám một người.</dd><dt>Tiki-taka</dt><dd>Chuyền ngắn liên tục, di chuyển tạo tam giác để giữ bóng.</dd></dl>']
   ]
 };
+/* Mục cố định "Phổ biến ở đâu – giải nào để xem" (quy tắc viết bài từ 9/12/2026) */
+window.GUIDE.where = {
+ "title": "Phổ biến ở đâu – giải nào để xem",
+ "t": [
+  "<p>Bóng đá là môn thể thao phổ biến nhất thế giới: gần như nước nào cũng có giải, làng nào cũng có sân. Lý do đơn giản: chỉ cần một quả bóng và một khoảng đất trống, luật hiểu được trong vài phút.</p><p>Châu Âu có những giải vô địch quốc gia giàu và mạnh nhất (Anh, Tây Ban Nha, Đức, Ý, Pháp); Nam Mỹ (Brazil, Argentina) là nơi bóng đá gần như là tôn giáo. Ở Việt Nam, đây là môn được xem nhiều nhất.</p>",
+  "<p>Bóng đá hiện đại ra đời ở Anh năm 1863 và theo tàu buôn, kỹ sư, thủy thủ Anh đi khắp thế giới cuối thế kỷ 19. Nó bám rễ vì rẻ, chơi được trên mọi mặt sân, và vì đội bóng thường gắn với một thành phố, một khu phố – người ta cổ vũ như cổ vũ cho chính nơi mình sống.</p><p>Việt Nam ba lần vô địch Đông Nam Á (2008, 2018, 2024). Giải mạnh nhất trong nước là V.League 1.</p>",
+  "<p>Theo điều tra “Big Count” của FIFA năm 2006, thế giới có khoảng 265 triệu người chơi bóng đá có tổ chức, chưa kể hàng trăm triệu người đá phong trào. World Cup 2026 ở Mỹ – Canada – Mexico là kỳ đầu tiên có 48 đội. Kỳ 2030 đặt ở Maroc, Bồ Đào Nha, Tây Ban Nha, với ba trận mở màn ở Nam Mỹ để kỷ niệm 100 năm World Cup.</p>"
+ ],
+ "events": [
+  [
+   "World Cup (FIFA)",
+   "4 năm một lần, tháng 6–7; kỳ tới 2030",
+   "Maroc, Bồ Đào Nha, Tây Ban Nha",
+   "đài và nền tảng có bản quyền tại Việt Nam (bản quyền đổi theo mùa – tìm “tên giải + bản quyền phát sóng”)"
+  ],
+  [
+   "UEFA Champions League",
+   "tháng 9 đến chung kết cuối tháng 5",
+   "các CLB mạnh nhất châu Âu",
+   "tóm tắt trận trên kênh YouTube chính thức của UEFA; trực tiếp trên đài và nền tảng có bản quyền tại Việt Nam (bản quyền đổi theo mùa – tìm “tên giải + bản quyền phát sóng”)"
+  ],
+  [
+   "Ngoại hạng Anh (Premier League)",
+   "tháng 8 đến tháng 5",
+   "Anh",
+   "kênh YouTube chính thức của giải (tóm tắt); trực tiếp trên đài và nền tảng có bản quyền tại Việt Nam (bản quyền đổi theo mùa – tìm “tên giải + bản quyền phát sóng”)"
+  ],
+  [
+   "ASEAN Cup (AFF Cup)",
+   "2 năm một lần, thường cuối năm",
+   "Đông Nam Á",
+   "truyền hình quốc gia và đài và nền tảng có bản quyền tại Việt Nam (bản quyền đổi theo mùa – tìm “tên giải + bản quyền phát sóng”)"
+  ],
+  [
+   "V.League 1",
+   "khoảng tháng 8 đến tháng 6 năm sau",
+   "Việt Nam",
+   "kênh của VPF và các đài có bản quyền"
+  ]
+ ]
+};

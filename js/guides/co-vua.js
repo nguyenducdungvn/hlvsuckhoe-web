@@ -96,3 +96,44 @@ window.GUIDE.deep = {
     ['Tranh luận: học cờ có làm trẻ thông minh hơn?', '<p class="debate"><b>Một phía:</b> trẻ học cờ thường tập trung tốt hơn, quen lập kế hoạch và chịu thua; nhiều trường đưa cờ vào hoạt động ngoại khóa. <b>Phía kia:</b> các tổng quan nghiên cứu cho thấy hiệu quả “chuyển” sang toán, đọc hiểu thường nhỏ và không chắc chắn khi nghiên cứu được thiết kế chặt. <b>Cách hiểu hợp lý:</b> học cờ vì cờ hay và vì niềm vui chơi cùng nhau – lợi ích khác nếu có là phần thưởng thêm. Muốn hiểu thêm về giữ trí sáng: góc <a href="https://gieomamsuckhoe.com/#tri">Trí sáng ở Gieo Mầm Sức Khỏe</a>.</p>']
   ]
 };
+/* Mục cố định "Phổ biến ở đâu – giải nào để xem" (quy tắc viết bài từ 9/12/2026) */
+window.GUIDE.where = {
+ "title": "Phổ biến ở đâu – giải nào để xem",
+ "t": [
+  "<p>Cờ vua chơi ở gần như mọi nước: Liên đoàn Cờ vua thế giới (FIDE) có gần 200 liên đoàn thành viên. Mạnh nhất là <b>Nga và các nước Liên Xô cũ</b>, <b>Ấn Độ</b>, <b>Mỹ</b>, <b>Trung Quốc</b>, <b>Na Uy</b>.</p><p>Lý do: luật giống nhau ở mọi nơi, chơi được qua mạng với người ở bên kia trái đất, và trẻ em học rất nhanh.</p>",
+  "<p>Liên Xô biến cờ vua thành môn được nhà nước đầu tư, với trường lớp từ cấp cơ sở – vì thế suốt nửa sau thế kỷ 20 gần như mọi nhà vô địch đều đến từ đó. Ấn Độ nổi lên nhờ Viswanathan Anand, và tháng 12/2024 Gukesh trở thành nhà vô địch thế giới trẻ nhất lịch sử. Từ năm 2020, cờ vua bùng nổ trên mạng nhờ đại dịch và phim “The Queen’s Gambit”. Ở Việt Nam, Lê Quang Liêm là kỳ thủ nổi tiếng nhất.</p>",
+  "<p>Ngôi vô địch thế giới được quyết định bằng một trận tay đôi giữa nhà vô địch và người thắng giải Ứng viên. Olympiad cờ vua (đồng đội, hai năm một lần) là giải đông người nhất: kỳ thứ 46 năm 2026 ở Samarkand (Uzbekistan). Mọi giải lớn đều được phát trực tiếp miễn phí kèm bình luận và thanh đánh giá của máy.</p>"
+ ],
+ "events": [
+  [
+   "Trận tranh ngôi vô địch thế giới",
+   "khoảng 2 năm một lần",
+   "đổi nơi tổ chức",
+   "kênh YouTube của FIDE; Chess.com, Lichess phát trực tiếp miễn phí"
+  ],
+  [
+   "Olympiad cờ vua",
+   "2 năm một lần; 2026 ở Samarkand",
+   "Uzbekistan (2026)",
+   "trang FIDE; Lichess phát lại mọi ván"
+  ],
+  [
+   "Tata Steel Chess",
+   "tháng 1 hằng năm",
+   "Wijk aan Zee, Hà Lan",
+   "kênh YouTube của giải, Chess.com"
+  ],
+  [
+   "Norway Chess",
+   "khoảng tháng 5–6",
+   "Na Uy",
+   "kênh của giải, Chess.com"
+  ],
+  [
+   "Vô địch thế giới cờ nhanh và cờ chớp",
+   "cuối tháng 12",
+   "đổi nơi tổ chức",
+   "kênh YouTube của FIDE"
+  ]
+ ]
+};

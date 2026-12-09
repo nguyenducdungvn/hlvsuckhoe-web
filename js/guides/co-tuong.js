@@ -96,3 +96,38 @@ window.GUIDE.deep = {
     ['Tranh luận: chơi cờ có làm đầu óc minh mẫn hơn?', '<p class="debate"><b>Một phía:</b> các nghiên cứu theo dõi người cao tuổi (như Verghese và cộng sự, NEJM 2003) thấy người hay chơi cờ, đọc sách, chơi nhạc ít bị sa sút trí tuệ hơn. <b>Phía kia:</b> đó là nghiên cứu quan sát – có thể chính người khỏe hơn thì chơi cờ nhiều hơn; các thử nghiệm luyện trí thường chỉ cải thiện đúng kỹ năng được luyện. <b>Cách hiểu hợp lý:</b> chơi cờ là một hoạt động trí tuệ và xã hội đáng có, nhưng không phải thuốc chữa bệnh. Muốn hiểu thêm về giữ trí sáng: xem góc <a href="https://gieomamsuckhoe.com/#tri">Trí sáng ở Gieo Mầm Sức Khỏe</a>.</p>']
   ]
 };
+/* Mục cố định "Phổ biến ở đâu – giải nào để xem" (quy tắc viết bài từ 9/12/2026) */
+window.GUIDE.where = {
+ "title": "Phổ biến ở đâu – giải nào để xem",
+ "t": [
+  "<p>Cờ tướng phổ biến nhất ở <b>Trung Quốc</b> và <b>Việt Nam</b>, rồi Đài Loan, Hồng Kông, Singapore, Malaysia và các cộng đồng người Hoa khắp thế giới.</p><p>Lý do: bàn cờ rẻ, chơi được ở bất cứ đâu – vỉa hè, quán trà, công viên – và có người đứng xem, góp ý. Ở Việt Nam, cờ tướng gắn với hội làng, với các ông, các chú bên chén trà.</p>",
+  "<p>Cờ tướng có mặt ở Việt Nam hàng trăm năm, trở thành một phần đời sống như cờ người ngày Tết. Việt Nam là một trong số ít nước ngoài Trung Quốc có đội tuyển đủ sức tranh ngôi vô địch thế giới – và năm 2025, Lại Lý Huynh đã làm được.</p>",
+  "<p>Giải vô địch thế giới do Liên đoàn Cờ tướng thế giới tổ chức, thường hai năm một lần. Cờ tướng từng là môn thi đấu ở Đại hội Thể thao châu Á (2010 Quảng Châu, 2022 Hàng Châu). Trong nước có giải vô địch quốc gia hằng năm và nhiều giải phong trào gắn với lễ hội đầu xuân.</p>"
+ ],
+ "events": [
+  [
+   "Giải vô địch cờ tướng thế giới",
+   "thường 2 năm một lần",
+   "đổi nước đăng cai (2025: Thượng Hải)",
+   "báo thể thao Việt Nam đưa tin; nhiều kênh YouTube bình cờ phát lại ván"
+  ],
+  [
+   "Giải vô địch cờ tướng châu Á",
+   "định kỳ",
+   "châu Á",
+   "trang Liên đoàn Cờ Việt Nam"
+  ],
+  [
+   "Giải vô địch cờ tướng quốc gia",
+   "hằng năm",
+   "Việt Nam",
+   "fanpage Liên đoàn Cờ Việt Nam; các kênh bình cờ"
+  ],
+  [
+   "Hội cờ đầu xuân, cờ người",
+   "dịp Tết, lễ hội",
+   "đình làng, phố đi bộ",
+   "xem tại chỗ – miễn phí"
+  ]
+ ]
+};

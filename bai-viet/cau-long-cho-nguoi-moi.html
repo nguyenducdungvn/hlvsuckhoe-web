@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/cau-long.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cầu lông cho người mới: quả cầu biết phanh | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Cầu lông cho người chưa biết gì: sân 13,40 m, biên đơn và biên đôi, lưới 1,55 m; giao cầu thấp hơn 1,15 m; ván 21 điểm và ô giao theo điểm chẵn – lẻ; phông, đập, bỏ nhỏ; đánh đơn và đánh đôi; phòng đứt gân gót. Đường cầu bay tính theo lực cản không khí trên sân minh họa. Cầu lông phổ biến ở đâu, giải nào để xem.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cầu lông: quả cầu biết phanh">
+<meta property="og:description" content="Cú đập 300 km/h chạm sàn chỉ còn một phần tư tốc độ. Tự giao cầu, đọc điểm, so phông cầu với bỏ nhỏ trên sân minh họa.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/cau-long-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/cau-long-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cầu lông: quả cầu biết phanh">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/cau-long-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/cau-long-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nha-thi-dau">← Nhà thi đấu</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Vợt · Cho người mới</span>
+    <h1>Cầu lông: quả cầu <em>biết phanh</em></h1>
+    <p class="dek">Quả cầu nặng chưa tới 6 gam có thể rời vợt nhanh hơn xe đua, rồi chậm hẳn lại chỉ sau một tích tắc. Bài này cho bạn tự giao cầu, tự đọc điểm, so cú phông, cú đập và cú bỏ nhỏ trên một sân minh họa có đường cầu bay tính theo lực cản không khí.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>9/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="cau-long-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Sân cầu lông · 13,40 × 6,10 m</h2><p>Nhìn từ trên cao và mặt cắt ngang · người và cầu phóng to · đường bay theo mô hình lực cản (minh họa)</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Cú đánh</span><button type="button" data-scen="giao" aria-pressed="true" class="hot">▶ Giao cầu đúng</button><button type="button" data-scen="giaoloi" aria-pressed="false" class="hot">▶ Giao quá 1,15 m</button><button type="button" data-scen="phong" aria-pressed="false">▶ Phông cầu</button><button type="button" data-scen="dap" aria-pressed="false">▶ Đập cầu</button><button type="button" data-scen="bonho" aria-pressed="false">▶ Bỏ nhỏ</button></div><div class="row"><span class="lab">Trong – ngoài</span><button type="button" data-scen="vach" aria-pressed="false" class="hot">▶ Cầu chạm vạch</button><button type="button" data-scen="bien" aria-pressed="false" class="hot">▶ Rơi giữa hai biên</button><button type="button" data-mode="don" aria-pressed="true">Đánh đơn</button><button type="button" data-mode="doi" aria-pressed="false">Đánh đôi</button></div><div class="row"><span class="lab">Đọc điểm</span><button type="button" data-pt="A">Bên bạn thắng pha</button><button type="button" data-pt="B">Đối thủ thắng pha</button><button type="button" data-pt="new">Ván mới</button></div><div class="row"><span class="lab">Lớp đo</span><button type="button" data-layer="h" aria-pressed="false">📏 Độ cao và tốc độ cầu</button><button type="button" data-layer="z" aria-pressed="false">Tên các vạch</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="play" aria-pressed="false" class="hot">▶ Chạy lại</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.25" aria-pressed="false">¼×</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Cầu lông: sân 13,40 m dài, rộng 6,10 m (đôi) hoặc 5,18 m (đơn); lưới 1,55 m ở cột, 1,524 m ở giữa. Giao cầu từ dưới lên, chéo sân, cả quả cầu thấp hơn 1,15 m lúc chạm vợt. Ván 21 điểm, hơn 2, chạm 30; điểm bên giao chẵn giao ô phải, lẻ giao ô trái. Cầu chạm vạch là cầu trong. Bật JavaScript để dùng sân minh họa.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: quả cầu nhanh nhất và chậm nhất</h2><p>Quả cầu lông nặng chưa tới 6 gam, làm từ 16 chiếc lông gắn vào một đế bần. Khi bị đập, nó có thể rời vợt nhanh hơn một chiếc xe đua – năm 2023, Guinness ghi nhận một cú đập thử nghiệm <b>565 km/h</b>. Vậy mà chỉ một tích tắc sau, chính quả cầu ấy đã chậm hẳn lại.</p><p>Không môn thể thao nào có “quả bóng” vừa nhanh nhất vừa biết phanh như thế. </p></section><section><h2>Vẻ đẹp: lừa bằng cùng một động tác</h2><p>Ở Việt Nam, cầu lông có lẽ là môn dễ bắt đầu nhất: hai cây vợt, một quả cầu, một khoảng sân. Sáng sớm ở công viên, tối ở nhà thi đấu phường, đâu đâu cũng nghe tiếng cầu.</p><p>Nhưng ở trình độ cao, cầu lông là môn của sự đánh lừa: cùng một cú giơ vợt, cầu có thể bay sâu cuối sân, cắm xuống giữa sân, hay rơi nhẹ sát lưới.</p></section><section><h2>Tính điểm và ô giao</h2><p>Pha nào cũng có điểm. Ván đến <b>21 điểm</b>, phải hơn 2 điểm; nếu hòa 29 – 29 thì ai được điểm thứ 30 thắng. Trận đấu 3 ván, thắng 2 là thắng. </p><p>Mẹo nhớ ô giao: điểm của bên giao <b>chẵn thì giao bên phải</b>, <b>lẻ thì bên trái</b>.</p></section><section><h2>Bốn cú đánh cơ bản</h2><ul><li><b>Phông cầu</b> (clear): đánh cao sâu về cuối sân. </li><li><b>Đập cầu</b> (smash): đánh mạnh cắm xuống. </li><li><b>Bỏ nhỏ</b> (drop): đánh nhẹ, cầu rơi sát lưới. </li><li><b>Đẩy cầu</b> (drive): đánh ngang, nhanh, qua sát mép lưới.</li></ul></section><section><h2>Sân, lưới và quả cầu</h2><p>Sân dài <b>13,40 m</b>, rộng <b>6,10 m</b> khi đánh đôi và <b>5,18 m</b> khi đánh đơn. Lưới cao <b>1,55 m</b> ở hai cột, võng xuống 1,524 m ở giữa. </p><p>Quả cầu thi đấu có 16 lông, nặng 4,74–5,50 g. Ở nhà, cầu nhựa rẻ và bền hơn.</p></section><section><h2>Giao cầu: thấp hơn 1,15 m</h2><p>Giao cầu từ dưới lên, chéo sân, vào ô giao của đối thủ. Lúc vợt chạm cầu, <b>cả quả cầu phải thấp hơn 1,15 m</b> tính từ mặt sân. Hai chân đứng yên, chạm sàn.  </p></section><section><h2>Chơi an toàn, chơi lâu</h2><p>Chấn thương hay gặp: <b>lật cổ chân</b>, đau gối, đau vai, và nguy hiểm nhất với người trung niên là <b>đứt gân gót</b> (gân Achilles) khi bật lùi hay lao lên đỡ cầu ngắn. Đánh đôi còn có nguy cơ bị cầu bay trúng mắt.</p><ul><li>Khởi động kỹ 10 phút, nhất là bắp chân và cổ chân.</li><li>Đi giày cầu lông đế mềm, bám sàn – không dùng giày chạy bộ.</li><li>Người đứng lưới khi đánh đôi: giơ vợt che mặt, đừng quay đầu nhìn đồng đội đập.</li></ul></section><section><h2>Đánh đơn và đánh đôi</h2><p>Đánh đơn: sân hẹp (5,18 m) mà dài, người chơi chạy nhiều, thắng bằng sức bền và cách điều cầu. Đánh đôi: sân rộng (6,10 m), cầu nhanh, thắng bằng phản xạ và phối hợp.  </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Phông cầu</b>: đánh cao sâu về cuối sân.</li><li><b>Đập cầu</b>: đánh mạnh cắm xuống.</li><li><b>Bỏ nhỏ</b>: đánh nhẹ rơi sát lưới.</li><li><b>Ván</b>: đến 21 điểm.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Cầu lông mạnh nhất ở <b>châu Á</b>: Trung Quốc, Indonesia, Malaysia, Nhật Bản, Hàn Quốc, Ấn Độ, Thái Lan – và một ngoại lệ ở châu Âu là <b>Đan Mạch</b>. Ở Indonesia và Malaysia, cầu lông gần như là môn thể thao quốc gia.</p><p>Lý do: chơi được trong nhà (khí hậu nóng, mưa nhiều), sân nhỏ, rẻ, cả nhà cùng chơi được. Ở Việt Nam, đây là một trong những môn phong trào phổ biến nhất.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>All England Open</td><td>tháng 3 hằng năm</td><td>Birmingham, Anh</td><td>kênh YouTube “BWF TV” (trực tiếp, tóm tắt)</td></tr><tr><td>Giải vô địch thế giới (BWF)</td><td>hằng năm trừ năm Olympic; 17–23/8/2026</td><td>New Delhi, Ấn Độ (2026)</td><td>kênh YouTube “BWF TV”</td></tr><tr><td>Thomas Cup và Uber Cup</td><td>2 năm một lần (năm chẵn)</td><td>Horsens, Đan Mạch (2026)</td><td>kênh YouTube “BWF TV”</td></tr><tr><td>BWF World Tour Finals</td><td>tháng 12</td><td>châu Á</td><td>kênh YouTube “BWF TV”</td></tr><tr><td>Vietnam Open</td><td>hằng năm, khoảng tháng 8–9</td><td>TP.HCM</td><td>xem tại chỗ; báo thể thao Việt Nam</td></tr></table></section><section><h2>Lời kết: đánh chậm để thắng nhanh</h2><p>Cú đập 565 km/h làm người ta trầm trồ, nhưng phần lớn điểm trong cầu lông đến từ những cú đặt cầu đúng chỗ. Lần tới ra sân, thử đếm điểm đúng luật và để ý ô giao đổi theo điểm chẵn – lẻ. </p></section><div class="warn"><p><b>Lưu ý sức khỏe</b></p><ul><li>Đau nhói ở gót chân như bị đá, không nhón chân được: dừng chơi ngay, nghĩ tới đứt gân gót, đi khám sớm.</li><li>Cầu trúng mắt, nhìn mờ hay thấy chớp sáng: đi khám mắt ngay trong ngày.</li><li>Đau ngực, khó thở, choáng khi chơi: dừng lại, gọi 115.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="cau-long-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Đánh cầu nhiều tuổi trung niên, gân và xương cần được chăm: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="bong-chay-cho-nguoi-moi.html"><b>Bóng chày: thất bại bảy lần trong mười</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="pickleball-cho-nguoi-moi.html"><b>Pickleball: trò chơi của sự kiên nhẫn</b><span>Thể thao · đánh đôi · cho người mới</span></a><a href="bong-chuyen-cho-nguoi-moi.html"><b>Bóng chuyền: ba chạm và một vòng xoay</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="pickleball-lao-cuu-bong-hay-buong-bong.html"><b>Pickleball: lao cứu bóng hay buông bóng?</b><span>Thể thao · an toàn · bài học từ một cú ngã</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a><a href="bong-da-cho-nguoi-moi.html"><b>Bóng đá: môn của khoảng trống</b><span>Thể thao · đồng đội</span></a><a href="golf-cho-nguoi-moi.html"><b>Golf: trò chơi của sự trung thực</b><span>Thể thao · cá nhân</span></a><a href="boi-loi-cho-nguoi-moi.html"><b>Bơi lội: làm bạn với nước</b><span>Thể thao · cá nhân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Luật Cầu lông BWF (Laws of Badminton: sân, lưới, quả cầu, giao cầu, tính điểm 21 điểm) và quy định giao cầu độ cao cố định 1,15 m (BWF, áp dụng từ 2018) · Kỷ lục cú đập 565 km/h của Satwiksairaj Rankireddy (Guinness World Records, 2023) · Lịch sử: BWF, Badminton England (Badminton House, 1873; All England 1899; Olympic 1992) · Giải vô địch thế giới 2026 New Delhi 17–23/8/2026 và Thomas & Uber Cup 2026 Horsens – BWF (<a href="https://corporate.bwfbadminton.com/news-single/2024/05/01/denmark-and-india-awarded-hosting-rights-to-bwf-major-championships-2025-2026" rel="noopener">bwfbadminton.com</a>) · Mô hình lực cản và tốc độ rơi giới hạn của quả cầu: Darbois Texier, Cohen, Quéré, Clanet, “The physics of badminton”, New J Phys 2015 (tóm tắt: <a href="https://phys.org/news/2015-06-physics-badminton.amp" rel="noopener">phys.org</a>) và “Shuttlecock dynamics” (<a href="https://hal-polytechnique.archives-ouvertes.fr/hal-01025971v1" rel="noopener">HAL</a>). Đường bay, tốc độ trong minh họa là mô hình để thấy xu hướng.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/cau-long.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-cau-long.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

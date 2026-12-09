@@ -99,3 +99,38 @@ window.GUIDE.deep = {
     ['Số liệu: chấn thương thường gặp', '<table class="mini"><tr><th>Chấn thương</th><th>Hay xảy ra khi</th></tr><tr><td>Lật cổ chân</td><td>đáp xuống chân người khác ở vùng lưới</td></tr><tr><td>Gối người nhảy</td><td>bật nhảy lặp lại nhiều, tăng khối lượng tập đột ngột</td></tr><tr><td>Đau vai</td><td>đập bóng, giao bóng mạnh lặp lại</td></tr><tr><td>Trật, bong gân ngón tay</td><td>chắn bóng, chuyền sai tư thế</td></tr></table><p>Bahr R, Bahr IA. Scand J Med Sci Sports 1997; Verhagen E và cộng sự. Am J Sports Med 2004.</p>']
   ]
 };
+/* Mục cố định "Phổ biến ở đâu – giải nào để xem" (quy tắc viết bài từ 9/12/2026) */
+window.GUIDE.where = {
+ "title": "Phổ biến ở đâu – giải nào để xem",
+ "t": [
+  "<p>Bóng chuyền mạnh ở <b>Brazil, Ý, Ba Lan, Nhật, Thổ Nhĩ Kỳ, Mỹ, Trung Quốc</b>. Ở Đông Nam Á, <b>Thái Lan</b> (nhất là đội nữ) và Việt Nam là hai nền bóng chuyền mạnh nhất.</p><p>Lý do: chỉ cần một cái lưới và một khoảng sân nhỏ, mười hai người cùng chơi được, không va chạm người – hợp sân trường, sân cơ quan, sân đình.</p>",
+  "<p>Bóng chuyền ra đời ở Mỹ năm 1895 trong hội YMCA và theo các hội YMCA, rồi quân đội Mỹ, lan ra khắp thế giới. Ở Việt Nam, đây là môn phong trào quen thuộc từ nhiều chục năm; năm 2025 đội nữ lần đầu dự giải vô địch thế giới (ở Thái Lan) và lần đầu thắng Thái Lan ở một chặng SEA V.League.</p>",
+  "<p>Từ 2025, giải vô địch thế giới của FIVB tổ chức hai năm một lần với 32 đội; kỳ nữ 2027 do Mỹ và Canada đăng cai. Volleyball Nations League (VNL) diễn ra hằng năm từ khoảng tháng 5 đến tháng 7, là nơi dễ xem các đội mạnh nhất đấu nhau thường xuyên.</p>"
+ ],
+ "events": [
+  [
+   "Volleyball Nations League (VNL)",
+   "hằng năm, khoảng tháng 5–7",
+   "nhiều nước",
+   "nền tảng Volleyball TV và kênh YouTube Volleyball World (tóm tắt)"
+  ],
+  [
+   "Giải vô địch thế giới (FIVB)",
+   "2 năm một lần; nữ 2027",
+   "Mỹ và Canada (nữ 2027)",
+   "kênh YouTube Volleyball World; đài và nền tảng có bản quyền tại Việt Nam (bản quyền đổi theo mùa – tìm “tên giải + bản quyền phát sóng”)"
+  ],
+  [
+   "Bóng chuyền Olympic",
+   "4 năm một lần; Los Angeles 2028",
+   "Mỹ",
+   "đài và nền tảng có bản quyền tại Việt Nam (bản quyền đổi theo mùa – tìm “tên giải + bản quyền phát sóng”)"
+  ],
+  [
+   "SEA V.League",
+   "hằng năm, mùa hè",
+   "Đông Nam Á (có chặng ở Việt Nam)",
+   "truyền hình Việt Nam và fanpage Liên đoàn Bóng chuyền Việt Nam"
+  ]
+ ]
+};

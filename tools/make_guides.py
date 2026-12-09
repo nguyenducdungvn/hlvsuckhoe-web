@@ -13,7 +13,9 @@ def b(attr, val, txt, on=False, cls=''):
 def row(lab, inner):
     return f'<div class="row"><span class="lab">{lab}</span>{inner}</div>'
 
-SPORT_MORE = [('pickleball-cho-nguoi-moi', 'Pickleball: trò chơi của sự kiên nhẫn', 'Thể thao · đánh đôi · cho người mới'),
+SPORT_MORE = [('cau-long-cho-nguoi-moi', 'Cầu lông: quả cầu biết phanh', 'Thể thao · vợt · cho người mới'),
+              ('bong-chay-cho-nguoi-moi', 'Bóng chày: thất bại bảy lần trong mười', 'Thể thao · đồng đội · cho người mới'),
+              ('pickleball-cho-nguoi-moi', 'Pickleball: trò chơi của sự kiên nhẫn', 'Thể thao · đánh đôi · cho người mới'),
               ('bong-chuyen-cho-nguoi-moi', 'Bóng chuyền: ba chạm và một vòng xoay', 'Thể thao · đồng đội · cho người mới'),
               ('pickleball-lao-cuu-bong-hay-buong-bong', 'Pickleball: lao cứu bóng hay buông bóng?', 'Thể thao · an toàn · bài học từ một cú ngã'),
               ('khoi-dong-va-gian-co-dung-cach', 'Khởi động và giãn cơ đúng cách', 'Thể thao · nên đọc trước khi ra sân'),
@@ -72,6 +74,36 @@ PAGES = [
        +row('Xem', b('data-act','play','▶ Chạy lại',False,'hot')+b('data-spd','1','1×',True)+b('data-spd','0.5','½×')),
   noscript='Bóng chuyền: sân 18 × 9 m, lưới nam 2,43 m, nữ 2,24 m, vạch tấn công cách lưới 3 m. Mỗi đội 6 người, tối đa 3 chạm (chắn không tính), không ai chạm hai lần liền. Pha nào cũng có điểm, set đến 25 (set 5 đến 15), hơn 2 điểm. Giành lại quyền giao thì xoay một bước theo chiều kim đồng hồ. Từ 2025 chỉ bên đỡ giao phải đứng đúng thứ tự. Bật JavaScript để dùng sân minh họa.',
   src='Nguồn: Luật bóng chuyền chính thức FIVB 2025–2028 và bản tóm tắt các thay đổi (luật 7.4 vị trí khi giao bóng, 10.1.2, 11.1.2, 19.4.2 libero) · Trận Việt Nam – Ba Lan 23/8/2025 ở Phuket: Volleyball World “Stysiak scores 29 as Poland overcome valiant Vietnam”, Báo Lao Động “Set thắng lịch sử của bóng chuyền nữ Việt Nam trước đội hạng 3 thế giới”, VOV, Báo Lào Cai (lần đầu dự giải), Báo Văn Hóa (thua cả ba trận vòng bảng) · Lịch sử: FIVB “History of volleyball” (Morgan 1895, Halstead 1896, 6 người 1918, 3 chạm 1922); Olympics.com (FIVB thành lập 4/1947 ở Paris, Olympic Tokyo 1964) · Chấn thương: Bahr R, Bahr IA, Scand J Med Sci Sports 1997; Verhagen E và cộng sự, Am J Sports Med 2004. Đường bay, thời gian, tốc độ cú đập và xác suất trong phép tính là ví dụ giả định.',
+  more=SPORT_MORE),
+ dict(slug='cau-long-cho-nguoi-moi', date='9/12/2026', data='cau-long', stage='stage-cau-long.js', three=False, back='#nha-thi-dau', backtxt='← Nhà thi đấu',
+  title='Cầu lông cho người mới: quả cầu biết phanh | HLV Sức Khỏe',
+  desc='Cầu lông cho người chưa biết gì: sân 13,40 m, biên đơn và biên đôi, lưới 1,55 m; giao cầu thấp hơn 1,15 m; ván 21 điểm và ô giao theo điểm chẵn – lẻ; phông, đập, bỏ nhỏ; đánh đơn và đánh đôi; phòng đứt gân gót. Đường cầu bay tính theo lực cản không khí trên sân minh họa. Cầu lông phổ biến ở đâu, giải nào để xem.',
+  ogt='Cầu lông: quả cầu biết phanh', ogd='Cú đập 300 km/h chạm sàn chỉ còn một phần tư tốc độ. Tự giao cầu, đọc điểm, so phông cầu với bỏ nhỏ trên sân minh họa.',
+  kicker='Thể thao · Vợt · Cho người mới', h1='Cầu lông: quả cầu <em>biết phanh</em>',
+  dek='Quả cầu nặng chưa tới 6 gam có thể rời vợt nhanh hơn xe đua, rồi chậm hẳn lại chỉ sau một tích tắc. Bài này cho bạn tự giao cầu, tự đọc điểm, so cú phông, cú đập và cú bỏ nhỏ trên một sân minh họa có đường cầu bay tính theo lực cản không khí.',
+  read='Đọc và thử 6–12 phút', stitle='Sân cầu lông · 13,40 × 6,10 m', ssub='Nhìn từ trên cao và mặt cắt ngang · người và cầu phóng to · đường bay theo mô hình lực cản (minh họa)',
+  tools=row('Cú đánh', b('data-scen','giao','▶ Giao cầu đúng',True,'hot')+b('data-scen','giaoloi','▶ Giao quá 1,15 m',cls='hot')+b('data-scen','phong','▶ Phông cầu')+b('data-scen','dap','▶ Đập cầu')+b('data-scen','bonho','▶ Bỏ nhỏ'))
+       +row('Trong – ngoài', b('data-scen','vach','▶ Cầu chạm vạch',cls='hot')+b('data-scen','bien','▶ Rơi giữa hai biên',cls='hot')+b('data-mode','don','Đánh đơn',True)+b('data-mode','doi','Đánh đôi'))
+       +row('Đọc điểm', '<button type="button" data-pt="A">Bên bạn thắng pha</button><button type="button" data-pt="B">Đối thủ thắng pha</button><button type="button" data-pt="new">Ván mới</button>')
+       +row('Lớp đo', '<button type="button" data-layer="h" aria-pressed="false">📏 Độ cao và tốc độ cầu</button><button type="button" data-layer="z" aria-pressed="false">Tên các vạch</button>')
+       +row('Xem', b('data-act','play','▶ Chạy lại',False,'hot')+b('data-spd','1','1×',True)+b('data-spd','0.25','¼×')),
+  noscript='Cầu lông: sân 13,40 m dài, rộng 6,10 m (đôi) hoặc 5,18 m (đơn); lưới 1,55 m ở cột, 1,524 m ở giữa. Giao cầu từ dưới lên, chéo sân, cả quả cầu thấp hơn 1,15 m lúc chạm vợt. Ván 21 điểm, hơn 2, chạm 30; điểm bên giao chẵn giao ô phải, lẻ giao ô trái. Cầu chạm vạch là cầu trong. Bật JavaScript để dùng sân minh họa.',
+  src='Nguồn: Luật Cầu lông BWF (Laws of Badminton: sân, lưới, quả cầu, giao cầu, tính điểm 21 điểm) và quy định giao cầu độ cao cố định 1,15 m (BWF, áp dụng từ 2018) · Kỷ lục cú đập 565 km/h của Satwiksairaj Rankireddy (Guinness World Records, 2023) · Lịch sử: BWF, Badminton England (Badminton House, 1873; All England 1899; Olympic 1992) · Giải vô địch thế giới 2026 New Delhi 17–23/8/2026 và Thomas & Uber Cup 2026 Horsens – BWF (<a href="https://corporate.bwfbadminton.com/news-single/2024/05/01/denmark-and-india-awarded-hosting-rights-to-bwf-major-championships-2025-2026" rel="noopener">bwfbadminton.com</a>) · Mô hình lực cản và tốc độ rơi giới hạn của quả cầu: Darbois Texier, Cohen, Quéré, Clanet, “The physics of badminton”, New J Phys 2015 (tóm tắt: <a href="https://phys.org/news/2015-06-physics-badminton.amp" rel="noopener">phys.org</a>) và “Shuttlecock dynamics” (<a href="https://hal-polytechnique.archives-ouvertes.fr/hal-01025971v1" rel="noopener">HAL</a>). Đường bay, tốc độ trong minh họa là mô hình để thấy xu hướng.',
+  more=SPORT_MORE),
+ dict(slug='bong-chay-cho-nguoi-moi', date='9/12/2026', data='bong-chay', stage='stage-bong-chay.js', three=False, back='#san-bong', backtxt='← Sân vận động',
+  title='Bóng chày cho người mới: thất bại bảy lần trong mười | HLV Sức Khỏe',
+  desc='Bóng chày cho người chưa biết gì: sân kim cương 27,43 m, gò ném 18,44 m; bóng – strike – out và vùng strike; chạy gôn, home run, grand slam; chín hiệp, chín vị trí; đồng hồ ném MLB. Mở đầu từ chung kết World Baseball Classic 2026. Bóng chày phổ biến ở đâu, giải nào để xem.',
+  ogt='Bóng chày: thất bại bảy lần trong mười', ogd='Tự ném vào vùng strike, đếm bóng – strike – out, xem cuộc đua ở gôn 1 và một cú grand slam trên sân minh họa đúng tỉ lệ.',
+  kicker='Thể thao · Đồng đội · Cho người mới', h1='Bóng chày: thất bại bảy lần <em>trong mười</em>',
+  dek='Đêm 17/3/2026 ở Miami, Venezuela thắng Mỹ 3 – 2 ở chung kết World Baseball Classic nhờ một cú đánh ở hiệp 9. Bài này cho bạn tự ném vào vùng strike, tự đếm bóng – strike – out và xem chuyện gì xảy ra khi quả bóng được đánh trúng, trên một sân minh họa đúng tỉ lệ.',
+  read='Đọc và thử 6–12 phút', stitle='Sân bóng chày · gôn cách nhau 27,43 m', ssub='Nhìn từ trên cao (đúng tỉ lệ) và vùng strike nhìn từ sau người bắt bóng · người và bóng phóng to',
+  tools=row('Ném', b('data-pitch','giua','Giữa vùng strike')+b('data-pitch','goc','Sượt góc')+b('data-pitch','cao','Quá cao')+b('data-pitch','ngoai','Lệch ngoài')+b('data-pitch','vung','Vung hụt')+b('data-pitch','foul','Đánh foul'))
+       +row('Đánh trúng', b('data-hit','dat','▶ Bóng lăn đất',cls='hot')+b('data-hit','bay','▶ Bóng bổng',cls='hot')+b('data-hit','an','▶ Trúng an toàn',cls='hot')+b('data-hit','hr','▶ Home run',cls='hot'))
+       +row('Trên gôn', b('data-bases','trong','Gôn trống',True)+b('data-bases','g1','Người ở gôn 1')+b('data-bases','g3','Người ở gôn 3')+b('data-bases','day','Đầy gôn'))
+       +row('Lớp đo', '<button type="button" data-layer="kc" aria-pressed="false">📏 Khoảng cách</button><button type="button" data-layer="vung" aria-pressed="false">Ô vùng strike</button>')
+       +row('Xem', b('data-act','new','⟲ Trận mới',False,'hot')),
+  noscript='Bóng chày: bốn gôn cách nhau 27,43 m, gò ném cách nhà 18,44 m. Ba strike là out, bốn bóng được đi bộ lên gôn 1, ba out thì đổi lượt; trận 9 hiệp. Chạy qua đủ bốn gôn về nhà được 1 điểm; home run là bóng bay qua rào trong vùng fair. Bật JavaScript để dùng sân minh họa.',
+  src='Nguồn: Official Baseball Rules (MLB) – kích thước sân, vùng strike, bóng – strike, foul, force out, tag up · Luật mới MLB 2023–2024 (đồng hồ ném, gôn lớn hơn, cấm dồn người phòng thủ) – MLB.com · Chung kết World Baseball Classic 17/3/2026: Venezuela 3 – 2 Mỹ – <a href="https://www.cbssports.com/mlb/news/world-baseball-classic-champions" rel="noopener">CBS Sports</a>, <a href="https://www.mlb.com/world-baseball-classic/history/2026" rel="noopener">MLB.com</a> · Bóng chày Việt Nam tại SEA Games – <a href="https://tuoitre.vn/tuyen-bong-chay-viet-nam-quyet-tam-gianh-vang-tai-sea-game-33-20251126182655683.htm" rel="noopener">Tuổi Trẻ</a> · Giới hạn số quả ném cho trẻ em – MLB và USA Baseball “Pitch Smart”. Thời gian chạy, ném trong minh họa là số trung bình để thấy xu hướng.',
   more=SPORT_MORE),
  dict(slug='pickleball-lao-cuu-bong-hay-buong-bong', date='10/12/2026', data='pickleball-nga', stage='stage-pickleball-nga.js', three=False, back='#nha-thi-dau', backtxt='← Nhà thi đấu',
   title='Pickleball: lao cứu bóng hay buông bóng? Bài học từ một cú ngã gãy xương đùi | HLV Sức Khỏe',

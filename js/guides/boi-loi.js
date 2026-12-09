@@ -89,3 +89,38 @@ window.GUIDE.deep = {
     ['Từ vựng của huấn luyện viên', '<dl class="terms"><dt>Bắt nước</dt><dd>Khoảnh khắc bàn tay bắt đầu “giữ” được nước để kéo.</dd><dt>Cẳng tay đứng sớm</dt><dd>Gập khuỷu sớm để cẳng tay hướng xuống, đẩy nước ra sau.</dd><dt>Nhịp chân 2/4/6</dt><dd>Số cú đạp chân trong một chu kỳ hai tay ở bơi tự do.</dd><dt>Đồng hồ nhịp</dt><dd>Đồng hồ lớn ở bể để bơi theo giờ xuất phát quy định.</dd><dt>Tiếp sức</dt><dd>Bốn người nối nhau – môn cá nhân trở thành đồng đội.</dd></dl>']
   ]
 };
+/* Mục cố định "Phổ biến ở đâu – giải nào để xem" (quy tắc viết bài từ 9/12/2026) */
+window.GUIDE.where = {
+ "title": "Phổ biến ở đâu – giải nào để xem",
+ "t": [
+  "<p>Bơi thi đấu mạnh nhất ở <b>Mỹ</b> và <b>Úc</b>, rồi Trung Quốc, Nhật, Anh, Hungary. Điểm chung: trẻ con được học bơi từ sớm ở trường hoặc câu lạc bộ, và có rất nhiều bể bơi, bãi biển.</p><p>Nhưng bơi phổ biến nhất không phải như một môn thi, mà như một <b>kỹ năng sống</b>: biết bơi là biết tự cứu mình.</p>",
+  "<p>Ở Úc, phần lớn dân sống gần biển, văn hóa bãi biển và đội cứu hộ tình nguyện có từ đầu thế kỷ 20; học bơi gần như là việc bắt buộc của tuổi thơ. Ở Mỹ, bơi là môn của trường học và đại học, nơi các kình ngư được đào tạo trước khi dự Olympic.</p><p>Ở Việt Nam, đuối nước là một trong những nguyên nhân tử vong hàng đầu ở trẻ em, nên dạy bơi an toàn cho trẻ được ưu tiên hơn cả thành tích. Nguyễn Thị Ánh Viên là gương mặt bơi lội nổi tiếng nhất của Việt Nam ở các kỳ SEA Games.</p>",
+  "<p>Bơi là môn có nhiều bộ huy chương nhất ở Olympic sau điền kinh. Giải vô địch thế giới do World Aquatics (trước là FINA) tổ chức, gồm cả bơi, nhảy cầu, bơi nghệ thuật, bóng nước và bơi vùng nước mở. Kỳ 2027 ở Budapest (Hungary).</p>"
+ ],
+ "events": [
+  [
+   "Bơi tại Olympic",
+   "4 năm một lần; kỳ tới Los Angeles 2028",
+   "Mỹ",
+   "đài và nền tảng có bản quyền tại Việt Nam (bản quyền đổi theo mùa – tìm “tên giải + bản quyền phát sóng”)"
+  ],
+  [
+   "Giải vô địch thế giới (World Aquatics)",
+   "năm 2027",
+   "Budapest, Hungary",
+   "kênh YouTube của World Aquatics (tóm tắt, nhiều lượt chung kết)"
+  ],
+  [
+   "Swimming World Cup",
+   "các chặng mùa thu",
+   "nhiều nước",
+   "trang và kênh YouTube của World Aquatics"
+  ],
+  [
+   "Bơi tại SEA Games",
+   "2 năm một lần",
+   "Đông Nam Á",
+   "truyền hình Việt Nam trực tiếp các chung kết có VĐV Việt Nam"
+  ]
+ ]
+};

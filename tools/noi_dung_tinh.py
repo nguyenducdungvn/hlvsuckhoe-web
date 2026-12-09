@@ -46,6 +46,12 @@ def dung(G):
         b = (G.get('blocks') or {}).get(k)
         if b:
             phan.append(f"<section><h2>{b.get('title', '')}</h2>{t1(b)}</section>")
+    if G.get('where'):
+        W = G['where']; bang = ''
+        if W.get('events'):
+            bang = '<table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr>' + ''.join(
+                f'<tr><td>{e[0]}</td><td>{e[1]}</td><td>{e[2]}</td><td>{e[3]}</td></tr>' for e in W['events']) + '</table>'
+        phan.append(f"<section><h2>{W.get('title', 'Phổ biến ở đâu – giải nào để xem')}</h2>{t1(W)}{bang}</section>")
     if G.get('close'):
         phan.append(f"<section><h2>{G['close'].get('title', 'Lời kết')}</h2>{t1(G['close'])}</section>")
     if G.get('warn'):

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/bong-chay.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bóng chày cho người mới: thất bại bảy lần trong mười | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Bóng chày cho người chưa biết gì: sân kim cương 27,43 m, gò ném 18,44 m; bóng – strike – out và vùng strike; chạy gôn, home run, grand slam; chín hiệp, chín vị trí; đồng hồ ném MLB. Mở đầu từ chung kết World Baseball Classic 2026. Bóng chày phổ biến ở đâu, giải nào để xem.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bóng chày: thất bại bảy lần trong mười">
+<meta property="og:description" content="Tự ném vào vùng strike, đếm bóng – strike – out, xem cuộc đua ở gôn 1 và một cú grand slam trên sân minh họa đúng tỉ lệ.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/bong-chay-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/bong-chay-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bóng chày: thất bại bảy lần trong mười">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/bong-chay-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/bong-chay-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-bong">← Sân vận động</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Đồng đội · Cho người mới</span>
+    <h1>Bóng chày: thất bại bảy lần <em>trong mười</em></h1>
+    <p class="dek">Đêm 17/3/2026 ở Miami, Venezuela thắng Mỹ 3 – 2 ở chung kết World Baseball Classic nhờ một cú đánh ở hiệp 9. Bài này cho bạn tự ném vào vùng strike, tự đếm bóng – strike – out và xem chuyện gì xảy ra khi quả bóng được đánh trúng, trên một sân minh họa đúng tỉ lệ.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>9/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="bong-chay-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Sân bóng chày · gôn cách nhau 27,43 m</h2><p>Nhìn từ trên cao (đúng tỉ lệ) và vùng strike nhìn từ sau người bắt bóng · người và bóng phóng to</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Ném</span><button type="button" data-pitch="giua" aria-pressed="false">Giữa vùng strike</button><button type="button" data-pitch="goc" aria-pressed="false">Sượt góc</button><button type="button" data-pitch="cao" aria-pressed="false">Quá cao</button><button type="button" data-pitch="ngoai" aria-pressed="false">Lệch ngoài</button><button type="button" data-pitch="vung" aria-pressed="false">Vung hụt</button><button type="button" data-pitch="foul" aria-pressed="false">Đánh foul</button></div><div class="row"><span class="lab">Đánh trúng</span><button type="button" data-hit="dat" aria-pressed="false" class="hot">▶ Bóng lăn đất</button><button type="button" data-hit="bay" aria-pressed="false" class="hot">▶ Bóng bổng</button><button type="button" data-hit="an" aria-pressed="false" class="hot">▶ Trúng an toàn</button><button type="button" data-hit="hr" aria-pressed="false" class="hot">▶ Home run</button></div><div class="row"><span class="lab">Trên gôn</span><button type="button" data-bases="trong" aria-pressed="true">Gôn trống</button><button type="button" data-bases="g1" aria-pressed="false">Người ở gôn 1</button><button type="button" data-bases="g3" aria-pressed="false">Người ở gôn 3</button><button type="button" data-bases="day" aria-pressed="false">Đầy gôn</button></div><div class="row"><span class="lab">Lớp đo</span><button type="button" data-layer="kc" aria-pressed="false">📏 Khoảng cách</button><button type="button" data-layer="vung" aria-pressed="false">Ô vùng strike</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="new" aria-pressed="false" class="hot">⟲ Trận mới</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Bóng chày: bốn gôn cách nhau 27,43 m, gò ném cách nhà 18,44 m. Ba strike là out, bốn bóng được đi bộ lên gôn 1, ba out thì đổi lượt; trận 9 hiệp. Chạy qua đủ bốn gôn về nhà được 1 điểm; home run là bóng bay qua rào trong vùng fair. Bật JavaScript để dùng sân minh họa.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: một đêm ở Miami</h2><p>Đêm 17/3/2026 ở Miami, trận chung kết World Baseball Classic – giải đấu giữa các đội tuyển quốc gia mạnh nhất thế giới. Venezuela gặp Mỹ. Hiệp 8, ngôi sao Mỹ Bryce Harper đánh một cú home run gỡ hòa 2 – 2. Cả sân vận động nghĩ Mỹ sẽ thắng.</p><p>Sang hiệp 9, Eugenio Suárez của Venezuela đánh một cú bóng xa, đưa đồng đội chạy về nhà. Venezuela thắng 3 – 2, lần đầu vô địch thế giới. </p></section><section><h2>Vẻ đẹp: thất bại bảy lần trong mười</h2><p>Trong bóng chày, một người đánh <b>trúng 3 lần trong 10 lần</b> đã là rất giỏi. Nghĩa là ngay cả ngôi sao cũng thất bại bảy lần. Môn này dạy người ta kiên nhẫn: chờ đúng quả bóng, rồi vung hết sức.</p></section><section><h2>Bóng, strike và out</h2><p>Mỗi lượt đánh là một cuộc đếm:</p><ul><li><b>Strike</b>: bóng qua vùng strike mà không vung, hoặc vung hụt, hoặc đánh ra ngoài vạch foul. Đủ <b>3 strike</b>: người đánh bị out.</li><li><b>Bóng (ball)</b>: bóng ngoài vùng strike mà không vung. Đủ <b>4 bóng</b>: được đi bộ lên gôn 1.</li></ul><p>  </p></section><section><h2>Sân kim cương</h2><p>Bốn gôn xếp thành hình vuông cạnh <b>27,43 m</b> (90 feet), nhìn nghiêng như viên kim cương: gôn nhà, gôn 1, gôn 2, gôn 3. Người ném đứng trên <b>gò ném</b> cách nhà 18,44 m. </p><p>Hai vạch trắng từ nhà chạy ra là <b>vạch foul</b>: bóng phải được đánh vào giữa hai vạch này.</p></section><section><h2>Đánh trúng, chạy gôn, ghi điểm</h2><p>Đánh trúng vào sân là người đánh phải chạy lên gôn 1. Đội phòng thủ làm người đó <b>out</b> bằng cách bắt bóng bổng trước khi chạm đất, hoặc đưa bóng tới gôn trước khi người chạy tới. Một người chạy qua đủ bốn gôn về nhà là <b>1 điểm</b>.   </p></section><section><h2>Hiệp, lượt và cách thắng</h2><p>Một trận có <b>9 hiệp</b>. Mỗi hiệp chia hai nửa: đội khách đánh trước, chủ nhà đánh sau. Đội đánh được đánh cho tới khi bị <b>3 out</b>, rồi đổi lượt. Hết 9 hiệp, đội nhiều điểm hơn thắng; hòa thì đánh thêm hiệp.</p></section><section><h2>Người ném và chín vị trí</h2><p>Người ném (pitcher) là người quan trọng nhất của đội phòng thủ. Họ ném nhiều loại bóng: bóng thẳng nhanh khoảng <b>150 km/h</b>, bóng xoáy cong, bóng đổi tốc độ. Người bắt (catcher) ngồi sau nhà, ra ký hiệu chọn loại bóng.</p></section><section><h2>Luật mới: đồng hồ ném</h2><p>Từ năm 2023, MLB đặt <b>đồng hồ ném</b>: người ném chỉ có một số giây để ném. Trận đấu ngắn đi gần nửa tiếng.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Strike, bóng (ball), out</b>: ba con số của bảng đếm.</li><li><b>Home run</b>: bóng bay qua rào, chạy một vòng về nhà.</li><li><b>Hiệp (inning)</b>: mỗi đội một lượt đánh.</li></ul></section><section><h2>Chơi an toàn</h2><p>Bóng chày cứng, nặng khoảng 145 g: luôn đội mũ bảo hiểm khi đánh và chạy gôn, người bắt đeo mặt nạ, giáp ngực. Trẻ em nên chơi với bóng mềm hơn.</p><ul><li>Khởi động vai và tay trước khi ném.</li><li>Đứng xa người đang tập vung gậy.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Bóng chày phổ biến nhất ở <b>Mỹ</b>, <b>Nhật Bản</b>, <b>Hàn Quốc</b>, <b>Đài Loan</b> và vùng <b>Caribe – Mỹ Latinh</b> (Cộng hòa Dominica, Venezuela, Cuba, Puerto Rico, Mexico). Ở các nước này, bóng chày là môn số một hoặc số hai.</p><p>Lý do chung: bóng chày theo người Mỹ đi tới đâu thì bám rễ ở đó – qua giáo viên, thủy thủ, quân đội và giao thương từ cuối thế kỷ 19.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>World Series (MLB)</td><td>cuối tháng 10 – đầu tháng 11 hằng năm</td><td>Mỹ (có một đội Canada trong giải)</td><td>kênh YouTube “MLB” (tóm tắt từng trận)</td></tr><tr><td>World Baseball Classic</td><td>3–4 năm một lần, tháng 3</td><td>Mỹ, Nhật, các nước châu Á và Mỹ Latinh</td><td>kênh YouTube “MLB” và “WBC”</td></tr><tr><td>Koshien (giải học sinh Nhật)</td><td>tháng 8 hằng năm</td><td>Nishinomiya, Nhật Bản</td><td>nhiều kênh Nhật phát trực tiếp; tóm tắt trên YouTube</td></tr><tr><td>Japan Series (NPB)</td><td>cuối tháng 10</td><td>Nhật Bản</td><td>kênh YouTube của NPB và các đội</td></tr><tr><td>Bóng chày Olympic</td><td>Los Angeles 2028</td><td>Mỹ</td><td>đài có bản quyền Olympic tại Việt Nam</td></tr></table></section><section><h2>Lời kết: quay lại hiệp 9 ở Miami</h2><p>Cú đánh của Suárez đến sau hàng chục lượt đánh không ra gì của cả hai đội. Bóng chày là thế: chờ đợi, thất bại, rồi một khoảnh khắc. Lần tới xem, hãy đọc bảng đếm trước mỗi quả ném. </p></section><div class="warn"><p><b>Lưu ý an toàn</b></p><ul><li>Bóng chày cứng: bị bóng trúng đầu, trúng mắt, choáng hay nôn – đi khám ngay.</li><li>Đau khuỷu tay ở mặt trong khi ném, nhất là ở trẻ em: ngừng ném và đi khám.</li><li>Bài viết giới thiệu luật; tập luyện nên có huấn luyện viên và đồ bảo hộ.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="bong-chay-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="pickleball-cho-nguoi-moi.html"><b>Pickleball: trò chơi của sự kiên nhẫn</b><span>Thể thao · đánh đôi · cho người mới</span></a><a href="bong-chuyen-cho-nguoi-moi.html"><b>Bóng chuyền: ba chạm và một vòng xoay</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="pickleball-lao-cuu-bong-hay-buong-bong.html"><b>Pickleball: lao cứu bóng hay buông bóng?</b><span>Thể thao · an toàn · bài học từ một cú ngã</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a><a href="bong-da-cho-nguoi-moi.html"><b>Bóng đá: môn của khoảng trống</b><span>Thể thao · đồng đội</span></a><a href="golf-cho-nguoi-moi.html"><b>Golf: trò chơi của sự trung thực</b><span>Thể thao · cá nhân</span></a><a href="boi-loi-cho-nguoi-moi.html"><b>Bơi lội: làm bạn với nước</b><span>Thể thao · cá nhân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Official Baseball Rules (MLB) – kích thước sân, vùng strike, bóng – strike, foul, force out, tag up · Luật mới MLB 2023–2024 (đồng hồ ném, gôn lớn hơn, cấm dồn người phòng thủ) – MLB.com · Chung kết World Baseball Classic 17/3/2026: Venezuela 3 – 2 Mỹ – <a href="https://www.cbssports.com/mlb/news/world-baseball-classic-champions" rel="noopener">CBS Sports</a>, <a href="https://www.mlb.com/world-baseball-classic/history/2026" rel="noopener">MLB.com</a> · Bóng chày Việt Nam tại SEA Games – <a href="https://tuoitre.vn/tuyen-bong-chay-viet-nam-quyet-tam-gianh-vang-tai-sea-game-33-20251126182655683.htm" rel="noopener">Tuổi Trẻ</a> · Giới hạn số quả ném cho trẻ em – MLB và USA Baseball “Pitch Smart”. Thời gian chạy, ném trong minh họa là số trung bình để thấy xu hướng.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/bong-chay.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-bong-chay.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
