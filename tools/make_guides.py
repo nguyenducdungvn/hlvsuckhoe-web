@@ -340,6 +340,7 @@ dict(slug='sang-tac-bai-hat-cho-nguoi-moi', data='sang-tac', stage='stage-sang-t
 ]
 
 def page(p):
+    from ba_nha import html as ba_nha_html
     more = ''.join(f'<a href="{s}.html"><b>{t}</b><span>{d}</span></a>' for s, t, d in p['more'] if s != p['slug'])
     stage_js = (IMPORTMAP + f'\n<script type="module" src="../js/guides/{p["stage"]}"></script>') if p['three'] else f'<script src="../js/guides/{p["stage"]}" defer></script>'
     if p.get('pre'): stage_js = f'<script src="../js/guides/{p["pre"]}"></script>\n' + stage_js
@@ -411,7 +412,7 @@ def page(p):
     <div id="guide"></div>
     <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
     <div class="post-actions" data-slug="{p['slug']}"></div>
-    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    {ba_nha_html(p['slug'])}<h3 style="margin-top:2em">Đọc tiếp</h3>
     <div class="more">{more}</div>
     <div class="src">
       <p>{p['src']}</p>

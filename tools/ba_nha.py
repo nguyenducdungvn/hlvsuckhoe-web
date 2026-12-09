@@ -1,0 +1,22 @@
+# Khối "Ba nhà gợi ý": liên kết sang Gieo Mầm Sức Khỏe (Hiểu) và Bếp Cô Kỹ (Làm), đặt ngay trước "Đọc tiếp".
+# make_guides.py gọi html(slug); bài sửa tay (cờ tướng, cờ vua) đã chèn sẵn trong HTML.
+BOX='<div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">{x}</p></div>\n    '
+G='https://gieomamsuckhoe.com/'; BK='https://bepcoky.com/kien-thuc/'
+VD='Tập đều thì có cần uống thêm vi chất không? Đọc <a href="'+G+'bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe.'
+TRUNG=' Bữa sau buổi tập cần đạm dễ nấu: <a href="'+BK+'chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.'
+THAN=' Chuyện xương, khớp, tim mạch khi vận động: góc <a href="'+G+'#than" rel="noopener">Thân ở Gieo Mầm</a>.'
+TAM='Nghệ thuật là một cách chăm sóc tâm trí – góc <a href="'+G+'#tam" rel="noopener">Tâm ở Gieo Mầm Sức Khỏe</a> có thêm bài về căng thẳng, giấc ngủ, hơi thở. Trước giờ diễn hay trước khi ngủ, thử <a href="'+G+'bai-viet/tho-4-7-8-truoc-khi-ngu.html" rel="noopener">thở 4-7-8</a>.'
+M={
+ 'bong-da-cho-nguoi-moi':VD+TRUNG,'golf-cho-nguoi-moi':VD+THAN,'boi-loi-cho-nguoi-moi':VD+TRUNG,
+ 'pickleball-lao-cuu-bong-hay-buong-bong':'Xương chắc từ bữa ăn và giấc ngủ: góc <a href="'+G+'#than" rel="noopener">Thân ở Gieo Mầm Sức Khỏe</a> và bài <a href="'+G+'bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">tập nhiều có cần thêm vi chất?</a>'+TRUNG,
+ 'pickleball-cho-nguoi-moi':VD+TRUNG,'bong-chuyen-cho-nguoi-moi':VD+TRUNG,
+ 'khoi-dong-va-gian-co-dung-cach':VD+THAN,
+ 'nhac-co-dien-cho-nguoi-moi':TAM,'sang-tac-bai-hat-cho-nguoi-moi':TAM,'dem-guitar-bon-hop-am':TAM,'ba-le-cho-nguoi-moi':TAM,'mua-dan-gian-viet-nam':TAM,'hoi-hoa-cho-nguoi-moi':TAM,
+ 'fsd-v15-xe-tu-lai-co-giam-sat':'Lái xe đường dài, kể cả khi xe tự lái, vẫn cần người tỉnh táo: góc <a href="'+G+'#an-toan" rel="noopener">An toàn ở Gieo Mầm Sức Khỏe</a>, và <a href="'+G+'bai-viet/tho-4-7-8-truoc-khi-ngu.html" rel="noopener">thở 4-7-8</a> để ngủ đủ trước chuyến đi.',
+}
+
+M['co-tuong-cho-nguoi-moi'] = M['co-vua-cho-nguoi-moi'] = None  # đã có trong HTML
+
+def html(slug):
+    x = M.get(slug)
+    return BOX.format(x=x) if x else ''

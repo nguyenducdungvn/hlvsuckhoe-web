@@ -21,6 +21,7 @@ Từ bản 3.0.0, trang chủ là **tổ hợp thể thao – văn hoá**: bấm
 - Bản 2.9.0 (căn phòng mỗi ngày) vẫn còn trong lịch sử git và các tệp `css/home.css`, `js/home.js`.
 
 ## Phiên bản (mới)
+- **3.1.0** (09/12/2026): hai bài mới ở Khu trò chơi – **Cờ tướng cho người mới** và **Cờ vua cho người mới** (bàn cờ SVG tự dựng `js/guides/co-ban.js`: luật đầy đủ kiểm bằng perft, máy chơi alpha-beta 3 nước, ký hiệu Việt Nam; xem lại ván 6 Deep Blue – Kasparov 1997; các thế luật đặc biệt). Hai trang này sửa trực tiếp, không sinh bằng `make_guides.py`. Khối **Ba nhà gợi ý** (liên kết Gieo Mầm Sức Khỏe, Bếp Cô Kỹ) trước "Đọc tiếp" ở 16 bài – nội dung ở `tools/ba_nha.py`, `make_guides.py` tự chèn. Trang chủ: số lượt xem · tim trên mọi thẻ Kệ bài viết (`data-post-stats`, nạp `js/config.js` + `js/post-actions.js`); Phòng chiếu đổi thành "Xem gì trong lúc chờ video" vì kênh YouTube HLV chưa có clip.
 - **3.0.1** (07/12/2026): chữ của 10 bài tương tác được chép sẵn vào HTML (`tools/noi_dung_tinh.py`) để Google đọc được mà không cần chạy JavaScript; chạy lại script sau khi sửa `js/guides/*.js` hoặc chạy `tools/make_guides.py`.
 - **3.0.0** (01/12/2026): tổ hợp thể thao – văn hoá 11 toà; nhận diện mới (sân cứng xanh, đất nện cam, `img/logo-hlv.svg`, `css/hlv-3.css`); 11 bài viết đổi nhận diện; bộ khung chung 1.1 (thêm thời tiết); Worker bộ đếm thêm trang gieomam, hlv, xuong và tên miền gieomamsuckhoe.com.
 
