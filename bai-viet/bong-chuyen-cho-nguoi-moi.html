@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/bong-chuyen.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bóng chuyền cho người mới: ba chạm và một vòng xoay | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Bóng chuyền cho người chưa biết gì: sân 18 × 9 m, lưới nam 2,43 m, nữ 2,24 m; ba chạm đỡ – chuyền – đập; vòng xoay và luật vị trí mới 2025; tính điểm mọi pha; libero. Tự thử lỗi bốn chạm, chạm lưới, đứng sai vị trí trên sân minh họa. Năm góc nhìn, ba tầng nội dung.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bóng chuyền: ba chạm và một vòng xoay">
+<meta property="og:description" content="Từ set thắng lịch sử của tuyển nữ Việt Nam trước Ba Lan: tự thử ba chạm, vòng xoay, luật vị trí 2025 và cách tính điểm.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/bong-chuyen-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/bong-chuyen-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bóng chuyền: ba chạm và một vòng xoay">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/bong-chuyen-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/bong-chuyen-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nha-thi-dau">← Nhà thi đấu</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Đồng đội · Cho người mới</span>
+    <h1>Bóng chuyền: ba chạm và một <em>vòng xoay</em></h1>
+    <p class="dek">Ngày 23/8/2025, trong trận đầu tiên ở giải vô địch thế giới, tuyển nữ Việt Nam thắng đội hạng ba thế giới một set 25 – 23. Bài này cho bạn tự đỡ – chuyền – đập, tự xoay vòng, tự đứng sai vị trí trên một sân minh họa để hiểu vì sao điều đó có thể xảy ra.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>10/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="bong-chuyen-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Sân bóng chuyền · 18 × 9 m</h2><p>Nhìn từ trên cao và mặt cắt ngang · người và bóng phóng to cho dễ nhìn · pha bóng là hình vẽ minh họa</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Được – mất</span><button type="button" data-scen="bacham" aria-pressed="true" class="hot">▶ Ba chạm ghi điểm</button><button type="button" data-scen="cham4" aria-pressed="false" class="hot">▶ Chạm lần thứ tư</button><button type="button" data-scen="luoi" aria-pressed="false" class="hot">▶ Chạm lưới</button><button type="button" data-scen="hangsau" aria-pressed="false" class="hot">▶ Đập sai từ hàng sau</button></div><div class="row"><span class="lab">Vị trí</span><button type="button" data-scen="saivitri" aria-pressed="false" class="hot">▶ Đứng sai khi đỡ giao</button><button type="button" data-scen="tudo" aria-pressed="false" class="hot">▶ Bên giao đứng tự do (2025)</button><button type="button" data-rot="1">↻ Xoay một lượt</button><button type="button" data-lib="1" aria-pressed="false">Libero vào sân</button></div><div class="row"><span class="lab">Tính điểm</span><button type="button" data-pt="h">Đội bạn thắng pha</button><button type="button" data-pt="o">Đối thủ thắng pha</button><button type="button" data-pt="new">Set mới</button></div><div class="row"><span class="lab">Lớp đo</span><button type="button" data-layer="layer3" aria-pressed="false">📏 Vùng tấn công 3 m</button><button type="button" data-layer="layerO" aria-pressed="false">Các cặp phải giữ thứ tự</button><button type="button" data-layer="layerT" aria-pressed="false">⏱ Thời gian bóng bay</button></div><div class="row"><span class="lab">Góc máy</span><button type="button" data-cam="top" aria-pressed="true">Từ trên cao</button><button type="button" data-cam="side" aria-pressed="false">Ngang lưới</button><button type="button" data-cam="ref" aria-pressed="false">Mắt trọng tài thứ hai</button><button type="button" data-net="nu" aria-pressed="true">Lưới nữ 2,24 m</button><button type="button" data-net="nam" aria-pressed="false">Lưới nam 2,43 m</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="play" aria-pressed="false" class="hot">▶ Chạy lại</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.5" aria-pressed="false">½×</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Bóng chuyền: sân 18 × 9 m, lưới nam 2,43 m, nữ 2,24 m, vạch tấn công cách lưới 3 m. Mỗi đội 6 người, tối đa 3 chạm (chắn không tính), không ai chạm hai lần liền. Pha nào cũng có điểm, set đến 25 (set 5 đến 15), hơn 2 điểm. Giành lại quyền giao thì xoay một bước theo chiều kim đồng hồ. Từ 2025 chỉ bên đỡ giao phải đứng đúng thứ tự. Bật JavaScript để dùng sân minh họa.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: một set ở Phuket</h2><p>Ngày 23/8/2025, ở Phuket (Thái Lan), tuyển bóng chuyền nữ Việt Nam bước vào trận đầu tiên trong lịch sử ở giải vô địch thế giới. Đối thủ là Ba Lan, đội đứng thứ ba thế giới. Không ai nghĩ các cô gái Việt sẽ thắng nổi một set.</p><p>Vậy mà set đầu kết thúc <b>25 – 23</b> cho Việt Nam. Ba Lan thắng ba set sau, nhưng set ấy được báo chí gọi là “set thắng lịch sử”. </p></section><section><h2>Vẻ đẹp: không ai được giữ bóng</h2><p>Trong bóng chuyền, không ai được cầm bóng, không ai được chạm bóng hai lần liền. Mỗi đội có tối đa ba chạm để đưa bóng qua lưới. Muốn ghi điểm, cả đội phải tin nhau.</p><p>Ở Việt Nam, bóng chuyền là môn của sân đình, sân cơ quan, sân trường. Nhiều người lớn tuổi chơi <b>bóng chuyền hơi</b> – bóng nhẹ, mềm, ít đau tay – để giữ sức khỏe và gặp bạn bè.</p></section><section><h2>Sân, lưới và bóng</h2><p>Sân dài 18 m, rộng 9 m, chia đôi bằng lưới. Lưới nam cao <b>2,43 m</b>, nữ <b>2,24 m</b>. Mỗi nửa sân có một vạch cách lưới 3 m gọi là <b>vạch tấn công</b>.  </p><p>Mỗi đội 6 người trên sân. Bóng nặng chừng 260–280 g.</p></section><section><h2>Tính điểm: pha nào cũng có điểm</h2><p>Pha bóng nào cũng có người được điểm. Set đến <b>25 điểm</b>, phải hơn 2 điểm. Trận đấu 5 set, ai thắng 3 set trước thì thắng; set thứ 5 chỉ đến 15. </p></section><section><h2>Ba chạm: đỡ, chuyền, đập</h2><p>Mỗi đội được chạm bóng tối đa <b>ba lần</b> rồi phải đưa sang bên kia. Một người không được chạm hai lần liền.</p><ul><li><b>Đỡ (đệm bóng)</b>: hai cẳng tay ghép lại, đỡ cú giao.</li><li><b>Chuyền</b>: chuyền hai đưa bóng lên cao bằng đầu ngón tay.</li><li><b>Đập</b>: bật nhảy, đánh bóng cắm xuống sân đối thủ.</li></ul><p> </p></section><section><h2>Vai trò trên sân và libero</h2><p>Một đội thường có: <b>chuyền hai</b> (bộ não), hai <b>chủ công</b> (đập biên trái), hai <b>phụ công</b> (đập nhanh và chắn ở giữa), một <b>đối chuyền</b> (đập biên phải), và <b>libero</b> – người mặc áo khác màu, chuyên đỡ bóng ở hàng sau. </p></section><section><h2>Vòng xoay và vị trí</h2><p>Sáu vị trí được đánh số 1 đến 6. Người ở <b>vị trí 1</b> (góc phải hàng sau) là người giao bóng. Mỗi lần đội bạn giành lại quyền giao, cả đội <b>xoay một bước theo chiều kim đồng hồ</b>. </p><p>Nhờ vậy ai cũng có lúc lên lưới, có lúc giao bóng.</p></section><section><h2>Chơi an toàn, chơi lâu</h2><p>Chấn thương hay gặp nhất là <b>lật cổ chân</b> khi đáp xuống chân người khác dưới lưới. Rồi đến đau gối do bật nhảy nhiều, đau vai do đập bóng, trật ngón tay khi chắn.</p><ul><li>Khởi động kỹ cổ chân, gối, vai.</li><li>Tập đáp đất hai chân, gối hơi khuỵu.</li><li>Đừng lao qua vạch giữa sân dưới lưới.</li></ul></section><section><h2>Thuật ngữ</h2><ul><li><b>Đệm bóng</b>: đỡ bằng hai cẳng tay ghép.</li><li><b>Chuyền hai</b>: người chuyền bóng cho đồng đội đập.</li><li><b>Đập</b>: bật nhảy đánh bóng mạnh qua lưới.</li><li><b>Chắn</b>: nhảy giơ tay cao sát lưới để chặn cú đập.</li><li><b>Vị trí 1–6</b>: chỗ đứng trên sân, vị trí 1 giao bóng.</li></ul></section><section><h2>Lời kết: quay lại set đấu ở Phuket</h2><p>25 – 23. Một set thắng đội hạng ba thế giới không đến từ một cú đập thần kỳ, mà từ hàng chục lần đỡ – chuyền – đập trọn vẹn, và vài lần đối thủ mắc lỗi. Lần tới xem bóng chuyền, hãy đếm ba chạm của mỗi pha. </p></section><div class="warn"><p><b>Lưu ý sức khỏe</b></p><ul><li>Đau gối, đau vai kéo dài khi bật nhảy hoặc đập bóng: nghỉ và đi khám, đừng cố chơi qua cơn đau.</li><li>Lật cổ chân sưng nhiều, không chịu được sức nặng: chườm lạnh, kê cao, đi khám. Đau ngực, khó thở khi chơi: dừng ngay, gọi 115.</li><li>Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. Pha bóng trong minh họa là hình vẽ tự dựng, không phải pha bóng thật.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="bong-chuyen-cho-nguoi-moi"></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="pickleball-cho-nguoi-moi.html"><b>Pickleball: trò chơi của sự kiên nhẫn</b><span>Thể thao · đánh đôi · cho người mới</span></a><a href="pickleball-lao-cuu-bong-hay-buong-bong.html"><b>Pickleball: lao cứu bóng hay buông bóng?</b><span>Thể thao · an toàn · bài học từ một cú ngã</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a><a href="bong-da-cho-nguoi-moi.html"><b>Bóng đá: môn của khoảng trống</b><span>Thể thao · đồng đội</span></a><a href="golf-cho-nguoi-moi.html"><b>Golf: trò chơi của sự trung thực</b><span>Thể thao · cá nhân</span></a><a href="boi-loi-cho-nguoi-moi.html"><b>Bơi lội: làm bạn với nước</b><span>Thể thao · cá nhân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Luật bóng chuyền chính thức FIVB 2025–2028 và bản tóm tắt các thay đổi (luật 7.4 vị trí khi giao bóng, 10.1.2, 11.1.2, 19.4.2 libero) · Trận Việt Nam – Ba Lan 23/8/2025 ở Phuket: Volleyball World “Stysiak scores 29 as Poland overcome valiant Vietnam”, Báo Lao Động “Set thắng lịch sử của bóng chuyền nữ Việt Nam trước đội hạng 3 thế giới”, VOV, Báo Lào Cai (lần đầu dự giải), Báo Văn Hóa (thua cả ba trận vòng bảng) · Lịch sử: FIVB “History of volleyball” (Morgan 1895, Halstead 1896, 6 người 1918, 3 chạm 1922); Olympics.com (FIVB thành lập 4/1947 ở Paris, Olympic Tokyo 1964) · Chấn thương: Bahr R, Bahr IA, Scand J Med Sci Sports 1997; Verhagen E và cộng sự, Am J Sports Med 2004. Đường bay, thời gian, tốc độ cú đập và xác suất trong phép tính là ví dụ giả định.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/bong-chuyen.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-bong-chuyen.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

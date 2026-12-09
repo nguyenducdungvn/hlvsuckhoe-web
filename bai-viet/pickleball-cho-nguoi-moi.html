@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/pickleball.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pickleball cho người mới: trò chơi của sự kiên nhẫn | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Pickleball cho người chưa biết gì: sân, vợt, bóng; giao bóng và cách đọc điểm “0 – 0 – 2”; luật hai lần nảy và vùng bếp tự thử trên sân minh họa; bỏ nhỏ, đánh mạnh, cú thả thứ ba; chơi lâu dài không chấn thương. Năm góc nhìn, ba tầng nội dung.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Pickleball: trò chơi của sự kiên nhẫn">
+<meta property="og:description" content="Tự thử luật hai lần nảy và vùng bếp, tập đọc điểm “0 – 0 – 2”, xem vì sao người chơi giỏi lại đánh nhẹ.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/pickleball-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/pickleball-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pickleball: trò chơi của sự kiên nhẫn">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/pickleball-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/pickleball-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nha-thi-dau">← Nhà thi đấu</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Đánh đôi · Cho người mới</span>
+    <h1>Pickleball: trò chơi của sự <em>kiên nhẫn</em></h1>
+    <p class="dek">Năm 1965, ba ông bố hạ một cái lưới cầu lông xuống 0,91 mét – và vô tình tạo ra môn thể thao đang làm cả Việt Nam mê mẩn. Bài này cho bạn tự giao bóng, tự phạm lỗi bếp, tự đọc điểm trên một sân minh họa, rồi hiểu vì sao người chơi giỏi lại đánh nhẹ.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>10/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="pickleball-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Sân đánh đôi · 13,41 × 6,10 m</h2><p>Nhìn từ trên cao và mặt cắt ngang · người và bóng phóng to cho dễ nhìn · đường bay là minh họa</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Được – mất</span><button type="button" data-scen="hainay" aria-pressed="true" class="hot">▶ Hai lần nảy đúng</button><button type="button" data-scen="volesom" aria-pressed="false" class="hot">▶ Vô lê quá sớm</button><button type="button" data-scen="volebep" aria-pressed="false" class="hot">▶ Chạm vạch bếp</button><button type="button" data-scen="da" aria-pressed="false" class="hot">▶ Bị đà kéo vào bếp</button><button type="button" data-scen="giaobep" aria-pressed="false" class="hot">▶ Giao vào bếp</button></div><div class="row"><span class="lab">Lối chơi</span><button type="button" data-scen="dink" aria-pressed="false">Bỏ nhỏ</button><button type="button" data-scen="drive" aria-pressed="false">Đánh mạnh</button><button type="button" data-scen="tha" aria-pressed="false">Thả bóng thứ ba</button></div><div class="row"><span class="lab">Đọc điểm</span><button type="button" data-pt="srv">Bên giao thắng pha</button><button type="button" data-pt="rcv">Bên đỡ thắng pha</button><button type="button" data-pt="new">Ván mới</button><button type="button" data-mode="trad" aria-pressed="true">Cách truyền thống</button><button type="button" data-mode="rally" aria-pressed="false">Pha nào cũng có điểm</button></div><div class="row"><span class="lab">Lớp đo</span><button type="button" data-layer="clr" aria-pressed="false">📏 Độ cao qua lưới</button><button type="button" data-layer="zone" aria-pressed="false">Vùng bếp, ô giao</button></div><div class="row"><span class="lab">Góc máy</span><button type="button" data-cam="top" aria-pressed="true">Từ trên cao</button><button type="button" data-cam="side" aria-pressed="false">Ngang lưới</button><button type="button" data-cam="ref" aria-pressed="false">Mắt trọng tài vạch bếp</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="play" aria-pressed="false" class="hot">▶ Chạy lại</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.5" aria-pressed="false">½×</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Pickleball: sân 13,41 × 6,10 m, lưới 0,91 m (giữa 0,86 m), vùng bếp 2,13 m mỗi bên. Giao từ dưới lên, chéo sân, qua khỏi bếp. Hai lần nảy: quả giao và quả trả giao phải nảy. Không vô lê khi đứng trong bếp (vạch bếp tính là bếp). Cách đếm truyền thống: chỉ bên giao ghi điểm, ván 11 hơn 2. Bật JavaScript để dùng sân minh họa.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: cái lưới bị hạ xuống</h2><p>Mùa hè năm 1965, trên đảo Bainbridge gần Seattle (Mỹ), hai ông bố Joel Pritchard và Bill Bell đi chơi golf về thì thấy lũ trẻ ngồi chán. Trong vườn có một sân cầu lông nhưng không đủ vợt. Họ lấy vợt bóng bàn, một quả bóng nhựa đục lỗ, và căng lưới ở độ cao cầu lông: <b>1,52 mét</b>.</p><p>Quả bóng nảy rất tốt trên nền nhựa đường. Thế là họ hạ lưới xuống <b>0,91 mét</b>. Chỉ một quyết định ấy đã sinh ra cả một môn thể thao. </p></section><section><h2>Vẻ đẹp: môn của những cú đánh nhẹ</h2><p>Pickleball chơi trên sân nhỏ bằng sân cầu lông đánh đôi, vợt đặc, bóng nhựa đục lỗ bay chậm. Người mới cầm vợt chừng một buổi là đã đánh qua lại được – vì thế người già, người trẻ, cả gia đình chơi chung được.</p><p>Nhưng điều làm người ta mê là: ở trình độ cao, điểm số không thuộc về người đánh mạnh nhất, mà thuộc về người <b>kiên nhẫn nhất</b> – người dám đánh nhẹ thêm một quả nữa.</p></section><section><h2>Sân, vợt và bóng</h2><p>Sân dài 13,41 m, rộng 6,10 m – đúng bằng sân cầu lông đánh đôi. Hai bên lưới có một dải dài 2,13 m gọi là <b>vùng bếp</b> (tên chính thức: vùng cấm vô lê). Lưới cao 0,91 m ở hai bên, 0,86 m ở giữa. </p><p>Vợt đặc, không có dây, to hơn vợt bóng bàn. Bóng nhựa nhẹ, có lỗ nên bay chậm. Chơi đôi là phổ biến nhất.</p></section><section><h2>Giao bóng và đếm điểm</h2><p>Giao bóng <b>từ dưới lên</b>, đứng sau vạch cuối sân, đánh chéo sang ô đối diện. Bóng phải bay qua cả vùng bếp bên kia – rơi vào bếp, kể cả chạm vạch bếp, là hỏng. </p><p>Cách đếm truyền thống: <b>chỉ bên giao bóng mới ghi điểm</b>. Ván đến 11 điểm, phải hơn 2 điểm. Khi đánh đôi, người giao đọc ba số: điểm mình – điểm đối thủ – mình là người giao thứ mấy. </p></section><section><h2>Hai lần nảy và vùng bếp</h2><p>Hai luật làm nên pickleball:</p><p><b>1. Hai lần nảy.</b> Quả giao phải nảy rồi bên kia mới đánh; quả trả giao cũng phải nảy rồi bên giao mới đánh. Sau hai lần nảy đó, ai cũng được đánh bóng trên không (vô lê).  </p><p><b>2. Không vô lê trong bếp.</b> Muốn đánh bóng trên không thì chân phải ở ngoài vùng bếp. Bóng đã nảy thì vào bếp đánh thoải mái. </p></section><section><h2>Chơi lâu dài, không chấn thương</h2><p>Pickleball nhẹ nhàng nhưng không vô hại. Chấn thương hay gặp: lật cổ chân, căng cơ bắp chân, đau khuỷu tay, và ngã khi lùi về sau đỡ bóng bổng.</p><ul><li>Khởi động 5–10 phút trước khi chơi.</li><li>Đi giày đế bám cho sân cứng, không đi giày chạy bộ đế dày cao.</li><li>Bóng bổng qua đầu: quay người chạy chéo về sau, <b>không đi giật lùi</b>.</li><li>Quả bóng ngoài tầm: buông. Một điểm số không đáng một cái chân.</li></ul></section><section><h2>Lối chơi: bỏ nhỏ, đánh mạnh, thả bóng</h2><p>Có ba kiểu cú đánh người mới nên biết:</p><ul><li><b>Bỏ nhỏ</b>: đánh nhẹ cho bóng rơi vào bếp đối thủ. Họ khó đập mạnh một quả thấp. </li><li><b>Đánh mạnh</b>: bóng thấp, nhanh. Hay nhưng dễ ra ngoài hoặc dính lưới. </li><li><b>Thả bóng</b>: từ cuối sân đánh vồng nhẹ rơi vào bếp, để mình kịp tiến lên. </li></ul></section><section><h2>Xem một trận như người trong nghề</h2><p>Lần tới xem một trận đôi, đừng nhìn bóng. Hãy nhìn <b>chân của bốn người</b>: đội nào lên được vạch bếp trước, đội đó thường thắng pha bóng.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Bếp (kitchen)</b>: vùng 2,13 m sát lưới, không được vô lê khi đứng trong đó.</li><li><b>Vô lê</b>: đánh bóng khi bóng chưa chạm sân.</li><li><b>Bỏ nhỏ (dink)</b>: cú đánh nhẹ rơi vào bếp đối thủ.</li><li><b>Hai lần nảy</b>: quả giao và quả trả giao đều phải nảy.</li></ul></section><section><h2>Lời kết: quay lại cái lưới năm 1965</h2><p>Nếu năm 1965 cái lưới vẫn ở độ cao 1,52 m, có lẽ đã chẳng có pickleball – chỉ có một trò cầu lông chơi bằng vợt gỗ. Hạ lưới xuống làm trò chơi nhanh hơn, rồi luật bếp và hai lần nảy kéo nó chậm lại vừa đủ. Bây giờ bạn đã biết vì sao người chơi giỏi lại đánh nhẹ. </p></section><div class="warn"><p><b>Lưu ý sức khỏe</b></p><ul><li>Có bệnh tim, huyết áp chưa ổn định, loãng xương, mới mổ khớp: hỏi bác sĩ trước khi chơi đều đặn.</li><li>Đau ngực, khó thở, choáng váng khi chơi: dừng ngay. Cấp cứu: 115.</li><li>Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. Sân và người trong minh họa là hình vẽ tự dựng.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="pickleball-cho-nguoi-moi"></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="bong-chuyen-cho-nguoi-moi.html"><b>Bóng chuyền: ba chạm và một vòng xoay</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="pickleball-lao-cuu-bong-hay-buong-bong.html"><b>Pickleball: lao cứu bóng hay buông bóng?</b><span>Thể thao · an toàn · bài học từ một cú ngã</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a><a href="bong-da-cho-nguoi-moi.html"><b>Bóng đá: môn của khoảng trống</b><span>Thể thao · đồng đội</span></a><a href="golf-cho-nguoi-moi.html"><b>Golf: trò chơi của sự trung thực</b><span>Thể thao · cá nhân</span></a><a href="boi-loi-cho-nguoi-moi.html"><b>Bơi lội: làm bạn với nước</b><span>Thể thao · cá nhân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Luật chính thức USA Pickleball 2026 (sân, lưới, vùng cấm vô lê, giao bóng, hai lần nảy, cách đếm điểm; mục tính mọi pha – Selkirk tóm tắt thay đổi luật 2026) · Lịch sử: USA Pickleball “History of the Game” (Bainbridge 1965, lưới 60 → 36 inch, sân cố định 1967, công ty 1972, luật in 3/1984, giai thoại tên gọi, số người chơi SFIA) · Pickleball ở Việt Nam: Tuổi Trẻ 25/11/2025 “Vì sao chỉ mình Việt Nam phát cuồng với pickleball ở châu Á?” (khảo sát PPA Tour Asia) · Gãy xương do pickleball ở Mỹ 2002–2022 – Ghattas và cộng sự, Orthop J Sports Med 2024 (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11179465/" rel="noopener">PMC11179465</a>). Đường bay, thời gian, hệ số cản trong minh họa và phép tính là ví dụ giả định.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/pickleball.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-pickleball.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

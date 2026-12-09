@@ -8,7 +8,7 @@ Từ bản 3.0.0, trang chủ là **tổ hợp thể thao – văn hoá**: bấm
 | Toà nhà | Địa chỉ | Bài viết |
 |---|---|---|
 | Sân bóng, Bể bơi, Sân golf | `#san-bong`, `#be-boi`, `#san-golf` | bong-da, boi-loi, golf |
-| Nhà thi đấu (cầu lông, pickleball) | `#nha-thi-dau` | – |
+| Nhà thi đấu (cầu lông, pickleball, bóng chuyền) | `#nha-thi-dau` | – |
 | Đường chạy – Trước khi vào sân, NhịpKhỏe | `#duong-chay` | khoi-dong-va-gian-co |
 | Nhà hát | `#nha-hat` | nhac-co-dien, dem-guitar, sang-tac + 20 bài hát |
 | Phòng tranh, Sân khấu múa, Du lịch | `#phong-tranh`, `#san-khau`, `#du-lich` | hoi-hoa, ba-le, mua-dan-gian |
