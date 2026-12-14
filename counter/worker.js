@@ -25,7 +25,7 @@
  */
 
 // Những trang được phép đếm. Thêm trang mới thì thêm tên vào đây.
-const SITES = ['home', 'app', 'tho', 'thienvan', 'giadinh', 'gieomam', 'hlv', 'xuong']; // 01/12/2026: thêm 3 trang mới
+const SITES = ['home', 'app', 'tho', 'thienvan', 'giadinh', 'gieomam', 'hlv', 'xuong', 'mamhieu', 'mamhieu-daydu']; // 14/12/2026: thêm Mầm Hiểu (bản công khai, bản đầy đủ)
 
 // Những địa chỉ được phép gọi bộ đếm (chống trang lạ gọi ké).
 function allowedOrigin(origin) {
