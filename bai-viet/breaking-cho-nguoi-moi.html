@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/breaking.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Breaking cho người mới: bốn phần, nghe nhạc, cách chấm điểm | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Breaking cho người chưa nhảy bao giờ: toprock, footwork, power, freeze; đếm câu tám nhịp; năm tiêu chí chấm; ba tháng đầu tập gì. Xem người trong hình nhảy theo nhịp. Từ chung kết Asiad 2026 ở Aichi.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Breaking: đứng hình ở nhịp tám">
+<meta property="og:description" content="Cú dừng khó hơn cú xoay. So hai lần dừng xem.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/breaking-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/breaking-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Breaking: đứng hình ở nhịp tám">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/breaking-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/breaking-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#phong-tap">← Phòng tập</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Phòng tập · Cho người mới</span>
+    <h1>Breaking: đứng hình ở <em>nhịp tám</em></h1>
+    <p class="dek">Tập nghìn giờ để ứng biến trong ba mươi giây. Bài này cho bạn xem bốn phần của một lượt nhảy, thấy thế nào là khớp trống và lệch trống, và ngồi vào ghế giám khảo.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="breaking-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Vòng tròn và câu tám nhịp</h2><p>110 nhịp mỗi phút · Dưới: tám nhịp và bảng chấm</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Bốn phần</span><button type="button" data-phan="top" aria-pressed="true">Toprock</button><button type="button" data-phan="foot" aria-pressed="false">Footwork</button><button type="button" data-phan="xoay" aria-pressed="false">Xoay</button><button type="button" data-phan="dong" aria-pressed="false">Đứng hình</button></div><div class="row"><span class="lab">Dừng ở nhịp 8</span><button type="button" data-nhip="khop" aria-pressed="false">Khớp trống</button><button type="button" data-nhip="lech" aria-pressed="false">Lệch trống</button></div><div class="row"><span class="lab">Chấm</span><button type="button" data-act="cham" aria-pressed="false">Tự chấm thử</button><button type="button" data-act="aichi" aria-pressed="false" class="hot">▶ Aichi 2026</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Breaking có bốn phần: toprock, footwork, power move, freeze. Giám khảo so hai người theo kỹ thuật, vốn động tác, độ hoàn thành, tính nhạc, tính độc đáo. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: chung kết ở Aichi, ba hiệp</h2><p>Aichi, Nhật Bản, 3/10/2026, chung kết Asiad. Hai người bước ra sàn tròn. Một bên là Shigekix của chủ nhà. Bên kia là Hongten, đàn anh người Hàn Quốc. Không ai biết trước DJ sẽ bật bài gì. </p></section><section><h2>Vẻ đẹp: cú dừng</h2><p>Người ta hay nhớ những vòng xoay. Hãy thử nhìn chỗ khác: lúc họ <b>dừng</b>. </p></section><section><h2>Nhạc: tiếng trống là ông chủ</h2><p>Đếm một tới tám cùng nhạc. Tiếng “bùm” ở một và ba, tiếng “chát” ở hai và bốn. Bước theo tiếng ấy. </p><p>Dừng đúng tiếng thì ai cũng thấy đã. Dừng lệch thì không ai biết vì sao mà vẫn thấy gờn gợn. </p></section><section><h2>Tập gì trong ba tháng đầu</h2><ol><li>Tháng một: ba bước toprock và đếm nhạc.</li><li>Tháng hai: <b>six-step</b>, sáu bước vòng quanh hai tay.</li><li>Tháng ba: một cú đứng hình thấp, gọi là <b>baby freeze</b>.</li></ol><p>Chưa đụng tới xoay. </p></section><section><h2>Bốn phần của một lượt nhảy</h2><ul><li><b>Toprock</b>: nhảy đứng, để chào.</li><li><b>Footwork</b>: hai tay chống sàn, chân chạy vòng quanh.</li><li><b>Power move</b>: những cú xoay.</li><li><b>Freeze</b>: đứng hình.</li></ul><p>    </p></section><section><h2>Bắt đầu: sàn nhà và đôi giày cũ</h2><ul><li>Sàn gỗ hoặc gạch phẳng, khô, rộng chừng 2 × 2 mét.</li><li>Giày đế bằng, đừng dày quá.</li><li>Quần dài che gối, áo dài tay cho đỡ rát.</li><li>Loa nhỏ và một danh sách nhạc funk.</li></ul></section><section><h2>Đấu tay đôi: phép tắc trong vòng tròn</h2><ul><li>Lần lượt từng người, mỗi lượt chừng 30 tới 60 giây.</li><li>Không chạm vào đối thủ.</li><li>Trêu chọc bằng điệu bộ thì được, xúc phạm thì không.</li><li>Xong trận thì ôm nhau hoặc đập tay.</li></ul></section><section><h2>Chấm điểm: năm câu hỏi</h2><p>Hai người đấu, chín giám khảo. Mỗi hiệp, mỗi giám khảo chọn một người. Ai được nhiều phiếu hơn thì thắng hiệp ấy.</p><p>Họ hỏi năm câu: khéo không, phong phú không, sạch không, đúng nhạc không, có gì riêng không. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>B-boy, b-girl</b>: người nhảy breaking.</li><li><b>Battle</b>: trận đấu tay đôi.</li><li><b>Cypher</b>: vòng tròn, ai vào nhảy cũng được.</li><li><b>Crew</b>: nhóm.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất: <b>Nhật Bản, Hàn Quốc, Trung Quốc, Mỹ, Pháp</b> và <b>Hà Lan</b>.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Red Bull BC One World Final</td><td>23/10/2027</td><td>Cape Town, Nam Phi</td><td>phát trực tiếp trên Red Bull TV</td></tr><tr><td>Giải vô địch thế giới WDSF</td><td>ngày 2027 chưa công bố</td><td>theo dõi worlddancesport.org</td><td>kênh YouTube của WDSF</td></tr><tr><td>Cypher ở thành phố bạn</td><td>thường tối cuối tuần</td><td>công viên, nhà văn hóa</td><td>tới xem miễn phí, vỗ tay đúng nhịp</td></tr></table></section><section><h2>Lời kết: trở lại Aichi</h2><p>Chung kết nữ hôm ấy, Ayumi thua cả ba hiệp, không được phiếu nào. Chị nói chị đã nhảy theo cách của mình. </p></section><div class="warn"><p><b>Giữ cái cổ và hai cổ tay</b></p><ul><li>Không tự học xoay đầu, windmill, nhào lộn trên sàn cứng. Tìm thầy và thảm.</li><li>Làm nóng cổ tay, vai, cổ ít nhất 10 phút.</li><li>Đau cổ, tê tay, chóng mặt sau một cú rơi thì dừng hẳn và đi khám.</li><li>Tập trên nền khô, dọn đồ quanh mình, để chừa chỗ cho đôi chân quét.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="breaking-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="parkour-cho-nguoi-moi.html"><b>Parkour: con đường từ Đà Lạt</b><span>Thể thao · núi và biển · cho người mới</span></a><a href="patin-cho-nguoi-moi.html"><b>Patin: thua một cái bánh xe</b><span>Thể thao · trường đua · cho người mới</span></a><a href="chay-dia-hinh-cho-nguoi-moi.html"><b>Chạy địa hình: dốc thì đi bộ</b><span>Thể thao · núi và biển · cho người mới</span></a><a href="lan-cho-nguoi-moi.html"><b>Lặn: lên khi vẫn còn dư</b><span>Thể thao · núi và biển · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Asiad 2026: <a href="https://sports.yahoo.co.jp/official/detail/2026100400058-spnaviow" rel="noopener">Ủy ban Olympic Nhật Bản</a> · Paris 2024: <a href="https://en.wikipedia.org/wiki/Breaking_at_the_2024_Summer_Olympics" rel="noopener">Wikipedia</a> · SEA Games 32: <a href="https://vietnamnet.vn/truong-nhom-big-toe-tiet-lo-ve-hcv-sea-games-dau-tien-cua-breaking-2144037.html" rel="noopener">VietNamNet</a> · BC One 2026, 2027: <a href="https://www.redbull.com/int-en/red-bull-bc-one-world-final-toronto-2026-winners-recap" rel="noopener">Red Bull</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/breaking.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-breaking.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
