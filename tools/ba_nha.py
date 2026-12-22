@@ -34,6 +34,10 @@ M['tap-ta-cho-nguoi-moi'] = VD + THAN
 M['co-lon-len-the-nao'] = VD + TRUNG
 M['an-de-len-co'] = VD + TRUNG
 M['the-hinh-sach-va-duong-tat'] = 'Chuyện tim mạch, nội tiết và tập an toàn: góc <a href="'+G+'#than" rel="noopener">Thân ở Gieo Mầm Sức Khỏe</a>. Lo âu, mất ngủ, luôn thấy mình chưa đủ: góc <a href="'+G+'#tam" rel="noopener">Tâm</a>.'
+# loạt bài các môn Olympic (tools/bai_olympic.py)
+for _s, _x in [('bong-ro', TRUNG), ('bong-ban', THAN), ('quyen-anh', TRUNG), ('taekwondo', THAN), ('judo', TRUNG),
+               ('vat', THAN), ('dau-kiem', TRUNG), ('cu-ta', THAN), ('ban-sung', TRUNG), ('the-duc-dung-cu', THAN)]:
+    M[_s + '-cho-nguoi-moi'] = VD + _x
 M['co-tuong-cho-nguoi-moi'] = M['co-vua-cho-nguoi-moi'] = None  # đã có trong HTML
 
 def html(slug):

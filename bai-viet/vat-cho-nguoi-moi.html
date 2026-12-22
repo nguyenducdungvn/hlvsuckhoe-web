@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/vat.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vật cho người mới: vật tự do, vật cổ điển, cách tính điểm | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Môn vật Olympic cho người chưa biết gì: ghim hai vai, đòn 1 – 2 – 4 – 5 điểm, vật tự do khác vật cổ điển chỗ nào, vì sao có trận dừng sớm. Thử từng đòn. Từ đôi giày Mijaín López để lại trên thảm Paris 2024.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Vật: giữ lưng khỏi thảm">
+<meta property="og:description" content="Năm cách lấy điểm, hai kiểu vật. Một đòn được phép ở kiểu này lại bị cấm ở kiểu kia.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/vat-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/vat-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vật: giữ lưng khỏi thảm">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/vat-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/vat-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#vo-duong">← Võ đường</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Đối kháng · Cho người mới</span>
+    <h1>Vật: giữ <em>lưng</em> khỏi thảm</h1>
+    <p class="dek">Không đấm, không đá, không có áo để nắm. Cả môn vật xoay quanh một câu hỏi: lưng ai chạm thảm trước. Bài này cho bạn thử từng đòn, cộng điểm, rồi tìm cách thắng trước khi hết giờ.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="vat-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Thảm vật · đỏ ra đòn, xanh chống</h2><p>Điểm cộng dồn tới khi đủ chênh lệch để dừng trận · động tác đã giản lược</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Kiểu vật</span><button type="button" data-kieu="tudo" aria-pressed="true">Vật tự do</button><button type="button" data-kieu="codien" aria-pressed="false">Vật cổ điển</button></div><div class="row"><span class="lab">Ra đòn</span><button type="button" data-don="chan" aria-pressed="false" class="hot">▶ Ôm chân · 2</button><button type="button" data-don="lan" aria-pressed="false" class="hot">▶ Lăn · 2</button><button type="button" data-don="quat" aria-pressed="false" class="hot">▶ Ném bổng · 5</button><button type="button" data-don="bien" aria-pressed="false">▶ Đẩy ra ngoài · 1</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="vai" aria-pressed="false">▶ Ghim hai vai</button><button type="button" data-act="giay" aria-pressed="false" class="hot">▶ Paris 2024</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Vật: hai hiệp 3 phút. Ghim hai vai đối thủ xuống thảm là thắng ngay. Đẩy ra ngoài 1 điểm, quật ngã 2, ném bổng 4 hoặc 5. Vật tự do hơn 10 điểm là dừng, vật cổ điển hơn 8. Vật cổ điển cấm dùng chân và nắm dưới thắt lưng. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: đôi giày ở giữa thảm</h2><p>Paris, tối 6/8/2024. Mijaín López, 41 tuổi, người Cuba, vừa thắng chung kết vật cổ điển hạng 130 kg với tỉ số <b>6 – 0</b>. Ông cúi xuống, tháo giày, đặt giữa thảm, rồi đi chân không ra ngoài.</p><p>Người trong nghề hiểu ngay: ông giải nghệ. </p></section><section><h2>Vẻ đẹp: không có gì để giấu</h2><p>Không găng, không áo để nắm, không vũ khí. Hai người, một tấm thảm tròn. Đây có lẽ là môn thể thao cổ nhất còn được thi đấu, và trẻ con ở đâu cũng tự biết chơi. </p></section><section><h2>Luật trong một phút</h2><ol><li>Hai hiệp, mỗi hiệp <b>3 phút</b>, nghỉ 30 giây.</li><li>Ghim được <b>hai vai</b> đối thủ xuống thảm: thắng ngay. </li><li>Không ghim được thì tính điểm.</li><li>Hơn quá xa thì trọng tài dừng trận.</li></ol></section><section><h2>Mỗi đòn giá bao nhiêu</h2><ul><li>Đẩy ra ngoài: <b>1 điểm</b>. </li><li>Quật ngã rồi ở trên: <b>2 điểm</b>. </li><li>Lăn cho lưng đối thủ quay về thảm: <b>2 điểm</b>. </li><li>Ném bổng: <b>4 hoặc 5 điểm</b>. </li></ul></section><section><h2>Hai kiểu vật, một khác biệt</h2><p><b>Vật tự do</b> được dùng cả tay lẫn chân.  <b>Vật cổ điển</b> cấm nắm dưới thắt lưng. </p><p>Thử chọn cổ điển rồi bấm  xem sao.</p></section><section><h2>Ba thứ đáng nhìn</h2><p>Nhìn <b>đầu và hai bàn tay</b>. Ai kéo được gáy đối thủ xuống trước thường tấn công trước.</p><p>Nhìn <b>hông</b>. Hông thấp hơn là đang có lợi. </p></section><section><h2>Ôm nhau mãi thì sao?</h2><p>Không ai được đứng ôm để giữ điểm. Trọng tài nhắc người <b>thụ động</b>, nhắc rồi thì phạt.</p></section><section><h2>Bắt đầu từ đâu</h2><p>Tìm lớp có <b>thảm thật</b> và thầy dạy ngã, dạy lăn trước. Giày vật cổ cao, đế mỏng; tháng đầu đi chân không cũng được.</p><p>Vật rất mệt. Buổi đầu ba phút là hết hơi, ai cũng vậy.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Freestyle</b>: vật tự do.</li><li><b>Greco-Roman</b>: vật cổ điển.</li><li><b>Fall</b> (pin): ghim hai vai. </li><li><b>Đô vật</b>: người chơi vật.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Vật tự do mạnh nhất ở vùng Kavkaz của Nga, <b>Iran, Mỹ, Nhật Bản</b> (nhất là nữ), Gruzia, Azerbaijan, Ấn Độ. Vật cổ điển có thêm Cuba, Thổ Nhĩ Kỳ, Hungary.</p><p>Ở <b>Việt Nam</b>, vật có gốc rất sâu ở các hội xuân miền Bắc. Tại SEA Games 33 cuối năm 2025, đội vật Việt Nam giành <b>10 huy chương vàng</b>.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch thế giới</td><td>11–19/9/2027</td><td>Las Vegas, Mỹ</td><td>UWW+ (trang của liên đoàn); đoạn hay trên YouTube</td></tr><tr><td>Vô địch châu Á</td><td>mùa xuân hằng năm</td><td>xem lịch UWW</td><td>UWW+</td></tr><tr><td>Hội vật đầu xuân</td><td>tháng Giêng âm lịch</td><td>nhiều làng ở Bắc Ninh, Hà Nội, Nam Định, Huế</td><td>đến tận sới, đứng sát dây</td></tr><tr><td>Olympic Los Angeles</td><td>14–30/7/2028</td><td>Mỹ · tự do nam, tự do nữ, cổ điển nam</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại đôi giày</h2><p>Giờ bạn biết con số 6 – 0 nói gì: đối thủ không một lần đưa được lưng López lại gần thảm. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Không ném bổng nhau khi chưa có thầy và thảm dày. Đau cổ, tê tay chân sau khi ngã: nằm yên, gọi 115.</li><li>Không ép cân bằng cách nhịn nước. Trẻ đang lớn thì không ép cân.</li><li>Có vết loét, mẩn đỏ trên da: nghỉ tập cho tới khi được khám.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="vat-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="dau-kiem-cho-nguoi-moi.html"><b>Đấu kiếm: một giây dài nhất</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="cu-ta-cho-nguoi-moi.html"><b>Cử tạ: ba lần, không hơn</b><span>Thể thao · sức mạnh · cho người mới</span></a><a href="ban-sung-cho-nguoi-moi.html"><b>Bắn súng: không ai đứng yên được</b><span>Thể thao · chính xác · cho người mới</span></a><a href="the-duc-dung-cu-cho-nguoi-moi.html"><b>Thể dục dụng cụ: khó cộng đẹp</b><span>Thể thao · biểu diễn · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: luật rút gọn theo <a href="https://uww.org" rel="noopener">UWW</a> · Chung kết 130 kg Paris 6/8/2024: <a href="https://abcnews.go.com/Sports/wireStory/cuban-greco-roman-wrestler-mijain-lopez-wins-record-112619192" rel="noopener">AP qua ABC News</a>, <a href="https://en.wikipedia.org/wiki/Mija%C3%ADn_L%C3%B3pez" rel="noopener">Wikipedia</a> · Giải thế giới 2027: <a href="https://uww.org/article/las-vegas-host-2027-world-championships" rel="noopener">UWW</a> · SEA Games 33: <a href="https://en.qdnd.vn/culture-sports/sports/sea-games-33-vietnam-add-golds-in-esports-and-fencing-as-wrestling-delivers-breakthrough-success-585945" rel="noopener">Quân đội Nhân dân</a> · SEA Games 34 bỏ môn vật: <a href="https://english.vov.vn/en/sports/vietnam-faces-major-medal-losses-as-sea-games-34-drops-key-sports-post1346261.vov" rel="noopener">VOV</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/vat.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-vat.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

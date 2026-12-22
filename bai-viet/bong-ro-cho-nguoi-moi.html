@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/bong-ro.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bóng rổ cho người mới: luật, cú ba điểm và pha chắn | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Bóng rổ cho người chưa biết gì: 2 điểm hay 3 điểm, 24 giây, năm lỗi, vì sao phải ném cao, pha chắn rồi cắt, bóng rổ 3x3. Ném thử 100 cú mỗi chỗ trên sân đúng tỉ lệ. Từ bốn cú ba điểm của Curry ở Paris 2024.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bóng rổ: phép nhân của cú ba điểm">
+<meta property="og:description" content="Ném từ bốn chỗ, đổi góc ném, thêm người kèm. Rồi tính xem cú nào đáng ném nhất.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/bong-ro-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/bong-ro-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bóng rổ: phép nhân của cú ba điểm">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/bong-ro-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/bong-ro-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nha-thi-dau">← Nhà thi đấu</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Đồng đội · Cho người mới</span>
+    <h1>Bóng rổ: <em>phép nhân</em> của cú ba điểm</h1>
+    <p class="dek">Ném xa thì khó vào hơn, vậy sao ai cũng thích ném xa? Bài này cho bạn tự ném hàng trăm cú trên sân đúng tỉ lệ, tự tính điểm, rồi xem năm người phối hợp thế nào để có được một cú ném trống.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="bong-ro-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Nửa sân FIBA · vạch ba điểm 6,75 m</h2><p>Trên: đường bóng nhìn ngang · Dưới phải: sân nhìn từ trên · Dưới trái: điểm trung bình mỗi cú · sai số tay là giả định</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Chỗ ném</span><button type="button" data-cho="ro" aria-pressed="false">Sát rổ</button><button type="button" data-cho="phat" aria-pressed="false">Ném phạt</button><button type="button" data-cho="trung" aria-pressed="false">Tầm trung</button><button type="button" data-cho="ba" aria-pressed="true">Ba điểm</button></div><div class="row"><span class="lab">Góc ném</span><button type="button" data-goc="thap" aria-pressed="false">Thấp</button><button type="button" data-goc="dep" aria-pressed="true">Cao vừa, ~50°</button><button type="button" data-goc="cao" aria-pressed="false">Rất cao</button><button type="button" data-kem="kem" aria-pressed="false">Có người kèm</button></div><div class="row"><span class="lab">Ném</span><button type="button" data-act="nem" aria-pressed="false" class="hot">▶ Một cú</button><button type="button" data-act="tram" aria-pressed="false" class="hot">▶ 100 cú mỗi chỗ</button><button type="button" data-mau="curry" aria-pressed="false" class="hot">▶ Paris 2024</button></div><div class="row"><span class="lab">Chắn rồi cắt</span><button type="button" data-chan="lui" aria-pressed="false">▶ Họ lùi</button><button type="button" data-chan="doi" aria-pressed="false">▶ Họ đổi người</button><button type="button" data-chan="kep" aria-pressed="false">▶ Họ kẹp hai</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Bóng rổ: năm người mỗi đội, vành cao 3,05 m. Trong vạch được 2 điểm, ngoài vạch 6,75 m được 3, ném phạt được 1. Có 24 giây để ném. Bốn hiệp, mỗi hiệp 10 phút. Phạm lỗi năm lần thì ra sân. Bật JavaScript để ném thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: 132 giây ở Paris</h2><p>Tối 10/8/2024, chung kết bóng rổ nam Olympic ở Paris. Còn ba phút, đội Mỹ chỉ hơn chủ nhà Pháp <b>ba điểm</b>, và cả nhà thi đấu đang hét tên nước Pháp.</p><p>Rồi Stephen Curry ném từ rất xa. Vào. Ném nữa. Vào. Bốn cú liền trong 132 giây. Mỹ thắng 98 – 87. </p></section><section><h2>Vẻ đẹp: năm người thở cùng một nhịp</h2><p>Sân nhỏ, mười người to lớn chạy hết tốc lực, vậy mà hiếm khi đâm vào nhau. Đứng đủ gần bạn sẽ nghe tiếng giày rít, tiếng gọi nhau, và tiếng <b>“xoẹt”</b> khi bóng qua lưới không chạm vành. </p></section><section><h2>Luật đủ để xem một trận</h2><ol><li>Mỗi đội năm người trên sân. Đưa bóng vào rổ đối phương, vành cao <b>3,05 m</b>.</li><li>Trong vạch vòng cung: <b>2 điểm</b>. Ngoài vạch: <b>3 điểm</b>. Ném phạt: <b>1 điểm</b>.</li><li>Đi thì phải <b>đập bóng</b>. Ôm bóng mà bước quá là lỗi chạy bước.</li><li>Có <b>24 giây</b> để ném chạm vành.</li><li>Bốn hiệp, mỗi hiệp 10 phút. Hòa thì đánh thêm 5 phút.</li></ol> </section><section><h2>Phép nhân làm đổi cả môn</h2><p>Ném gần dễ vào hơn, nhưng chỉ được 2. Ném xa khó hơn, nhưng được 3.</p><p>Vào 45 trên 100 cú hai điểm: 90 điểm. Vào 37 trên 100 cú ba điểm: <b>111 điểm</b>. </p></section><section><h2>Một cú ném tử tế</h2><p>Bóng to gần bằng nửa vành rổ. Ném <b>thấp</b> thì nhìn từ quả bóng, vành rổ dẹt như một khe hẹp.  Ném <b>cao vừa</b> thì vành rổ mở ra. </p><p>Người mới hầu như ai cũng ném quá thấp.</p></section><section><h2>Chắn rồi cắt: câu hỏi hay nhất</h2><p>Xem mười pha bóng thì chừng nửa số bắt đầu như sau: một người cao chạy lên <b>đứng làm tường</b>, người cầm bóng vòng qua bức tường ấy. Hai người phòng ngự phải quyết định trong nháy mắt.</p><p>   </p></section><section><h2>Bóng rổ 3x3: môn Olympic thứ hai</h2><p>Ba người, <b>một rổ</b>, mười phút. Ai tới <b>21 điểm</b> trước thì thắng luôn. Trong vạch được 1, ngoài vạch được 2. Chỉ có <b>12 giây</b> để ném.</p><p>Đây chính là bóng rổ bạn thấy ở sân trường và công viên. </p></section><section><h2>Muốn chơi thì bắt đầu thế nào</h2><p>Một đôi giày có đế bám, một quả bóng, một sân trường mở cổng buổi chiều. Bóng cỡ 7 cho nam, cỡ 6 cho nữ, cỡ 5 cho trẻ em.</p><p>Bốn tuần đầu: đứng cách rổ hai mét, ném cho vào mười quả rồi mới lùi một bước. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Lên rổ</b> (layup): chạy tới sát rổ rồi đặt bóng lên.</li><li><b>Bật bảng</b> (rebound): giành bóng sau cú ném hụt.</li><li><b>Kiến tạo</b> (assist): đường chuyền dẫn tới bàn.</li><li><b>Úp rổ</b> (dunk): dùng tay ấn thẳng bóng vào.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất là <b>Mỹ</b>: từ 1936 tới 2024, đội nam vắng ngôi vô địch Olympic rất ít lần. Cuồng nhiệt nhất có lẽ là <b>Philippines</b> và <b>Litva</b>, nơi đầu ngõ nào cũng có rổ. Ngoài ra là Serbia, Tây Ban Nha, Pháp, Đức, Úc, Trung Quốc.</p><p>Ở <b>Việt Nam</b> có giải nhà nghề VBA. Saigon Heat vô địch mùa 2026, thắng Hanoi Buffaloes 3 – 1 ở loạt chung kết.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Cúp thế giới FIBA (nam)</td><td>27/8–12/9/2027</td><td>Doha, Qatar · 32 đội</td><td>kênh YouTube của FIBA (tóm tắt); đài có bản quyền tại Việt Nam</td></tr><tr><td>NBA</td><td>tháng 10 tới tháng 6 hằng năm</td><td>Mỹ và Canada</td><td>kênh YouTube của NBA (tóm tắt mỗi trận); đài có bản quyền</td></tr><tr><td>VBA</td><td>mùa 2026 từ tháng 5 tới tháng 9; lịch 2027 chờ công bố</td><td>Hà Nội, TP.HCM và các thành phố khác</td><td>kênh chính thức của VBA; mua vé xem tại sân</td></tr><tr><td>SEA Games 34</td><td>18–29/9/2027</td><td>Malaysia</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Olympic Los Angeles</td><td>14–30/7/2028</td><td>Mỹ · bóng rổ và 3x3</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại Paris</h2><p>Giờ bạn biết vì sao cú ném ấy được 3 điểm, vì sao phải ném cao, và vì sao có người chạy lên đứng làm tường. Xem lại cú ném đêm đó đi. </p></section><div class="warn"><p><b>An toàn trên sân</b></p><ul><li>Lật cổ chân: ngừng chơi, chườm lạnh, băng ép, kê cao. Không đứng được bốn bước thì đi chụp phim.</li><li>Đừng treo người lên vành rổ ở sân công cộng: trụ rổ cũ có thể đổ.</li><li>Đau ngực, choáng, ngất khi chơi: dừng ngay và đi khám tim, kể cả người trẻ.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="bong-ro-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: luật và kích thước sân rút gọn theo FIBA · Chung kết Paris 2024: <a href="https://www.fiba.basketball/en/news/its-stephs-world-currys-hot-shooting-gets-usa-another-gold" rel="noopener">FIBA</a> (98 – 87, Curry 24 điểm, 8/12 cú ba điểm, bốn cú trong 132 giây) · Cúp thế giới 2027: <a href="https://en.wikipedia.org/wiki/2027_FIBA_Basketball_World_Cup" rel="noopener">Wikipedia</a> · VBA 2026: <a href="https://nhandan.vn/saigon-heat-vo-dich-vba-2026-post991436.html" rel="noopener">Nhân Dân</a> · 3x3 nữ SEA Games 32: VOH, SGGP. Quỹ đạo tính theo ném xiên, bỏ qua lực cản; tỉ lệ ném vào là kết quả của sai số tay giả định.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/bong-ro.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-bong-ro.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

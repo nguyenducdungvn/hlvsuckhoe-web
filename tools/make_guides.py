@@ -879,11 +879,15 @@ dict(slug='sang-tac-bai-hat-cho-nguoi-moi', data='sang-tac', stage='stage-sang-t
   more=SAFE_MORE),
 ]
 
+# Loạt bài các môn Olympic (từ 22/12/2026) để ở tệp riêng cho gọn
+from bai_olympic import TRANG as TRANG_OLYMPIC
+PAGES += TRANG_OLYMPIC
+
 def page(p):
     from ba_nha import html as ba_nha_html
     more = ''.join(f'<a href="{s}.html"><b>{t}</b><span>{d}</span></a>' for s, t, d in p['more'] if s != p['slug'])
     stage_js = (IMPORTMAP + f'\n<script type="module" src="../js/guides/{p["stage"]}"></script>') if p['three'] else f'<script src="../js/guides/{p["stage"]}" defer></script>'
-    if p.get('pre'): stage_js = ''.join(f'<script src="../js/guides/{x}"></script>\n' for x in p['pre'].split()) + stage_js  # nhiều tệp thì cách nhau bằng dấu cách
+    if p.get('pre'): stage_js = ''.join(f'<script src="../js/guides/{x}"></script>\n' for x in (p['pre'].split() if isinstance(p['pre'], str) else p['pre'])) + stage_js  # nhiều tệp: danh sách, hoặc chuỗi cách nhau bằng dấu cách
     return f'''<!DOCTYPE html>
 <html lang="vi">
 <head>

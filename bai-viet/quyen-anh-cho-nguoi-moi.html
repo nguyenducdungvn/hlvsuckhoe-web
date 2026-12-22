@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/quyen-anh.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quyền Anh cho người mới: luật, bốn cú đấm, cách chấm điểm | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Quyền Anh Olympic cho người chưa biết gì: ba hiệp ba phút, thang 10 điểm, bốn cú đấm, bốn cách thủ, và chuyện chấn động não. Tự chấm một hiệp như giám khảo. Từ trận Roy Jones Jr. – Park Si-hun ở Seoul 1988.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Quyền Anh: đếm đòn trúng, đừng đếm đòn đánh">
+<meta property="og:description" content="Chọn đòn, chọn cách thủ, rồi ngồi vào ghế giám khảo chấm một hiệp.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/quyen-anh-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/quyen-anh-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Quyền Anh: đếm đòn trúng, đừng đếm đòn đánh">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/quyen-anh-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/quyen-anh-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#vo-duong">← Võ đường</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Đối kháng · Cho người mới</span>
+    <h1>Quyền Anh: đếm đòn <em>trúng</em>, đừng đếm đòn đánh</h1>
+    <p class="dek">Một người trúng 86 đòn thua một người trúng 32 đòn. Chuyện có thật, ở chung kết Olympic. Bài này cho bạn thử bốn cú đấm với bốn cách thủ, rồi tự chấm một hiệp xem mắt mình có bị đánh lừa không.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="quyen-anh-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Võ đài · đỏ gặp xanh</h2><p>Chọn đòn và cách thủ để xem đòn có tới không · hiệp đấu để chấm là mô phỏng ngẫu nhiên</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Đỏ đánh</span><button type="button" data-dam="jab" aria-pressed="true">▶ Jab</button><button type="button" data-dam="cross" aria-pressed="false">▶ Cross</button><button type="button" data-dam="hook" aria-pressed="false">▶ Móc ngang</button><button type="button" data-dam="upper" aria-pressed="false">▶ Móc lên</button></div><div class="row"><span class="lab">Xanh thủ</span><button type="button" data-thu="che" aria-pressed="true">Che cao</button><button type="button" data-thu="ne" aria-pressed="false">Né ngang</button><button type="button" data-thu="lui" aria-pressed="false">Lùi</button><button type="button" data-thu="ha" aria-pressed="false">Buông tay</button></div><div class="row"><span class="lab">Làm giám khảo</span><button type="button" data-gk="hiep" aria-pressed="false" class="hot">▶ Xem một hiệp</button><button type="button" data-gk="do" aria-pressed="false">Đỏ thắng</button><button type="button" data-gk="xanh" aria-pressed="false">Xanh thắng</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="seoul" aria-pressed="false" class="hot">▶ Seoul 1988</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Quyền Anh Olympic: ba hiệp, mỗi hiệp 3 phút, năm giám khảo. Người thắng hiệp được 10 điểm, người thua 9 hoặc ít hơn. Chỉ tính đòn trúng sạch vào đầu và thân bằng mặt trước găng. Bật JavaScript để chấm thử một hiệp.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: tấm huy chương trả lại sau 35 năm</h2><p>Seoul, tháng 10/1988, chung kết Olympic hạng 71 kg. Roy Jones Jr., mười chín tuổi, người Mỹ, đánh trúng <b>86 đòn</b>. Đối thủ chủ nhà Park Si-hun trúng <b>32</b>.</p><p>Trọng tài giơ tay Park lên. Jones thua 2 – 3 phiếu. </p></section><section><h2>Vẻ đẹp: đánh trúng mà không bị trúng</h2><p>Người Anh gọi quyền Anh là <i>the sweet science</i>, môn khoa học ngọt ngào. Phần ngọt ngào không nằm ở cú đấm, mà ở chỗ <b>nghiêng đầu mười phân</b> và cú đấm của đối thủ đi vào không khí. </p></section><section><h2>Ngồi vào ghế giám khảo</h2><p>Xem một hiệp, đếm đòn <b>trúng sạch</b>. Đòn vào găng, vào cánh tay thì bỏ qua. Người đánh nhiều chưa chắc đã trúng nhiều.</p><p>   </p></section><section><h2>Luật Olympic trong một phút</h2><ol><li>Ba hiệp, mỗi hiệp <b>3 phút</b>, nghỉ 1 phút.</li><li>Chỉ đấm bằng mặt trước của găng, vào <b>mặt, hai bên đầu và thân</b>, từ thắt lưng trở lên.</li><li>Năm giám khảo ngồi quanh đài. Người thắng hiệp được <b>10</b>, người thua được <b>9</b> hoặc ít hơn.</li><li>Ngã thì trọng tài đếm tới 8, xem còn đánh được không.</li></ol><p> </p></section><section><h2>Bốn cú đấm</h2><ul><li><b>Jab</b>: tay trước, thẳng, nhanh. </li><li><b>Cross</b>: tay sau, thẳng, mạnh. </li><li><b>Móc ngang</b>: đi vòng từ bên cạnh. </li><li><b>Móc lên</b>: từ dưới lên cằm. </li></ul></section><section><h2>Bốn cách không bị đánh</h2><p>Che, né, lùi. Và cách thứ tư là đừng làm: buông tay.</p><p>Chọn một cách rồi thử cả bốn đòn:    </p></section><section><h2>Chuyện phải nói thẳng: cái đầu</h2><p>Quyền Anh cho phép đánh vào đầu, và não thì không tập cho cứng lên được. Đánh đối kháng lâu năm làm tăng nguy cơ tổn thương não.</p><p>Tin tốt: <b>đa số người tập không cần đối kháng</b>. Đấm bao, đấm đích, nhảy dây, tập chân đã đủ khỏe và đủ vui. </p></section><section><h2>Buổi tập đầu tiên</h2><p>Cần băng tay, găng 12 – 16 oz, dây nhảy và một phòng tập có huấn luyện viên đứng nhìn bạn. Đừng mua găng thi đấu.</p><p>Phòng tập tốt là nơi buổi đầu không ai rủ bạn lên đài.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Hiệp</b> (round): 3 phút.</li><li><b>Đo ván</b> (knockout): ngã, đếm tới 10 không dậy được.</li><li><b>Góc đỏ, góc xanh</b>: hai bên, hai màu áo.</li><li><b>Tay thuận sau</b> (orthodox): tay phải ở sau. Người thuận tay trái thì ngược lại, gọi là <b>southpaw</b>.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất ở Olympic là <b>Cuba</b>, Mỹ, Uzbekistan, Kazakhstan, Anh, Ireland, Trung Quốc. Ở Mexico và Philippines, quyền Anh nhà nghề là ngày hội của cả nước.</p><p><b>Việt Nam</b>: năm 2023 Nguyễn Thị Tâm giành huy chương bạc giải vô địch nữ thế giới, thành tích cao nhất của quyền Anh Việt Nam. Ở Paris 2024 có Võ Thị Kim Ánh và Hà Thị Linh dự tranh.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch thế giới World Boxing</td><td>tháng 4/2027</td><td>Astana, Kazakhstan · có suất dự Olympic</td><td>trang và kênh YouTube của World Boxing</td></tr><tr><td>Vòng loại Olympic châu Á</td><td>năm 2027, chờ lịch chi tiết</td><td>Trung Quốc</td><td>kênh của World Boxing</td></tr><tr><td>SEA Games 34</td><td>18–29/9/2027</td><td>Malaysia (xem danh sách môn khi công bố)</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Olympic Los Angeles</td><td>15–30/7/2028</td><td>Mỹ · 14 hạng cân</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Giải vô địch quốc gia</td><td>hằng năm</td><td>Việt Nam</td><td>đến xem trực tiếp; báo thể thao trong nước</td></tr></table></section><section><h2>Lời kết: trở lại Seoul</h2><p>Giờ bạn biết giám khảo phải đếm cái gì. Nhìn lại hai con số ấy một lần nữa. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Bị đánh trúng đầu rồi nôn, lơ mơ, nói nhầm, đau đầu tăng dần: đi cấp cứu ngay.</li><li>Sau chấn động não, không đối kháng tới khi bác sĩ cho phép. Cú thứ hai khi não chưa hồi phục nguy hiểm hơn nhiều.</li><li>Người cao huyết áp, bệnh tim, bệnh võng mạc: hỏi bác sĩ trước khi tập nặng.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="quyen-anh-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: luật rút gọn theo quyền Anh Olympic, World Boxing · Seoul 1988: <a href="https://en.wikipedia.org/wiki/Roy_Jones_Jr." rel="noopener">Roy Jones Jr.</a>, <a href="https://en.wikipedia.org/wiki/Park_Si-hun" rel="noopener">Park Si-hun</a> (Wikipedia) · Mũ bảo hiểm, thang điểm: <a href="https://en.wikipedia.org/wiki/Boxing_at_the_Summer_Olympics" rel="noopener">Wikipedia</a> · LA 2028 có quyền Anh: <a href="https://olympics.com/ioc/news/boxing-to-be-part-of-la28-sports-programme" rel="noopener">IOC</a> · Giải thế giới 2027: <a href="https://24.kz/en/805319-astana-to-host-2027-world-boxing-championships-with-olympic-quotas-at-stake" rel="noopener">24.kz</a> · Nguyễn Thị Tâm 2023: <a href="https://nhandan.vn/nguyen-thi-tam-gianh-ngoi-a-quan-boxing-the-gioi-post744824.html" rel="noopener">Nhân Dân</a>. Hiệp đấu trong minh họa là mô phỏng, không phải trận có thật.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/quyen-anh.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-quyen-anh.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

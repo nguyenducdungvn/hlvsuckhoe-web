@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/cu-ta.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cử tạ cho người mới: cử giật, cử đẩy, chọn mức tạ | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Cử tạ Olympic cho người chưa biết gì: cử giật, cử đẩy, ba lần cử, vì sao không được giảm tạ, đọc mức tạ bằng màu đĩa. Tự chọn mức mở màn. Từ ba lần 128 kg của Trịnh Văn Vinh ở Paris 2024.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cử tạ: ba lần, không hơn">
+<meta property="og:description" content="Mở màn an toàn hay sát giới hạn? Bạn chọn, rồi xem ba lần cử.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/cu-ta-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/cu-ta-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cử tạ: ba lần, không hơn">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/cu-ta-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/cu-ta-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#phong-tap">← Phòng tập</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Sức mạnh · Cho người mới</span>
+    <h1>Cử tạ: <em>ba lần</em>, không hơn</h1>
+    <p class="dek">Nhìn thì tưởng ai khỏe hơn là thắng. Thật ra người ta không nâng tạ qua đầu mà chui xuống dưới nó, và trận đấu nằm một nửa ở con số viết trên giấy. Bài này cho bạn xem kỹ thuật, rồi cho bạn ngồi ghế huấn luyện viên.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="cu-ta-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Bục cử tạ · nhìn ngang</h2><p>Chấm vàng: đường đi của thanh tạ · Dưới: đĩa tạ đúng màu · khả năng thành công là số giả định</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Kỹ thuật</span><button type="button" data-cu="giat" aria-pressed="true">▶ Cử giật</button><button type="button" data-cu="day" aria-pressed="false">▶ Cử đẩy</button></div><div class="row"><span class="lab">Mở màn</span><button type="button" data-muc="nhe" aria-pressed="false" class="hot">▶ 120, an toàn</button><button type="button" data-muc="vua" aria-pressed="false" class="hot">▶ 126, vừa sức</button><button type="button" data-muc="nang" aria-pressed="false" class="hot">▶ 130, sát giới hạn</button><button type="button" data-act="nghin" aria-pressed="false">1.000 buổi</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="vinh" aria-pressed="false" class="hot">▶ Paris 2024</button><button type="button" data-act="mau" aria-pressed="false">Đọc màu đĩa</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Cử tạ: cử giật và cử đẩy, mỗi phần ba lần, lấy lần tốt nhất cộng lại thành tổng cử. Hỏng thì chỉ được cử lại mức đó hoặc nặng hơn. Đĩa đỏ 25 kg, xanh lam 20, vàng 15, lục 10. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: ba lần bước lên bục</h2><p>Paris, tối 7/8/2024, hạng 61 kg nam. Trịnh Văn Vinh bước lên bục, trước mặt là <b>128 kg</b>. Hỏng. Anh quay lại, vẫn 128 kg. Hỏng. Lần thứ ba, vẫn 128 kg. Tạ lại rơi.</p><p>Cuộc thi của anh dừng ở đó, không có một con số nào. </p></section><section><h2>Vẻ đẹp: một giây im lặng</h2><p>Trước mỗi lần cử, khán đài tự nhiên im. Người ta nghe được tiếng phấn xoa vào tay. Rồi chừng một giây, tất cả xảy ra. </p></section><section><h2>Luật trong một phút</h2><ol><li>Hai phần: <b>cử giật</b> rồi <b>cử đẩy</b>.</li><li>Mỗi phần được cử <b>ba lần</b>.</li><li>Lấy lần tốt nhất mỗi phần, cộng lại thành <b>tổng cử</b>.</li><li>Ai có tổng cử cao nhất thì thắng.</li></ol> </section><section><h2>Giật và đẩy khác nhau chỗ nào</h2><p><b>Cử giật</b>: một mạch từ sàn lên quá đầu, tay nắm rộng. </p><p><b>Cử đẩy</b>: lên vai, nghỉ một nhịp, rồi từ vai lên quá đầu. </p></section><section><h2>Nhìn gì trong một giây</h2><p>Nhìn <b>đường đi của tạ</b>, đường chấm vàng trên hình. Nó phải sát người.  Tạ trôi ra xa một gang tay là gần như chắc chắn rơi về phía trước.</p></section><section><h2>Đọc tạ bằng màu</h2><p>Đĩa to có màu cố định: <b>đỏ 25, xanh lam 20, vàng 15, lục 10</b>. </p><p>Đếm một bên, nhân đôi, cộng 25 (đòn nam 20 kg và hai khóa 5 kg).</p></section><section><h2>Trận cờ của những con số</h2><p>Chọn mức mở màn:   . Thử vài lần, xem có hối hận không.</p></section><section><h2>Có nên tập không?</h2><p>Nên, nếu có người dạy. Buổi đầu dùng <b>gậy gỗ</b> hoặc đòn rỗng. Kỹ thuật trước, cân nặng tính sau.</p><p>Tỉ lệ chấn thương của cử tạ có huấn luyện không cao hơn bóng đá. Tập một mình theo video thì lại là chuyện khác.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Snatch</b>: cử giật. </li><li><b>Clean and jerk</b>: cử đẩy. </li><li><b>Tổng cử</b>: hai mức tốt nhất cộng lại.</li><li><b>Good lift</b>: lần cử được tính.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất là <b>Trung Quốc và Triều Tiên</b>. Ngoài ra có Indonesia, Thái Lan, Ấn Độ, Ai Cập, Gruzia, Armenia, Bulgaria, Colombia, Mỹ.</p><p><b>Việt Nam</b> từng có huy chương bạc Olympic của Hoàng Anh Tuấn (Bắc Kinh 2008, tổng cử 290 kg). Tại ASIAD 2026, Trần Minh Trí giành đồng hạng 65 kg với 139 + 170 = 309 kg.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch thế giới</td><td>21/9–3/10/2027 (dự kiến)</td><td>Yerevan, Armenia</td><td>kênh trực tuyến của IWF</td></tr><tr><td>Vô địch châu Á</td><td>mùa xuân hằng năm</td><td>xem lịch IWF</td><td>kênh trực tuyến của IWF</td></tr><tr><td>SEA Games 34</td><td>18–29/9/2027</td><td>Malaysia</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Olympic Los Angeles</td><td>14–30/7/2028</td><td>Mỹ · 6 hạng nam, 6 hạng nữ</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại 128 kg</h2><p>Giờ bạn biết vì sao ba lần đều là 128: luật không cho giảm, mà chưa được 128 thì lên cao hơn cũng chẳng ích gì. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Không tự học cử giật, cử đẩy với tạ nặng. Cần thầy, sàn cao su và đĩa bọc cao su.</li><li>Có bệnh tim, huyết áp cao chưa kiểm soát, thoát vị: hỏi bác sĩ trước.</li><li>Đau nhói lưng, tê lan xuống chân: dừng tập và đi khám.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="cu-ta-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="ban-sung-cho-nguoi-moi.html"><b>Bắn súng: không ai đứng yên được</b><span>Thể thao · chính xác · cho người mới</span></a><a href="the-duc-dung-cu-cho-nguoi-moi.html"><b>Thể dục dụng cụ: khó cộng đẹp</b><span>Thể thao · biểu diễn · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: luật rút gọn theo <a href="https://iwf.sport/weightlifting_/competition-flow/" rel="noopener">IWF</a> · Trịnh Văn Vinh 7/8/2024: <a href="https://tuoitre.vn/vi-sao-luc-si-trinh-van-vinh-khong-vuot-qua-chinh-minh-tai-olympic-2024-20240808110101396.htm" rel="noopener">Tuổi Trẻ</a> · Hạng cân LA 2028: <a href="https://iwf.sport/2025/11/03/bodyweight-categories-for-the-2028-olympics-in-los-angeles-are-defined/" rel="noopener">IWF</a> · Trần Lê Quốc Toàn: <a href="https://vietnamnet.vn/en/weightlifter-s-olympic-medal-arrives-9-years-late-2068471.html" rel="noopener">VietNamNet</a> · Trần Minh Trí ở ASIAD 2026: <a href="https://english.vov.vn/en/sports/asiad-20-vietnam-weightlifting-wins-first-medal-in-mens-65kg-category-post1335664.vov" rel="noopener">VOV</a> · Giải thế giới 2027: <a href="https://allsportdb.com/Events/2027-World-Weightlifting-Championships-21517" rel="noopener">AllSportDB</a>. Lực sĩ trong phần chọn mức tạ là giả định.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/cu-ta.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-cu-ta.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
