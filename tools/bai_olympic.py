@@ -109,6 +109,10 @@ LOAT = [
   ('aerobic-cho-nguoi-moi', 'Aerobic: ba chục người, một nhịp chân', 'Thể thao · phòng tập · cho người mới'),
   ('hyrox-cho-nguoi-moi', 'HYROX: chạy một cây số, làm một việc, tám lần', 'Thể thao · phòng tập · cho người mới'),
   ('calisthenics-cho-nguoi-moi', 'Calisthenics: phòng tập không có tường', 'Thể thao · phòng tập · cho người mới'),
+  ('lan-su-rong-cho-nguoi-moi', 'Lân sư rồng: con lân mang hai đôi giày', 'Thể thao · võ đường · cho người mới'),
+  ('ca-kheo-cho-nguoi-moi', 'Cà kheo: cao thêm hai gang', 'Thể thao · bãi cỏ · cho người mới'),
+  ('danh-quay-cho-nguoi-moi', 'Đánh quay: trúng, và còn sống', 'Thể thao · bãi cỏ · cho người mới'),
+  ('tha-dieu-cho-nguoi-moi', 'Thả diều: đừng chạy, chờ gió', 'Thể thao · bãi cỏ · cho người mới'),
 ]
 BU = [('tennis-cho-nguoi-moi', 'Tennis: trận đấu không có đồng hồ', 'Thể thao · vợt · cho người mới'),
       ('cau-long-cho-nguoi-moi', 'Cầu lông: quả cầu biết phanh', 'Thể thao · vợt · cho người mới'),
@@ -1377,4 +1381,52 @@ TRANG = [
        +row('Xem', b('data-act','huy','▶ Chung kết 15 phút',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
   noscript='Calisthenics: tập bằng trọng lượng cơ thể. Chống đẩy từ tay kê cao xuống sàn, kéo xà theo thứ tự treo, hạ chậm, kéo; ba buổi mỗi tuần, cách ngày. Bật JavaScript để xem.',
   src='Nguồn: Trần Hữu Huy: <a href="https://thanhnien.vn/chang-trai-6-nam-tap-the-hinh-ngoai-duong-pho-vo-dich-cuoc-thi-suc-ben-185260323143602651.htm" rel="noopener">Thanh Niên</a> · Phong trào ở Việt Nam: <a href="https://tienphong.vn/gen-z-chon-calisthenics-de-ren-the-chat-chinh-phuc-6-mui-voi-chi-phi-hat-de-post1859710.tpo" rel="noopener">Tiền Phong</a> · Chống đẩy: <a href="https://ojs.ub.uni-konstanz.de/cpa/article/view/4457" rel="noopener">Ebben và cộng sự, 2011</a> · Hannibal: <a href="https://www.amny.com/things-to-do/hannibal-for-king-chats-famous-video-favorite-move-ahead-of-ufl-world-cup-1.13767824" rel="noopener">amNewYork</a> · Kỷ lục: <a href="https://guinnessworldrecords.com/news/2025/6/student-completes-over-2000-muscle-ups-in-24-hours-to-raise-20000-for-charity" rel="noopener">Guinness</a>, <a href="https://calibase.org/skills/front-lever/" rel="noopener">Calibase</a> · Giải: <a href="https://wswcf.org/competitions/competition-types-and-differences" rel="noopener">WSWCF</a>.'),
+ trang('lan-su-rong', pre=KHOP, back='#vo-duong', backtxt='← Võ đường',
+  title='Múa lân sư rồng cho người mới: mai hoa thung, nghe trống, hái lộc, cách vào đoàn | HLV Sức Khỏe',
+  desc='Múa lân sư rồng cho người mới: lân, sư, rồng khác nhau ra sao, hai người trong con lân làm gì, mai hoa thung cao bao nhiêu, hái lộc, chọn đoàn an toàn. Từ Cúp Chợ Lớn 2026.',
+  ogt='Lân sư rồng: con lân mang hai đôi giày', ogd='Người sau không thấy cọc. Anh nhảy vì bạn mình nhảy.',
+  kicker='Thể thao · Võ đường · Cho người mới', h1='Lân sư rồng: con lân <em>mang hai đôi giày</em>',
+  dek='Ai cũng biết trong con lân có hai người, và ai cũng vẫy tay với nó. Bài này cho bạn nhìn vào trong, thử cú nhảy một mét tám giữa hai cái mặt cọc to bằng bàn chân, và nghe trống xem con lân đang ngủ hay đang giận.',
+  read='Đọc và thử 6–12 phút', stitle='Trên cọc và dưới đất', ssub='Dưới trái: mặt cọc hoặc trống · Dưới phải: tốc độ, việc từng người',
+  tools=row('Mai hoa thung', b('data-nhay','n10','▶ Nhảy 1 mét')+b('data-nhay','n14','▶ 1,4 mét',cls='hot')+b('data-nhay','n18','▶ 1,8 mét',cls='hot'))
+       +row('Nghe trống', b('data-nhip','ngu','▶ Lân ngủ')+b('data-nhip','gian','▶ Lân giận'))
+       +row('Xem', b('data-act','trong','▶ Nhìn vào trong',True)+b('data-act','haixanh','▶ Hái lộc',cls='hot')+b('data-act','rong','▶ Rồng')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Lân sư rồng: lân do hai người múa, rồng thường chín người trở lên; mai hoa thung có ít nhất 21 cọc, mặt cọc rộng chừng 30 cm, khoảng hở tới 1,8 m. Bật JavaScript để xem.',
+  src='Nguồn: Cúp Chợ Lớn 2026: <a href="https://vtv.vn/the-thao/giai-lan-su-rong-quoc-te-cup-cho-lon-2026-ha-man-101260202132629641.htm" rel="noopener">VTV</a> · Vô địch các câu lạc bộ toàn quốc 2026: Cục Thể dục thể thao Việt Nam · Cọc, cách chấm: <a href="https://www.atlasobscura.com/articles/lion-dance-competition-malaysia" rel="noopener">Atlas Obscura</a> · Phật Sơn, Hạc Sơn, hái lộc: <a href="https://en.wikipedia.org/wiki/Lion_dance" rel="noopener">Wikipedia</a> · Genting 2023: <a href="https://mothership.sg/2023/08/singapore-genting-lion-dance-champion" rel="noopener">Mothership</a>.'),
+ trang('ca-kheo', pre=KHOP, back='#san-co', backtxt='← Bãi cỏ',
+  title='Cà kheo cho người mới: cách bước lên, đi, xuống, ngã an toàn, tự làm cà kheo | HLV Sức Khỏe',
+  desc='Cà kheo cho người mới: chọn cao bao nhiêu, bước lên và đi tới, vì sao không đứng yên được, ngã sao cho an toàn, tự làm bằng tre. Từ cuộc đua của ngư dân Thịnh Lộc, Hà Tĩnh.',
+  ogt='Cà kheo: cao thêm hai gang', ogd='Không có đứng yên. Chỉ có đang nhúc nhích.',
+  kicker='Thể thao · Bãi cỏ · Cho người mới', h1='Cà kheo: <em>cao thêm hai gang</em>',
+  dek='Mười tám ngư dân chạy trên cà kheo hai mét, cúi xuống rút lá cờ rồi chạy về. Bài này cho bạn bắt đầu từ hai gang, thấy vì sao phải bước mãi mới đứng được, và biết trước mình sẽ ngã thế nào.',
+  read='Đọc và thử 6–12 phút', stitle='Bước trên hai cây tre', ssub='Dưới trái: chân đế và trọng tâm · Dưới phải: cú ngã',
+  tools=row('Đi', b('data-viec','di1','▶ Bước tới',True)+b('data-viec','lengay','▶ Bước lên',cls='hot')+b('data-viec','dungim','▶ Đứng im')+b('data-viec','ngaxuong','▶ Ngã',cls='hot'))
+       +row('Cao bao nhiêu', b('data-cao','thap','30 cm',True)+b('data-cao','cao12','1,2 m')+b('data-cao','caolon','2 m'))
+       +row('Dân biển', b('data-act','thinhloc','▶ Đua ở Thịnh Lộc',cls='hot')+b('data-act','di2','▶ Dáng đi ngư dân')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Cà kheo: bắt đầu từ bàn đạp cao 30 đến 40 cm, bước lên, đi ngay, không đứng im; ngã thì buông gậy và nhảy xuống. Bật JavaScript để xem.',
+  src='Nguồn: Đua ở Thịnh Lộc: <a href="https://vnexpress.net/ngu-dan-dua-ca-kheo-4595843.html" rel="noopener">VnExpress</a> · Nam Định: <a href="https://infonet.vietnamnet.vn/ca-kheo-nam-dinh-407964.html" rel="noopener">Infonet</a> · Nghĩa Đô 2026: <a href="https://nhandan.vn/soi-noi-ngay-hoi-van-hoa-dan-toc-nghia-do-nam-2026-voi-chu-de-sai-buoc-nghia-do-post1003060.html" rel="noopener">Nhân Dân</a> · Namur: <a href="https://en.wikipedia.org/wiki/Namur_stilt_jousting" rel="noopener">Wikipedia</a>.'),
+ trang('danh-quay', pre=KHOP, back='#san-co', backtxt='← Bãi cỏ',
+  title='Đánh quay, tù lu cho người mới: quấn dây, ném trúng, vì sao con quay không đổ | HLV Sức Khỏe',
+  desc='Đánh quay (tù lu, chơi vụ) cho người mới: chọn con quay, quấn dây, ra tay, hai kiểu thi, vì sao nó không đổ, chơi an toàn. Từ vòng thi mười hai mét ở Bản Phố, Bắc Hà.',
+  ogt='Đánh quay: trúng, và còn sống', ogd='Ném trúng mà quay mình chết thì chưa ăn.',
+  kicker='Thể thao · Bãi cỏ · Cho người mới', h1='Đánh quay: trúng, <em>và còn sống</em>',
+  dek='Mười hai mét, đích to bằng quả cam, và con quay của bạn phải còn quay sau khi trúng. Bài này cho bạn thấy cú ném được lệch bao nhiêu độ, vì sao con quay nhanh thì đứng im, và vì sao nó lảo đảo trước khi nằm.',
+  read='Đọc và thử 6–12 phút', stitle='Ném trên sân đất', ssub='Dưới trái: con quay phóng to · Dưới phải: góc lệch, tốc độ quay',
+  tools=row('Ném', b('data-nem','m4','▶ 4 mét')+b('data-nem','m8','▶ 8 mét',cls='hot')+b('data-nem','m12','▶ 12 mét',cls='hot'))
+       +row('Con quay', b('data-quay','quanday','▶ Quấn dây')+b('data-quay','ngu','▶ Quay ngủ',True)+b('data-quay','laodao','▶ Lảo đảo',cls='hot'))
+       +row('Thi', b('data-thi','thilau','▶ Thi lâu')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Đánh quay: quấn dây chặt từ dưới lên, ném rồi giật dây; thi quay lâu hoặc ném trúng con khác ở 4, 8, 12 mét mà quay mình còn quay. Bật JavaScript để xem.',
+  src='Nguồn: Bản Phố: <a href="https://baolaocai.vn/tro-choi-truyen-thong-doc-dao-cua-nguoi-mong-post402553.html" rel="noopener">Báo Lào Cai</a> · Cách chơi: <a href="https://baotuyenquang.com.vn/tro-choi-quay-cua-nguoi-mong-141699.html" rel="noopener">Báo Tuyên Quang</a> · Làm tù lu ở Sơn La: Dân Việt, 21/7/2026 · Gasing: <a href="https://www.thestar.com.my/lifestyle/living/2014/07/13/a-point-of-pride" rel="noopener">The Star</a>.'),
+ trang('tha-dieu', pre=KHOP, back='#san-co', backtxt='← Bãi cỏ',
+  title='Thả diều cho người mới: đọc gió, cách thả không phải chạy, chỉnh dây lèo, diều sáo | HLV Sức Khỏe',
+  desc='Thả diều cho người mới: gió bao nhiêu thì thả được, thả hai người không phải chạy, diều cắm đầu thì làm gì, chỉnh dây lèo, sáo diều, an toàn điện. Từ hội Bá Dương Nội.',
+  ogt='Thả diều: đừng chạy, chờ gió', ogd='Diều cắm đầu thì nới dây. Tay ai cũng muốn giật.',
+  kicker='Thể thao · Bãi cỏ · Cho người mới', h1='Thả diều: đừng chạy, <em>chờ gió</em>',
+  dek='Ở một làng ven sông Hồng, giám khảo chấm diều bằng ống nhòm và bằng tai. Bài này cho bạn thử ba mức gió, buộc sai dây lèo xem nó chao ra sao, và đưa con diều lên mà không ai phải chạy.',
+  read='Đọc và thử 6–12 phút', stitle='Trên cánh đồng', ssub='Dưới trái: con diều nhìn từ bên · Dưới phải: sức kéo trên tay',
+  tools=row('Gió', b('data-gio','gionhe','2 m/giây')+b('data-gio','giovua','5 m/giây',True)+b('data-gio','giomanh','9 m/giây'))
+       +row('Dây lèo', b('data-leo','leocao','Buộc quá cao')+b('data-leo','leodung','Vừa',True)+b('data-leo','leothap','Buộc quá thấp'))
+       +row('Xem', b('data-act','thadieu','▶ Thả hai người',cls='hot')+b('data-act','saodieu','▶ Hội diều sáo',cls='hot')+b('data-act','daydien','▶ Mắc dây điện')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Thả diều: quay lưng về phía gió, một người giơ diều, một người kéo dây, không cần chạy; diều cắm đầu thì nới dây; tránh xa đường dây điện. Bật JavaScript để xem.',
+  src='Nguồn: Hội Bá Dương Nội: <a href="https://vietnamnews.vn/sunday/features/1782309/when-kites-sing-above-the-red-river.html" rel="noopener">Việt Nam News</a>, VOV, Kenh14 · An toàn điện: <a href="https://nongnghiepmoitruong.vn/canh-bao-su-co-luoi-dien-do-tha-dieu-gan-hanh-lang-an-toan-dien-d813476.html" rel="noopener">Nông nghiệp và Môi trường</a> · Duy Phường 2026: <a href="https://en.people.cn/n3/2026/0422/c90000-20448936.html" rel="noopener">People’s Daily</a>.'),
 ]
