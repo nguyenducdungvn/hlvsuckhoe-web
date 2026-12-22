@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/nem-lao.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ném lao cho người mới: cú ném làm đổi luật | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Ném lao cho người chưa biết gì: chạy đà, bước chéo, chân cọc, thế nào là hỏng. Vì sao cây lao bị đổi năm 1986 sau cú ném 104,80 mét của Uwe Hohn. Arshad Nadeem 92,97 mét ở Paris 2024. Kỷ lục Việt Nam, tập an toàn cho vai và khuỷu.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ném lao: cú ném làm đổi luật">
+<meta property="og:description" content="Ném cùng một cú bằng cây lao cũ và cây lao mới, xem vì sao chỉ dời trọng tâm vài xăng-ti-mét mà đổi cả môn.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/nem-lao-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/nem-lao-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ném lao: cú ném làm đổi luật">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/nem-lao-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/nem-lao-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-dien-kinh">← Sân điền kinh</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Điền kinh · Cho người mới</span>
+    <h1>Ném lao: cú ném làm <em>đổi luật</em></h1>
+    <p class="dek">Năm 1984 có người ném cây lao gần bay ra khỏi sân. Người ta không cấm anh, người ta đổi cây lao. Bài này cho bạn ném cùng một cú bằng hai cây lao, và thấy vài xăng-ti-mét nặng tới đâu.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 7–14 phút</span></div>
+    <div class="post-actions" data-slug="nem-lao-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Đường chạy đà và sân cỏ, nhìn ngang</h2><p>Độ dài đúng tỉ lệ · hình người vẽ to hơn thật · đường bay là mô hình khí động đơn giản</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Cây lao</span><button type="button" data-lao="cu" aria-pressed="false">▶ Lao cũ, trước 1986</button><button type="button" data-lao="moi" aria-pressed="false">▶ Lao mới</button></div><div class="row"><span class="lab">Cú ném lịch sử</span><button type="button" data-act="hohn" aria-pressed="true">▶ Hohn, 104,80 m</button><button type="button" data-act="nadeem" aria-pressed="false">▶ Nadeem, Paris 2024</button></div><div class="row"><span class="lab">Phạm lỗi</span><button type="button" data-loi="bung" aria-pressed="false" class="hot">▶ Lao rơi bằng bụng</button><button type="button" data-loi="vach" aria-pressed="false" class="hot">▶ Quá vạch</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Ném lao: chạy đà, bước chéo, cắm chân trước rồi vung tay qua vai. Lao nam ít nhất 800 g, nữ 600 g, đầu phải chạm đất trước. Năm 1986 lao nam được dời trọng tâm ra trước nên chúc đầu sớm hơn. Bật JavaScript để xem minh họa.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: cây lao bay hết sân</h2><p>Đông Berlin, 20/7/1984. Uwe Hohn chạy đà, ném. Cây lao bay, bay mãi, rồi cắm xuống ở <b>104,80 mét</b>. Chưa ai từng ném qua một trăm mét. Đến nay cũng chưa ai làm lại được. </p></section><section><h2>Vẻ đẹp: chạy rồi đứng khựng</h2><p>Trong bốn môn ném, chỉ ném lao được <b>chạy đà</b>. Người ném chạy, bắt chéo chân vài bước, rồi chân trước cắm xuống như cọc. Cả người dừng. Cây lao thì đi tiếp. </p></section><section><h2>Luật: vạch cong, đầu trước</h2><ul><li>Lao phải cắm <b>bằng đầu</b> trước, để lại dấu là được, không cần đứng. </li><li>Không giẫm vạch cong cuối đường chạy. </li><li>Ném qua vai, cầm ở chỗ quấn dây.</li></ul></section><section><h2>Cây lao cũ và cây lao mới</h2><p>Lao cũ bay như <b>tàu lượn</b>, nằm ngang mãi rồi hạ xuống gần như phẳng. Lao mới chúc đầu sớm và cắm xuống.  </p></section><section><h2>Chạy, bắt chéo, cắm chân, vung</h2><p>Bốn việc theo thứ tự: chạy thẳng, bắt chéo vài bước với tay đưa ra sau, <b>cắm chân trước</b>, rồi vung tay qua vai. Tay chậm nhất, và phải để nó chậm. </p></section><section><h2>Xa tới đâu</h2><table><tr><th></th><th>Thế giới</th><th>Việt Nam</th></tr><tr><td>Nam, 800 g</td><td>98,48 m</td><td>73,18 m</td></tr><tr><td>Nữ, 600 g</td><td>72,28 m</td><td>56,37 m</td></tr></table><p>Kỷ lục Việt Nam: Nguyễn Hoài Văn (2019) và Lò Thị Hoàng, người thắng SEA Games 31.</p></section><section><h2>Muốn thử: quả bóng, rồi cây que</h2><p>Đừng cầm lao thật ngay. Ném <b>bóng nhỏ</b> qua vai, khuỷu cao, chân trái trước (nếu thuận phải). Ném vào tường, nghe tiếng bóng chạm. Tuần hai buổi, mỗi buổi ba mươi quả nhẹ.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Chuôi quấn dây</b>: chỗ cầm, ở gần trọng tâm.</li><li><b>Vạch cong</b>: cuối đường chạy đà.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Bao đời nay là môn của <b>Bắc Âu, Đức, Séc</b>. Phần Lan coi nó như môn quốc hồn. Mười năm gần đây <b>Ấn Độ, Pakistan</b> làm cả Nam Á thức đêm xem ném lao. Ở <b>Việt Nam</b>, Lò Thị Hoàng, người giữ kỷ lục quốc gia nữ, là cái tên cần nhớ.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Diamond League</td><td>tháng 5 – 8/2027, chặng đầu ở Doha</td><td>nhiều thành phố</td><td>YouTube chính thức có đoạn hay; đài có bản quyền</td></tr><tr><td>Vô địch thế giới</td><td>11–19/9/2027</td><td>Bắc Kinh, giờ gần giống Việt Nam</td><td>đài có bản quyền; kênh YouTube “World Athletics”</td></tr><tr><td>SEA Games 34</td><td>18–29/9/2027</td><td>Malaysia</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Vô địch quốc gia</td><td>thường nửa cuối năm</td><td>Việt Nam</td><td>đến sân xem trực tiếp</td></tr><tr><td>Olympic Los Angeles</td><td>tháng 7/2028</td><td>Mỹ</td><td>kênh YouTube “Olympics”; đài có bản quyền</td></tr></table></section><section><h2>Lời kết: trở lại Berlin</h2><p>Hohn thôi thi đấu chỉ vài năm sau đó. Lao đổi, sổ kỷ lục mở trang mới. Con số 104,80 nằm lại một mình, không ai phá được nữa vì cây lao ấy đã thôi dùng. </p></section><div class="warn"><p><b>Trước khi ném</b></p><ul><li>Lao là vật nhọn. Cầm đi thì đầu chúc xuống đất, không chạy khi cầm lao đi nhặt.</li><li>Chỉ ném khi phía trước trống hẳn người. Nhổ lao: nhìn phía sau trước khi rút.</li><li>Trẻ em chỉ dùng lao nhựa đầu mềm.</li><li>Bị lao đâm: <b>không rút ra</b>, giữ yên, ép quanh vết thương, gọi 115.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="nem-lao-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="day-ta-cho-nguoi-moi.html"><b>Đẩy tạ: ba người trong một xăng-ti-mét</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nem-dia-cho-nguoi-moi.html"><b>Ném đĩa: làm bạn với gió ngược</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nem-ta-xich-cho-nguoi-moi.html"><b>Ném tạ xích: ôm quả tạ mà xoay</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-sao-cho-nguoi-moi.html"><b>Nhảy sào: mỗi lần một xăng-ti-mét</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-cao-cho-nguoi-moi.html"><b>Nhảy cao: chàng trai quay lưng lại</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-xa-cho-nguoi-moi.html"><b>Nhảy xa: loạt nhảy hay nhất vẫn thua</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-ba-buoc-cho-nguoi-moi.html"><b>Nhảy ba bước: hai kỷ lục trong hai mươi phút</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="chay-cac-cu-ly-cho-nguoi-moi.html"><b>Chạy các cự ly: năm phần nghìn giây</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="tap-ta-cho-nguoi-moi.html"><b>Tập tạ: năm động tác, tám tuần</b><span>Thể hình · tập luyện · cho người mới</span></a></div>
+    <div class="src">
+      <p>Nguồn: lịch sử cây lao: <a href="https://worldathletics.org/news/feature/history-javelin-implement-specifications" rel="noopener">World Athletics</a>; luật và kích thước: <a href="https://worldathletics.org/disciplines/throwing/javelin-throw" rel="noopener">World Athletics</a> · Khuỷu tay: Hadley và cộng sự 2022 (<a href="https://doi.org/10.1016/j.jse.2021.10.003" rel="noopener">J Shoulder Elbow Surg</a>, qua PubMed) · Kỷ lục thế giới và Việt Nam: World Athletics, <a href="https://en.wikipedia.org/wiki/List_of_world_records_in_athletics" rel="noopener">Wikipedia</a>, báo chí trong nước (xem 12/2026). Đường bay trong hình là mô hình; độ dài 104,80 và 92,97 là số thật.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/nem-lao.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-dien-kinh.js"></script>
+<script src="../js/guides/stage-nem-lao.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

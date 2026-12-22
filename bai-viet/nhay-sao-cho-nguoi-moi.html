@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/nhay-sao.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nhảy sào cho người mới: mỗi lần một xăng-ti-mét | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Nhảy sào cho người chưa biết gì: chạy đà, cắm sào, cuộn người, đẩy qua xà. Tốc độ đổi thành độ cao thế nào, sào tre và sào sợi thủy tinh, vì sao chạy chậm lại nguy hiểm. Duplantis 6,31 mét năm 2026, kỷ lục Việt Nam.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Nhảy sào: mỗi lần một xăng-ti-mét">
+<meta property="og:description" content="Xem tốc độ chui vào cây sào rồi biến thành độ cao, từng nhịp một, từ sào tre tới 6,31 mét.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/nhay-sao-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/nhay-sao-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nhảy sào: mỗi lần một xăng-ti-mét">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/nhay-sao-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/nhay-sao-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-dien-kinh">← Sân điền kinh</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Điền kinh · Cho người mới</span>
+    <h1>Nhảy sào: mỗi lần <em>một xăng-ti-mét</em></h1>
+    <p class="dek">Mười lăm kỷ lục thế giới, mỗi lần cao thêm một xăng-ti-mét. Bài này cho bạn xem năng lượng đi từ chân vào cây sào rồi lên trời, thử sào tre, và hiểu vì sao chỗ nguy hiểm lại nằm dưới đất.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 7–14 phút</span></div>
+    <div class="post-actions" data-slug="nhay-sao-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Hố sào, nhìn ngang</h2><p>Chiều cao đúng tỉ lệ · chuyển động dựng lại theo dạng chung · ba thanh năng lượng để minh họa</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Ai nhảy</span><button type="button" data-ai="mondo" aria-pressed="true">▶ Duplantis, 6,31</button><button type="button" data-ai="nu" aria-pressed="false">▶ Isinbayeva, 5,06</button><button type="button" data-ai="viet" aria-pressed="false">▶ Hoài Yên, 3,81</button><button type="button" data-ai="tre" aria-pressed="false">▶ Sào tre, 4,77</button></div><div class="row"><span class="lab">Từng nhịp</span><button type="button" data-buoc="b1" aria-pressed="false">1. Đà</button><button type="button" data-buoc="b2" aria-pressed="false">2. Cắm</button><button type="button" data-buoc="b3" aria-pressed="false">3. Cuộn</button><button type="button" data-buoc="b4" aria-pressed="false">4. Qua</button></div><div class="row"><span class="lab">Khi hỏng</span><button type="button" data-loi="cham" aria-pressed="false" class="hot">▶ Chạy đà chậm</button><button type="button" data-loi="cham_xa" aria-pressed="false" class="hot">▶ Làm rơi xà</button></div><div class="row"><span class="lab">Kỷ lục</span><button type="button" data-act="kyluc" aria-pressed="false" class="hot">▶ Mười lăm bậc</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Nhảy sào: chạy đà, cắm sào vào hố sâu khoảng 20 cm, sào cong rồi bật, người lộn ngược qua xà. Mỗi mức có ba lần thử. Kỷ lục thế giới nam 6,31 m, nữ 5,06 m. Bật JavaScript để xem minh họa.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: bốn lần chạy ở Uppsala</h2><p>Uppsala, Thụy Điển, tối 12/3/2026. Armand Duplantis chạy đà bốn lần trong cả buổi. Lần một qua 5,65 mét. Lần hai 5,90. Lần ba 6,08. Lần bốn, xà đặt ở <b>6,31 mét</b>, cao hơn mọi mức loài người từng qua. </p></section><section><h2>Vẻ đẹp: đổi tốc độ lấy độ cao</h2><p>Người chạy hết sức, cắm sào, sào cong oằn. Có một khoảnh khắc người ta treo lơ lửng, <b>không lên cũng không xuống</b>. Rồi sào bật, và họ bay. </p></section><section><h2>Cao tới đâu</h2><table><tr><th></th><th>Thế giới</th><th>Việt Nam</th></tr><tr><td>Nam</td><td>6,31 m</td><td>4,91 m</td></tr><tr><td>Nữ</td><td>5,06 m</td><td>4,20 m</td></tr></table><p>Kỷ lục Việt Nam: Nguyễn Văn Huệ (2015) và Lê Thị Phương (2011). </p></section><section><h2>Bốn nhịp của một cú nhảy</h2><ul><li><b>Chạy đà</b> chừng hai chục bước, mũi sào hạ dần. </li><li><b>Cắm sào</b> vào hố, hai tay đẩy cao. </li><li><b>Cuộn người</b> lộn ngược. </li><li><b>Đẩy tay</b>, qua xà, rơi. </li></ul></section><section><h2>Luật: ba lần thử mỗi mức</h2><ul><li>Mỗi mức xà được thử tối đa ba lần. Hỏng <b>ba lần liền</b> là dừng.</li><li>Chạm xà không sao. Xà rơi mới hỏng. </li><li>Được bỏ qua mức thấp để giữ sức.</li></ul></section><section><h2>Cây sào</h2><p>Sào ngày nay bằng <b>sợi thủy tinh</b>, có loại thêm sợi carbon. Nó cong gần thành nửa vòng tròn rồi bật thẳng. Sào tre ngày xưa thì hầu như không cong. </p></section><section><h2>Nguy hiểm nằm ở đâu</h2><p>Không nằm trên cao. Nằm ở <b>hố cắm</b>: thiếu tốc độ, sào không dựng nổi, người rơi ngược xuống nền cứng. </p></section><section><h2>Muốn thử: sào ngắn trên cát</h2><p>Môn này cần người dạy. Bài đầu tiên không có xà: cầm sào ngắn, đi ba bước, cắm xuống hố cát, để sào <b>đưa mình qua</b> như đu một nhánh cây. Chân tiếp đất trước. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Xà</b>: thanh ngang phải qua, dài 4,5 m.</li><li><b>Hố cắm</b>: hốc ở cuối đường chạy, sâu khoảng 20 cm.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất: <b>Thụy Điển, Mỹ, Pháp, Hy Lạp, Úc</b>. Đông Nam Á có <b>EJ Obiena</b> của Philippines, vô địch châu Á 2026 với 5,91 mét. Ở <b>Việt Nam</b>, Nguyễn Phạm Hoài Yên vừa lập kỷ lục Đại hội 3,81 mét ở nội dung nữ.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Mùa thi trong nhà</td><td>tháng 1 – 3/2027</td><td>chủ yếu châu Âu</td><td>trang World Athletics; YouTube của từng giải</td></tr><tr><td>Diamond League</td><td>tháng 5 – 8/2027, có Stockholm 6/6</td><td>nhiều thành phố</td><td>YouTube chính thức có đoạn hay; đài có bản quyền</td></tr><tr><td>Vô địch thế giới</td><td>11–19/9/2027</td><td>Bắc Kinh, giờ gần giống Việt Nam</td><td>đài có bản quyền; kênh YouTube “World Athletics”</td></tr><tr><td>SEA Games 34</td><td>18–29/9/2027</td><td>Malaysia</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Olympic Los Angeles</td><td>tháng 7/2028</td><td>Mỹ</td><td>kênh YouTube “Olympics”; đài có bản quyền</td></tr></table></section><section><h2>Lời kết: trở lại Uppsala</h2><p>Duplantis tập nhảy sào từ hồi bé xíu, trên cái hố sào bố dựng ngay sau nhà ở Louisiana. Bố anh từng nhảy 5,80. Mẹ anh là vận động viên bảy môn phối hợp. </p></section><div class="warn"><p><b>Trước khi nghĩ tới việc nhảy</b></p><ul><li>Chỉ tập ở nơi có đệm đủ rộng, che kín quanh hố cắm, và có huấn luyện viên.</li><li>Sào nứt, xước sâu: bỏ. Sào gãy lúc cong rất nguy hiểm.</li><li>Đà không tới thì chạy qua, không giậm.</li><li>Ngã đập đầu, gáy, lưng: <b>không di chuyển</b>, giữ yên đầu cổ, gọi 115.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="nhay-sao-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="day-ta-cho-nguoi-moi.html"><b>Đẩy tạ: ba người trong một xăng-ti-mét</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nem-dia-cho-nguoi-moi.html"><b>Ném đĩa: làm bạn với gió ngược</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nem-lao-cho-nguoi-moi.html"><b>Ném lao: cú ném làm đổi luật</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nem-ta-xich-cho-nguoi-moi.html"><b>Ném tạ xích: ôm quả tạ mà xoay</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-cao-cho-nguoi-moi.html"><b>Nhảy cao: chàng trai quay lưng lại</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-xa-cho-nguoi-moi.html"><b>Nhảy xa: loạt nhảy hay nhất vẫn thua</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-ba-buoc-cho-nguoi-moi.html"><b>Nhảy ba bước: hai kỷ lục trong hai mươi phút</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="chay-cac-cu-ly-cho-nguoi-moi.html"><b>Chạy các cự ly: năm phần nghìn giây</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="tap-ta-cho-nguoi-moi.html"><b>Tập tạ: năm động tác, tám tuần</b><span>Thể hình · tập luyện · cho người mới</span></a></div>
+    <div class="src">
+      <p>Nguồn: Uppsala 12/3/2026: <a href="https://worldathletics.org/news/report/duplantis-breaks-world-pole-vault-record-in-uppsala" rel="noopener">World Athletics</a> · Tai nạn: Boden và cộng sự <a href="https://doi.org/10.1177/03635465010290011301" rel="noopener">2001</a>, <a href="https://doi.org/10.1177/0363546512446682" rel="noopener">2012</a>; chấn thương: Edouard và cộng sự <a href="https://doi.org/10.3389/fspor.2019.00020" rel="noopener">2019</a> (qua PubMed) · Kỷ lục thế giới và Việt Nam: World Athletics, <a href="https://en.wikipedia.org/wiki/List_of_world_records_in_athletics" rel="noopener">Wikipedia</a>, báo chí trong nước (xem 12/2026). Dáng người và cây sào trong hình là dựng lại, không phải phim đo.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/nhay-sao.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-dien-kinh.js"></script>
+<script src="../js/guides/stage-nhay-sao.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
