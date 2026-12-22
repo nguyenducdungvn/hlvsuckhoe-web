@@ -22,6 +22,9 @@ M['khieu-vu-the-thao-cho-nguoi-moi'] = VD + THAN
 M['nhay-cau-cho-nguoi-moi'] = VD + TRUNG
 M['du-luon-cho-nguoi-moi'] = 'Trước giờ bay mà tim đập nhanh thì tập thở: <a href="'+G+'bai-viet/tho-4-7-8-truoc-khi-ngu.html" rel="noopener">thở 4-7-8</a> ở Gieo Mầm Sức Khỏe.' + THAN
 M['luot-song-cho-nguoi-moi'] = VD + TRUNG
+# 13 bài bản 3.4.0
+for _s, _x in [('bong-nem', TRUNG), ('bong-bau-duc-my', TRUNG), ('khuc-con-cau', THAN), ('bi-sat', THAN), ('ban-cung', THAN), ('cuoi-ngua', THAN), ('truot-tuyet', THAN), ('chay-cac-cu-ly', TRUNG), ('marathon-cac-cu-ly', TRUNG), ('dua-mo-to', THAN), ('dua-o-to', THAN), ('dua-thuyen-buom', TRUNG), ('dua-thuyen', TRUNG)]:
+    M[_s + '-cho-nguoi-moi'] = VD + _x
 M['co-tuong-cho-nguoi-moi'] = M['co-vua-cho-nguoi-moi'] = None  # đã có trong HTML
 
 def html(slug):

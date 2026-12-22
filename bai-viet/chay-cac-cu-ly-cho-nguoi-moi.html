@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/chay-cac-cu-ly.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chạy các cự ly 100 m đến 10.000 m: năm phần nghìn giây | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Từ 100 m đến 10.000 m: mỗi cự ly chạy mấy vòng, xuất phát ở đâu, vì sao lệch vạch, đồ thị tốc độ, kỷ lục thế giới và Việt Nam. Xuất phát sớm 0,1 giây, tiếp sức, Lyles thắng 0,005 giây. Kế hoạch tám tuần cho người bắt đầu chạy.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Chạy các cự ly: từ 100 m đến 10.000 m">
+<meta property="og:description" content="Chọn cự ly, xem vạch xuất phát, chạy theo nhịp kỷ lục thế giới bên cạnh một người chạy phong trào.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/chay-cac-cu-ly-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/chay-cac-cu-ly-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chạy các cự ly: từ 100 m đến 10.000 m">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/chay-cac-cu-ly-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/chay-cac-cu-ly-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#duong-chay">← Đường chạy</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Điền kinh · Cho người mới</span>
+    <h1>Chạy các cự ly: <em>năm phần nghìn</em> giây</h1>
+    <p class="dek">Cùng một đường chạy, cùng một đôi chân, mà 100 mét và 10.000 mét là hai môn khác hẳn. Bài này cho bạn chọn từng cự ly, xem người giữ kỷ lục chạy ra sao, đặt một người chạy phong trào bên cạnh, rồi tự lên kế hoạch cho đôi giày của mình.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 7–14 phút</span></div>
+    <div class="post-actions" data-slug="chay-cac-cu-ly-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Sân điền kinh · vòng 400 m, tám làn</h2><p>Nhìn từ trên xuống, sân đúng tỉ lệ · chạy theo nhịp kỷ lục thế giới nam · cự ly dài được tua nhanh</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Nước rút</span><button type="button" data-cu="100" aria-pressed="true">▶ 100 m</button><button type="button" data-cu="200" aria-pressed="false">▶ 200 m</button><button type="button" data-cu="400" aria-pressed="false">▶ 400 m</button></div><div class="row"><span class="lab">Trung bình, dài</span><button type="button" data-cu="800" aria-pressed="false">▶ 800 m</button><button type="button" data-cu="1500" aria-pressed="false">▶ 1.500 m</button><button type="button" data-cu="5000" aria-pressed="false">▶ 5.000 m</button><button type="button" data-cu="10000" aria-pressed="false">▶ 10.000 m</button></div><div class="row"><span class="lab">Luật</span><button type="button" data-canh="lech" aria-pressed="false" class="hot">▶ Đứng thẳng hàng thì sao?</button><button type="button" data-canh="phamquy" aria-pressed="false" class="hot">▶ Xuất phát sớm</button><button type="button" data-canh="tiepsuc" aria-pressed="false">▶ Tiếp sức</button></div><div class="row"><span class="lab">Paris 2024</span><button type="button" data-canh="lyles" aria-pressed="false" class="hot">▶ Lyles hơn 0,005 giây</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-layer="nguoi" aria-pressed="false">🏃 Thêm người chạy phong trào</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Sân điền kinh một vòng 400 m. 100, 200, 400 m là nước rút, chạy trong làn; 800 và 1.500 m là trung bình; 5.000 và 10.000 m là dài. Xuất phát trước 0,1 giây sau tiếng súng là bị loại. Bật JavaScript để xem minh họa.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: tám người, mười hai phần trăm giây</h2><p>Paris, tối 4/8/2024, chung kết 100 mét nam. Tám người về đích gần như cùng lúc. Không ai biết ai thắng, kể cả người thắng. Noah Lyles đi tới vỗ vai Kishane Thompson: chắc là cậu rồi.</p><p>Bảng điện hiện lên: Lyles, <b>9,784 giây</b>. Thompson, <b>9,789</b>. </p></section><section><h2>Vẻ đẹp: ai cũng từng chơi môn này</h2><p>Bạn đã chạy đua trước khi biết đọc. Không môn nào gần gũi hơn. Vì vậy ai cũng hiểu được người vừa về đích <b>nhanh tới mức nào</b>, bằng chính cái chân của mình. </p></section><section><h2>Ba đoạn của một cú nước rút</h2><p>100 mét có ba đoạn: <b>lao ra</b>, <b>nhanh nhất</b> ở khoảng 50 – 70 mét, rồi <b>chậm dần</b>. Ai cũng chậm dần. Người trông như tăng tốc là người chậm lại ít nhất. </p></section><section><h2>Từ 100 tới 10.000 mét</h2><ul><li><b>100, 200, 400 m</b>: chạy nước rút, mỗi người một ô riêng.   </li><li><b>800, 1500 m</b>: cự ly trung bình.  </li><li><b>5000, 10.000 m</b>: cự ly dài, 12 vòng rưỡi và 25 vòng.  </li></ul></section><section><h2>Luật: xuất phát, ô chạy, vạch đích</h2><ul><li>Chạy trước tiếng súng một lần: <b>bị loại ngay</b>. </li><li>Về đích tính bằng <b>thân người</b>, không tính đầu hay tay.</li><li>Giẫm sang ô bên trong ở khúc cua có thể bị loại.</li></ul></section><section><h2>Tiếp sức</h2><p>Bốn người, một chiếc gậy. Phải trao gậy <b>trong vùng 30 mét</b>. Người sau chạy trước khi nhận, không quay lại nhìn, chỉ xòe tay ra sau. </p></section><section><h2>Người Việt nhanh tới đâu</h2><p>Kỷ lục 100 mét nam Việt Nam là <b>10,35 giây</b> của Ngần Ngọc Nghĩa, nữ <b>11,34</b> của Vũ Thị Hương. Nguyễn Thị Oanh thắng 5000 mét ở <b>năm kỳ SEA Games liền</b>.</p><p>Còn bạn? </p></section><section><h2>Muốn bắt đầu chạy: tám tuần</h2><p>Quy tắc vàng: chạy chậm tới mức <b>vẫn nói chuyện được</b>. Tuần ba buổi, cách ngày.</p><table><tr><th>Tuần</th><th>Mỗi buổi</th></tr><tr><td>1 – 2</td><td>chạy 1 phút, đi bộ 2 phút, lặp 8 lần</td></tr><tr><td>3 – 4</td><td>chạy 2, đi 2, lặp 7 lần</td></tr><tr><td>5 – 6</td><td>chạy 5, đi 2, lặp 4 lần</td></tr><tr><td>7</td><td>chạy 10, đi 2, lặp 2 – 3 lần</td></tr><tr><td>8</td><td>chạy liền 20 – 25 phút</td></tr></table></section><section><h2>Thuật ngữ</h2><ul><li><b>Ô chạy</b>: làn riêng, rộng 1,22 m.</li><li><b>Bàn đạp</b>: chỗ tì chân lúc xuất phát.</li><li><b>Pace</b>: số phút cho mỗi cây số.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Nước rút: <b>Mỹ, Jamaica</b>, gần đây thêm Botswana. Đường dài: <b>Kenya, Ethiopia, Uganda</b>. Cự ly trung bình thì châu Âu đang trở lại với Na Uy, Anh.</p><p>Ở <b>Việt Nam</b>, điền kinh là môn mang về nhiều huy chương SEA Games nhất nhì. Sân Mỹ Đình có giải quốc gia hằng năm, vé rẻ hoặc tự do.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Diamond League</td><td>tháng 5 – 9/2027</td><td>nhiều thành phố</td><td>YouTube chính thức có đoạn hay; đài có bản quyền</td></tr><tr><td>Vô địch thế giới</td><td>11–19/9/2027</td><td>Bắc Kinh, giờ gần giống Việt Nam</td><td>đài có bản quyền; kênh YouTube “World Athletics”</td></tr><tr><td>SEA Games 34</td><td>18–29/9/2027</td><td>Malaysia</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Vô địch quốc gia</td><td>thường nửa cuối năm</td><td>Việt Nam</td><td>đến sân xem trực tiếp</td></tr><tr><td>Olympic Los Angeles</td><td>tháng 7/2028</td><td>Mỹ</td><td>kênh YouTube “Olympics”; đài có bản quyền</td></tr></table></section><section><h2>Lời kết: trở lại vạch đích Paris</h2><p>Lyles bị hen suyễn từ nhỏ. Sau khi thắng, anh viết rằng mình có hen, dị ứng, chứng khó đọc, lo âu, trầm cảm, nhưng những thứ đó không quyết định anh là ai. </p></section><div class="warn"><p><b>Trước khi chạy</b></p><ul><li>Có bệnh tim, từng ngất, đau ngực khi gắng sức, hoặc trên 45 tuổi đã lâu không vận động: đi khám trước.</li><li>Đang chạy mà đau ngực, hồi hộp, choáng: dừng ngay, ngồi xuống, gọi người. Không đỡ thì gọi 115.</li><li>Trời nóng ẩm: chạy sáng sớm, mang nước. Lơ mơ, ngừng đổ mồ hôi, người nóng ran là sốc nhiệt: làm mát ngay và gọi 115.</li><li>Khởi động 10 phút trước mọi bài chạy nhanh, bắp đùi sau dễ rách nhất.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="chay-cac-cu-ly-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="marathon-cac-cu-ly-cho-nguoi-moi.html"><b>Marathon các cự ly: bức tường ở km 30</b><span>Thể thao · đường dài · cho người mới</span></a><a href="dua-mo-to-cho-nguoi-moi.html"><b>Đua mô tô: nghiêng để khỏi ngã</b><span>Thể thao · tốc độ · cho người mới</span></a><a href="dua-o-to-cho-nguoi-moi.html"><b>Đua ô tô: đường ngắn nhất không nhanh nhất</b><span>Thể thao · tốc độ · cho người mới</span></a><a href="dua-thuyen-buom-cho-nguoi-moi.html"><b>Đua thuyền buồm: đi ngược gió</b><span>Thể thao · gió và nước · cho người mới</span></a><a href="dua-thuyen-cho-nguoi-moi.html"><b>Đua thuyền: cùng một nhịp</b><span>Thể thao · sông nước · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="luot-song-cho-nguoi-moi.html"><b>Lướt sóng: chờ, chèo, đứng dậy</b><span>Thể thao · biển · cho người mới</span></a><a href="nhay-cau-cho-nguoi-moi.html"><b>Nhảy cầu: một giây rưỡi trên không</b><span>Thể thao · dưới nước · cho người mới</span></a><a href="du-luon-cho-nguoi-moi.html"><b>Dù lượn: bay mà không có động cơ</b><span>Thể thao · trên không · cho người mới</span></a></div>
+    <div class="src">
+      <p>Nguồn: chung kết 100 m nam Paris 2024 và danh sách kỷ lục: World Athletics, <a href="https://en.wikipedia.org/wiki/List_of_world_records_in_athletics" rel="noopener">Wikipedia</a> (xem 12/2026) · Tỉ lệ năng lượng có ô-xy: Spencer và Gastin 2001; Duffield và cộng sự 2004–2005 (làm tròn) · Chấn thương ở người mới chạy: Videbæk và cộng sự 2015 (<a href="https://pubmed.ncbi.nlm.nih.gov/25951917/" rel="noopener">PubMed 25951917</a>) · Tốc độ từng 10 m của Bolt, Berlin 2009: báo cáo phân tích của IAAF. Đồ thị tốc độ các cự ly khác là dạng điển hình.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/chay-cac-cu-ly.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-chay-cac-cu-ly.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

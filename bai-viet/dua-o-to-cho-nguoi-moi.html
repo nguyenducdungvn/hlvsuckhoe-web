@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/dua-o-to.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đua ô tô cho người mới: đường ngắn nhất không nhanh nhất | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Đua ô tô cho người chưa biết gì: đường vào cua, nấp gió, lực nén, chọn lốp và số lần vào pit. Monza 1971 năm xe về đích trong 0,61 giây. Luật Công thức 1 năm 2026, các loại giải đua, đua xe địa hình ở Việt Nam và lịch xem 2027.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Đua ô tô: đường ngắn nhất không nhanh nhất">
+<meta property="og:description" content="Thử bốn đường vào cua, nấp gió, xem không khí ép xe xuống đường, và tính xem vào pit một hay hai lần.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/dua-o-to-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/dua-o-to-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Đua ô tô: đường ngắn nhất không nhanh nhất">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/dua-o-to-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/dua-o-to-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#truong-dua">← Trường đua</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Tốc độ · Cho người mới</span>
+    <h1>Đua ô tô: đường ngắn nhất <em>không nhanh nhất</em></h1>
+    <p class="dek">Năm 1971 ở Monza, năm chiếc xe về đích trong vòng sáu phần mười giây, và người thắng chưa từng thắng bao giờ. Bài này cho bạn thử bốn cách vào cùng một khúc cua, nấp gió sau xe trước, và làm kỹ sư chọn lốp.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="dua-o-to-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Khúc cua 90° · mặt đường rộng 13 m</h2><p>Nhìn từ trên xuống, đường đúng tỉ lệ · xe phóng to · tốc độ tính từ độ cong của đường chạy</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Vào cua</span><button type="button" data-line="dung" aria-pressed="true">▶ Ngoài – trong – ngoài</button><button type="button" data-line="som" aria-pressed="false" class="hot">▶ Bẻ lái sớm</button><button type="button" data-line="muon" aria-pressed="false">▶ Bẻ lái muộn</button><button type="button" data-line="trong" aria-pressed="false">▶ Ôm mép trong</button></div><div class="row"><span class="lab">Không khí</span><button type="button" data-canh="nap" aria-pressed="false">▶ Nấp gió</button><button type="button" data-nen="n-100" aria-pressed="false">Ép xuống ở 100 km/h</button><button type="button" data-nen="n-200" aria-pressed="false">200</button><button type="button" data-nen="n-300" aria-pressed="false">300</button></div><div class="row"><span class="lab">Lốp và pit</span><button type="button" data-canh="lop" aria-pressed="false">▶ Trời mát</button><button type="button" data-canh="nong" aria-pressed="false" class="hot">▶ Trời nóng</button></div><div class="row"><span class="lab">Monza 1971</span><button type="button" data-canh="monza" aria-pressed="false" class="hot">▶ Năm xe trong 0,61 giây</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Đường vào cua nhanh nhất là ngoài – trong – ngoài, vì bán kính cong lớn nhất. Đi sát sau xe trước thì ít sức cản không khí. Lốp mềm nhanh nhưng mau mòn. Bật JavaScript để xem minh họa.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: năm chiếc xe ở Monza</h2><p>Nước Ý, ngày 5/9/1971. Vòng cuối cùng, năm chiếc xe ra khỏi khúc cua Parabolica như một chùm. Peter Gethin, người Anh, chưa từng thắng chặng nào, đang ở giữa. Anh lao ra, giơ tay ăn mừng khi mũi xe vừa chạm vạch.</p><p>Hơn người thứ hai: <b>0,01 giây</b>. </p></section><section><h2>Vẻ đẹp: vẽ một đường cong ở 200 cây số giờ</h2><p>Ai cũng đạp ga được trên đường thẳng. Đua xe đẹp ở <b>khúc cua</b>: chiếc xe chạm đúng mép trong, trôi ra đúng mép ngoài, vòng nào cũng y như vòng trước. </p></section><section><h2>Không chỉ có F1</h2><ul><li><b>Công thức 1</b>: xe một chỗ, bánh hở, nhanh nhất ở cua.</li><li><b>Le Mans</b>: chạy 24 giờ, ba người lái thay nhau.</li><li><b>Rally</b>: từng xe một, trên đường đất, có người ngồi cạnh đọc đường.</li><li><b>Go-kart</b>: xe nhỏ, nơi gần như mọi tay đua bắt đầu.</li></ul></section><section><h2>Lốp và những lần vào pit</h2><p>Lốp <b>mềm</b> nhanh mà mau mòn. Lốp <b>cứng</b> chậm hơn mà bền. Vào thay mất khoảng 22 giây cả đi lẫn về. Vậy nên thay mấy lần?  </p></section><section><h2>Nấp gió</h2><p>Xe trước xẻ không khí, để lại phía sau một khoảng loãng. Xe sau chui vào đó, ít bị cản hơn, tăng tốc rồi lách ra vượt. Đi xe đạp sau xe tải cũng thấy, nhưng <b>đừng thử</b>. </p></section><section><h2>Bốn cách vào một khúc cua</h2><ul><li><b>Ngoài – trong – ngoài</b>: cua rộng nhất, giữ được tốc độ. </li><li><b>Chạm trong quá sớm</b>: hết đường, văng ra sỏi. </li><li><b>Chạm muộn</b>: chậm lúc đầu, thoát ra nhanh. </li><li><b>Ôm mép trong</b>: ngắn mà chậm. </li></ul></section><section><h2>Lực nén</h2><p>Cánh xe đua là cánh máy bay lộn ngược: gió <b>đè xe xuống</b>. Càng nhanh càng bám.   </p></section><section><h2>Muốn thử</h2><p>Tới một sân <b>go-kart</b> có quản lý. Đội mũ, buộc tóc, không khăn quàng. Ba vòng đầu đi chậm để nhớ đường. Rồi tập đúng một điều: vào chậm, ra nhanh. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Pit</b>: chỗ dừng thay lốp.</li><li><b>Đỉnh cua</b> (apex): điểm gần mép trong nhất. </li><li><b>Cờ ca rô</b>: hết đua. <b>Cờ vàng</b>: có nguy hiểm, cấm vượt. <b>Cờ đỏ</b>: dừng.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh ở <b>Anh</b> (đa số đội F1 đặt xưởng ở đó), <b>Ý</b>, <b>Đức</b>, Pháp, Nhật, và Mỹ với thế giới đua riêng. Gần Việt Nam có chặng <b>Singapore</b> chạy đêm, năm nào cũng có nhiều người Việt sang xem.</p><p>Hà Nội từng xây xong đường đua cho chặng F1 năm 2020, rồi phải hủy vì dịch.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Công thức 1, mở màn</td><td>12–14/3/2027</td><td>Bahrain</td><td>đài có bản quyền; đoạn hay trên YouTube “FORMULA 1”</td></tr><tr><td>F1 ở châu Á</td><td>9–11/4, 16–18/4, 8–10/10/2027</td><td>Nhật, Trung Quốc, Singapore</td><td>đi xem trực tiếp; đài có bản quyền</td></tr><tr><td>F1 Ý, đúng đường đua trong bài</td><td>3–5/9/2027</td><td>Monza</td><td>đài có bản quyền; YouTube “FORMULA 1”</td></tr><tr><td>Indy 500 và 24 giờ Le Mans</td><td>30/5 và 12–13/6/2027</td><td>Mỹ, Pháp</td><td>đài có bản quyền; nền tảng trực tuyến của giải</td></tr><tr><td>Xe địa hình VOC</td><td>thường cuối tháng 10</td><td>Đồng Mô, Hà Nội</td><td>đến xem trực tiếp</td></tr></table></section><section><h2>Lời kết: trở lại Monza</h2><p>Gethin kể rằng anh giơ tay lên thật sớm để trọng tài nghĩ là mình thắng. Hóa ra anh thắng thật. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Chỉ chạy nhanh trong sân có phép. Đua hay bám đuôi xe tải trên đường công cộng là liều mạng mình và mạng người khác.</li><li>Go-kart: tóc dài, khăn, dây áo phải giấu kín, từng có người chết vì cuốn vào trục bánh.</li><li>Sau va chạm mà đau cổ, tê tay: ngồi yên trong xe, chờ y tế, gọi 115.</li><li>Đi xem đua đường đất: đứng sau dây, phía <b>trong</b> cua và trên cao, đừng đứng ngoài cua.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="dua-o-to-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="dua-thuyen-buom-cho-nguoi-moi.html"><b>Đua thuyền buồm: đi ngược gió</b><span>Thể thao · gió và nước · cho người mới</span></a><a href="dua-thuyen-cho-nguoi-moi.html"><b>Đua thuyền: cùng một nhịp</b><span>Thể thao · sông nước · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-bau-duc-my-cho-nguoi-moi.html"><b>Football kiểu Mỹ: bốn lượt, mười yard</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khuc-con-cau-cho-nguoi-moi.html"><b>Khúc côn cầu: một cây gậy, hai mặt sân</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bi-sat-cho-nguoi-moi.html"><b>Bi sắt: gần hơn một gang tay</b><span>Thể thao · chính xác · cho người mới</span></a><a href="khieu-vu-the-thao-cho-nguoi-moi.html"><b>Khiêu vũ thể thao: mười điệu, một nhịp thở</b><span>Thể thao · khiêu vũ · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-chay-cho-nguoi-moi.html"><b>Bóng chày: thất bại bảy lần trong mười</b><span>Thể thao · đồng đội · cho người mới</span></a></div>
+    <div class="src">
+      <p>Nguồn: <a href="https://en.wikipedia.org/wiki/1971_Italian_Grand_Prix" rel="noopener">Italian Grand Prix 1971 (Wikipedia)</a> · Luật 2026 và lịch 2027: formula1.com, FIA, xem lại trước ngày thi đấu · Giải địa hình PVOIL VOC 2026: báo trong nước. Hệ số bám, độ mòn lốp, lực nén trong minh họa là giá trị giả định cùng cỡ với xe Công thức 1.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/dua-o-to.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-dua-o-to.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/truot-tuyet.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trượt tuyết cho người mới: một phần trăm giây | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Trượt tuyết cho người Việt chưa từng thấy tuyết: hai ván hay một ván, cua gọn và rê đuôi, bốn nội dung slalom, giant, super-G, đổ đèo. Ester Ledecká thắng 0,01 giây. Mũ, bó gối, cách ngã, đi trượt tuyết lần đầu cần gì, giải nào để xem.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Trượt tuyết: một phần trăm giây">
+<meta property="og:description" content="Chọn nội dung, chọn cách vào cua, xem người trượt nghiêng bao nhiêu độ, và đứng ở vạch đích xem 0,01 giây dài bao nhiêu.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/truot-tuyet-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/truot-tuyet-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Trượt tuyết: một phần trăm giây">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/truot-tuyet-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/truot-tuyet-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nui-bien">← Núi và biển</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Mùa đông · Cho người mới</span>
+    <h1>Trượt tuyết: <em>một phần trăm</em> giây</h1>
+    <p class="dek">Cô nhìn bảng điểm, thấy tên mình đứng đầu, và nghĩ là đồng hồ hỏng. Bài này dành cho người Việt có thể chưa từng chạm vào tuyết: hiểu bốn nội dung đua, thấy vì sao cua gọn thì nhanh, và biết chuyến đi trượt đầu tiên cần chuẩn bị gì.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="truot-tuyet-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Dốc tuyết · bốn nội dung xuống dốc</h2><p>Nhìn từ trên xuống, cổng cách nhau đúng tỉ lệ từng nội dung · tốc độ điển hình, tua theo thời gian thật</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Nội dung</span><button type="button" data-nd="sl" aria-pressed="false">▶ Slalom</button><button type="button" data-nd="gs" aria-pressed="true">▶ Slalom dài</button><button type="button" data-nd="sg" aria-pressed="false">▶ Super-G</button><button type="button" data-nd="dh" aria-pressed="false">▶ Đổ đèo</button></div><div class="row"><span class="lab">Vào cua</span><button type="button" data-kieu="gon" aria-pressed="true" class="hot">▶ Cua gọn</button><button type="button" data-kieu="truot" aria-pressed="false" class="hot">▶ Rê đuôi ván</button><button type="button" data-kieu="hut" aria-pressed="false" class="hot">▶ Hụt cổng</button></div><div class="row"><span class="lab">Ván</span><button type="button" data-van="ski" aria-pressed="true">Hai ván</button><button type="button" data-van="board" aria-pressed="false">Một ván</button></div><div class="row"><span class="lab">2018</span><button type="button" data-act="led" aria-pressed="false" class="hot">▶ Ledecká và 0,01 giây</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="play" aria-pressed="false" class="hot">▶ Trượt lại</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Trượt tuyết đổ dốc có bốn nội dung: slalom, slalom dài, super-G và đổ đèo, cổng thưa dần và tốc độ tăng dần. Ai qua đủ cổng với thời gian ngắn nhất thì thắng. Bật JavaScript để xem minh họa.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: cô gái không dám tháo kính</h2><p>Jeongseon, Hàn Quốc, ngày 17/2/2018. Các đài truyền hình đã công bố người vô địch. Rồi người thứ <b>26</b> xuất phát: Ester Ledecká, người Séc, vốn là dân ván đơn, sang thi ké môn hai ván.</p><p>Cô về đích, nhìn bảng, đứng im như thể đồng hồ hỏng. Cô nhanh hơn nhà vô địch <b>một phần trăm giây</b>. </p></section><section><h2>Vẻ đẹp: rơi có kiểm soát</h2><p>Trượt tuyết là <b>rơi xuống núi</b>, nhưng rơi có ý kiến riêng. Không có động cơ. Mọi tốc độ đến từ trọng lực, việc của người trượt là đừng phí nó. </p></section><section><h2>Bốn nội dung đổ dốc</h2><ul><li><b>Slalom</b>: cổng sát nhau, né liên tục. </li><li><b>Slalom khổng lồ</b>: cua rộng hơn. </li><li><b>Super-G</b>: nhanh, chỉ chạy một lượt. </li><li><b>Đổ dốc</b> (downhill): nhanh nhất, trên trăm cây số giờ. </li></ul><p>Ai ít thời gian nhất thì thắng.</p></section><section><h2>Cua gọn và cua trượt</h2><p>Ván có <b>cạnh thép</b>. Nghiêng ván cho cạnh cắn vào tuyết, ván tự vẽ một đường cong. Đó là <b>cua gọn</b>. </p><p>Xoay ván ngang ra thì tuyết bay đẹp mắt, nhưng đó là <b>phanh</b>. </p></section><section><h2>Đường chạy và cổng</h2><p>Phải qua <b>đúng mọi cổng</b>. Hụt một cổng là bỏ cuộc, trừ khi leo ngược lên đi lại. </p></section><section><h2>Hai ván hay một ván</h2><ul><li><b>Ski</b>: hai ván, mặt nhìn xuống dốc, có gậy. Dễ đứng ngay buổi đầu. </li><li><b>Snowboard</b>: một ván, đứng nghiêng như lướt sóng. Hai ngày đầu ngã nhiều, sau đó tiến nhanh. </li></ul></section><section><h2>Luật trên dốc</h2><ul><li>Người ở <b>phía dưới được ưu tiên</b>. Mình từ trên xuống thì mình phải tránh.</li><li>Dừng ở <b>mép</b> đường, đừng dừng giữa, đừng dừng chỗ khuất.</li><li>Luôn đi chậm đủ để dừng kịp.</li><li>Đội mũ.</li></ul><p> </p></section><section><h2>Muốn thử, ở xứ không có tuyết</h2><p>Việt Nam có khu tuyết trong nhà để chạm thử tuyết và tập đứng trên ván. Muốn học thật thì đi Hàn Quốc, Nhật, Trung Quốc vào mùa đông.</p><ul><li><b>Thuê thầy</b> ít nhất một buổi, đừng nhờ bạn dạy.</li><li>Học <b>phanh</b> trước: ván hình mũi tên, gót đẩy ra.</li><li>Ở dốc xanh lá tới khi dừng được ở chỗ mình muốn.</li></ul><p> </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Cổng</b>: hai cọc phải đi qua.</li><li><b>Cạnh</b>: mép thép của ván.</li><li><b>Phanh mũi tên</b>: hai mũi ván chụm lại.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất là các nước quanh dãy Alps: <b>Áo, Thụy Sĩ, Ý, Pháp</b>; rồi Na Uy, Thụy Điển, Mỹ. Châu Á: Nhật, Hàn Quốc, Trung Quốc có nhiều khu trượt, là chỗ người Việt hay tới.</p><p>Việt Nam chưa có dốc tuyết ngoài trời để tập, chỉ có khu tuyết trong nhà để làm quen.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Hahnenkamm, cúp thế giới</td><td>cuối tháng 1 hằng năm</td><td>Kitzbühel, Áo</td><td>đài có bản quyền; đoạn hay trên YouTube của FIS</td></tr><tr><td>Vô địch thế giới đổ dốc</td><td>1–14/2/2027</td><td>Crans-Montana, Thụy Sĩ</td><td>đài có bản quyền; YouTube của FIS</td></tr><tr><td>Vô địch thế giới snowboard và freestyle</td><td>6–21/3/2027</td><td>Montafon, Áo</td><td>đài có bản quyền; YouTube của FIS</td></tr><tr><td>Olympic mùa đông</td><td>năm 2030</td><td>dãy Alps thuộc Pháp</td><td>kênh YouTube “Olympics”; đài có bản quyền</td></tr></table></section><section><h2>Lời kết: trở lại Jeongseon</h2><p>Người quay phim lại gần, nói: “Cô thắng rồi”. Ledecká đáp: “Không đâu, chắc nhầm”. Một phần trăm giây, mười lần nhanh hơn một cái chớp mắt. </p></section><div class="warn"><p><b>An toàn trên tuyết</b></p><ul><li>Mũ bảo hiểm luôn đội. Chỉnh khóa ván ở cửa hàng theo cân nặng thật, đừng khai bớt.</li><li>Nghe “bụp” trong gối, gối sưng nhanh: dừng, không cố trượt xuống, gọi đội tuần tra.</li><li>Đập đầu mà choáng: nghỉ hẳn ngày đó, đi khám nếu nôn, lơ mơ, nhức đầu tăng.</li><li>Ngón tay, tai trắng bệch, mất cảm giác: vào nhà, ủ ấm từ từ, không chà tuyết. Mua bảo hiểm có ghi rõ trượt tuyết.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="truot-tuyet-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="chay-cac-cu-ly-cho-nguoi-moi.html"><b>Chạy các cự ly: năm phần nghìn giây</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="marathon-cac-cu-ly-cho-nguoi-moi.html"><b>Marathon các cự ly: bức tường ở km 30</b><span>Thể thao · đường dài · cho người mới</span></a><a href="dua-mo-to-cho-nguoi-moi.html"><b>Đua mô tô: nghiêng để khỏi ngã</b><span>Thể thao · tốc độ · cho người mới</span></a><a href="dua-o-to-cho-nguoi-moi.html"><b>Đua ô tô: đường ngắn nhất không nhanh nhất</b><span>Thể thao · tốc độ · cho người mới</span></a><a href="dua-thuyen-buom-cho-nguoi-moi.html"><b>Đua thuyền buồm: đi ngược gió</b><span>Thể thao · gió và nước · cho người mới</span></a><a href="dua-thuyen-cho-nguoi-moi.html"><b>Đua thuyền: cùng một nhịp</b><span>Thể thao · sông nước · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="luot-song-cho-nguoi-moi.html"><b>Lướt sóng: chờ, chèo, đứng dậy</b><span>Thể thao · biển · cho người mới</span></a><a href="nhay-cau-cho-nguoi-moi.html"><b>Nhảy cầu: một giây rưỡi trên không</b><span>Thể thao · dưới nước · cho người mới</span></a></div>
+    <div class="src">
+      <p>Nguồn: super-G nữ 17/2/2018: <a href="https://en.wikipedia.org/wiki/Alpine_skiing_at_the_2018_Winter_Olympics_%E2%80%93_Women%27s_super-G" rel="noopener">Wikipedia</a>, thescore.com · Mũ bảo hiểm và chấn thương đầu: Russell và cộng sự, CMAJ 2010 (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2831705/" rel="noopener">PMC2831705</a>) · Lịch 2027: FIS, xem lại trước ngày thi đấu. Khoảng cách cổng và tốc độ là giá trị điển hình.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/truot-tuyet.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-truot-tuyet.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

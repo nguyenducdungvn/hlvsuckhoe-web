@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/ban-cung.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bắn cung cho người mới: 4,9 milimét ở 70 mét | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Bắn cung cho người chưa biết gì: cung một dây và cung ba dây, bia 122 cm ở 70 m, buông dây, ngắm bù gió, đấu theo hiệp và mũi tên quyết định. Xem lại Kim Woo-jin – Brady Ellison ở Paris 2024: 55,8 và 60,7 mm. An toàn trường bắn, giải nào để xem.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bắn cung: 4,9 milimét ở 70 mét">
+<meta property="og:description" content="Tự bắn, thử giật dây, thử gió ngang và ngắm bù, rồi xem hai mũi tên quyết định huy chương vàng Paris.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/ban-cung-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/ban-cung-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bắn cung: 4,9 milimét ở 70 mét">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/ban-cung-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/ban-cung-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-co">← Bãi cỏ</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Chính xác · Cho người mới</span>
+    <h1>Bắn cung: <em>4,9 milimét</em> ở 70 mét</h1>
+    <p class="dek">Sau năm hiệp hòa, mỗi người còn đúng một mũi tên. Cả hai cùng trúng điểm 10. Huy chương vàng Olympic được quyết định bằng một cây thước. Bài này cho bạn tự bắn, tự làm hỏng cú buông dây, và tự ngắm lệch để thắng gió.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="ban-cung-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Trường bắn · 70 m và 50 m</h2><p>Trên: đường bay nhìn ngang · Dưới: mặt bia đúng tỉ lệ · độ tản của tay và gió là mô hình đơn giản</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Bắn</span><button type="button" data-ban="1" aria-pressed="false" class="hot">▶ Một mũi</button><button type="button" data-ban="sau" aria-pressed="false" class="hot">▶ Sáu mũi</button><button type="button" data-act="xoa" aria-pressed="false">Bia mới</button></div><div class="row"><span class="lab">Buông dây</span><button type="button" data-tay="deu" aria-pressed="true">Buông đều</button><button type="button" data-tay="giat" aria-pressed="false" class="hot">▶ Giật dây</button><button type="button" data-tay="xep" aria-pressed="false" class="hot">▶ Xẹp người</button></div><div class="row"><span class="lab">Gió</span><button type="button" data-gio="gio0" aria-pressed="true">Lặng</button><button type="button" data-gio="gio3" aria-pressed="false">3 m/s</button><button type="button" data-gio="gio6" aria-pressed="false">6 m/s</button><button type="button" data-bu="bu" aria-pressed="false">Ngắm bù</button></div><div class="row"><span class="lab">Cung</span><button type="button" data-cung="day1" aria-pressed="true">Một dây, 70 m</button><button type="button" data-cung="day3" aria-pressed="false">Ba dây, 50 m</button></div><div class="row"><span class="lab">Paris 2024</span><button type="button" data-act="sf" aria-pressed="false" class="hot">▶ Mũi tên quyết định</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Bắn cung Olympic: cung một dây, 70 m, bia 122 cm, vòng 10 rộng 12,2 cm. Mỗi hiệp ba mũi, thắng hiệp 2 điểm, hòa 1 điểm, tới 6 điểm trước là thắng; hòa 5–5 thì mỗi người bắn một mũi, ai gần tâm hơn thắng. Bật JavaScript để bắn thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: hai mũi tên cùng điểm 10</h2><p>Paris, ngày 4/8/2024, bãi cỏ trước điện Invalides. Kim Woo-jin của Hàn Quốc và Brady Ellison của Mỹ hòa nhau sau năm hiệp. Mỗi người còn <b>một mũi tên</b>.</p><p>Kim bắn: 10. Ellison bắn: cũng 10. Trọng tài mang thước ra đo. Mũi của Kim gần tâm hơn <b>4,9 milimét</b>, mỏng hơn bề ngang một chiếc bút chì. </p></section><section><h2>Vẻ đẹp: đứng yên cho giỏi</h2><p>Đa số môn thể thao thưởng cho người chuyển động. Bắn cung thưởng cho người <b>biết đứng yên</b>. Nhịp tim chậm lại, hơi thở ra một nửa rồi dừng, ngón tay thả lỏng. Phần còn lại là việc của mũi tên. </p></section><section><h2>Bia và cách tính điểm</h2><p>Bia có mười vòng. Vòng vàng ở giữa là 10 và 9, rồi đỏ, xanh, đen, trắng. Ở Olympic, người bắn đứng cách bia <b>70 mét</b>, dài hơn nửa sân bóng đá.</p><p>Tên chạm vạch thì tính điểm <b>cao hơn</b>. </p></section><section><h2>Gió</h2><p>Tên bay 70 m mất hơn một giây. Từng ấy đủ cho gió đẩy nó sang vòng 7, vòng 6. </p><p>Cung thủ cố ý ngắm lệch về phía gió tới. </p></section><section><h2>Lỗi lớn nhất nằm ở lúc buông</h2><p>Ngắm đúng rồi vẫn trượt, vì tay <b>giật</b> khi thả dây. Tên lệch cả chùm về một bên.  </p></section><section><h2>Hai loại cung</h2><ul><li><b>Cung một dây</b> (recurve): hình chữ C ngược, dùng ở Olympic. Kéo hết tầm phải tự giữ trọn sức nặng.</li><li><b>Cung ba dây</b> (compound): có hai bánh xe, kéo hết tầm thì nhẹ hẳn đi, có kính ngắm.</li></ul><p>  </p></section><section><h2>Cơ thể khi bắn</h2><p>Kéo cung bằng <b>lưng</b>, không phải bằng tay. Tưởng tượng ép hai bả vai lại gần nhau. Chân rộng bằng vai, người đứng thẳng, cằm tựa vào dây. </p></section><section><h2>Muốn thử, và luật an toàn không được phá</h2><ul><li>Chỉ bắn ở trường bắn có người hướng dẫn. Đừng bắn trong vườn nhà.</li><li><b>Không bao giờ chĩa cung có tên</b> về phía ai, kể cả đùa.</li><li>Không kéo rồi thả dây khi <b>không có tên</b>: cung có thể gãy, văng vào mặt.</li><li>Chờ hiệu lệnh cả hàng ngừng bắn mới lên nhặt tên.</li></ul><p> </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Vòng 10</b>: rộng 12,2 cm, cỡ cái đĩa CD.</li><li><b>Hiệp</b> (set): ba mũi.</li><li><b>Mũi quyết định</b> (shoot-off): mỗi người một mũi.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất là <b>Hàn Quốc</b>, rồi Trung Quốc, Ấn Độ, Mỹ, Đài Loan, Pháp, Thổ Nhĩ Kỳ. Ở Bhutan, bắn cung là quốc môn, mỗi làng một bãi bắn.</p><p>Ở <b>Việt Nam</b>, đội tuyển đã nhiều lần dự Olympic. Tại ASIAD 2026, hai cặp đôi nam nữ Việt Nam, cung một dây và ba dây, cùng vào tứ kết.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Cúp thế giới, chặng Thượng Hải</td><td>13–18/4/2027</td><td>Trung Quốc</td><td>kênh YouTube “World Archery”</td></tr><tr><td>Cúp thế giới, chặng Antalya, Tijuana, Madrid</td><td>4–9/5, 8–13/6, 6–11/7/2027</td><td>Thổ Nhĩ Kỳ, Mexico, Tây Ban Nha</td><td>kênh YouTube “World Archery”</td></tr><tr><td>Giải vô địch thế giới</td><td>20–27/9/2027</td><td>Medellín, Colombia</td><td>kênh YouTube “World Archery”; đài có bản quyền</td></tr><tr><td>SEA Games 34</td><td>18–29/9/2027</td><td>Malaysia</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Cúp và giải vô địch quốc gia</td><td>hằng năm</td><td>Việt Nam</td><td>đến xem trực tiếp, thường vào cửa tự do</td></tr></table></section><section><h2>Lời kết: trở lại Invalides</h2><p>Sau khi thước đo xong, Ellison bước tới nắm tay Kim giơ lên trời. Người thua 4,9 milimét là người đầu tiên chúc mừng. </p></section><div class="warn"><p><b>An toàn trường bắn</b></p><ul><li>Có tiếng hô dừng là hạ cung ngay, tháo tên ra.</li><li>Tên cắm vào người: <b>không rút ra</b>, cố định tên, ép quanh vết thương, gọi 115.</li><li>Kiểm tra tên trước khi bắn: tên carbon nứt có thể vỡ và đâm vào tay.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="ban-cung-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="cuoi-ngua-cho-nguoi-moi.html"><b>Cưỡi ngựa: hai vận động viên, sáu chân</b><span>Thể thao · cùng con vật · cho người mới</span></a><a href="truot-tuyet-cho-nguoi-moi.html"><b>Trượt tuyết: một phần trăm giây</b><span>Thể thao · mùa đông · cho người mới</span></a><a href="chay-cac-cu-ly-cho-nguoi-moi.html"><b>Chạy các cự ly: năm phần nghìn giây</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="marathon-cac-cu-ly-cho-nguoi-moi.html"><b>Marathon các cự ly: bức tường ở km 30</b><span>Thể thao · đường dài · cho người mới</span></a><a href="dua-mo-to-cho-nguoi-moi.html"><b>Đua mô tô: nghiêng để khỏi ngã</b><span>Thể thao · tốc độ · cho người mới</span></a><a href="dua-o-to-cho-nguoi-moi.html"><b>Đua ô tô: đường ngắn nhất không nhanh nhất</b><span>Thể thao · tốc độ · cho người mới</span></a><a href="khieu-vu-the-thao-cho-nguoi-moi.html"><b>Khiêu vũ thể thao: mười điệu, một nhịp thở</b><span>Thể thao · khiêu vũ · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-chay-cho-nguoi-moi.html"><b>Bóng chày: thất bại bảy lần trong mười</b><span>Thể thao · đồng đội · cho người mới</span></a></div>
+    <div class="src">
+      <p>Nguồn: luật rút gọn theo World Archery · Chung kết nam Paris 4/8/2024: The Korea Times (55,8 mm và 60,7 mm) · Lịch 2027: World Archery, xem lại trước ngày thi đấu · Bắn cung Việt Nam ở ASIAD 2026: báo trong nước 27/9/2026. Đường bay, gió và độ tản trong minh họa là mô hình đơn giản; hướng lệch của hai mũi quyết định là minh họa.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/ban-cung.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-ban-cung.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/dua-thuyen-buom.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đua thuyền buồm cho người mới: đi ngược gió | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Đua thuyền buồm cho người chưa biết gì: vì sao đi được ngược gió, chạy chữ chi, đổi mạn, ai nhường ai, cánh ngầm. Tự lái lên phao đua với máy. America’s Cup 2013 từ 1–8 thành 9–8. An toàn trên nước, giải ở Việt Nam và lịch 2027.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Đua thuyền buồm: đi ngược gió">
+<meta property="og:description" content="Tự bấm đổi mạn để lên phao ngược gió, xem hướng nào nhanh nhất, và cuộc lội ngược dòng 1–8 thành 9–8.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/dua-thuyen-buom-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/dua-thuyen-buom-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Đua thuyền buồm: đi ngược gió">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/dua-thuyen-buom-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/dua-thuyen-buom-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#ben-thuyen">← Bến thuyền</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Gió và nước · Cho người mới</span>
+    <h1>Đua thuyền buồm: <em>đi ngược</em> gió</h1>
+    <p class="dek">Không động cơ, không mái chèo, và cái đích nằm đúng phía gió đang thổi tới. Bài này cho bạn cầm lái: chạy chữ chi lên phao, đua với một thuyền máy, học luật nhường đường, rồi xem cuộc lội ngược dòng nổi tiếng nhất của môn này.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="dua-thuyen-buom-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Mặt nước · gió thổi từ trên xuống</h2><p>Nhìn từ trên xuống · tốc độ theo hướng gió của thuyền nhỏ điển hình · thuyền phóng to</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Hướng đi</span><button type="button" data-huong="g0" aria-pressed="false" class="hot">Đâm vào gió</button><button type="button" data-huong="g45" aria-pressed="true">Chéo 45°</button><button type="button" data-huong="g90" aria-pressed="false">Ngang gió</button><button type="button" data-huong="g120" aria-pressed="false">Chếch xuôi</button><button type="button" data-huong="g180" aria-pressed="false">Xuôi thẳng</button></div><div class="row"><span class="lab">Tự lái</span><button type="button" data-dua="choi" aria-pressed="false" class="hot">▶ Đua lên phao</button><button type="button" data-dua="tack" aria-pressed="false" class="hot">⇄ Đổi mạn</button></div><div class="row"><span class="lab">Nhường đường</span><button type="button" data-canh="man" aria-pressed="false">▶ Khác mạn</button><button type="button" data-canh="tren" aria-pressed="false">▶ Cùng mạn</button></div><div class="row"><span class="lab">Cánh ngầm</span><button type="button" data-canh="foil" aria-pressed="false">▶ Thuyền bay</button></div><div class="row"><span class="lab">2013</span><button type="button" data-canh="ac" aria-pressed="false" class="hot">▶ Từ 1–8 thành 9–8</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Thuyền buồm không đi thẳng vào gió được, chỉ đi chéo khoảng 45 độ rồi đổi mạn, thành đường chữ chi. Thuyền đón gió mạn trái nhường thuyền đón gió mạn phải; cùng mạn thì thuyền trên gió nhường thuyền dưới gió. Bật JavaScript để tự lái.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: thua một đều tám</h2><p>Vịnh San Francisco, tháng 9/2013. Cúp nước Mỹ, chiếc cúp thể thao quốc tế lâu đời nhất còn được tranh. Ai được chín điểm trước thì thắng. New Zealand dẫn <b>8 – 1</b>. Họ chỉ cần thắng thêm một lần, trong tám lần còn lại.</p><p>Họ thua cả tám. </p></section><section><h2>Vẻ đẹp: đọc thứ vô hình</h2><p>Không ai thấy gió. Nhưng người đi buồm chỉ tay ra xa: <b>“kìa, gió đang tới”</b>. Họ thấy mặt nước sẫm lại, lăn tăn như có ai vuốt ngược lông mèo. </p></section><section><h2>Xem một cuộc đua</h2><p>Hỏi ba câu: gió từ đâu tới? Phao tiếp theo ở đâu? Hai thuyền đang ở hai bên hay cùng bên?</p><p>Thuyền trông như đi sai hướng thường là đang đi đúng. </p></section><section><h2>Thuyền đi được hướng nào</h2><p>Mọi hướng, trừ <b>thẳng vào gió</b>. Đâm thẳng vào gió thì buồm phất phơ, thuyền dừng. </p><ul><li>Chéo lên ngược gió. </li><li>Ngang gió. </li><li>Chéo xuôi, thường nhanh nhất. </li><li>Xuôi hẳn. </li></ul></section><section><h2>Muốn tới phía gió thì đi chữ chi</h2><p>Phao nằm đúng hướng gió thổi tới. Không đi thẳng được thì đi chéo trái, rồi chéo phải. Mỗi lần đổi bên gọi là <b>trở buồm</b>.  </p></section><section><h2>Luật nhường đường</h2><ul><li>Gió thổi vào bên <b>trái</b> thuyền mình thì phải nhường thuyền đón gió bên <b>phải</b>. </li><li>Cùng bên thì thuyền ở <b>phía gió</b> nhường thuyền ở dưới. </li></ul></section><section><h2>Thuyền biết bay</h2><p>Gắn một cánh nhỏ <b>dưới nước</b>. Chạy đủ nhanh, cánh nâng cả con thuyền lên. Thân không còn chạm nước, tốc độ vọt lên. </p></section><section><h2>Muốn thử</h2><p>Biết bơi, mặc <b>áo phao</b>, đi với thầy. Buổi đầu học ba thứ: gió từ đâu tới, cách dừng thuyền (quay mũi vào gió), cách dựng thuyền khi lật. </p><p>Việt Nam có câu lạc bộ ở Nha Trang, Đà Nẵng, Vũng Tàu, Mũi Né, Hạ Long.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Trở buồm</b> (tack): đổi mạn khi đi ngược gió. </li><li><b>Hải lý/giờ</b> (knot): bằng 1,852 km/h.</li><li><b>Mạn trái, mạn phải</b>: tính khi nhìn về mũi thuyền.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh ở <b>New Zealand, Úc, Anh, Pháp, Hà Lan, Ý, Tây Ban Nha</b>. Ở Pháp, người đi biển một mình vòng quanh thế giới nổi tiếng như cầu thủ.</p><p><b>Việt Nam</b> có hơn ba nghìn cây số bờ biển và phong trào đang lên: tháng 12/2026 Hạ Long có lễ hội thuyền buồm với 11 đội, ba trong số đó là đội Việt Nam.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>SailGP Hồng Kông</td><td>23–24/1/2027</td><td>Hồng Kông, gần Việt Nam</td><td>kênh YouTube “SailGP”; đi xem trực tiếp</td></tr><tr><td>Cúp nước Mỹ lần thứ 38</td><td>từ 10/7/2027, ai thắng 7 chặng trước</td><td>Naples, Ý</td><td>kênh YouTube “America’s Cup”; đài có bản quyền</td></tr><tr><td>Vô địch thế giới các lớp Olympic</td><td>15–23/1 (thuyền một người) và 22/7–1/8/2027</td><td>Fortaleza, Brazil; Gdynia, Ba Lan</td><td>kênh YouTube “World Sailing”</td></tr><tr><td>Giải thuyền buồm Khánh Hòa</td><td>hằng năm</td><td>vịnh Nha Trang</td><td>đứng trên bờ xem, miễn phí</td></tr><tr><td>Olympic Los Angeles</td><td>tháng 7/2028</td><td>Mỹ</td><td>kênh YouTube “Olympics”; đài có bản quyền</td></tr></table></section><section><h2>Lời kết: trở lại San Francisco</h2><p>Người dân New Zealand dậy từ sáng sớm suốt một tuần, chờ một chiến thắng. Bốn năm sau, họ giành lại cúp. Rồi giữ nó tới tận bây giờ. </p></section><div class="warn"><p><b>An toàn trên nước</b></p><ul><li>Áo phao mặc từ trên bờ, cài hết khóa.</li><li>Xem dự báo gió và dông trước khi đi. Báo người trên bờ giờ về.</li><li>Thuyền lật: <b>ở lại với thuyền</b>, đừng bơi vào bờ. Thuyền nổi và dễ thấy hơn cái đầu người.</li><li>Đuối nước không còn thở: thổi ngạt và ép tim ngay, gọi 115. <b>Không dốc ngược, không vác chạy.</b></li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="dua-thuyen-buom-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="dua-thuyen-cho-nguoi-moi.html"><b>Đua thuyền: cùng một nhịp</b><span>Thể thao · sông nước · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-bau-duc-my-cho-nguoi-moi.html"><b>Football kiểu Mỹ: bốn lượt, mười yard</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khuc-con-cau-cho-nguoi-moi.html"><b>Khúc côn cầu: một cây gậy, hai mặt sân</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bi-sat-cho-nguoi-moi.html"><b>Bi sắt: gần hơn một gang tay</b><span>Thể thao · chính xác · cho người mới</span></a><a href="ban-cung-cho-nguoi-moi.html"><b>Bắn cung: 4,9 milimét ở 70 mét</b><span>Thể thao · chính xác · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-chay-cho-nguoi-moi.html"><b>Bóng chày: thất bại bảy lần trong mười</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="pickleball-cho-nguoi-moi.html"><b>Pickleball: trò chơi của sự kiên nhẫn</b><span>Thể thao · đánh đôi · cho người mới</span></a></div>
+    <div class="src">
+      <p>Nguồn: <a href="https://en.wikipedia.org/wiki/2013_America%27s_Cup" rel="noopener">America’s Cup 2013 (Wikipedia)</a> · Luật nhường đường: The Racing Rules of Sailing (World Sailing), điều 10 và 11 · Lịch 2027: World Sailing, America’s Cup, SailGP, xem lại trước ngày thi đấu · Lễ hội thuyền buồm Hạ Long 12/2026: báo trong nước. Tốc độ theo hướng gió là bảng điển hình của thuyền nhỏ.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/dua-thuyen-buom.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-dua-thuyen-buom.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

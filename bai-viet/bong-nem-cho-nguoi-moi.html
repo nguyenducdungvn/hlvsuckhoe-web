@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/bong-nem.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bóng ném cho người mới: bay qua vạch 6 mét | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Bóng ném cho người chưa biết gì: vòng 6 m, ba bước ba giây, ném 7 m, phạt 2 phút, chơi tiêu cực, phòng ngự 6–0 và 5–1. Xem lại sáu giây cuối trận Đức – Pháp ở Olympic Paris. Bóng ném ở Việt Nam và giải nào để xem.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bóng ném: bay qua vạch 6 mét">
+<meta property="og:description" content="Tự xem nhảy ném hợp lệ, giẫm vòng, bốn bước, phạm luật chơi tiêu cực, và sáu giây cuối trận Đức – Pháp trên sân minh họa.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/bong-nem-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/bong-nem-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bóng ném: bay qua vạch 6 mét">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/bong-nem-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/bong-nem-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nha-thi-dau">← Nhà thi đấu</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Đồng đội · Cho người mới</span>
+    <h1>Bóng ném: bay qua <em>vạch 6 mét</em></h1>
+    <p class="dek">Mặt sàn trong vòng 6 mét là chỗ cấm, nhưng khoảng không phía trên thì không. Cả môn bóng ném nằm trong kẽ hở ấy. Bài này cho bạn xem từng pha: bay thế nào là hợp lệ, vì sao bước thứ tư là mất bóng, và sáu giây cuối của một trận tứ kết Olympic.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="bong-nem-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Nửa sân bóng ném · 20 × 20 m</h2><p>Nhìn từ trên xuống, sân đúng tỉ lệ · người và bóng phóng to · xanh tấn công, cam phòng ngự</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Tấn công</span><button type="button" data-scen="nhay" aria-pressed="true">▶ Nhảy ném</button><button type="button" data-scen="canh" aria-pressed="false">▶ Ném từ cánh</button><button type="button" data-scen="phan" aria-pressed="false">▶ Phản công nhanh</button><button type="button" data-scen="bay7" aria-pressed="false">▶ Ném 7 mét</button></div><div class="row"><span class="lab">Lỗi</span><button type="button" data-scen="dam" aria-pressed="false" class="hot">▶ Giẫm vòng 6 m</button><button type="button" data-scen="buoc" aria-pressed="false" class="hot">▶ Bốn bước</button><button type="button" data-scen="bi" aria-pressed="false" class="hot">▶ Chơi tiêu cực</button></div><div class="row"><span class="lab">Phòng ngự</span><button type="button" data-def="d60" aria-pressed="true">6–0</button><button type="button" data-def="d51" aria-pressed="false">5–1</button></div><div class="row"><span class="lab">Paris 2024</span><button type="button" data-scen="sau" aria-pressed="false" class="hot">▶ Sáu giây cuối Đức – Pháp</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="play" aria-pressed="false" class="hot">▶ Xem lại</button><button type="button" data-layer="do" aria-pressed="false">⏱ Thời gian bóng bay</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Bóng ném: mỗi đội 7 người, sân 40 × 20 m, hai hiệp 30 phút. Chỉ thủ môn được chạm sàn trong vòng 6 m; người tấn công được nhảy qua và ném khi còn trên không. Cầm bóng tối đa ba bước, ba giây. Bật JavaScript để xem minh họa.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: sáu giây cuối ở Lille</h2><p>Ngày 7/8/2024, sân Pierre-Mauroy ở Lille chật kín người Pháp. Tứ kết Olympic, đội nhà dẫn Đức 29 – 28, có bóng trong tay, còn <b>sáu giây</b>. Chỉ cần giữ bóng là xong.</p><p>Họ chuyền hỏng. Sáu giây sau, Renārs Uščins của Đức ném vào lưới đúng lúc còi vang. </p></section><section><h2>Vẻ đẹp: khoảng không phía trên vùng cấm</h2><p>Quanh khung thành có một vòng 6 mét, chỉ thủ môn được đặt chân xuống. Nhưng luật chỉ cấm <b>mặt sàn</b>. Người ném bật lên từ ngoài vạch, bay vào trong, ném, rồi mới rơi xuống. Mỗi bàn thắng là một lần bay. </p></section><section><h2>Vòng 6 mét</h2><p>Chân chạm vạch 6 m <b>trước khi</b> bóng rời tay thì bàn thắng không tính.  </p><p>Hậu vệ cũng không được đứng trong vòng để chắn.</p></section><section><h2>Sân, bóng và bảy người</h2><ul><li>Sân <b>40 × 20 m</b>, hai khung thành rộng 3 m, cao 2 m.</li><li>Mỗi đội <b>7 người</b>, tính cả thủ môn. Thay người thoải mái, không cần xin.</li><li>Hai hiệp, mỗi hiệp 30 phút.</li><li>Bóng nhỏ, vừa bàn tay: nam trưởng thành 58 – 60 cm vòng, nữ 54 – 56 cm.</li></ul><p> </p></section><section><h2>Ba bước, ba giây</h2><p>Cầm bóng, bạn được đi <b>ba bước</b> và giữ <b>ba giây</b>. Sau đó phải chuyền, ném, hoặc đập bóng xuống sàn.</p><p>Bước thứ tư là mất bóng. </p></section><section><h2>Không được câu giờ</h2><p>Đang dẫn điểm mà chuyền qua chuyền lại, trọng tài sẽ <b>giơ tay</b>. Từ lúc đó đội có tối đa <b>bốn đường chuyền</b>. Không ném thì mất bóng. </p></section><section><h2>Va chạm và 2 phút</h2><p>Được dùng thân mình chắn trước mặt người cầm bóng. Không được kéo tay, ôm, đẩy từ phía sau hay xô người đang bay.</p><p>Phạm lỗi nặng thì ra ngoài <b>2 phút</b>, đội chơi thiếu người. Ba lần 2 phút là nghỉ luôn cả trận. </p></section><section><h2>Thủ môn: người đoán</h2><p>Ở 100 km/h, bóng đi từ vạch 7 m tới khung thành trong <b>0,25 giây</b>. Thủ môn không kịp nhìn rồi mới cử động. Họ đoán.  </p></section><section><h2>Muốn thử thì thử thế nào</h2><ul><li>Bắt đầu bằng ném trúng tường: 3 × 10 cú, tay cao hơn vai, bước chân đối diện lên trước.</li><li>Tập <b>rơi hai chân</b> trước khi tập bay xa.</li><li>Không cần đủ 14 người: 4 đấu 4 trên nửa sân bóng rổ là vui rồi.</li><li>Dùng bóng nhỏ, mềm. Không ném vào người không nhìn mình.</li></ul><p> </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Vòng 6 m</b>: vùng chỉ thủ môn được chạm sàn.</li><li><b>Ném 7 m</b>: quả phạt đền.</li><li><b>Pivot</b>: người đứng giữa hàng thủ đối phương.</li><li><b>2 phút</b>: hình phạt ra ngoài.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Bóng ném là môn lớn ở <b>châu Âu</b>: Đan Mạch, Đức, Pháp, Na Uy, Tây Ban Nha, Hungary. Ở Đức, giải quốc nội có nhà thi đấu hơn mười nghìn người xem mỗi tuần. Ngoài châu Âu có Ai Cập, Hàn Quốc, Brazil.</p><p><b>Việt Nam</b> đang rất khá trong khu vực: tháng 11/2026, đội tuyển lấy cả 4 huy chương vàng giải Đông Nam Á ở Thái Lan, trong nhà lẫn bãi biển.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Giải vô địch thế giới nam</td><td>13–31/1/2027</td><td>Đức (chung kết ở Cologne)</td><td>kênh YouTube của IHF; đài có bản quyền tại Việt Nam</td></tr><tr><td>Champions League châu Âu, vòng bốn đội cuối</td><td>tháng 6 hằng năm</td><td>Cologne (nam), Budapest (nữ)</td><td>nền tảng trực tuyến của EHF</td></tr><tr><td>Giải vô địch thế giới nữ</td><td>30/11–19/12/2027</td><td>Hungary</td><td>kênh YouTube của IHF; đài có bản quyền</td></tr><tr><td>SEA Games 34</td><td>18–29/9/2027</td><td>Malaysia (xem danh sách môn khi công bố)</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Giải vô địch quốc gia, giải bãi biển</td><td>hằng năm</td><td>Việt Nam</td><td>đến xem trực tiếp; trang của Liên đoàn Bóng ném Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại Lille</h2><p>Người thua hôm ấy có Nikola Karabatić, được nhiều người coi là hay nhất lịch sử môn này. Đó là trận cuối cùng của ông. Không có cái kết đẹp nào được dành sẵn cho ai. </p></section><div class="warn"><p><b>Khi nào phải dừng</b></p><ul><li>Nghe “bụp” trong gối, gối sưng nhanh trong vài giờ: ngừng chơi, chườm lạnh, đi khám.</li><li>Bóng hoặc khuỷu tay trúng đầu rồi choáng, buồn nôn, nhìn mờ: ra sân ngay, không chơi lại trong ngày.</li><li>Đau vai kéo dài quá hai tuần khi ném: nghỉ ném và khám, đừng ném qua cơn đau.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="bong-nem-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="bong-bau-duc-my-cho-nguoi-moi.html"><b>Football kiểu Mỹ: bốn lượt, mười yard</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khuc-con-cau-cho-nguoi-moi.html"><b>Khúc côn cầu: một cây gậy, hai mặt sân</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bi-sat-cho-nguoi-moi.html"><b>Bi sắt: gần hơn một gang tay</b><span>Thể thao · chính xác · cho người mới</span></a><a href="ban-cung-cho-nguoi-moi.html"><b>Bắn cung: 4,9 milimét ở 70 mét</b><span>Thể thao · chính xác · cho người mới</span></a><a href="cuoi-ngua-cho-nguoi-moi.html"><b>Cưỡi ngựa: hai vận động viên, sáu chân</b><span>Thể thao · cùng con vật · cho người mới</span></a><a href="truot-tuyet-cho-nguoi-moi.html"><b>Trượt tuyết: một phần trăm giây</b><span>Thể thao · mùa đông · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="luot-song-cho-nguoi-moi.html"><b>Lướt sóng: chờ, chèo, đứng dậy</b><span>Thể thao · biển · cho người mới</span></a><a href="nhay-cau-cho-nguoi-moi.html"><b>Nhảy cầu: một giây rưỡi trên không</b><span>Thể thao · dưới nước · cho người mới</span></a></div>
+    <div class="src">
+      <p>Nguồn: <a href="https://www.ihf.info/media-center/news/new-rules-be-enforced-handball-1-july-2022" rel="noopener">IHF: luật mới từ 1/7/2022</a> (chơi tiêu cực còn 4 đường chuyền, vòng giao bóng, ném trúng đầu thủ môn) · <a href="https://www.ihf.info/competitions/men/308/the-olympic-games-paris-2024/159985/news/185975" rel="noopener">IHF: tứ kết Đức – Pháp 35–34, Paris 2024</a> · <a href="https://baovanhoa.vn/bong-nem-viet-nam-lap-ky-tich-voi-4-hcv-tai-giai-dong-nam-a-2026.html" rel="noopener">Báo Văn Hóa: giải Đông Nam Á 2026</a> · Lịch 2027 theo IHF, xem lại trước ngày thi đấu. Vị trí cầu thủ trong minh họa là dựng lại.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/bong-nem.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-bong-nem.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
