@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/ban-no.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bắn nỏ cho người mới: luật, ngắm bù, bóp lẫy, tư thế | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Bắn nỏ cho người mới: 20 mét, đứng và quỳ, vì sao tên rơi gần một mét, bóp lẫy sao cho êm, cây nỏ tre làm thế nào, giữ an toàn và đúng luật. Từ ông Hà Văn Phong và rổ huy chương ở Phú Thọ.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bắn nỏ: cái cuống lá ở hai mươi mét">
+<meta property="og:description" content="Ngắm vào tâm là trượt. Thử năm mũi xem.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/ban-no-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/ban-no-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bắn nỏ: cái cuống lá ở hai mươi mét">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/ban-no-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/ban-no-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-co">← Bãi cỏ</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Bãi cỏ · Cho người mới</span>
+    <h1>Bắn nỏ: <em>cái cuống lá</em> ở hai mươi mét</h1>
+    <p class="dek">Ông cất huy chương trong một cái rổ. Bài này cho bạn ngắm thẳng và ngắm bù, thấy nửa độ đi lạc bao xa, rồi bắn một loạt năm mũi của riêng mình.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="ban-no-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Trường bắn 20 mét</h2><p>Chiều dài vẽ thu ngắn · Dưới: mặt bia và đường tên rơi</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Tư thế</span><button type="button" data-the="dungban" aria-pressed="true">Đứng</button><button type="button" data-the="quyban" aria-pressed="false">Quỳ</button></div><div class="row"><span class="lab">Ngắm</span><button type="button" data-ngam="ngamthang" aria-pressed="false">▶ Ngắm thẳng</button><button type="button" data-ngam="bucao" aria-pressed="false" class="hot">▶ Ngắm bù</button></div><div class="row"><span class="lab">Lẫy</span><button type="button" data-coc="em" aria-pressed="false">▶ Bóp êm</button><button type="button" data-coc="giatco" aria-pressed="false">▶ Giật lẫy</button></div><div class="row"><span class="lab">Bắn</span><button type="button" data-act="loat" aria-pressed="false" class="hot">▶ Bắn năm mũi</button><button type="button" data-act="cuongla" aria-pressed="false">▶ Cái cuống lá</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Bắn nỏ: đứng cách bia 20 mét, hai tư thế đứng và quỳ, ngắm bù vì tên rơi, bóp lẫy thật chậm. Bật JavaScript để bắn thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: một rổ huy chương</h2><p>Xóm Sặc, Tân Sơn, Phú Thọ. Ông <b>Hà Văn Phong</b>, người Mường, lấy huy chương ra cho nhà báo xem bằng một cái <b>rổ</b>. Khoảng bảy mươi tấm, của cả nhà: ông vô địch toàn quốc năm 2002, bà Phan vợ ông vô địch năm 2004, con gái, con trai cũng vàng.</p><p>Người ta kể ông đứng cách hai mươi mét, bắn xuyên một cái cuống lá. </p></section><section><h2>Vẻ đẹp: tiếng “tách”</h2><p>Bắn nỏ gần như không có tiếng. Một tiếng “tách” khô, rồi một tiếng “phập” ở xa. Giữa hai tiếng ấy chưa tới nửa giây. </p></section><section><h2>Cây nỏ: tre, gỗ, gai và bếp lửa</h2><p>Cây nỏ có bốn phần: <b>cánh</b> để bật, <b>thân</b> để giữ, <b>dây</b>, và cái <b>lẫy</b> để nhả. </p></section><section><h2>Luật: hai mươi mét, hai tư thế</h2><ul><li>Đứng cách bia <b>20 mét</b>.</li><li>Bắn hai tư thế: <b>đứng</b> và <b>quỳ</b>.  </li><li>Cộng điểm các mũi, ai cao hơn thì thắng. Vòng giữa là 10.</li></ul></section><section><h2>Đứng và quỳ: tìm ba điểm tựa</h2><p><b>Đứng</b>: hai chân rộng bằng vai, người hơi nghiêng, khuỷu tay đỡ áp vào sườn. </p><p><b>Quỳ</b>: một gối chạm đất, khuỷu tay kia đặt gần gối còn lại. Vững hơn hẳn. </p></section><section><h2>Bóp lẫy: bí mật nằm ở một ngón tay</h2><p>Lỗi phổ biến nhất không phải là ngắm sai. Là <b>giật</b>.  </p></section><section><h2>Ngắm: mũi tên không bay thẳng</h2><p>Mũi tên rời nỏ là bắt đầu rơi. Ngắm thẳng vào tâm thì nó cắm <b>thấp</b> hơn.  </p></section><section><h2>Bắt đầu: tìm người có nỏ</h2><ul><li>Hỏi câu lạc bộ ở xã, huyện vùng cao, hoặc hội đồng hương ở thành phố.</li><li>Buổi đầu bắn ở <b>5 – 10 mét</b>, bia to, phía sau là đụn đất hoặc bao cát dày.</li><li>Học cách lên dây an toàn trước, bắn sau.</li></ul></section><section><h2>Thuật ngữ</h2><ul><li><b>Cánh nỏ</b>: phần cong, tích lực.</li><li><b>Lẫy</b>: cái chốt nhả dây.</li><li><b>Bia</b>: tấm tròn mười vòng, tâm cách đất 1,5 mét.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Ở <b>Việt Nam</b>, nỏ là môn của người Mường, Mông, Thái, Tày, Ba Na, Gia Rai và nhiều dân tộc khác, từ Tây Bắc tới Tây Nguyên.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Giải Vô địch Bắn nỏ, Bắn ná quốc gia</td><td>năm 2026 vào tháng 8; lịch 2027 chưa thấy công bố</td><td>mỗi năm một nơi</td><td>báo và đài tỉnh chủ nhà</td></tr><tr><td>Hội xuân, ngày hội văn hóa các dân tộc</td><td>sau Tết 2027</td><td>Hòa Bình cũ, Sơn La, Lào Cai, Gia Lai…</td><td>tới tận nơi</td></tr><tr><td>Đại hội Thể dục thể thao cấp tỉnh, cấp xã</td><td>theo địa phương</td><td>gần bạn</td><td>vào cửa tự do, đứng sau vạch an toàn</td></tr></table></section><section><h2>Lời kết: trở lại cái cuống lá</h2><p>Ông Phong nói với nhà báo: “Trước nay tôi chỉ lo tre già mà măng không kịp mọc.”</p><p>Tháng 8/2026, ở Gia Lai, một cô gái đoàn Điện Biên tên Lò Thị Bích bắn được <b>98 trên 100</b> điểm. </p></section><div class="warn"><p><b>Cây nỏ là vũ khí thật</b></p><ul><li>Theo pháp luật về quản lý vũ khí, nỏ nằm trong nhóm <b>vũ khí thô sơ</b>. Muốn sở hữu, mang đi, tập luyện phải theo quy định. Hãy hỏi công an xã và câu lạc bộ trước khi mua.</li><li>Tập ở trường bắn hoặc nơi được phép, có người phụ trách, phía sau bia là ụ đất.</li><li>Không bao giờ chĩa nỏ vào người, kể cả khi chưa lên dây. Không bắn khô (bật dây mà không có tên).</li><li>Săn bắt động vật hoang dã là phạm pháp. Bài này chỉ nói về bắn bia.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="ban-no-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="dua-thuyen-rong-cho-nguoi-moi.html"><b>Đua thuyền rồng: chín mươi phân</b><span>Thể thao · bến thuyền · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Hà Văn Phong: <a href="https://cand.vn/Phong-su/Chuyen-ve-vua-no-xu-Muong-Ha-Van-Phong-i384099" rel="noopener">Công an Nhân dân</a> · Tăng Văn Thủy: <a href="https://baolaocai.vn/tang-van-thuy-vua-no-o-dat-yen-thang-post458729.html" rel="noopener">Báo Lào Cai</a> · Giải quốc gia 2026: <a href="https://baovanhoa.vn/the-thao/vdv-lo-thi-bich-ghi-dau-an-voi-98100-diem-tai-giai-ban-no-quoc-gia-258438.html" rel="noopener">Báo Văn hóa</a>, <a href="https://baothainguyen.vn/giai-vo-dich-ban-no-ban-na-quoc-gia-lan-thu-ix-nam-2026-thai-nguyen-gianh-33-huy-chuong-9e4m0j6q" rel="noopener">Báo Thái Nguyên</a> · Thể thức: <a href="https://datafiles.nghean.gov.vn/nan-ubnd/6660/quantritintuc20263/dieu_le_dai_hoi_2026.pdf" rel="noopener">điều lệ một đại hội xã 2026</a> · Pháp luật: <a href="https://luatvietnam.vn/hanh-chinh/luat-quan-ly-su-dung-vu-khi-vat-lieu-no-va-cong-cu-ho-tro-2024-so-42-2024-qh15-360811-d1.html" rel="noopener">Luật 42/2024/QH15</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/ban-no.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-ban-no.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
