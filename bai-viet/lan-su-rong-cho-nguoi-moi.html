@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/lan-su-rong.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Múa lân sư rồng cho người mới: mai hoa thung, nghe trống, hái lộc, cách vào đoàn | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Múa lân sư rồng cho người mới: lân, sư, rồng khác nhau ra sao, hai người trong con lân làm gì, mai hoa thung cao bao nhiêu, hái lộc, chọn đoàn an toàn. Từ Cúp Chợ Lớn 2026.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Lân sư rồng: con lân mang hai đôi giày">
+<meta property="og:description" content="Người sau không thấy cọc. Anh nhảy vì bạn mình nhảy.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/lan-su-rong-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/lan-su-rong-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lân sư rồng: con lân mang hai đôi giày">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/lan-su-rong-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/lan-su-rong-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#vo-duong">← Võ đường</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Võ đường · Cho người mới</span>
+    <h1>Lân sư rồng: con lân <em>mang hai đôi giày</em></h1>
+    <p class="dek">Ai cũng biết trong con lân có hai người, và ai cũng vẫy tay với nó. Bài này cho bạn nhìn vào trong, thử cú nhảy một mét tám giữa hai cái mặt cọc to bằng bàn chân, và nghe trống xem con lân đang ngủ hay đang giận.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="lan-su-rong-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Trên cọc và dưới đất</h2><p>Dưới trái: mặt cọc hoặc trống · Dưới phải: tốc độ, việc từng người</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Mai hoa thung</span><button type="button" data-nhay="n10" aria-pressed="false">▶ Nhảy 1 mét</button><button type="button" data-nhay="n14" aria-pressed="false" class="hot">▶ 1,4 mét</button><button type="button" data-nhay="n18" aria-pressed="false" class="hot">▶ 1,8 mét</button></div><div class="row"><span class="lab">Nghe trống</span><button type="button" data-nhip="ngu" aria-pressed="false">▶ Lân ngủ</button><button type="button" data-nhip="gian" aria-pressed="false">▶ Lân giận</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="trong" aria-pressed="true">▶ Nhìn vào trong</button><button type="button" data-act="haixanh" aria-pressed="false" class="hot">▶ Hái lộc</button><button type="button" data-act="rong" aria-pressed="false">▶ Rồng</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Lân sư rồng: lân do hai người múa, rồng thường chín người trở lên; mai hoa thung có ít nhất 21 cọc, mặt cọc rộng chừng 30 cm, khoảng hở tới 1,8 m. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: con lân có bốn chân, mang hai đôi giày</h2><p>Trung tâm An Đông, Thành phố Hồ Chí Minh, đầu tháng 2/2026. Gần năm mươi đội dự Cúp Chợ Lớn. Trên sân là một hàng cọc sắt cao hơn đầu người, mỗi cọc có một cái đĩa <b>to bằng cái mâm nhỏ</b>.</p><p>Con lân nhảy từ cọc này sang cọc kia, chớp mắt, rồi gãi tai. </p></section><section><h2>Vẻ đẹp: ai cũng biết là giả, ai cũng tin</h2><p>Ngay cả người lớn cũng <b>vẫy tay với con lân</b>. Vẫy với một cái đầu bằng giấy và nan tre.</p></section><section><h2>Lân, sư, rồng khác nhau ra sao</h2><ul><li><b>Lân</b>: hai người, một sừng, mắt chớp được.</li><li><b>Sư tử Bắc</b>: hai người, lông dài kín chân.</li><li><b>Rồng</b>: thường chín người trở lên, mỗi người một cây gậy. </li></ul></section><section><h2>Hai người, một con vật</h2><p>Người đầu nâng đầu lân, giật dây cho mắt chớp, miệng há. Người đuôi khom lưng, <b>nắm thắt lưng</b> người đầu. </p></section><section><h2>Nghe trống</h2><p>Trống dẫn, lân theo. Trống <b>chậm</b>: lân ngủ, lân dò.  Trống <b>dồn</b>: lân mừng, lân giận. </p></section><section><h2>Bắt đầu</h2><ul><li>Tìm đoàn ở chùa, đình, nhà văn hóa phường.</li><li>Xin <b>xem một buổi tập</b>.</li><li>Giày đế mềm, chai nước to.</li></ul></section><section><h2>Hái lộc</h2><p>Một bó rau xanh treo cao, kèm bao lì xì. Lân rình, lân sợ, lân <b>táp</b>, rồi nhả rau ra cho mọi người. </p></section><section><h2>Mai hoa thung: trên cọc</h2><p>Dàn cọc thi có ít nhất <b>21 cọc</b>, cao tới chừng 2,8 mét. Mặt cọc rộng chừng <b>30 cm</b>. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Đầu lân, đuôi lân</b>: người trước, người sau.</li><li><b>Hái lộc</b>: lân táp rau xanh.</li><li><b>Ông Địa</b>: người đeo mặt nạ cười.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Có ở mọi nơi có <b>người Hoa và người Việt</b>. Ở ta, đông đoàn nhất là Chợ Lớn và các tỉnh miền Tây.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Tết Nguyên đán</td><td>mùng Một là 6/2/2027</td><td>khắp nơi, đông nhất ở Chợ Lớn</td><td>ra đường</td></tr><tr><td>Cúp Chợ Lớn</td><td>kỳ 2026: 30/1–1/2; kỳ 2027 chưa thấy công bố</td><td>TP.HCM</td><td>HTV</td></tr><tr><td>Vô địch các câu lạc bộ toàn quốc</td><td>kỳ 2026: tháng 6; lịch 2027 chưa thấy công bố</td><td>luân phiên; 2026 ở Bắc Ninh</td><td>trang của Cục Thể dục thể thao</td></tr><tr><td>Genting World Lion Dance Championship</td><td>hai năm một lần</td><td>Malaysia</td><td>video của ban tổ chức</td></tr></table></section><section><h2>Lời kết: trở lại trên đầu cọc</h2><p>Con lân đứng ở cọc cuối, một mét tám trước mặt là khoảng không. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Không tự leo cọc. Chỉ tập trên cao khi đã vững dưới đất, có đệm, có thầy và người đỡ.</li><li>Người đuôi nhấc bằng đùi, lưng thẳng.</li><li>Trong đầu lân rất nóng: thay người, uống nước, thấy choáng là ra ngay.</li><li>Xem thì đứng ngoài vạch; bế trẻ nhỏ xa loa và trống.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="lan-su-rong-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="ca-kheo-cho-nguoi-moi.html"><b>Cà kheo: cao thêm hai gang</b><span>Thể thao · bãi cỏ · cho người mới</span></a><a href="danh-quay-cho-nguoi-moi.html"><b>Đánh quay: trúng, và còn sống</b><span>Thể thao · bãi cỏ · cho người mới</span></a><a href="tha-dieu-cho-nguoi-moi.html"><b>Thả diều: đừng chạy, chờ gió</b><span>Thể thao · bãi cỏ · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Cúp Chợ Lớn 2026: <a href="https://vtv.vn/the-thao/giai-lan-su-rong-quoc-te-cup-cho-lon-2026-ha-man-101260202132629641.htm" rel="noopener">VTV</a> · Vô địch các câu lạc bộ toàn quốc 2026: Cục Thể dục thể thao Việt Nam · Cọc, cách chấm: <a href="https://www.atlasobscura.com/articles/lion-dance-competition-malaysia" rel="noopener">Atlas Obscura</a> · Phật Sơn, Hạc Sơn, hái lộc: <a href="https://en.wikipedia.org/wiki/Lion_dance" rel="noopener">Wikipedia</a> · Genting 2023: <a href="https://mothership.sg/2023/08/singapore-genting-lion-dance-champion" rel="noopener">Mothership</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/lan-su-rong.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-lan-su-rong.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

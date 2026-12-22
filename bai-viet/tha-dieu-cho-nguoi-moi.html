@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/tha-dieu.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thả diều cho người mới: đọc gió, cách thả không phải chạy, chỉnh dây lèo, diều sáo | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Thả diều cho người mới: gió bao nhiêu thì thả được, thả hai người không phải chạy, diều cắm đầu thì làm gì, chỉnh dây lèo, sáo diều, an toàn điện. Từ hội Bá Dương Nội.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Thả diều: đừng chạy, chờ gió">
+<meta property="og:description" content="Diều cắm đầu thì nới dây. Tay ai cũng muốn giật.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/tha-dieu-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/tha-dieu-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Thả diều: đừng chạy, chờ gió">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/tha-dieu-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/tha-dieu-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-co">← Bãi cỏ</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Bãi cỏ · Cho người mới</span>
+    <h1>Thả diều: đừng chạy, <em>chờ gió</em></h1>
+    <p class="dek">Ở một làng ven sông Hồng, giám khảo chấm diều bằng ống nhòm và bằng tai. Bài này cho bạn thử ba mức gió, buộc sai dây lèo xem nó chao ra sao, và đưa con diều lên mà không ai phải chạy.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="tha-dieu-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Trên cánh đồng</h2><p>Dưới trái: con diều nhìn từ bên · Dưới phải: sức kéo trên tay</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Gió</span><button type="button" data-gio="gionhe" aria-pressed="false">2 m/giây</button><button type="button" data-gio="giovua" aria-pressed="true">5 m/giây</button><button type="button" data-gio="giomanh" aria-pressed="false">9 m/giây</button></div><div class="row"><span class="lab">Dây lèo</span><button type="button" data-leo="leocao" aria-pressed="false">Buộc quá cao</button><button type="button" data-leo="leodung" aria-pressed="true">Vừa</button><button type="button" data-leo="leothap" aria-pressed="false">Buộc quá thấp</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="thadieu" aria-pressed="false" class="hot">▶ Thả hai người</button><button type="button" data-act="saodieu" aria-pressed="false" class="hot">▶ Hội diều sáo</button><button type="button" data-act="daydien" aria-pressed="false">▶ Mắc dây điện</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Thả diều: quay lưng về phía gió, một người giơ diều, một người kéo dây, không cần chạy; diều cắm đầu thì nới dây; tránh xa đường dây điện. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: giám khảo cầm ống nhòm</h2><p>Làng Bá Dương Nội, ngoại thành Hà Nội, rằm tháng Ba âm lịch. Hơn bảy mươi con diều nằm chờ trên cánh đồng. Mỗi con rộng <b>hơn hai mét</b>, cõng trên lưng ít nhất <b>ba cây sáo</b>. Không con nào có đuôi.</p><p>Diều lên. Lên nữa. Tới lúc làng gọi là <b>“ăn mây”</b>, giám khảo giơ ống nhòm. </p></section><section><h2>Vẻ đẹp: sợi dây rung</h2><p>Diều lên cao rồi thì hầu như không phải làm gì. Bạn đứng đó, tay cầm sợi dây, và sợi dây <b>rung</b>. Trên kia có gió.</p></section><section><h2>Diều nào cho ai</h2><ul><li><b>Diều vải, một dây</b>: cho trẻ con, cho hôm nay.</li><li><b>Diều sáo</b>: to, có tiếng, cần vài người.</li><li><b>Diều hai dây</b>: lái được, bay hình số tám.</li></ul></section><section><h2>Đọc gió</h2><p>Lá cây lay liên tục, cờ nhỏ bay: <b>vừa đẹp</b>.  Khói bay thẳng lên: về nhà ăn chè. </p></section><section><h2>Cách thả</h2><ol><li>Đứng <b>quay lưng về phía gió</b>.</li><li>Bạn giúp giơ diều, cách chừng hai mươi mét, mũi hướng lên.</li><li>Gió tới, bạn ấy buông, bạn kéo dây một nhịp. </li></ol></section><section><h2>Bắt đầu</h2><ul><li>Một diều vải có đuôi, một cuộn dây.</li><li>Đồng trống hoặc bãi biển.</li><li>Ngước lên: <b>không có dây điện</b>. </li></ul></section><section><h2>Dây lèo</h2><p>Dây lèo là đoạn dây ngắn buộc vào thân diều. Điểm nối với dây dài quyết định diều <b>ngửa bao nhiêu</b>. </p></section><section><h2>Cây sáo trên lưng diều</h2><p>Sáo là ống tre, hai đầu gắn miệng gỗ có khe. Gió lùa qua khe, sáo kêu. Ống to kêu <b>trầm</b>, ống nhỏ kêu <b>bổng</b>. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Dây lèo</b>: dây ngắn buộc ở thân diều.</li><li><b>Sải</b>: chiều rộng hai cánh.</li><li><b>Đâm</b>: diều lao đầu xuống.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Nơi nào có <b>đồng trống và gió</b>. Ở Việt Nam đông nhất từ tháng Ba tới tháng Tám, trên đê, trên ruộng vừa gặt, trên bãi biển.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Hội thi thả diều Bá Dương Nội</td><td>14–16 tháng 3 âm; rằm năm 2027 nhằm 21/4</td><td>xã Ô Diên, Hà Nội</td><td>tới tận nơi, vào tự do</td></tr><tr><td>Liên hoan diều quốc tế Duy Phường</td><td>giữa tháng 4 hằng năm; lịch 2027 chưa thấy công bố</td><td>Sơn Đông, Trung Quốc</td><td>video của báo Trung Quốc có tiếng Anh</td></tr><tr><td>Liên hoan diều các tỉnh biển</td><td>mùa hè, tùy năm</td><td>nhiều tỉnh ven biển</td><td>trang du lịch của tỉnh</td></tr></table></section><section><h2>Lời kết: trở lại cánh đồng</h2><p>Bảy mươi con diều trên trời. Dưới đất không ai nói to. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Tuyệt đối không thả gần đường dây điện, trạm điện, sân bay, đường xe chạy.</li><li>Diều mắc dây điện thì <b>bỏ luôn</b>. Không trèo, không lấy sào khều. Gọi điện lực, số in trên hóa đơn tiền điện nhà bạn.</li><li>Không dùng dây kim loại hay dây tráng kim loại.</li><li>Có mây dông thì thu diều ngay.</li><li>Không quấn dây quanh tay. Diều to cần người lớn.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="tha-dieu-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="vat-cho-nguoi-moi.html"><b>Vật: giữ lưng khỏi thảm</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Hội Bá Dương Nội: <a href="https://vietnamnews.vn/sunday/features/1782309/when-kites-sing-above-the-red-river.html" rel="noopener">Việt Nam News</a>, VOV, Kenh14 · An toàn điện: <a href="https://nongnghiepmoitruong.vn/canh-bao-su-co-luoi-dien-do-tha-dieu-gan-hanh-lang-an-toan-dien-d813476.html" rel="noopener">Nông nghiệp và Môi trường</a> · Duy Phường 2026: <a href="https://en.people.cn/n3/2026/0422/c90000-20448936.html" rel="noopener">People’s Daily</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/tha-dieu.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-tha-dieu.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

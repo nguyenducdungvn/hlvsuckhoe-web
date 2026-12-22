@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/danh-quay.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đánh quay, tù lu cho người mới: quấn dây, ném trúng, vì sao con quay không đổ | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Đánh quay (tù lu, chơi vụ) cho người mới: chọn con quay, quấn dây, ra tay, hai kiểu thi, vì sao nó không đổ, chơi an toàn. Từ vòng thi mười hai mét ở Bản Phố, Bắc Hà.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Đánh quay: trúng, và còn sống">
+<meta property="og:description" content="Ném trúng mà quay mình chết thì chưa ăn.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/danh-quay-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/danh-quay-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Đánh quay: trúng, và còn sống">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/danh-quay-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/danh-quay-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-co">← Bãi cỏ</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Bãi cỏ · Cho người mới</span>
+    <h1>Đánh quay: trúng, <em>và còn sống</em></h1>
+    <p class="dek">Mười hai mét, đích to bằng quả cam, và con quay của bạn phải còn quay sau khi trúng. Bài này cho bạn thấy cú ném được lệch bao nhiêu độ, vì sao con quay nhanh thì đứng im, và vì sao nó lảo đảo trước khi nằm.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="danh-quay-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Ném trên sân đất</h2><p>Dưới trái: con quay phóng to · Dưới phải: góc lệch, tốc độ quay</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Ném</span><button type="button" data-nem="m4" aria-pressed="false">▶ 4 mét</button><button type="button" data-nem="m8" aria-pressed="false" class="hot">▶ 8 mét</button><button type="button" data-nem="m12" aria-pressed="false" class="hot">▶ 12 mét</button></div><div class="row"><span class="lab">Con quay</span><button type="button" data-quay="quanday" aria-pressed="false">▶ Quấn dây</button><button type="button" data-quay="ngu" aria-pressed="true">▶ Quay ngủ</button><button type="button" data-quay="laodao" aria-pressed="false" class="hot">▶ Lảo đảo</button></div><div class="row"><span class="lab">Thi</span><button type="button" data-thi="thilau" aria-pressed="false">▶ Thi lâu</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Đánh quay: quấn dây chặt từ dưới lên, ném rồi giật dây; thi quay lâu hoặc ném trúng con khác ở 4, 8, 12 mét mà quay mình còn quay. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: vòng thứ ba, mười hai mét</h2><p>Bản Phố, Bắc Hà. Người Mông chơi <b>tù lu</b>, tức đánh quay. Vòng một, đứng cách bốn mét. Vòng hai, tám mét. Vòng ba, <b>mười hai mét</b>. Đằng xa, một con quay to bằng quả cam đang tít trên nền đất.</p><p>Việc của bạn: ném con quay của mình trúng nó. Và con của bạn <b>phải còn quay tiếp</b>. </p></section><section><h2>Vẻ đẹp: lúc nó ngủ</h2><p>Con quay tốt, quay tít, đứng <b>im phăng phắc</b>. Nhìn như không quay. Người ta gọi là quay <b>ngủ</b>. </p></section><section><h2>Trò này ở đâu, tên gì</h2><p>Miền xuôi gọi <b>đánh quay</b>, <b>chơi vụ</b>, <b>đánh gụ</b>. Người Mông gọi <b>tù lu</b>. Chơi nhiều nhất dịp Tết và hội xuân.</p></section><section><h2>Con quay tốt</h2><ul><li>Gỗ <b>cứng, nặng, khô</b>.</li><li>To chừng 7 tới 10 cm.</li><li>Trên phẳng, dưới nhọn, <b>tròn đều</b>.</li></ul></section><section><h2>Quấn dây và ra tay</h2><ol><li>Quấn dây từ dưới lên, sát nhau, <b>chặt tay</b>. </li><li>Vung ngang hông, thả con quay ra trước.</li><li><b>Giật</b> dây về.</li></ol></section><section><h2>Bắt đầu</h2><ul><li>Một con quay gỗ, dây dù 1,5 mét.</li><li>Sân đất nện hoặc xi măng.</li><li><b>Không ai đứng phía trước.</b></li></ul></section><section><h2>Vì sao nó không đổ</h2><p>Quay càng nhanh thì trục càng <b>bướng</b>. Trọng lực kéo nó đổ, nó không đổ mà chỉ đi vòng. </p></section><section><h2>Cách chơi</h2><p>Vẽ một vòng tròn. Hai người cùng quay. Quay của ai <b>chết trước</b> thì phải quay lại cho người kia ném vào. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Tít</b>: quay nhanh, đứng thẳng.</li><li><b>Sống, chết</b>: còn quay, hết quay.</li><li><b>Tù lu</b>: đánh quay, tiếng Mông.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Đông nhất ở <b>vùng cao phía Bắc</b>: Lào Cai, Sơn La, Lai Châu, Tuyên Quang, Điện Biên, dịp Tết và hội Gầu Tào.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Hội Gầu Tào</td><td>đầu xuân, sau Tết Nguyên đán 6/2/2027</td><td>Lào Cai, Tuyên Quang, Lai Châu…</td><td>tới tận nơi; hỏi xã trước vài ngày</td></tr><tr><td>Hội thi ở các xã vùng cao</td><td>dịp Tết, ngày hội văn hóa</td><td>nhiều tỉnh phía Bắc</td><td>báo của tỉnh</td></tr><tr><td>Hội thao các dân tộc</td><td>lịch 2027 chưa thấy công bố</td><td>cấp tỉnh</td><td>trang của sở văn hóa, thể thao</td></tr></table></section><section><h2>Lời kết: trở lại mười hai mét</h2><p>Dây quấn xong. Người bước tới một bước. Mọi thứ im. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Không ai đứng phía trước và hai bên người ném. Con quay gỗ bay như hòn đá.</li><li>Đứng xem cách ít nhất vài mét, trẻ nhỏ đứng sau người lớn.</li><li>Kiểm tra chân quay: đinh lỏng có thể văng.</li><li>Không chơi trên đường có xe.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="danh-quay-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="tha-dieu-cho-nguoi-moi.html"><b>Thả diều: đừng chạy, chờ gió</b><span>Thể thao · bãi cỏ · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Bản Phố: <a href="https://baolaocai.vn/tro-choi-truyen-thong-doc-dao-cua-nguoi-mong-post402553.html" rel="noopener">Báo Lào Cai</a> · Cách chơi: <a href="https://baotuyenquang.com.vn/tro-choi-quay-cua-nguoi-mong-141699.html" rel="noopener">Báo Tuyên Quang</a> · Làm tù lu ở Sơn La: Dân Việt, 21/7/2026 · Gasing: <a href="https://www.thestar.com.my/lifestyle/living/2014/07/13/a-point-of-pride" rel="noopener">The Star</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/danh-quay.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-danh-quay.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
