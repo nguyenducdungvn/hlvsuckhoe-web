@@ -214,13 +214,6 @@ dialog.guide::backdrop{background:rgba(10,20,15,.55)}
 .about .me p+p{margin-top:10px}
 .about .likes{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 .about .likes span{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 11px;font-size:.85rem;color:var(--muted)}
-.coffee{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;text-align:center}
-.coffee h3{font-size:1.25rem}
-.coffee img.qr{width:min(220px,70%);background:#fff;border-radius:14px;padding:6px;border:1px solid var(--line);margin:12px auto 8px;display:block}
-.coffee .acc{font-variant-numeric:tabular-nums}
-.coffee .row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:10px}
-.coffee hr{border:0;border-top:1px solid var(--line);margin:18px 0}
-.coffee .fine{margin-top:8px}
 @media (max-width:820px){.about{grid-template-columns:1fr}}
 @media (max-width:520px){.about .me{flex-direction:column;gap:10px}.about .av{width:52px;height:52px;font-size:1.3rem}}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--paper);padding:9px 16px;border-radius:999px;font-size:.9rem;z-index:30}

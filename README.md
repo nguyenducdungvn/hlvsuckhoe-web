@@ -73,7 +73,7 @@ Trang chủ dạng **"Căn phòng mỗi ngày"** (từ 2.0.0): một căn phòng
 - Liên hệ: nddzungx@gmail.com
 
 Trang tĩnh, không cần build: `index.html` (khung trang + SVG căn phòng), `css/home.css` (giao diện), `js/daily.js` (**kho nội dung đổi mỗi ngày – sửa ở đây**), `js/home.js` (hoạt động). Tệp `CNAME` giữ tên miền – không xóa.
-Ảnh: `img/logo.svg` (HLV), `img/logo-thienvan.svg`, `img/logo-breathsync.svg`, `img/logo-giadinh.svg` (logo tạm), `img/qr_ung_ho.png` (VietQR ủng hộ).
+Ảnh: `img/logo.svg` (HLV), `img/logo-thienvan.svg`, `img/logo-breathsync.svg`, `img/logo-giadinh.svg` (logo tạm).
 
 ## Thư mục
 - `counter/worker.js`, `counter/schema.sql` – bộ đếm truy cập (Cloudflare Worker + D1), không chạy trên GitHub, chỉ lưu ở đây để giữ bản gốc.
