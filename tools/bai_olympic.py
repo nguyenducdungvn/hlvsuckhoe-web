@@ -113,6 +113,9 @@ LOAT = [
   ('ca-kheo-cho-nguoi-moi', 'Cà kheo: cao thêm hai gang', 'Thể thao · bãi cỏ · cho người mới'),
   ('danh-quay-cho-nguoi-moi', 'Đánh quay: trúng, và còn sống', 'Thể thao · bãi cỏ · cho người mới'),
   ('tha-dieu-cho-nguoi-moi', 'Thả diều: đừng chạy, chờ gió', 'Thể thao · bãi cỏ · cho người mới'),
+  ('van-dieu-van-buom-cho-nguoi-moi', 'Ván diều, ván buồm: dựa vào gió', 'Thể thao · núi và biển · cho người mới'),
+  ('luot-van-keo-cho-nguoi-moi', 'Lướt ván kéo: ba giây không cố', 'Thể thao · bến thuyền · cho người mới'),
+  ('cau-ca-cho-nguoi-moi', 'Câu cá thể thao: chữ “sắp”', 'Thể thao · bến thuyền · cho người mới'),
 ]
 BU = [('tennis-cho-nguoi-moi', 'Tennis: trận đấu không có đồng hồ', 'Thể thao · vợt · cho người mới'),
       ('cau-long-cho-nguoi-moi', 'Cầu lông: quả cầu biết phanh', 'Thể thao · vợt · cho người mới'),
@@ -1429,4 +1432,40 @@ TRANG = [
        +row('Xem', b('data-act','thadieu','▶ Thả hai người',cls='hot')+b('data-act','saodieu','▶ Hội diều sáo',cls='hot')+b('data-act','daydien','▶ Mắc dây điện')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
   noscript='Thả diều: quay lưng về phía gió, một người giơ diều, một người kéo dây, không cần chạy; diều cắm đầu thì nới dây; tránh xa đường dây điện. Bật JavaScript để xem.',
   src='Nguồn: Hội Bá Dương Nội: <a href="https://vietnamnews.vn/sunday/features/1782309/when-kites-sing-above-the-red-river.html" rel="noopener">Việt Nam News</a>, VOV, Kenh14 · An toàn điện: <a href="https://nongnghiepmoitruong.vn/canh-bao-su-co-luoi-dien-do-tha-dieu-gan-hanh-lang-an-toan-dien-d813476.html" rel="noopener">Nông nghiệp và Môi trường</a> · Duy Phường 2026: <a href="https://en.people.cn/n3/2026/0422/c90000-20448936.html" rel="noopener">People’s Daily</a>.'),
+ trang('van-dieu-van-buom', pre=KHOP, back='#nui-bien', backtxt='← Núi và biển',
+  title='Ván diều và ván buồm cho người mới: cửa sổ gió, lên ván, an toàn, học ở Mũi Né | HLV Sức Khỏe',
+  desc='Ván diều (kitesurf) và ván buồm (windsurf) cho người mới: khác nhau ra sao, cửa sổ gió, lên ván từ dưới nước, buông diều, học mấy giờ, mùa gió Mũi Né. Từ chung kết Paris 2024.',
+  ogt='Ván diều, ván buồm: dựa vào gió', ogd='Bài học đầu tiên không phải lướt. Là buông.',
+  kicker='Thể thao · Núi và biển · Cho người mới', h1='Ván diều, ván buồm: <em>dựa vào gió</em>',
+  dek='Gió yếu, ai cũng chọn diều to. Người thắng huy chương vàng đầu tiên chọn diều nhỏ. Bài này cho bạn thấy diều kéo mạnh ở đâu trên trời, vì sao người ta đi nhanh hơn cả gió, và cách buông ra khi mọi thứ quá sức.',
+  read='Đọc và thử 6–12 phút', stitle='Trên mặt biển', ssub='Dưới trái: cửa sổ gió · Dưới phải: sức kéo, tốc độ',
+  tools=row('Loại ván', b('data-mon','vandieu','▶ Ván diều',True)+b('data-mon','vanbuom','▶ Ván buồm')+b('data-mon','foil','▶ Cánh ngầm',cls='hot'))
+       +row('Diều ở đâu', b('data-cua','c12','12 giờ')+b('data-cua','c10','2 giờ')+b('data-cua','vungmanh','Vùng mạnh',cls='hot'))
+       +row('Xem', b('data-act','khoinuoc','▶ Lên ván',cls='hot')+b('data-act','thara','▶ Buông')+b('data-act','aldridge','▶ Chung kết Paris',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Ván diều: diều ở 12 giờ kéo nhẹ, ở 10 hoặc 2 giờ để chạy, qua giữa cửa sổ gió thì kéo gấp bốn; bắt buộc học với thầy, 9 đến 12 giờ. Bật JavaScript để xem.',
+  src='Nguồn: Chung kết Paris 2024: <a href="https://www.sailing.org/2024/08/08/ellie-aldridges-small-kite-gamble-earns-golden-victory-for-great-britain/" rel="noopener">World Sailing</a> · Mũi Né: <a href="https://en.vietnamplus.vn/mui-ne-emerges-as-one-of-asias-top-kitesurfing-destinations-post344352.vnp" rel="noopener">VietnamPlus</a> · Mỹ Hòa 2026: <a href="https://en.khanhhoa.gov.vn/vi/tourism-news/opening-ceremony-of-the-my-hoa-khanh-hoa-international-kiteboarding-championship-2026" rel="noopener">Cổng thông tin Khánh Hòa</a> · Kỷ lục tốc độ: Sailing Scuttlebutt, 2/2025 · Lịch sử: <a href="https://en.wikipedia.org/wiki/Windsurfing" rel="noopener">Wikipedia</a>.'),
+ trang('luot-van-keo', pre=KHOP, back='#ben-thuyen', backtxt='← Bến thuyền',
+  title='Lướt ván kéo (wakeboard) cho người mới: ba giây đầu, hai lỗi hay gặp, vào cua, nhảy | HLV Sức Khỏe',
+  desc='Lướt ván kéo, wakeboard cho người mới: đứng dậy từ mép sàn, vì sao không được kéo tay, buông khi ngã, nghiêng cạnh ván, hồ cáp hoạt động ra sao, thi đấu chấm thế nào.',
+  ogt='Lướt ván kéo: ba giây không cố', ogd='Đừng kéo nó. Để nó kéo mình.',
+  kicker='Thể thao · Bến thuyền · Cho người mới', h1='Lướt ván kéo: <em>ba giây không cố</em>',
+  dek='Cả đời ta được dạy là có việc thì phải cố. Môn này bắt đầu bằng ba giây ngồi yên. Bài này cho bạn xem làm đúng, làm sai, và vì sao kéo tay một cái là uống nước hồ.',
+  read='Đọc và thử 6–12 phút', stitle='Sau sợi cáp', ssub='Dưới trái: ba điều cần nhớ · Dưới phải: lực trên tay',
+  tools=row('Đứng dậy', b('data-buoc','ngoixom','▶ Ba giây đầu',cls='hot')+b('data-buoc','dungday','▶ Đang đi',True)+b('data-buoc','canhvan','▶ Nghiêng cạnh'))
+       +row('Hai lỗi', b('data-loi','keotay','▶ Kéo tay về',cls='hot')+b('data-loi','dungsom','▶ Đứng sớm'))
+       +row('Xem', b('data-act','vongho','▶ Một vòng hồ')+b('data-act','nhaycao','▶ Nhảy raley',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Lướt ván kéo: ngồi xổm, tay thẳng, để cáp kéo ba giây rồi mới đứng; mất thăng bằng thì buông tay; cáp chạy chừng 30 km/h. Bật JavaScript để xem.',
+  src='Nguồn: Hồ cáp, lịch sử: <a href="https://en.wikipedia.org/wiki/Cable_skiing" rel="noopener">Wikipedia</a>, <a href="https://en.wikipedia.org/wiki/Wakeboarding" rel="noopener">Wikipedia</a> · Cách học: <a href="https://velocityislandwebsite.pages.dev/blog/cable-wakeboarding-for-beginners" rel="noopener">Velocity Island</a>, <a href="https://www.redbull.com/gb-en/wakeboarding-beginner-tips" rel="noopener">Red Bull</a> · Luật: IWWF Cable Wakeboard Rules 2026 · SEA Games 33: Wikipedia.'),
+ trang('cau-ca', pre=KHOP, back='#ben-thuyen', backtxt='← Bến thuyền',
+  title='Câu cá thể thao cho người mới: đọc phao, đo đáy, dìu cá, thả cá, giải vô địch quốc gia | HLV Sức Khỏe',
+  desc='Câu cá thể thao cho người mới: đồ nghề câu tay, đọc phao khi nào giật, mồi ở đáy hay lơ lửng, dìu cá, thả cá đúng cách, an toàn điện. Từ 53 kg cá của nhà vô địch quốc gia 2025.',
+  ogt='Câu cá thể thao: chữ “sắp”', ogd='Phao rung thì chờ. Phao thụt thì giật.',
+  kicker='Thể thao · Bến thuyền · Cho người mới', h1='Câu cá thể thao: <em>chữ “sắp”</em>',
+  dek='Ngồi im bên hồ, mà nhà vô địch kéo lên gần hai lạng cá mỗi phút. Bài này cho bạn nhìn xuống dưới nước, đọc bốn kiểu nhúc nhích của cái phao, và biết khi nào tay được phép giật.',
+  read='Đọc và thử 6–12 phút', stitle='Bên hồ, nhìn cả dưới nước', ssub='Dưới trái: cái phao phóng to · Dưới phải: nên làm gì',
+  tools=row('Đọc phao', b('data-phao','imlang','▶ Đứng im')+b('data-phao','nhapnhe','▶ Rung nhẹ',True)+b('data-phao','chimhan','▶ Thụt mạnh',cls='hot')+b('data-phao','troilen','▶ Trồi lên',cls='hot'))
+       +row('Mồi ở đâu', b('data-day','chamday','Chạm đáy')+b('data-day','laulung','Lơ lửng'))
+       +row('Xem', b('data-act','diuca','▶ Dìu cá',cls='hot')+b('data-act','thaca','▶ Thả cá')+b('data-act','dithi','▶ Giải quốc gia',cls='hot')+b('data-act','dodien','▶ Dây điện')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Câu cá thể thao: phao rung nhẹ thì chờ, thụt mạnh hoặc trồi lên thì nhấc cổ tay giật; cần câu dẫn điện, không câu dưới đường dây điện. Bật JavaScript để xem.',
+  src='Nguồn: Giải vô địch quốc gia 2025: Cục Thể dục thể thao Việt Nam, <a href="https://nhandan.vn/post-927273.html" rel="noopener">Nhân Dân</a> · Thả cá: <a href="https://www.ontario.ca/document/catch-and-release-fish-handling" rel="noopener">Tỉnh Ontario, Canada</a>.'),
 ]
