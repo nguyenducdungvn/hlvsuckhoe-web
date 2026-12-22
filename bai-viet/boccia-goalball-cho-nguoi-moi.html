@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/boccia-goalball.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boccia và goalball cho người mới: luật, máng dốc, bóng có chuông, chơi ở đâu | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Boccia và goalball, hai môn Paralympic, cho người mới: cách tính điểm, chặn đường, đẩy jack, trợ thủ quay lưng, bóng có chuông, vì sao phải im lặng, và chỗ chơi ở Việt Nam.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Boccia và goalball: nghe và nhường">
+<meta property="og:description" content="Đưa cái máng, rồi quay lưng lại.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/boccia-goalball-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/boccia-goalball-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Boccia và goalball: nghe và nhường">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/boccia-goalball-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/boccia-goalball-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nha-thi-dau">← Nhà thi đấu</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Nhà thi đấu · Cho người mới</span>
+    <h1>Boccia và goalball: <em>nghe và nhường</em></h1>
+    <p class="dek">Một môn mà người trợ thủ bị cấm nhìn sân. Một môn mà cả nhà thi đấu phải nín thở để nghe quả bóng. Bài này cho bạn thử cả hai, kể cả thử bịt mắt.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="boccia-goalball-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Trên sân, nhìn từ trên</h2><p>Dưới trái: hình gần · Dưới phải: điểm, con số</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Boccia</span><button type="button" data-boc="satjack" aria-pressed="true">▶ Đặt sát</button><button type="button" data-boc="chanduong" aria-pressed="false">▶ Chặn đường</button><button type="button" data-boc="dayjack" aria-pressed="false" class="hot">▶ Đẩy jack</button><button type="button" data-boc="mangdoc" aria-pressed="false" class="hot">▶ Máng dốc</button></div><div class="row"><span class="lab">Goalball</span><button type="button" data-gol="nemgoal" aria-pressed="false">▶ Một pha bóng</button><button type="button" data-gol="bitmat" aria-pressed="false" class="hot">▶ Thử bịt mắt</button><button type="button" data-gol="banvang" aria-pressed="false">▶ Paris 2024</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Boccia: ai có bóng gần quả trắng nhất thì được điểm. Goalball: ba người bịt mắt, bóng có chuông, khán giả giữ im lặng. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: người đứng quay lưng lại sân</h2><p>Nhà thi đấu Cầu Giấy, Hà Nội, tháng 11/2026. Một vận động viên ngồi xe lăn, trước mặt là một cái máng dốc. Người trợ thủ xoay máng, đặt bóng lên. Người trợ thủ ấy <b>quay lưng lại sân</b>. Luật cấm quay đầu nhìn. </p></section><section><h2>Vẻ đẹp: năm nghìn người nín thở</h2><p>Trong goalball, khán giả <b>không được reo</b> khi bóng đang lăn. Cả nhà thi đấu im, chỉ có tiếng chuông trong quả bóng. </p></section><section><h2>Bắt đầu</h2><p><b>Boccia</b>: người bại não ở miền Bắc chơi từ năm 2021. Có câu lạc bộ, nhóm chơi ở Hà Nội, Bắc Ninh, Hưng Yên, Đà Nẵng.</p></section><section><h2>Hai môn, cho ai</h2><ul><li><b>Boccia</b>: cho người bại não và người liệt nặng tay chân. </li><li><b>Goalball</b>: cho người khiếm thị. </li></ul></section><section><h2>Bốn hạng boccia</h2><ul><li><b>BC1</b>: ném bằng tay hoặc chân, có trợ thủ.</li><li><b>BC2</b>: ném bằng tay, tự làm.</li><li><b>BC3</b>: dùng máng, có trợ thủ. </li><li><b>BC4</b>: liệt nặng do nguyên nhân khác, tự làm.</li></ul></section><section><h2>Luật boccia</h2><p>Ném quả bóng trắng, gọi là <b>jack</b>, ra trước. Mỗi bên <b>sáu quả</b>, đỏ hoặc xanh. Ai có bóng gần jack nhất thì thắng lượt. </p></section><section><h2>Ba nước hay của boccia</h2><ul><li><b>Đặt sát</b>: dán bóng vào jack. </li><li><b>Chặn đường</b>: để bóng nằm giữa jack và đối thủ. </li><li><b>Đẩy jack</b>: dời đích về phía mình. </li></ul></section><section><h2>Luật goalball</h2><p>Mỗi đội <b>ba người</b>, tất cả bịt mắt kín. Lăn quả bóng có <b>chuông</b> vào khung thành rộng chín mét bên kia. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Jack</b>: quả bóng trắng, là đích.</li><li><b>Bịt mắt</b>: ai cũng đeo, kể cả người mù hẳn.</li><li><b>Paralympic</b>: Olympic của người khuyết tật.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Boccia mạnh ở <b>Hàn Quốc, Thái Lan, Anh, Hồng Kông</b>. Goalball mạnh ở <b>Brazil, Nhật, Thổ Nhĩ Kỳ, Ukraine</b>.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Paralympic Los Angeles 2028</td><td>15–27/8/2028</td><td>Mỹ</td><td>kênh YouTube của Ủy ban Paralympic Quốc tế</td></tr><tr><td>ASEAN Para Games 14</td><td>sau SEA Games 34, năm 2027; ngày chưa thấy công bố</td><td>Malaysia</td><td>trang của ban tổ chức</td></tr><tr><td>Các buổi chơi boccia ở Hà Nội</td><td>hỏi câu lạc bộ</td><td>Hà Nội, Bắc Ninh, Hưng Yên, Đà Nẵng</td><td>trang của hội người bại não</td></tr></table></section><section><h2>Lời kết: trở lại cái máng dốc</h2><p>Người trợ thủ vẫn quay lưng. Vận động viên nhìn quả bóng trắng, và gật đầu. </p></section><div class="warn"><p><b>Lưu ý</b></p><ul><li>Hỏi trước khi giúp. Không đẩy xe lăn của ai khi chưa được đồng ý.</li><li>Người bại não nên hỏi bác sĩ hoặc kỹ thuật viên phục hồi chức năng về tư thế ngồi trước khi tập nhiều.</li><li>Goalball cho người mới: chỉ lăn bóng, đeo bảo vệ khuỷu và gối, sàn không vật cản.</li><li>Bịt mắt đi lại phải có người dẫn.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="boccia-goalball-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="disc-golf-cho-nguoi-moi.html"><b>Disc golf: tiếng xích</b><span>Thể thao · bãi cỏ · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Boccia ở Hà Nội: <a href="https://baovanhoa.vn/luot-bong-cua-minh.html" rel="noopener">Báo Văn Hóa</a> · Luật: <a href="https://en.wikipedia.org/wiki/Boccia" rel="noopener">Wikipedia, Boccia</a>, <a href="https://en.wikipedia.org/wiki/Goalball" rel="noopener">Goalball</a> · Paris 2024: <a href="https://www.japantimes.co.jp/paralympics/2024/09/06/japan-goalball-gold" rel="noopener">The Japan Times</a> · ASEAN Para Games 13: <a href="https://en.wikipedia.org/wiki/Boccia_at_the_2025_ASEAN_Para_Games" rel="noopener">Wikipedia</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/boccia-goalball.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-boccia-goalball.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

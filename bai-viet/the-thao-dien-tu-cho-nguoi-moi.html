@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/the-thao-dien-tu.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thể thao điện tử cho người mới và phụ huynh: đọc bản đồ, phản xạ, tập đúng, giữ sức khỏe | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Thể thao điện tử (esports) cho người mới và phụ huynh: năm vai trên bản đồ, vì sao năm thắng bốn, thử phản xạ, tập khác cày, giữ cổ tay và mắt, giao hẹn với con. Từ tấm vàng SEA Games 33.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Thể thao điện tử: còn mấy phút hết ván?">
+<meta property="og:description" content="Cho người cầm máy và người đứng ngoài cửa.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/the-thao-dien-tu-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/the-thao-dien-tu-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Thể thao điện tử: còn mấy phút hết ván?">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/the-thao-dien-tu-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/the-thao-dien-tu-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#khu-tro-choi">← Khu trò chơi</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Khu trò chơi · Cho người mới</span>
+    <h1>Thể thao điện tử: <em>còn mấy phút hết ván?</em></h1>
+    <p class="dek">Năm cô gái thắng cả mười ba ván, mang về tấm vàng đầu tiên. Bài này cho người chơi biết nhìn bản đồ trước khi bấm nút, và cho bố mẹ một câu hỏi hay hơn câu “sao chơi suốt thế”.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="the-thao-dien-tu-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Trên bản đồ, trước màn hình</h2><p>Dưới trái: hình phụ · Dưới phải: con số</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Bản đồ</span><button type="button" data-map="vitri" aria-pressed="true">▶ Năm vai</button><button type="button" data-map="giaotranh" aria-pressed="false" class="hot">▶ Năm đấu bốn</button><button type="button" data-map="muctieu" aria-pressed="false">▶ Kéo người đi</button></div><div class="row"><span class="lab">Thử</span><button type="button" data-act="phanxa" aria-pressed="false" class="hot">▶ Phản xạ của bạn</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="tuthe" aria-pressed="false">▶ Chỗ ngồi</button><button type="button" data-act="nhinxa" aria-pressed="false">▶ Mắt nghỉ</button><button type="button" data-act="chungket" aria-pressed="false" class="hot">▶ SEA Games 33</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Thể thao điện tử: năm người năm vai, đếm người trước khi giao tranh, nghỉ mắt 20 giây mỗi 20 phút, giao hẹn với con theo ván. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: mười ba ván</h2><p>Ngày 16/12/2025, Thái Lan. Năm cô gái Việt Nam ngồi thành một hàng, đeo tai nghe, mỗi người một chiếc điện thoại. Hai ngày, <b>mười ba ván, thắng cả mười ba</b>. </p></section><section><h2>Vẻ đẹp: năm người nghĩ cùng một lúc</h2><p>Nhìn ngoài thì rối: chớp nháy, chữ bay. Nhìn trên <b>bản đồ</b> thì thấy ngay: năm chấm nhỏ tản ra, rồi bỗng tụ lại đúng một chỗ. </p></section><section><h2>Thể thao điện tử là gì</h2><p>Chơi game <b>có luật thi đấu, có đội, có trọng tài, có giải</b>. Không phải cứ chơi game là thể thao điện tử, như đá bóng ngoài ngõ chưa phải là V-League.</p></section><section><h2>Đọc bản đồ trước, bấm nút sau</h2><p>Hai đội, ba con đường. Ai phá được <b>nhà chính</b> bên kia thì thắng. Chỉ thế. </p></section><section><h2>Tập, không phải cày</h2><p>Cày là chơi ván thứ mười để gỡ ván thứ chín. Tập là <b>một mục tiêu mỗi buổi</b>: hôm nay chỉ học đếm người.</p></section><section><h2>Phản xạ: nhanh tới đâu là đủ</h2><p>Thử ngay: màn hình xanh thì bấm. Phần lớn mọi người quanh <b>250 phần nghìn giây</b>. </p></section><section><h2>Cổ tay, mắt, giấc ngủ</h2><ul><li>Ngồi tựa lưng, khuỷu vuông góc. </li><li>Cứ 20 phút nhìn xa 20 giây. </li><li>Tắt máy một tiếng trước khi ngủ.</li></ul></section><section><h2>Thuật ngữ</h2><ul><li><b>Lính</b>: quân máy tự đi, hạ được thì có vàng.</li><li><b>Trụ</b>: tháp canh trên đường.</li><li><b>Gank</b>: kéo người tới úp sọt.</li></ul></section><section><h2>Cho bố mẹ đứng ngoài cửa</h2><ul><li>Hỏi “<b>còn mấy phút hết ván?</b>”, đừng rút điện. Bỏ giữa chừng là bỏ bốn người bạn.</li><li>Giao hẹn theo <b>ván</b>, không theo phút.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất: <b>Hàn Quốc, Trung Quốc</b>. Ở Việt Nam, Liên Quân Mobile và Liên Minh Huyền Thoại có giải quốc gia thường niên, xem miễn phí trên mạng.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>SEA Games 34, 13 nội dung</td><td>18–29/9/2027</td><td>Malaysia</td><td>VTV và nền tảng của ban tổ chức</td></tr><tr><td>Chung kết thế giới Liên Minh Huyền Thoại</td><td>cuối năm 2027; ngày chính thức chưa thấy công bố</td><td>Nagoya, Suwon, chung kết ở Seoul</td><td>kênh LoL Esports trên YouTube</td></tr><tr><td>Đấu Trường Danh Vọng (Liên Quân Mobile)</td><td>hằng năm; lịch 2027 chưa thấy công bố</td><td>Việt Nam</td><td>kênh Liên Quân Mobile trên YouTube</td></tr></table></section><section><h2>Lời kết: trở lại hàng ghế ấy</h2><p>Ván thứ mười ba xong. Năm chiếc điện thoại úp xuống bàn. Năm người quay sang ôm nhau. </p></section><div class="warn"><p><b>Lưu ý</b></p><ul><li>Trẻ em: chơi sau khi học, vận động và ngủ đủ (6–12 tuổi cần 9–12 tiếng, 13–18 tuổi cần 8–10 tiếng). Xem độ tuổi ghi trên từng trò.</li><li>Tê, đau cổ tay hay khuỷu quá một tuần: nghỉ và đi khám.</li><li>Không cho ai mật khẩu, mã xác nhận, dù họ bảo là bạn cùng đội. Không mua bán tài khoản.</li><li>Không cá cược. Dính vào cá cược là hết đường thi đấu.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="the-thao-dien-tu-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="boccia-goalball-cho-nguoi-moi.html"><b>Boccia và goalball: nghe và nhường</b><span>Thể thao · nhà thi đấu · cho người mới</span></a><a href="disc-golf-cho-nguoi-moi.html"><b>Disc golf: tiếng xích</b><span>Thể thao · bãi cỏ · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: SEA Games 33: <a href="https://cellphones.com.vn/sforum/doi-tuyen-nu-lien-quan-mobile-viet-nam-gianh-hcv-sea-games-33" rel="noopener">Sforum</a> · ASIAD 20: <a href="https://vtcnews.vn/esports-viet-nam-gianh-hai-huy-chuong-dong-tai-asiad-20-ar1043057.html" rel="noopener">VTC News</a> · Giờ tập, mắt, cổ tay: Mayo Clinic · Uzi, Faker: Fortune, 9/2026 · SEA Games 34: <a href="https://www.talkesport.com/news/esports/sea-games-2027-esports-13-medal-events/" rel="noopener">TalkEsport</a> · Chung kết thế giới 2027: <a href="https://rdy.gg/en/lol/news/worlds-2027-nagoya-suwon-seoul" rel="noopener">rdy.gg</a> · Giờ ngủ của trẻ: Viện Y học giấc ngủ Hoa Kỳ (AASM).</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/the-thao-dien-tu.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-the-thao-dien-tu.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
