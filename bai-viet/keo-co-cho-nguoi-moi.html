@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/keo-co.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kéo co cho người mới: luật, dáng ngả, nhịp, cách thắng | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Kéo co cho người mới: ngả người thay vì kéo bằng tay, vì sao đội bám đất tốt hơn thì thắng, giữ rồi mới kéo, tổ chức an toàn. Từ huy chương vàng SEA Games 33 ở Bangkok và kéo co ngồi Long Biên.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Kéo co: sợi dây đứng yên">
+<meta property="og:description" content="Kéo khỏe chưa chắc thắng. Bạn đang thi với mặt đất.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/keo-co-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/keo-co-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kéo co: sợi dây đứng yên">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/keo-co-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/keo-co-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-co">← Bãi cỏ</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Bãi cỏ · Cho người mới</span>
+    <h1>Kéo co: sợi dây <em>đứng yên</em></h1>
+    <p class="dek">Luật sư, sinh viên và một bác sĩ trẻ thắng chủ nhà Thái Lan 2 – 1. Bài này cho bạn so ba dáng kéo, nghe tám người thành một nhịp, và hiểu vì sao đứng im lại là lúc tốn sức nhất.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="keo-co-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Hai đội, một sợi dây</h2><p>Dưới trái: giữ được bao nhiêu theo góc ngả · Dưới phải: lực cả đội</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Dáng</span><button type="button" data-dang="thaplung" aria-pressed="false" class="hot">▶ Ngả thấp</button><button type="button" data-dang="dungthang" aria-pressed="false">▶ Đứng thẳng</button><button type="button" data-dang="ngoiloi" aria-pressed="false">▶ Gập rồi ngồi</button></div><div class="row"><span class="lab">Nhịp</span><button type="button" data-nhip="deunhip" aria-pressed="false">▶ Đều nhịp</button><button type="button" data-nhip="lechnhip" aria-pressed="false">▶ Lệch nhịp</button><button type="button" data-nhip="giu30" aria-pressed="false" class="hot">▶ Giữ rồi kéo</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="bangkok" aria-pressed="false" class="hot">▶ Bangkok 2025</button><button type="button" data-act="keongoi" aria-pressed="false">▶ Kéo co ngồi</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Kéo co: ngả cả người ra sau, lưng thẳng, bước theo nhịp hô, không bao giờ quấn dây vào tay. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: luật sư, sinh viên và một bác sĩ trẻ</h2><p>Bangkok, 16/12/2025. Lần đầu tiên kéo co có mặt ở SEA Games. Đội Việt Nam có người là luật sư, người là nhân viên văn phòng, có sinh viên, có một bác sĩ trẻ. Ban ngày đi làm, tối đi tập, hơn một năm trời.</p><p>Chung kết hỗn hợp, bốn nam bốn nữ, gặp chủ nhà Thái Lan. Thắng <b>2 – 1</b>. </p></section><section><h2>Vẻ đẹp: sợi dây đứng yên</h2><p>Khoảnh khắc hay nhất của kéo co là lúc sợi dây <b>không nhúc nhích</b>. Mười sáu người ngả hết mình về hai phía, mặt đỏ, và lá cờ ở giữa đứng im. </p></section><section><h2>Tổ chức một trận vui mà an toàn</h2><ul><li>Dây to, mềm, dài, cầm vừa tay. Đừng dùng dây phơi hay dây dù nhỏ.</li><li><b>Không quấn dây vào tay, vào người.</b></li><li>Xếp hai đội ngang cân, đừng xếp ngang số người.</li><li>Dọn sạch sỏi đá phía sau mỗi đội.</li></ul></section><section><h2>Luật: hai lượt thắng</h2><ul><li>Mỗi đội <b>8 người</b>, thi theo tổng cân nặng của cả đội.</li><li>Kéo đối thủ đi đủ <b>4 mét</b> là thắng một lượt (sân ngoài trời).</li><li>Thắng hai trong ba lượt là thắng trận. Sau mỗi lượt đổi sân.</li></ul><p> </p></section><section><h2>Dáng: ngả người, thẳng lưng</h2><p>Đừng kéo bằng tay. Tay chỉ là cái móc. Hãy <b>ngả cả người ra sau</b>, chân đạp xuống đất, lưng thẳng.  </p></section><section><h2>Nhịp: tám người thành một</h2><p>Đội mới hay giật mạnh ai nấy giật. Tám cú giật lệch nhau thì đối thủ chỉ phải đỡ từng cú một.  </p></section><section><h2>Sự thật: bạn thi với mặt đất</h2><p>Hai đầu một sợi dây căng luôn chịu lực gần bằng nhau. Vậy ai thắng? Đội nào <b>bám đất</b> tốt hơn. Kéo co thật ra là cuộc thi đẩy trái đất bằng chân. </p></section><section><h2>Kéo co làng: ngồi mà kéo</h2><p>Ở Long Biên, Hà Nội, hội đền Trấn Vũ có lối kéo co <b>ngồi</b>. Hai đội ngồi bệt dưới đất, chân co chân duỗi, sợi dây song luồn qua lỗ một cột gỗ. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Lượt</b>: một lần kéo từ lệnh tới lúc dây qua vạch.</li><li><b>Mỏ neo</b>: người cuối hàng.</li><li><b>Dấu giữa</b>: băng màu hoặc lá cờ ở giữa dây.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh ở châu Âu (Thụy Sĩ, Hà Lan, Anh, Ireland), và ở châu Á có <b>Đài Bắc Trung Hoa</b>, nơi kéo co trong nhà là môn học đường.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Hội đền Trấn Vũ</td><td>3/3 âm lịch, tức 9/4/2027</td><td>Long Biên, Hà Nội</td><td>tới tận nơi, xem kéo co ngồi</td></tr><tr><td>Vô địch thế giới ngoài trời</td><td>23 – 26/9/2027</td><td>Caorle, Ý</td><td>kênh YouTube của TWIF; lịch chi tiết chưa công bố</td></tr><tr><td>Hội khỏe Phù Đổng, hội thao địa phương</td><td>quanh năm</td><td>gần nhà bạn</td><td>xem miễn phí, có khi còn bị rủ vào kéo</td></tr></table></section><section><h2>Lời kết: trở lại Bangkok</h2><p>Tấm huy chương vàng ấy không nằm trong bảng tổng sắp. Hôm sau, người luật sư lại đi làm, người sinh viên lại đi học. </p></section><div class="warn"><p><b>Sợi dây căng là thứ nguy hiểm</b></p><ul><li>Tuyệt đối không quấn dây quanh bàn tay, cổ tay, hông. Dây siết lại có thể gãy, đứt ngón.</li><li>Đừng kéo hàng trăm người bằng dây không rõ sức chịu. Dây đứt bật lại rất mạnh.</li><li>Thua thì buông theo lệnh, đừng đột ngột thả tay: đội kia sẽ ngã ngửa cả hàng.</li><li>Đau lưng, thoát vị đĩa đệm, thoát vị bẹn, tăng huyết áp chưa ổn, có thai: hôm nay làm người hô.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="keo-co-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="day-gay-cho-nguoi-moi.html"><b>Đẩy gậy: hai người, một cây tre</b><span>Thể thao · bãi cỏ · cho người mới</span></a><a href="ban-no-cho-nguoi-moi.html"><b>Bắn nỏ: cái cuống lá ở hai mươi mét</b><span>Thể thao · bãi cỏ · cho người mới</span></a><a href="dua-thuyen-rong-cho-nguoi-moi.html"><b>Đua thuyền rồng: chín mươi phân</b><span>Thể thao · bến thuyền · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: SEA Games 33: <a href="https://thethaovanhoa.vn/keo-co-viet-nam-gat-hai-thanh-cong-o-sea-games-2025-hua-hen-tiem-nang-phat-trien-lon-20251217113446576.htm" rel="noopener">Thể thao &amp; Văn hóa</a>, <a href="https://kenh14.vn/keo-co-viet-nam-dung-do-thai-lan-cuc-khoc-liet-gianh-luon-huy-chuong-vang-sea-games-215251217103030631.chn" rel="noopener">Kênh 14</a> · Luật: <a href="https://tugofwar-twif.org/wp-content/uploads/2025/08/TWIF-Rules-Manual-2025-final-edition-II-1.pdf" rel="noopener">TWIF 2025</a> · Di sản: <a href="https://baovanhoa.vn/van-hoa/nghi-le-va-tro-choi-keo-co-mot-thap-ky-tu-hao-di-san-viet-nam-tren-ban-do-the-gioi-180739.html" rel="noopener">Báo Văn hóa</a> · Olympic 1908: <a href="https://en.wikipedia.org/wiki/Tug_of_war_at_the_1908_Summer_Olympics" rel="noopener">Wikipedia</a> · Giải 2027: <a href="https://tugofwar-twif.org/2026/09/12/2027-twif-world-outdoor-championships-caorle-italy/" rel="noopener">TWIF</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/keo-co.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-keo-co.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
