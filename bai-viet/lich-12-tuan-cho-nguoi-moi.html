@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/lich-12-tuan.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lịch tập thể hình 12 tuần: 3, 4 hoặc 5 buổi, số hiệp, tuần nhẹ, cách tăng tạ | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Lịch tập thể hình 12 tuần cho người đã tập vài tháng: chọn 3, 4 hay 5 buổi, sáu chặng, số hiệp cho từng nhóm cơ, khi nào tăng tạ, lỡ buổi thì làm sao, đo gì ở tuần 1 và tuần 12.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Lịch tập 12 tuần">
+<meta property="og:description" content="Viết cho người ở tuần thứ chín, không phải tuần đầu.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/lich-12-tuan-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/lich-12-tuan-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lịch tập 12 tuần">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/lich-12-tuan-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/lich-12-tuan-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#phong-tap">← Phòng tập</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể hình · Kế hoạch 12 tuần · Phòng tập</span>
+    <h1>Lịch tập 12 tuần: viết cho người ở <em>tuần thứ chín</em></h1>
+    <p class="dek">Ai cũng bắt đầu được. Hai mươi người thì một người đi hết. Bài này cho bạn cái lịch chịu được cả tuần bận, buổi lỡ và hôm chán, rồi nói rõ hôm nào tập gì, mấy hiệp, bao giờ thêm tạ.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="lich-12-tuan-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Tuần của bạn, và mười hai tuần</h2><p>Trên: bảy ngày, bấm vào từng ngày · Dưới: tổng số hiệp mỗi tuần</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Số buổi</span><button type="button" data-so="b3" aria-pressed="false">3 buổi</button><button type="button" data-so="b4" aria-pressed="true">4 buổi</button><button type="button" data-so="b5" aria-pressed="false">5 buổi</button></div><div class="row"><span class="lab">Chặng</span><button type="button" data-ch="c1" aria-pressed="true">Tuần 1 – 2</button><button type="button" data-ch="c2" aria-pressed="false">3 – 5</button><button type="button" data-ch="c3" aria-pressed="false">6, nhẹ</button><button type="button" data-ch="c4" aria-pressed="false">7 – 9</button><button type="button" data-ch="c5" aria-pressed="false">10 – 11</button><button type="button" data-ch="c6" aria-pressed="false">12, đo</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="nhomco" aria-pressed="false" class="hot">Hiệp mỗi nhóm cơ</button><button type="button" data-act="tangta" aria-pressed="false">▶ Khi nào thêm tạ</button><button type="button" data-act="lobuoi" aria-pressed="false">Lỡ một buổi</button><button type="button" data-act="nam2002" aria-pressed="false">▶ Năm 2002</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Lịch 12 tuần, bốn buổi: thứ Hai thân trên A, thứ Ba thân dưới A, thứ Năm thân trên B, thứ Sáu thân dưới B. Tuần 1–2 hai hiệp mỗi bài, tuần 3–5 ba hiệp, tuần 6 nhẹ, tuần 7–11 thêm một hiệp cho hai bài đầu, tuần 12 nhẹ và đo lại. Bật JavaScript để xem hình.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: bảy trăm năm mươi nghìn người bắt đầu</h2><p>Năm 2002, ở Mỹ, hơn <b>750.000 người</b> gửi thư xin bộ hồ sơ của một cuộc thi: thay đổi vóc dáng trong 12 tuần. Có giáo án, có thực đơn, có giải thưởng lớn. Mười hai tuần sau, chỉ khoảng <b>5%</b> đi hết. </p><p>Giáo án của họ không tệ. Chỉ là phần lớn mọi người dừng lại giữa đường.</p></section><section><h2>Vẻ đẹp: sóng, không phải dốc</h2><p>Nhìn hàng cột bên dưới hình: nó không leo thẳng lên. Nó <b>lên, lùi, lên cao hơn, rồi lùi</b>, như sóng. Người đi đường dài nào cũng đi như vậy. </p></section><section><h2>Chọn số buổi: ba, bốn hay năm?</h2><p>Chọn số buổi bạn đi được <b>cả trong tuần bận nhất</b>.</p><ul><li><b>Ba buổi</b>: mỗi buổi tập cả người. </li><li><b>Bốn buổi</b>: hai buổi thân trên, hai buổi thân dưới. Đa số nên chọn. </li><li><b>Năm buổi</b>: ngắn hơn, chia nhỏ hơn. </li></ul></section><section><h2>Lỡ buổi, ốm, đi công tác</h2><p>Lỡ một buổi: <b>dời, đừng bỏ, đừng gộp</b>. Buổi thứ Ba thành thứ Tư, cả dãy lùi một ngày. </p></section><section><h2>Lịch bốn buổi, viết ra giấy</h2><p><b>Thứ Hai, thân trên A</b>: đẩy ngực, chèo tạ, đẩy ghế dốc, kéo cáp xuống, nâng ngang, tay sau.</p><p><b>Thứ Ba, thân dưới A</b>: squat, cuốn đùi, đạp đùi, đá đùi, nhón gót, bụng.</p><p><b>Thứ Năm, thân trên B</b>: đẩy vai, kéo xà, ép cáp, chèo cáp, vai sau, tay trước, tay sau.</p><p><b>Thứ Sáu, thân dưới B</b>: hip thrust, deadlift chân gần thẳng, squat Bulgaria, cuốn đùi, nhón gót, treo nâng chân.</p> </section><section><h2>Khi nào thì thêm tạ?</h2><p>Khi <b>mọi hiệp</b> đều đạt số lần cao nhất trong khoảng. Ví dụ khoảng 6 – 10: đủ 10, 10, 10 thì buổi sau thêm nấc nhỏ nhất. </p></section><section><h2>Sáu chặng của mười hai tuần</h2><ul><li><b>Tuần 1 – 2</b>, làm quen. </li><li><b>Tuần 3 – 5</b>, xây. </li><li><b>Tuần 6</b>, nhẹ. </li><li><b>Tuần 7 – 9</b>, xây cao hơn. </li><li><b>Tuần 10 – 11</b>, gắng nhất. </li><li><b>Tuần 12</b>, nhẹ và đo lại. </li></ul></section><section><h2>Đo gì ở tuần 1 và tuần 12?</h2><ul><li>Một tấm ảnh trước, một sau, một ngang. Cùng chỗ, cùng đèn, cùng quần.</li><li>Vòng tay, vòng đùi, vòng bụng.</li><li>Cân nặng trung bình cả tuần.</li><li>Mức tạ của năm bài chính.</li></ul> </section><section><h2>Xong 12 tuần thì sao?</h2><p>Nghỉ vài ngày. Xem lại sổ và ảnh. Rồi làm lại 12 tuần nữa, bắt đầu với <b>mức tạ mới</b>. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Hiệp, lần</b>: 3 × 10 là ba hiệp, mỗi hiệp mười lần.</li><li><b>Chừa hai</b>: dừng khi còn làm được hai cái nữa.</li><li><b>Tuần nhẹ</b>: tuần bớt hiệp, bớt tạ để lại sức.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Kiểu “12 tuần đổi dáng” phổ biến khắp thế giới, từ phòng tập ở Mỹ tới các nhóm mạng ở Việt Nam. Muốn xem người ta chuẩn bị xa hơn 12 tuần thì xem các giải <b>thể hình</b>.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Arnold Sports Festival (thể hình, strongman, nhiều môn tạ)</td><td>4–7/3/2027</td><td>Columbus, Ohio, Mỹ</td><td>trang arnoldsports.com; tìm tên giải trên YouTube</td></tr><tr><td>Thể hình ở SEA Games 34</td><td>trong khoảng 18–29/9/2027</td><td>Malaysia</td><td>truyền hình và kênh thể thao trong nước; lịch từng nội dung công bố sau</td></tr><tr><td>Mr. Olympia</td><td>7–10/10/2027</td><td>Las Vegas, Mỹ</td><td>kênh chính thức của Mr. Olympia; truyền trực tiếp thường phải trả phí</td></tr><tr><td>Vô địch thể hình châu Á (WBPF)</td><td>2027, chưa công bố ngày</td><td>Việt Nam, dự kiến Quảng Ninh</td><td>xem tại chỗ</td></tr><tr><td>Vô địch thể hình thế giới (WBPF) lần 18</td><td>cuối 2027</td><td>Thimphu, Bhutan</td><td>trang của WBPF và báo thể thao trong nước</td></tr></table></section><section><h2>Lời kết: người ở tuần thứ chín</h2><p>Trong hai mươi người bắt đầu năm ấy, một người đi hết. Người đó chưa chắc khỏe nhất. Người đó chỉ vẫn tới phòng tập vào thứ Hai của tuần thứ chín. </p></section><div class="warn"><p><b>Lưu ý sức khỏe</b></p><ul><li>Lịch này cho người trưởng thành khỏe mạnh, đã biết động tác cơ bản. Chưa từng tập thì làm tám tuần đầu trước.</li><li>Bệnh tim, huyết áp cao, tiểu đường, đang mang thai, từng mổ xương khớp: hỏi bác sĩ trước.</li><li>Đau khớp kéo dài quá hai tuần, mất ngủ, tim lúc nghỉ nhanh hơn hẳn: chuyển sang tuần nhẹ ngay, không chờ tuần 6.</li><li>Đau ngực, khó thở, ngất: gọi 115.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="lich-12-tuan-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="nghi-12-tuan-cho-nguoi-moi.html"><b>Nghỉ ngơi 12 tuần: cơ lớn lên lúc bạn không làm gì</b><span>Thể hình · kế hoạch 12 tuần</span></a><a href="an-12-tuan-cho-nguoi-moi.html"><b>Thực đơn 12 tuần: bạn không phải nhà vô địch</b><span>Thể hình · kế hoạch 12 tuần</span></a><a href="tap-nguc-cho-nguoi-moi.html"><b>Tập ngực: nằm xuống, rồi đẩy</b><span>Thể hình · nhóm cơ</span></a><a href="tap-lung-cho-nguoi-moi.html"><b>Tập lưng: cùng chỗ, cùng đèn</b><span>Thể hình · nhóm cơ</span></a><a href="tap-vai-cho-nguoi-moi.html"><b>Tập vai: cú đẩy bị khai tử</b><span>Thể hình · nhóm cơ</span></a><a href="tap-tay-cho-nguoi-moi.html"><b>Tập tay: thứ đổi được</b><span>Thể hình · nhóm cơ</span></a><a href="tap-dui-cho-nguoi-moi.html"><b>Tập đùi và bắp chân: thêm một lần nữa</b><span>Thể hình · nhóm cơ</span></a><a href="tap-mong-cho-nguoi-moi.html"><b>Tập mông và đùi sau: động cơ phía sau</b><span>Thể hình · nhóm cơ</span></a><a href="tap-bung-cho-nguoi-moi.html"><b>Tập bụng: bốn mươi giây là đủ</b><span>Thể hình · nhóm cơ</span></a><a href="tap-ta-cho-nguoi-moi.html"><b>Tập tạ: năm động tác, tám tuần</b><span>Thể hình · chưa tập bao giờ thì đọc trước</span></a><a href="co-lon-len-the-nao.html"><b>Cơ lớn lên thế nào</b><span>Thể hình · hiểu cơ thể</span></a><a href="an-de-len-co.html"><b>Ăn để lên cơ</b><span>Thể hình · dinh dưỡng</span></a></div>
+    <div class="src">
+      <p>Nguồn: Cuộc thi 12 tuần, số người bỏ cuộc: <a href="https://www.outsideonline.com/health/training-performance/mr-big/" rel="noopener">Outside</a> · Nghiên cứu tra qua PubMed: cả người hay chia buổi <a href="https://doi.org/10.1519/JSC.0000000000004774" rel="noopener">Ramos-Campo 2024</a>, tần suất <a href="https://doi.org/10.1080/02640414.2018.1555906" rel="noopener">Schoenfeld 2019</a>, số hiệp <a href="https://doi.org/10.1007/s40279-025-02344-w" rel="noopener">Pelland 2025</a> · Danh sách bài, số hiệp và mức chừa do người viết xếp từ các nguồn trên.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/lich-12-tuan.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/phong-gym.js"></script>
+<script src="../js/guides/stage-lich-12-tuan.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

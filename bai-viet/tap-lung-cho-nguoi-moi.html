@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/tap-lung.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tập lưng cho người mới: kéo xà, chèo tạ, cách cảm nhận lưng, sửa lỗi | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Tập lưng xô cho người mới: kéo xà, kéo cáp xuống, chèo tạ, chèo cáp; nắm rộng hay hẹp, vì sao tập lưng mà mỏi tay, lộ trình tới cái xà đầu tiên, ba lỗi hay gặp, mỗi tuần mấy hiệp.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Tập lưng: cùng chỗ, cùng đèn">
+<meta property="og:description" content="Tập chỗ gương không cho bạn thấy.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/tap-lung-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/tap-lung-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tập lưng: cùng chỗ, cùng đèn">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/tap-lung-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/tap-lung-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#phong-tap">← Phòng tập</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể hình · Nhóm cơ · Phòng tập</span>
+    <h1>Tập lưng: <em>cùng chỗ, cùng đèn</em></h1>
+    <p class="dek">Lưng là chỗ gương không cho bạn thấy, nên hay bị quên. Bài này cho bạn thấy nó làm việc thế nào, vì sao cứ tập lưng là mỏi tay, và đường đi từ không tới một cái xà.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="tap-lung-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Trong phòng tập</h2><p>Trên: động tác · Dưới: cơ chính màu đỏ, cơ phụ màu vàng</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Bài tập</span><button type="button" data-bai="keoxa" aria-pressed="false">▶ Kéo xà</button><button type="button" data-bai="keoxo" aria-pressed="false">▶ Kéo cáp xuống</button><button type="button" data-bai="cheota" aria-pressed="true">▶ Chèo tạ</button><button type="button" data-bai="cheocap" aria-pressed="false">▶ Chèo cáp</button><button type="button" data-bai="keothang" aria-pressed="false">▶ Kéo thẳng tay</button><button type="button" data-bai="duoilung" aria-pressed="false">▶ Duỗi lưng</button></div><div class="row"><span class="lab">Lỗi hay gặp</span><button type="button" data-loi="lungcong" aria-pressed="false">▶ Lưng cong</button><button type="button" data-loi="giatnguoi" aria-pressed="false">▶ Giật người</button><button type="button" data-loi="xanua" aria-pressed="false">▶ Xà nửa đường</button></div><div class="row"><span class="lab">Thí nghiệm, chuyện kể</span><button type="button" data-act="tayrong" aria-pressed="false" class="hot">▶ Nắm rộng hay hẹp?</button><button type="button" data-act="yates" aria-pressed="false">▶ Mùa thu 1993</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Tập lưng: một bài kéo xuống (xà, cáp) và một bài chèo mỗi buổi; kéo khuỷu về túi quần sau, lưng phẳng, thả hết tay; số hiệp kéo ít nhất bằng số hiệp đẩy. Bật JavaScript để xem hình.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: một bóng đèn, một người quay lưng lại</h2><p>Mùa thu 1993, ở một phòng tập dưới tầng hầm tại Birmingham, Anh, Dorian Yates vừa tập xong. Anh đứng vào đúng chỗ đã đứng năm ngoái, dưới <b>đúng một bóng đèn</b>, để người bạn chụp mấy tấm đen trắng. Chụp để so với chính mình. </p><p>Lưng là chỗ gương không cho bạn thấy. Người ta tập nó bằng cảm giác, và bằng ảnh.</p></section><section><h2>Vẻ đẹp: đôi cánh gập</h2><p>Hai bên lưng có hai tấm cơ lớn, xòe từ nách xuống thắt lưng như <b>đôi cánh gập</b>. Chúng rộng ra thì eo trông nhỏ lại, dù eo chẳng đổi gì. </p></section><section><h2>Lưng gồm những gì?</h2><p>Ba phần:</p><ul><li><b>Cơ xô</b>: hai tấm lớn hai bên. Kéo tay <b>xuống</b>. </li><li><b>Lưng giữa</b>: giữa hai bả vai. Kéo tay <b>về sau</b>. </li><li><b>Lưng dưới</b>: hai cột dọc xương sống. Giữ thân <b>không gập</b>. </li></ul></section><section><h2>Tập lưng mà chỉ thấy mỏi tay</h2><p>Ai mới tập cũng gặp. Mẹo: quên bàn tay đi. Hãy nghĩ mình đang <b>kéo khuỷu tay vào túi quần sau</b>. </p></section><section><h2>Mỗi tuần bao nhiêu là đủ?</h2><p>Hai buổi một tuần, mỗi buổi <b>một bài kéo xuống và một bài chèo</b>. Nhớ câu này: đẩy bao nhiêu hiệp thì kéo ít nhất bấy nhiêu.  </p></section><section><h2>Sáu bài, chọn ba</h2><ul><li><b>Kéo xà</b>, chưa kéo nổi thì <b>kéo cáp xuống</b>.  </li><li><b>Chèo tạ</b> hoặc <b>chèo cáp ngồi</b>.  </li><li><b>Kéo cáp thẳng tay</b>. </li><li><b>Duỗi lưng</b>. </li></ul></section><section><h2>Ba lỗi hay gặp</h2><ul><li><b>Lưng tròn khi chèo.</b> </li><li><b>Giật cả người.</b> </li><li><b>Kéo xà nửa đường.</b> </li></ul><p>Cả ba có chung một thuốc chữa: bớt tạ, hoặc làm bản dễ hơn.</p></section><section><h2>Nắm rộng hay nắm hẹp?</h2><p>Nắm chỗ nào thấy dễ chịu. Rộng hơn vai một chút là ổn cho hầu hết mọi người. Nắm thật rộng <b>không</b> làm lưng rộng hơn. </p></section><section><h2>Từ không tới một cái xà</h2><p>Chưa kéo nổi cái nào? Làm ngược: đứng lên ghế, bắt đầu ở <b>trên cùng</b>, rồi thả xuống thật chậm trong 5 giây. Ba tới năm cái là đủ một hiệp. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Cơ xô</b>: tấm cơ lớn hai bên lưng.</li><li><b>Chèo</b>: mọi bài kéo tạ từ trước về phía bụng.</li><li><b>Bả vai</b>: hai tấm xương hình tam giác sau vai.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Kéo xà có ở mọi công viên. Còn lưng để ngắm thì ở sân khấu <b>thể hình</b>: chờ lúc cả hàng thí sinh quay lưng lại.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Arnold Sports Festival (thể hình, strongman, nhiều môn tạ)</td><td>4–7/3/2027</td><td>Columbus, Ohio, Mỹ</td><td>trang arnoldsports.com; tìm tên giải trên YouTube</td></tr><tr><td>Thể hình ở SEA Games 34</td><td>trong khoảng 18–29/9/2027</td><td>Malaysia</td><td>truyền hình và kênh thể thao trong nước; lịch từng nội dung công bố sau</td></tr><tr><td>Mr. Olympia</td><td>7–10/10/2027</td><td>Las Vegas, Mỹ</td><td>kênh chính thức của Mr. Olympia; truyền trực tiếp thường phải trả phí</td></tr><tr><td>Vô địch thể hình châu Á (WBPF)</td><td>2027, chưa công bố ngày</td><td>Việt Nam, dự kiến Quảng Ninh</td><td>xem tại chỗ</td></tr><tr><td>Vô địch thể hình thế giới (WBPF) lần 18</td><td>cuối 2027</td><td>Thimphu, Bhutan</td><td>trang của WBPF và báo thể thao trong nước</td></tr></table></section><section><h2>Lời kết: cùng chỗ, cùng đèn</h2><p>Yates không chụp ảnh để khoe. Anh chụp để biết năm nay hơn năm ngoái chỗ nào. Bạn cũng làm thế được: cùng một góc nhà, cùng một bóng đèn, mỗi tháng một tấm. </p></section><div class="warn"><p><b>Lưu ý sức khỏe</b></p><ul><li>Đau lưng lan xuống chân, tê bàn chân, yếu chân: không tập, đi khám. Kèm bí tiểu hoặc tê vùng yên ngựa: đi cấp cứu ngay.</li><li>Thoát vị đĩa đệm, loãng xương, mới mổ cột sống: hỏi bác sĩ hoặc chuyên viên vật lý trị liệu trước.</li><li>Kéo xà: kiểm tra xà bắt chắc chưa. Xuống bằng ghế, đừng buông tay nhảy xuống.</li><li>Đau nhói khớp vai khi treo người: đổi sang kéo cáp.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="tap-lung-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="tap-vai-cho-nguoi-moi.html"><b>Tập vai: cú đẩy bị khai tử</b><span>Thể hình · nhóm cơ</span></a><a href="tap-tay-cho-nguoi-moi.html"><b>Tập tay: thứ đổi được</b><span>Thể hình · nhóm cơ</span></a><a href="tap-dui-cho-nguoi-moi.html"><b>Tập đùi và bắp chân: thêm một lần nữa</b><span>Thể hình · nhóm cơ</span></a><a href="tap-mong-cho-nguoi-moi.html"><b>Tập mông và đùi sau: động cơ phía sau</b><span>Thể hình · nhóm cơ</span></a><a href="tap-bung-cho-nguoi-moi.html"><b>Tập bụng: bốn mươi giây là đủ</b><span>Thể hình · nhóm cơ</span></a><a href="lich-12-tuan-cho-nguoi-moi.html"><b>Lịch tập 12 tuần: viết cho người ở tuần thứ chín</b><span>Thể hình · kế hoạch 12 tuần</span></a><a href="nghi-12-tuan-cho-nguoi-moi.html"><b>Nghỉ ngơi 12 tuần: cơ lớn lên lúc bạn không làm gì</b><span>Thể hình · kế hoạch 12 tuần</span></a><a href="an-12-tuan-cho-nguoi-moi.html"><b>Thực đơn 12 tuần: bạn không phải nhà vô địch</b><span>Thể hình · kế hoạch 12 tuần</span></a><a href="tap-nguc-cho-nguoi-moi.html"><b>Tập ngực: nằm xuống, rồi đẩy</b><span>Thể hình · nhóm cơ</span></a><a href="tap-ta-cho-nguoi-moi.html"><b>Tập tạ: năm động tác, tám tuần</b><span>Thể hình · chưa tập bao giờ thì đọc trước</span></a><a href="co-lon-len-the-nao.html"><b>Cơ lớn lên thế nào</b><span>Thể hình · hiểu cơ thể</span></a><a href="an-de-len-co.html"><b>Ăn để lên cơ</b><span>Thể hình · dinh dưỡng</span></a></div>
+    <div class="src">
+      <p>Nguồn: Ảnh Dorian Yates 1993: <a href="https://www.bodybuilding.com/fun/dorian_yates_interview_1993_gym_shots.htm" rel="noopener">Bodybuilding.com</a> · Sổ tập: <a href="https://generationiron.com/dorian-yates-training-journal/" rel="noopener">Generation Iron</a> · Bề rộng tay cầm: <a href="https://doi.org/10.1097/JSC.0000000000000232" rel="noopener">Andersen 2014</a>, <a href="https://doi.org/10.1519/JSC.0b013e3181ddb0ab" rel="noopener">Lusk 2010</a> (PubMed) · Liều tập: <a href="https://doi.org/10.1007/s40279-025-02344-w" rel="noopener">Pelland và cộng sự, 2025</a> (PubMed).</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/tap-lung.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/phong-gym.js"></script>
+<script src="../js/guides/stage-tap-lung.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -63,6 +63,10 @@ for _s, _x in [('bong-ro', TRUNG), ('bong-ban', THAN), ('quyen-anh', TRUNG), ('t
                ('powerlifting', TRUNG), ('bong-go', TRUNG), ('di-bo-duong-rung', TRUNG), ('sambo-kurash', TRUNG)]:
     M[_s + '-cho-nguoi-moi'] = VD + _x
 M['co-tuong-cho-nguoi-moi'] = M['co-vua-cho-nguoi-moi'] = None  # đã có trong HTML
+# loạt tập thể hình: nhóm cơ và kế hoạch 12 tuần (tools/bai_the_hinh.py)
+for _s, _x in [('tap-nguc', TRUNG), ('tap-lung', THAN), ('tap-vai', THAN), ('tap-tay', TRUNG), ('tap-dui', THAN), ('tap-mong', TRUNG), ('tap-bung', THAN), ('lich-12-tuan', THAN), ('an-12-tuan', TRUNG)]:
+    M[_s + '-cho-nguoi-moi'] = VD + _x
+M['nghi-12-tuan-cho-nguoi-moi'] = 'Khó ngủ sau ngày dài? Thử <a href="'+G+'bai-viet/tho-4-7-8-truoc-khi-ngu.html" rel="noopener">thở 4-7-8 trước khi ngủ</a> ở Gieo Mầm Sức Khỏe.' + THAN
 
 def html(slug):
     x = M.get(slug)

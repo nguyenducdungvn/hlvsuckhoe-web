@@ -15,7 +15,7 @@ Từ bản 3.0.0, trang chủ là **tổ hợp thể thao – văn hoá**: bấm
 | Trường đua | `#truong-dua` | dua-mo-to, dua-o-to, xe-dap-duong-truong, xe-dap-long-chao |
 | Bãi cỏ | `#san-co` | ban-cung, cuoi-ngua, bi-sat |
 | Bến thuyền | `#ben-thuyen` | dua-thuyen-buom, dua-thuyen |
-| Phòng tập | `#phong-tap` | the-hinh, tap-ta, co-lon-len-the-nao, an-de-len-co, the-hinh-sach-va-duong-tat |
+| Phòng tập | `#phong-tap` | the-hinh, tap-ta, co-lon-len-the-nao, an-de-len-co, the-hinh-sach-va-duong-tat, lich-12-tuan, nghi-12-tuan, an-12-tuan, tap-nguc, tap-lung, tap-vai, tap-tay, tap-dui, tap-mong, tap-bung |
 | Sân điền kinh | `#san-dien-kinh` | day-ta, nem-dia, nem-lao, nem-ta-xich, nhay-sao, nhay-cao, nhay-xa, nhay-ba-buoc |
 | Đường chạy – chạy, marathon, trước khi vào sân, NhịpKhỏe | `#duong-chay` | chay-cac-cu-ly, marathon-cac-cu-ly, khoi-dong-va-gian-co |
 | Nhà hát | `#nha-hat` | nhac-co-dien, dem-guitar, sang-tac + 20 bài hát |
@@ -29,6 +29,7 @@ Từ bản 3.0.0, trang chủ là **tổ hợp thể thao – văn hoá**: bấm
 - Bản 2.9.0 (căn phòng mỗi ngày) vẫn còn trong lịch sử git và các tệp `css/home.css`, `js/home.js`.
 
 ## Phiên bản (mới)
+- **3.32.0** (22/12/2026): loạt tập thể hình, mười bài ở Phòng tập – bảy nhóm cơ (ngực, lưng, vai, tay, đùi, mông, bụng) và ba bài kế hoạch 12 tuần (**lịch tập**, **nghỉ ngơi**, **thực đơn**). Khai trang ở tools/bai_the_hinh.py, hình người và bản đồ cơ dùng chung js/guides/phong-gym.js.
 - **3.31.0** (22/12/2026): bốn bài mới – **Powerlifting** (Phòng tập), **Bóng gỗ** (Bãi cỏ), **Đi bộ đường rừng** (Núi và biển), **Sambo và kurash** (Võ đường).
 - **3.30.0** (22/12/2026): bốn bài mới – **Bóng chuyền hơi**, **Korfball** (Nhà thi đấu), **Mô tô nước** (Bến thuyền), **Cổ vũ thể thao** (Phòng tập).
 - **3.29.0** (22/12/2026): bốn bài mới – **Thể thao điện tử**, **Cờ caro** (Khu trò chơi), **Boccia và goalball** (Nhà thi đấu), **Disc golf** (Bãi cỏ).
