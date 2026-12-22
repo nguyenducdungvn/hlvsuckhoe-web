@@ -25,6 +25,9 @@ M['luot-song-cho-nguoi-moi'] = VD + TRUNG
 # 13 bài bản 3.4.0
 for _s, _x in [('bong-nem', TRUNG), ('bong-bau-duc-my', TRUNG), ('khuc-con-cau', THAN), ('bi-sat', THAN), ('ban-cung', THAN), ('cuoi-ngua', THAN), ('truot-tuyet', THAN), ('chay-cac-cu-ly', TRUNG), ('marathon-cac-cu-ly', TRUNG), ('dua-mo-to', THAN), ('dua-o-to', THAN), ('dua-thuyen-buom', TRUNG), ('dua-thuyen', TRUNG)]:
     M[_s + '-cho-nguoi-moi'] = VD + _x
+# loạt điền kinh bản 3.6.0
+for _s, _x in [('day-ta', THAN), ('nem-dia', TRUNG), ('nem-lao', THAN), ('nem-ta-xich', TRUNG), ('nhay-sao', THAN), ('nhay-cao', TRUNG), ('nhay-xa', TRUNG), ('nhay-ba-buoc', TRUNG)]:
+    M[_s + '-cho-nguoi-moi'] = VD + _x
 # loạt thể hình bản 3.5.0
 M['the-hinh-cho-nguoi-moi'] = VD + THAN
 M['tap-ta-cho-nguoi-moi'] = VD + THAN

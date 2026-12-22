@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/nem-dia.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ném đĩa cho người mới: làm bạn với gió ngược | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Ném đĩa cho người chưa biết gì: vì sao ngược gió lại bay xa hơn, xoay một vòng rưỡi, đĩa phẳng và đĩa ngửa, hình quạt 34,92 độ. Alekna ném 75,56 mét ở Ramona năm 2025. Kỷ lục thế giới, Việt Nam và cách tập với đĩa cao su.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ném đĩa: làm bạn với gió ngược">
+<meta property="og:description" content="Đổi hướng gió, nghiêng chiếc đĩa, xem vì sao ném ngược gió lại xa hơn sáu mét.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/nem-dia-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/nem-dia-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ném đĩa: làm bạn với gió ngược">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/nem-dia-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/nem-dia-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-dien-kinh">← Sân điền kinh</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Điền kinh · Cho người mới</span>
+    <h1>Ném đĩa: làm bạn với <em>gió ngược</em></h1>
+    <p class="dek">Kỷ lục thế giới được lập trên một cánh đồng, vì ở đó gió thổi ngược. Bài này cho bạn đổi hướng gió, nghiêng chiếc đĩa, xem nó bay như cánh diều, rồi tự quyết định kỷ lục ấy có công bằng không.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 7–14 phút</span></div>
+    <div class="post-actions" data-slug="nem-dia-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Bãi ném đĩa, nhìn ngang và nhìn từ trên</h2><p>Độ dài đúng tỉ lệ · lực nâng và sức cản tính gần đúng · gió 8 m/s</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Gió</span><button type="button" data-gio="nguoc" aria-pressed="false">▶ Ngược gió</button><button type="button" data-gio="lang" aria-pressed="true">▶ Lặng gió</button><button type="button" data-gio="xuoi" aria-pressed="false">▶ Xuôi gió</button></div><div class="row"><span class="lab">Chiếc đĩa</span><button type="button" data-the="phang" aria-pressed="true">Phẳng</button><button type="button" data-the="ngua" aria-pressed="false" class="hot">▶ Ngửa quá tay</button></div><div class="row"><span class="lab">Luật</span><button type="button" data-act="quat" aria-pressed="false" class="hot">▶ Buông lệch, ngoài quạt</button></div><div class="row"><span class="lab">Ramona 2025</span><button type="button" data-act="ramona" aria-pressed="false" class="hot">▶ Sáu quả của Alekna</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Ném đĩa: xoay một vòng rưỡi trong vòng tròn 2,50 m. Đĩa nam 2 kg, nữ 1 kg, phải rơi trong hình quạt 34,92 độ. Gió ngược vừa phải nâng đĩa bay xa hơn. Bật JavaScript để xem minh họa.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: cánh đồng lộng gió ở Oklahoma</h2><p>Ngày 13/4/2025, ở một bãi ném giữa đồng cỏ thị trấn Ramona, nước Mỹ. Không khán đài, không mái che, chỉ có gió. Mykolas Alekna, 22 tuổi, ném chiếc đĩa hai ký đi <b>75,56 mét</b>. </p></section><section><h2>Vẻ đẹp: bức tượng biết chuyển động</h2><p>Bạn đã thấy môn này trước khi biết tên nó: bức tượng người ném đĩa của Myron, làm cách đây gần hai nghìn năm trăm năm. Người Hy Lạp thấy ở đó cơ thể đẹp nhất ngay <b>trước</b> khi nó bung ra.</p></section><section><h2>Vì sao thích gió ngược</h2><p>Chiếc đĩa là một cái <b>cánh</b>. Gió thổi ngược làm không khí lùa qua cánh nhanh hơn, và nâng nó lên lâu hơn. Giống diều: phải chạy ngược gió diều mới lên.  </p></section><section><h2>Một vòng rưỡi</h2><p>Đứng quay lưng về hướng ném. Vung đĩa, xoay một vòng rưỡi trên hai chân thay nhau, rồi buông. Đĩa rời tay qua <b>ngón trỏ</b>, nên nó tự quay. </p></section><section><h2>Luật: vòng, lồng, hình quạt</h2><ul><li>Vòng ném rộng <b>2,50 m</b>, có lồng lưới bao quanh.</li><li>Đĩa nam 2 kg, nữ 1 kg.</li><li>Đĩa phải rơi trong hình quạt. </li></ul></section><section><h2>Xa tới đâu</h2><table><tr><th></th><th>Thế giới</th><th>Việt Nam</th></tr><tr><td>Nam, 2 kg</td><td>75,56 m</td><td>55,17 m</td></tr><tr><td>Nữ, 1 kg</td><td>76,80 m</td><td>*</td></tr></table><p>* Lê Thị Cẩm Dung ném 49,34 m, huy chương đồng SEA Games 33. Kỷ lục nam là của Đỗ Tấn Trưởng, năm 2019.</p></section><section><h2>Muốn thử: chiếc đĩa mềm</h2><p>Bắt đầu bằng <b>đĩa cao su</b> 600 g tới 1 kg, trên bãi cỏ rộng, không ai đứng trước. Đứng ngang, vung tay thẳng, buông ở ngang vai. Chỉ cần đĩa quay đều, chưa cần xa. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Vành đĩa</b>: viền kim loại, chỗ ngón tay móc vào.</li><li><b>Lồng ném</b>: lưới chữ U che ba phía.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Nam mạnh nhất là <b>Lithuania, Thụy Điển, Đức, Úc, Jamaica</b>; nữ là <b>Mỹ</b> với Valarie Allman. Ở <b>Việt Nam</b>, ném đĩa tập nhiều ở các trung tâm thể thao tỉnh và Đại hội Thể thao toàn quốc.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Các giải ném ở Ramona</td><td>tháng 4 hằng năm</td><td>Oklahoma, Mỹ</td><td>phát trực tuyến; tìm “Oklahoma Throws Series”</td></tr><tr><td>Diamond League</td><td>tháng 5 – 8/2027</td><td>nhiều thành phố</td><td>YouTube chính thức có đoạn hay; đài có bản quyền</td></tr><tr><td>Vô địch thế giới</td><td>11–19/9/2027</td><td>Bắc Kinh, giờ gần giống Việt Nam</td><td>đài có bản quyền; kênh YouTube “World Athletics”</td></tr><tr><td>SEA Games 34</td><td>18–29/9/2027</td><td>Malaysia</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Olympic Los Angeles</td><td>tháng 7/2028</td><td>Mỹ</td><td>kênh YouTube “Olympics”; đài có bản quyền</td></tr></table></section><section><h2>Lời kết: trở lại cánh đồng</h2><p>Sáu quả của Alekna hôm ấy: quả ngắn nhất cũng 70,32 mét. Không phải một cơn gió may. </p></section><div class="warn"><p><b>Trước khi ném</b></p><ul><li>Chỉ ném khi phía trước và <b>hai bên</b> trống người. Đĩa tuột tay bay ngang rất hay gặp.</li><li>Người xem đứng sau lồng lưới, không dựa vào lưới.</li><li>Đi nhặt đĩa cùng lúc, đi bộ, không ném trả lại.</li><li>Đĩa trúng đầu: để nạn nhân nằm yên, theo dõi tỉnh táo, gọi 115.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="nem-dia-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="day-ta-cho-nguoi-moi.html"><b>Đẩy tạ: ba người trong một xăng-ti-mét</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nem-lao-cho-nguoi-moi.html"><b>Ném lao: cú ném làm đổi luật</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nem-ta-xich-cho-nguoi-moi.html"><b>Ném tạ xích: ôm quả tạ mà xoay</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-sao-cho-nguoi-moi.html"><b>Nhảy sào: mỗi lần một xăng-ti-mét</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-cao-cho-nguoi-moi.html"><b>Nhảy cao: chàng trai quay lưng lại</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-xa-cho-nguoi-moi.html"><b>Nhảy xa: loạt nhảy hay nhất vẫn thua</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-ba-buoc-cho-nguoi-moi.html"><b>Nhảy ba bước: hai kỷ lục trong hai mươi phút</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="chay-cac-cu-ly-cho-nguoi-moi.html"><b>Chạy các cự ly: năm phần nghìn giây</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="tap-ta-cho-nguoi-moi.html"><b>Tập tạ: năm động tác, tám tuần</b><span>Thể hình · tập luyện · cho người mới</span></a></div>
+    <div class="src">
+      <p>Nguồn: Ramona 13/4/2025: <a href="https://trackandfieldnews.com/?p=126111" rel="noopener">Track & Field News</a>, <a href="https://global.espn.com/olympics/story/_/id/44728472/record-breaking-discus-event-dismissed-weather-doping" rel="noopener">ESPN</a> · Luật: World Athletics · Kỷ lục thế giới và Việt Nam: World Athletics, <a href="https://en.wikipedia.org/wiki/List_of_world_records_in_athletics" rel="noopener">Wikipedia</a>, báo chí trong nước (xem 12/2026). Hệ số khí động trong hình là số gần đúng, đường bay là mô hình, không phải số đo một cú ném thật.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/nem-dia.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-dien-kinh.js"></script>
+<script src="../js/guides/stage-nem-dia.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

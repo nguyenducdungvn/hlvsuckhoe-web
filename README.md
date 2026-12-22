@@ -15,6 +15,7 @@ Từ bản 3.0.0, trang chủ là **tổ hợp thể thao – văn hoá**: bấm
 | Bãi cỏ | `#san-co` | ban-cung, cuoi-ngua, bi-sat |
 | Bến thuyền | `#ben-thuyen` | dua-thuyen-buom, dua-thuyen |
 | Phòng tập | `#phong-tap` | the-hinh, tap-ta, co-lon-len-the-nao, an-de-len-co, the-hinh-sach-va-duong-tat |
+| Sân điền kinh | `#san-dien-kinh` | day-ta, nem-dia, nem-lao, nem-ta-xich, nhay-sao, nhay-cao, nhay-xa, nhay-ba-buoc |
 | Đường chạy – chạy, marathon, trước khi vào sân, NhịpKhỏe | `#duong-chay` | chay-cac-cu-ly, marathon-cac-cu-ly, khoi-dong-va-gian-co |
 | Nhà hát | `#nha-hat` | nhac-co-dien, dem-guitar, sang-tac + 20 bài hát |
 | Phòng tranh, Sân khấu múa, Du lịch | `#phong-tranh`, `#san-khau`, `#du-lich` | hoi-hoa, ba-le, mua-dan-gian, khieu-vu-the-thao |
@@ -28,6 +29,7 @@ Từ bản 3.0.0, trang chủ là **tổ hợp thể thao – văn hoá**: bấm
 
 ## Phiên bản (mới)
 - **3.7.0** (22/12/2026): mười bài đầu của loạt **các môn Olympic còn thiếu** – **Bóng rổ**, **Bóng bàn** (Nhà thi đấu); **Quyền Anh**, **Taekwondo**, **Judo**, **Vật**, **Đấu kiếm** (khu mới **Võ đường**, `#vo-duong`); **Cử tạ**, **Thể dục dụng cụ** (Phòng tập); **Bắn súng** (Bãi cỏ). Trang của loạt này khai ở `tools/bai_olympic.py`, `make_guides.py` tự nạp. Hình người có khớp dùng chung: `js/guides/nguoi-khop.js`.
+- **3.6.0** (22/12/2026): khu mới **Sân điền kinh** (`#san-dien-kinh`) với tám bài: **Đẩy tạ**, **Ném đĩa**, **Ném lao**, **Ném tạ xích**, **Nhảy sào**, **Nhảy cao**, **Nhảy xa**, **Nhảy ba bước**. Khung chung `js/guides/stage-dien-kinh.js` (hình người khớp nối, đường bay có sức cản, thước so thành tích), nạp sau `stage-chung.js`; `pre=` trong `make_guides.py` nay nhận nhiều tệp cách nhau bằng dấu cách.
 - **3.5.0** (22/12/2026): khu mới **Phòng tập** (`#phong-tap`) với năm bài: **Thể hình thi đấu**, **Tập tạ**, **Cơ lớn lên thế nào**, **Ăn để lên cơ**, **Thể hình sạch và cái giá của đường tắt**. `stage-chung.js` thêm tùy chọn `chuaCho`: nhãn kết luận có chỗ riêng, không che tiêu đề hình.
 - **3.4.0** (22/12/2026): mười ba bài mới – **Bóng ném**, **Football kiểu Mỹ**, **Khúc côn cầu**, **Trượt tuyết**, **Chạy các cự ly**, **Marathon các cự ly**, **Bắn cung**, **Cưỡi ngựa**, **Bi sắt**, **Đua mô tô**, **Đua ô tô**, **Đua thuyền buồm**, **Đua thuyền**; ba khu mới **Trường đua** (`#truong-dua`), **Bãi cỏ** (`#san-co`), **Bến thuyền** (`#ben-thuyen`). Khung `stage-chung.js` thêm phim có tốc độ chậm (`K.movie`), hình người (`K.actor`), mũi tên và nút trong bài gọi thẳng nút dưới sân (`K.cueButtons`).
 - **3.3.0** (22/12/2026): năm bài mới – **Tennis** (Nhà thi đấu), **Khiêu vũ thể thao** (Sân khấu múa), **Nhảy cầu** (Bể bơi), **Dù lượn** và **Lướt sóng** (khu mới **Núi và biển**, `#nui-bien`). Năm sân minh họa dùng chung khung `js/guides/stage-chung.js` (nạp trước sân bằng `pre=` trong `make_guides.py`). Nút chọn môn `data-sw` nay đổi thẻ luật trong đúng tòa nhà chứa nó.
@@ -51,7 +53,7 @@ Trang chủ dạng **"Căn phòng mỗi ngày"** (từ 2.0.0): một căn phòng
 - Ứng dụng Xưởng kính thiên văn: **https://thienvan.hlvsuckhoe.com/** (repo `xuong-kinh-thien-van`)
 - Ứng dụng Tôi & Gia Đình: https://giadinh.hlvsuckhoe.com/ (repo `giadinh`)
 - Phù thủy Phân kim: https://phankim.hlvsuckhoe.com/ (repo `phu-thuy-phan-kim`)
-- The Invisible Flaw: https://hvflaw.hlvsuckhoe.com/ (repo `the_invisible_flaw`)
+- The Invisible Flaw: https://ndtvn.com/tro-choi/invisible-flaw/ (repo `ndtvn-web`; địa chỉ cũ hvflaw.hlvsuckhoe.com chuyển hướng sang đây)
 - Kiểm Đếm Ca Đêm: https://kiemdem.hlvsuckhoe.com/ (repo `kiem-dem-ca-dem`)
 - Kiểm Đếm Ca Đêm · Mùa 2: https://kiemdem2.hlvsuckhoe.com/ (repo `kiem-dem-mua-2`)
 - Liên hệ: nddzungx@gmail.com

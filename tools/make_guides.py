@@ -58,6 +58,20 @@ GYM_350 = [
 def doc_tiep_gym(slug):
     return [m for m in GYM_350 if m[0] != slug] + [MOI_340[7], MOI_340[8], SPORT_MORE[0]]
 
+# Loạt điền kinh bản 3.6.0 (22/12/2026), khu "Sân điền kinh". doc_tiep_dk(slug): bảy bài còn lại trong loạt + hai bài gần gũi.
+DK_360 = [
+  ('day-ta-cho-nguoi-moi', 'Đẩy tạ: ba người trong một xăng-ti-mét', 'Thể thao · điền kinh · cho người mới'),
+  ('nem-dia-cho-nguoi-moi', 'Ném đĩa: làm bạn với gió ngược', 'Thể thao · điền kinh · cho người mới'),
+  ('nem-lao-cho-nguoi-moi', 'Ném lao: cú ném làm đổi luật', 'Thể thao · điền kinh · cho người mới'),
+  ('nem-ta-xich-cho-nguoi-moi', 'Ném tạ xích: ôm quả tạ mà xoay', 'Thể thao · điền kinh · cho người mới'),
+  ('nhay-sao-cho-nguoi-moi', 'Nhảy sào: mỗi lần một xăng-ti-mét', 'Thể thao · điền kinh · cho người mới'),
+  ('nhay-cao-cho-nguoi-moi', 'Nhảy cao: chàng trai quay lưng lại', 'Thể thao · điền kinh · cho người mới'),
+  ('nhay-xa-cho-nguoi-moi', 'Nhảy xa: loạt nhảy hay nhất vẫn thua', 'Thể thao · điền kinh · cho người mới'),
+  ('nhay-ba-buoc-cho-nguoi-moi', 'Nhảy ba bước: hai kỷ lục trong hai mươi phút', 'Thể thao · điền kinh · cho người mới'),
+]
+def doc_tiep_dk(slug):
+    return [m for m in DK_360 if m[0] != slug] + [m for m in MOI_340 if m[0].startswith('chay-')] + [GYM_350[1]]
+
 ART_MORE = [('nhac-co-dien-cho-nguoi-moi', 'Nhạc cổ điển: nghệ thuật của thời gian', 'Nghệ thuật · âm nhạc'),
             ('hoi-hoa-cho-nguoi-moi', 'Hội họa: học cách nhìn ánh sáng', 'Nghệ thuật · hội họa'),
             ('sang-tac-bai-hat-cho-nguoi-moi', 'Sáng tác bài hát: tám chữ đầu tiên', 'Nghệ thuật · âm nhạc'),
@@ -79,6 +93,124 @@ DRIVE_MORE = [('no-khi-gas-va-no-binh-gas', 'Nổ khí gas hay nổ bình gas?',
               ('vong-xoan-ulam-so-nguyen-to', 'Vòng xoắn Ulam: khi con mắt gặp số nguyên tố', 'Khoa học · toán học')]
 
 PAGES = [
+ dict(slug='day-ta-cho-nguoi-moi', date='22/12/2026', data='day-ta', stage='stage-day-ta.js', pre='stage-chung.js stage-dien-kinh.js', three=False, back='#san-dien-kinh', backtxt='← Sân điền kinh',
+  title='Đẩy tạ cho người mới: ba người trong một xăng-ti-mét | HLV Sức Khỏe',
+  desc='Đẩy tạ cho người chưa biết gì: kiểu trượt và kiểu xoay, vì sao góc tốt nhất thấp hơn 45 độ, vòng đẩy 2,135 m, thế nào là hỏng. Chung kết Doha 2019 với 22,91, 22,90 và 22,90 mét. Kỷ lục thế giới, Việt Nam và cách tập an toàn.',
+  ogt='Đẩy tạ: ba người trong một xăng-ti-mét', ogd='Chọn kiểu đẩy, chọn góc, xem quả tạ 7,26 kg bay tới đâu và vì sao 45 độ không phải là xa nhất.',
+  kicker='Thể thao · Điền kinh · Cho người mới', h1='Đẩy tạ: ba người trong <em>một xăng-ti-mét</em>',
+  dek='Sáu lần vào vòng, mỗi lần hai giây, và ba người đàn ông kết thúc cách nhau một xăng-ti-mét. Bài này cho bạn chọn kiểu đẩy, đổi góc, phạm lỗi thử, rồi hiểu vì sao chân mới là thứ đẩy tạ.',
+  read='Đọc và thử 7–14 phút', stitle='Vòng đẩy tạ, nhìn ngang', ssub='Độ dài đúng tỉ lệ · đường bay tính từ góc và tốc độ · tốc độ là giả định của mô hình',
+  tools=row('Kiểu đẩy', b('data-kieu','truot','▶ Trượt')+b('data-kieu','xoay','▶ Xoay',True))
+       +row('Góc đẩy', b('data-goc','g30','30°')+b('data-goc','g37','37°',True)+b('data-goc','g45','45°'))
+       +row('Phạm lỗi', b('data-loi','buc','▶ Giẫm lên bục',cls='hot')+b('data-loi','nem','▶ Tạ ra sau vai',cls='hot'))
+       +row('Doha 2019', b('data-act','doha','▶ 22,91 và hai lần 22,90',cls='hot'))
+       +row('Xem', b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Đẩy tạ: đứng trong vòng tròn 2,135 m, tạ kề cổ, đẩy bằng một tay. Tạ nam 7,26 kg, nữ 4 kg. Góc đẩy tốt nhất thường dưới 45 độ. Giẫm lên bục hay đưa tạ ra sau vai là hỏng. Bật JavaScript để xem minh họa.',
+  src='Nguồn: chung kết Doha 2019: <a href="https://worldathletics.org/news/report/world-championships-doha-2019-mens-shot-put-r" rel="noopener">World Athletics</a> · Góc đẩy: Linthorne 2001 (<a href="https://doi.org/10.1080/02640410152006135" rel="noopener">J Sports Sci</a>, qua PubMed) · Kỷ lục thế giới và Việt Nam: World Athletics, <a href="https://en.wikipedia.org/wiki/List_of_world_records_in_athletics" rel="noopener">Wikipedia</a>, báo chí trong nước (xem 12/2026) · Đại hội Thể thao toàn quốc 2026: <a href="https://thethao.sggp.org.vn/nhieu-ky-luc-trong-ngay-ap-chot-mon-dien-kinh-post884468.html" rel="noopener">SGGP</a>. Đường bay trong hình là mô hình có sức cản không khí, không phải số đo một cú đẩy thật.',
+  more=doc_tiep_dk('day-ta-cho-nguoi-moi')),
+ dict(slug='nem-dia-cho-nguoi-moi', date='22/12/2026', data='nem-dia', stage='stage-nem-dia.js', pre='stage-chung.js stage-dien-kinh.js', three=False, back='#san-dien-kinh', backtxt='← Sân điền kinh',
+  title='Ném đĩa cho người mới: làm bạn với gió ngược | HLV Sức Khỏe',
+  desc='Ném đĩa cho người chưa biết gì: vì sao ngược gió lại bay xa hơn, xoay một vòng rưỡi, đĩa phẳng và đĩa ngửa, hình quạt 34,92 độ. Alekna ném 75,56 mét ở Ramona năm 2025. Kỷ lục thế giới, Việt Nam và cách tập với đĩa cao su.',
+  ogt='Ném đĩa: làm bạn với gió ngược', ogd='Đổi hướng gió, nghiêng chiếc đĩa, xem vì sao ném ngược gió lại xa hơn sáu mét.',
+  kicker='Thể thao · Điền kinh · Cho người mới', h1='Ném đĩa: làm bạn với <em>gió ngược</em>',
+  dek='Kỷ lục thế giới được lập trên một cánh đồng, vì ở đó gió thổi ngược. Bài này cho bạn đổi hướng gió, nghiêng chiếc đĩa, xem nó bay như cánh diều, rồi tự quyết định kỷ lục ấy có công bằng không.',
+  read='Đọc và thử 7–14 phút', stitle='Bãi ném đĩa, nhìn ngang và nhìn từ trên', ssub='Độ dài đúng tỉ lệ · lực nâng và sức cản tính gần đúng · gió 8 m/s',
+  tools=row('Gió', b('data-gio','nguoc','▶ Ngược gió')+b('data-gio','lang','▶ Lặng gió',True)+b('data-gio','xuoi','▶ Xuôi gió'))
+       +row('Chiếc đĩa', b('data-the','phang','Phẳng',True)+b('data-the','ngua','▶ Ngửa quá tay',cls='hot'))
+       +row('Luật', b('data-act','quat','▶ Buông lệch, ngoài quạt',cls='hot'))
+       +row('Ramona 2025', b('data-act','ramona','▶ Sáu quả của Alekna',cls='hot'))
+       +row('Xem', b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Ném đĩa: xoay một vòng rưỡi trong vòng tròn 2,50 m. Đĩa nam 2 kg, nữ 1 kg, phải rơi trong hình quạt 34,92 độ. Gió ngược vừa phải nâng đĩa bay xa hơn. Bật JavaScript để xem minh họa.',
+  src='Nguồn: Ramona 13/4/2025: <a href="https://trackandfieldnews.com/?p=126111" rel="noopener">Track & Field News</a>, <a href="https://global.espn.com/olympics/story/_/id/44728472/record-breaking-discus-event-dismissed-weather-doping" rel="noopener">ESPN</a> · Luật: World Athletics · Kỷ lục thế giới và Việt Nam: World Athletics, <a href="https://en.wikipedia.org/wiki/List_of_world_records_in_athletics" rel="noopener">Wikipedia</a>, báo chí trong nước (xem 12/2026). Hệ số khí động trong hình là số gần đúng, đường bay là mô hình, không phải số đo một cú ném thật.',
+  more=doc_tiep_dk('nem-dia-cho-nguoi-moi')),
+ dict(slug='nem-lao-cho-nguoi-moi', date='22/12/2026', data='nem-lao', stage='stage-nem-lao.js', pre='stage-chung.js stage-dien-kinh.js', three=False, back='#san-dien-kinh', backtxt='← Sân điền kinh',
+  title='Ném lao cho người mới: cú ném làm đổi luật | HLV Sức Khỏe',
+  desc='Ném lao cho người chưa biết gì: chạy đà, bước chéo, chân cọc, thế nào là hỏng. Vì sao cây lao bị đổi năm 1986 sau cú ném 104,80 mét của Uwe Hohn. Arshad Nadeem 92,97 mét ở Paris 2024. Kỷ lục Việt Nam, tập an toàn cho vai và khuỷu.',
+  ogt='Ném lao: cú ném làm đổi luật', ogd='Ném cùng một cú bằng cây lao cũ và cây lao mới, xem vì sao chỉ dời trọng tâm vài xăng-ti-mét mà đổi cả môn.',
+  kicker='Thể thao · Điền kinh · Cho người mới', h1='Ném lao: cú ném làm <em>đổi luật</em>',
+  dek='Năm 1984 có người ném cây lao gần bay ra khỏi sân. Người ta không cấm anh, người ta đổi cây lao. Bài này cho bạn ném cùng một cú bằng hai cây lao, và thấy vài xăng-ti-mét nặng tới đâu.',
+  read='Đọc và thử 7–14 phút', stitle='Đường chạy đà và sân cỏ, nhìn ngang', ssub='Độ dài đúng tỉ lệ · hình người vẽ to hơn thật · đường bay là mô hình khí động đơn giản',
+  tools=row('Cây lao', b('data-lao','cu','▶ Lao cũ, trước 1986')+b('data-lao','moi','▶ Lao mới'))
+       +row('Cú ném lịch sử', b('data-act','hohn','▶ Hohn, 104,80 m',True)+b('data-act','nadeem','▶ Nadeem, Paris 2024'))
+       +row('Phạm lỗi', b('data-loi','bung','▶ Lao rơi bằng bụng',cls='hot')+b('data-loi','vach','▶ Quá vạch',cls='hot'))
+       +row('Xem', b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Ném lao: chạy đà, bước chéo, cắm chân trước rồi vung tay qua vai. Lao nam ít nhất 800 g, nữ 600 g, đầu phải chạm đất trước. Năm 1986 lao nam được dời trọng tâm ra trước nên chúc đầu sớm hơn. Bật JavaScript để xem minh họa.',
+  src='Nguồn: lịch sử cây lao: <a href="https://worldathletics.org/news/feature/history-javelin-implement-specifications" rel="noopener">World Athletics</a>; luật và kích thước: <a href="https://worldathletics.org/disciplines/throwing/javelin-throw" rel="noopener">World Athletics</a> · Khuỷu tay: Hadley và cộng sự 2022 (<a href="https://doi.org/10.1016/j.jse.2021.10.003" rel="noopener">J Shoulder Elbow Surg</a>, qua PubMed) · Kỷ lục thế giới và Việt Nam: World Athletics, <a href="https://en.wikipedia.org/wiki/List_of_world_records_in_athletics" rel="noopener">Wikipedia</a>, báo chí trong nước (xem 12/2026). Đường bay trong hình là mô hình; độ dài 104,80 và 92,97 là số thật.',
+  more=doc_tiep_dk('nem-lao-cho-nguoi-moi')),
+ dict(slug='nem-ta-xich-cho-nguoi-moi', date='22/12/2026', data='nem-ta-xich', stage='stage-nem-ta-xich.js', pre='stage-chung.js stage-dien-kinh.js', three=False, back='#san-dien-kinh', backtxt='← Sân điền kinh',
+  title='Ném tạ xích cho người mới: ôm quả tạ mà xoay | HLV Sức Khỏe',
+  desc='Ném tạ xích (ném búa) cho người chưa biết gì: ba vòng hay bốn vòng, lực kéo mấy trăm ký, buông sớm và buông muộn, lồng lưới mười mét. Katzberg 84,70 mét ở Tokyo 2025, kỷ lục 86,74 của Sedykh từ 1986, kỷ lục Việt Nam 2026.',
+  ogt='Ném tạ xích: ôm quả tạ mà xoay', ogd='Xoay ba hay bốn vòng, xem lực kéo tăng từng vòng, rồi buông sớm, đúng, muộn.',
+  kicker='Thể thao · Điền kinh · Cho người mới', h1='Ném tạ xích: <em>ôm quả tạ</em> mà xoay',
+  dek='Cùng quả tạ 7,26 kg: đẩy thì được hai mươi ba mét, buộc dây rồi xoay thì hơn tám mươi. Bài này cho bạn xoay từng vòng, xem lực kéo lên hai tay, và thử buông sớm một phần mười vòng.',
+  read='Đọc và thử 7–14 phút', stitle='Vòng ném và lồng lưới, nhìn từ trên xuống', ssub='Vòng ném đúng tỉ lệ · tốc độ từng vòng là mô hình · lực kéo tính từ khối lượng, tốc độ, bán kính',
+  tools=row('Số vòng', b('data-vong','v3','▶ Ba vòng')+b('data-vong','v4','▶ Bốn vòng',True))
+       +row('Lúc buông', b('data-tha','som','▶ Sớm một chút',cls='hot')+b('data-tha','dung','▶ Đúng lúc',True)+b('data-tha','muon','▶ Muộn một chút',cls='hot'))
+       +row('Tokyo 2025', b('data-act','tokyo','▶ Bốn người quá 82 mét',cls='hot'))
+       +row('Xem', b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Ném tạ xích, còn gọi ném búa: quả tạ 7,26 kg (nữ 4 kg) buộc dây thép dài khoảng 1,2 m, xoay ba hoặc bốn vòng trong vòng tròn 2,135 m có lồng lưới rồi buông. Bật JavaScript để xem minh họa.',
+  src='Nguồn: luật và kết quả Tokyo 2025: World Athletics · Sức cản không khí: Dapena và cộng sự 2003 (<a href="https://doi.org/10.1080/0264041031000070921" rel="noopener">J Sports Sci</a>); tốc độ quả tạ: Dapena và Feltner 1989 (<a href="https://doi.org/10.1016/0021-9290(89)90008-0" rel="noopener">J Biomech</a>), qua PubMed · Kỷ lục thế giới và Việt Nam: World Athletics, <a href="https://en.wikipedia.org/wiki/List_of_world_records_in_athletics" rel="noopener">Wikipedia</a>, báo chí trong nước (xem 12/2026) · Kỷ lục quốc gia 58,79 m: Dân trí, Tuổi Trẻ 11/2026. Tốc độ từng vòng trong hình là mô hình.',
+  more=doc_tiep_dk('nem-ta-xich-cho-nguoi-moi')),
+ dict(slug='nhay-sao-cho-nguoi-moi', date='22/12/2026', data='nhay-sao', stage='stage-nhay-sao.js', pre='stage-chung.js stage-dien-kinh.js', three=False, back='#san-dien-kinh', backtxt='← Sân điền kinh',
+  title='Nhảy sào cho người mới: mỗi lần một xăng-ti-mét | HLV Sức Khỏe',
+  desc='Nhảy sào cho người chưa biết gì: chạy đà, cắm sào, cuộn người, đẩy qua xà. Tốc độ đổi thành độ cao thế nào, sào tre và sào sợi thủy tinh, vì sao chạy chậm lại nguy hiểm. Duplantis 6,31 mét năm 2026, kỷ lục Việt Nam.',
+  ogt='Nhảy sào: mỗi lần một xăng-ti-mét', ogd='Xem tốc độ chui vào cây sào rồi biến thành độ cao, từng nhịp một, từ sào tre tới 6,31 mét.',
+  kicker='Thể thao · Điền kinh · Cho người mới', h1='Nhảy sào: mỗi lần <em>một xăng-ti-mét</em>',
+  dek='Mười lăm kỷ lục thế giới, mỗi lần cao thêm một xăng-ti-mét. Bài này cho bạn xem năng lượng đi từ chân vào cây sào rồi lên trời, thử sào tre, và hiểu vì sao chỗ nguy hiểm lại nằm dưới đất.',
+  read='Đọc và thử 7–14 phút', stitle='Hố sào, nhìn ngang', ssub='Chiều cao đúng tỉ lệ · chuyển động dựng lại theo dạng chung · ba thanh năng lượng để minh họa',
+  tools=row('Ai nhảy', b('data-ai','mondo','▶ Duplantis, 6,31',True)+b('data-ai','nu','▶ Isinbayeva, 5,06')+b('data-ai','viet','▶ Hoài Yên, 3,81')+b('data-ai','tre','▶ Sào tre, 4,77'))
+       +row('Từng nhịp', b('data-buoc','b1','1. Đà')+b('data-buoc','b2','2. Cắm')+b('data-buoc','b3','3. Cuộn')+b('data-buoc','b4','4. Qua'))
+       +row('Khi hỏng', b('data-loi','cham','▶ Chạy đà chậm',cls='hot')+b('data-loi','cham_xa','▶ Làm rơi xà',cls='hot'))
+       +row('Kỷ lục', b('data-act','kyluc','▶ Mười lăm bậc',cls='hot'))
+       +row('Xem', b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Nhảy sào: chạy đà, cắm sào vào hố sâu khoảng 20 cm, sào cong rồi bật, người lộn ngược qua xà. Mỗi mức có ba lần thử. Kỷ lục thế giới nam 6,31 m, nữ 5,06 m. Bật JavaScript để xem minh họa.',
+  src='Nguồn: Uppsala 12/3/2026: <a href="https://worldathletics.org/news/report/duplantis-breaks-world-pole-vault-record-in-uppsala" rel="noopener">World Athletics</a> · Tai nạn: Boden và cộng sự <a href="https://doi.org/10.1177/03635465010290011301" rel="noopener">2001</a>, <a href="https://doi.org/10.1177/0363546512446682" rel="noopener">2012</a>; chấn thương: Edouard và cộng sự <a href="https://doi.org/10.3389/fspor.2019.00020" rel="noopener">2019</a> (qua PubMed) · Kỷ lục thế giới và Việt Nam: World Athletics, <a href="https://en.wikipedia.org/wiki/List_of_world_records_in_athletics" rel="noopener">Wikipedia</a>, báo chí trong nước (xem 12/2026). Dáng người và cây sào trong hình là dựng lại, không phải phim đo.',
+  more=doc_tiep_dk('nhay-sao-cho-nguoi-moi')),
+ dict(slug='nhay-cao-cho-nguoi-moi', date='22/12/2026', data='nhay-cao', stage='stage-nhay-cao.js', pre='stage-chung.js stage-dien-kinh.js', three=False, back='#san-dien-kinh', backtxt='← Sân điền kinh',
+  title='Nhảy cao cho người mới: chàng trai quay lưng lại | HLV Sức Khỏe',
+  desc='Nhảy cao cho người chưa biết gì: cắt kéo, úp bụng, lưng qua xà kiểu Fosbury, vì sao trọng tâm có thể đi dưới xà, chạy đà chữ J, luật ba lần thử. Hai huy chương vàng Tokyo và trận nhảy phân định Paris. Kỷ lục Việt Nam, cách bắt đầu.',
+  ogt='Nhảy cao: chàng trai quay lưng lại', ogd='Cùng một cú giậm, ba kiểu qua xà. Nhìn chấm xanh trọng tâm đi dưới thanh xà.',
+  kicker='Thể thao · Điền kinh · Cho người mới', h1='Nhảy cao: chàng trai <em>quay lưng</em> lại',
+  dek='Năm 1968 một sinh viên quay lưng lại với thanh xà, cả khán đài cười, rồi cả thế giới nhảy theo. Bài này cho bạn giậm cùng một cú với ba kiểu, và nhìn trọng tâm lướt qua dưới xà.',
+  read='Đọc và thử 7–14 phút', stitle='Thanh xà, nhìn dọc từ đầu này sang đầu kia', ssub='Đúng tỉ lệ · chấm xanh là trọng tâm · hình người giản lược, tư thế do máy dò',
+  tools=row('Kiểu nhảy', b('data-kieu','cat','▶ Cắt kéo')+b('data-kieu','up','▶ Úp bụng')+b('data-kieu','lung','▶ Lưng qua xà',True))
+       +row('Đà', b('data-act','da','▶ Vì sao chạy vòng'))
+       +row('Phạm lỗi', b('data-loi','roi','▶ Xà rơi',cls='hot')+b('data-loi','haichan','▶ Giậm hai chân',cls='hot'))
+       +row('Khi hòa', b('data-act','tokyo','▶ Tokyo: hai vàng',cls='hot')+b('data-act','paris','▶ Paris: nhảy tiếp',cls='hot'))
+       +row('Xem', b('data-lop','tam','Trọng tâm',True)+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Nhảy cao: giậm bằng một chân, qua xà không làm rơi, ba lần hỏng liền thì dừng. Ba kiểu chính là cắt kéo, úp bụng và lưng qua xà. Kiểu lưng cong cho trọng tâm đi dưới xà. Bật JavaScript để xem minh họa.',
+  src='Nguồn: Olympic Mexico 1968, Tokyo 2021, Paris 2024: World Athletics, Olympics.com, <a href="https://en.wikipedia.org/wiki/High_jump" rel="noopener">Wikipedia</a> · Kỷ lục thế giới và Việt Nam: World Athletics, <a href="https://en.wikipedia.org/wiki/List_of_world_records_in_athletics" rel="noopener">Wikipedia</a>, báo chí trong nước (xem 12/2026). Mức xà của ba kiểu trong hình tính từ hình người giản lược 11 điểm khối lượng, không phải số đo vận động viên.',
+  more=doc_tiep_dk('nhay-cao-cho-nguoi-moi')),
+ dict(slug='nhay-xa-cho-nguoi-moi', date='22/12/2026', data='nhay-xa', stage='stage-nhay-xa.js', pre='stage-chung.js stage-dien-kinh.js', three=False, back='#san-dien-kinh', backtxt='← Sân điền kinh',
+  title='Nhảy xa cho người mới: loạt nhảy hay nhất vẫn thua | HLV Sức Khỏe',
+  desc='Nhảy xa cho người chưa biết gì: chạy đà, giậm ván, ba kiểu trên không, vì sao góc tốt nhất chỉ khoảng 20 độ, đo từ đâu, thế nào là hỏng. Powell 8,95 mét và Carl Lewis ở Tokyo 1991. Kỷ lục Việt Nam và cách đo đà cho người mới.',
+  ogt='Nhảy xa: loạt nhảy hay nhất vẫn thua', ogd='Chọn góc bay, chọn kiểu trên không, xem quá vạch một xăng-ti-mét, và cả đêm Tokyo 1991.',
+  kicker='Thể thao · Điền kinh · Cho người mới', h1='Nhảy xa: loạt nhảy hay nhất <em>vẫn thua</em>',
+  dek='Bốn lần liền trên 8,80 mét, chưa ai làm được, và vẫn về nhì. Bài này cho bạn thử góc 15, 21, 45 độ, ba kiểu trên không, và phóng to mép ván nơi một phần ba số cú nhảy bị bỏ.',
+  read='Đọc và thử 7–14 phút', stitle='Ván giậm và hố cát, nhìn ngang', ssub='Dài và cao cùng tỉ lệ · tốc độ và góc là giả định của mô hình · kết quả Tokyo 1991 là số thật',
+  tools=row('Tokyo 1991', b('data-ai','powell','▶ Powell, 8,95 m',True)+b('data-act','tokyo','▶ Từng lượt với Lewis',cls='hot'))
+       +row('Góc bay', b('data-goc','g15','15°')+b('data-goc','g21','21°')+b('data-goc','g45','45°'))
+       +row('Trên không', b('data-bay','ngoi','▶ Ngồi')+b('data-bay','uon','▶ Ưỡn thân')+b('data-bay','keo','▶ Cắt kéo'))
+       +row('Luật', b('data-act','van','▶ Phóng to mép ván')+b('data-loi','pham','▶ Quá vạch',cls='hot')+b('data-loi','tay','▶ Chống tay ra sau',cls='hot'))
+       +row('Xem', b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Nhảy xa: chạy đà, giậm một chân lên ván 20 cm, bay và rơi xuống hố cát. Đo từ mép ván tới vết chạm cát gần nhất. Mũi giày qua mép ván là hỏng. Góc bay tốt nhất chỉ hơn 20 độ. Bật JavaScript để xem minh họa.',
+  src='Nguồn: Tokyo 1991: <a href="https://worldathletics.org/news/feature/mike-powell-long-jump-world-record-tokyo-1991-carl-lewis" rel="noopener">World Athletics</a> · Vùng giậm 40 cm: <a href="https://www.irishexaminer.com/sport/othersport/arid-41753544.html" rel="noopener">Irish Examiner</a> 12/2025 · Góc bay: Linthorne và cộng sự 2005 (<a href="https://doi.org/10.1080/02640410400022011" rel="noopener">J Sports Sci</a>, qua PubMed) · Kỷ lục thế giới và Việt Nam: World Athletics, <a href="https://en.wikipedia.org/wiki/List_of_world_records_in_athletics" rel="noopener">Wikipedia</a>, báo chí trong nước (xem 12/2026). Đường bay trong hình là mô hình.',
+  more=doc_tiep_dk('nhay-xa-cho-nguoi-moi')),
+ dict(slug='nhay-ba-buoc-cho-nguoi-moi', date='22/12/2026', data='nhay-ba-buoc', stage='stage-nhay-ba-buoc.js', pre='stage-chung.js stage-dien-kinh.js', three=False, back='#san-dien-kinh', backtxt='← Sân điền kinh',
+  title='Nhảy ba bước cho người mới: hai kỷ lục trong hai mươi phút | HLV Sức Khỏe',
+  desc='Nhảy ba bước (nhảy tam cấp) cho người chưa biết gì: cùng chân, khác chân, rồi vào cát; chia ba nhịp thế nào, sai chân là hỏng, lực dội gấp 15 lần cân nặng. Edwards 18,29 mét năm 1995. Kỷ lục Việt Nam và cách tập nhẹ trên cỏ.',
+  ogt='Nhảy ba bước: hai kỷ lục trong hai mươi phút', ogd='Đếm chân: cùng, khác, cát. Chia mười tám mét làm ba nhịp và xem tham nhịp đầu thì mất gì.',
+  kicker='Thể thao · Điền kinh · Cho người mới', h1='Nhảy ba bước: hai kỷ lục trong <em>hai mươi phút</em>',
+  dek='Một người đàn ông 71 ký phá kỷ lục thế giới, nghỉ hai mươi phút, rồi phá tiếp. Bài này giúp bạn đếm đúng chân, chia quãng đường làm ba, và hiểu vì sao mỗi lần chạm đất đều phải trả giá.',
+  read='Đọc và thử 7–14 phút', stitle='Ván giậm, đường chạy và hố cát, nhìn ngang', ssub='Dài và cao cùng tỉ lệ · cách chia ba nhịp là giả định · tổng độ dài ghi tên người là số thật',
+  tools=row('Ai nhảy', b('data-ai','edwards','▶ Edwards, 18,29 m',True)+b('data-ai','nu','▶ Vũ Thị Mến, 14,15 m'))
+       +row('Chia ba nhịp', b('data-ti','can','Đều nhau')+b('data-ti','dau','Dồn nhịp đầu')+b('data-ti','cuoi','Để dành cuối')+b('data-ti','tham','▶ Quá tham',cls='hot'))
+       +row('Luật', b('data-loi','saichan','▶ Rơi sai chân',cls='hot'))
+       +row('Con số', b('data-act','luc','▶ Lực dội')+b('data-act','haimuoi','▶ Hai mươi phút',cls='hot')+b('data-act','motcm','▶ Hơn nhau 1 cm',cls='hot'))
+       +row('Xem', b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Nhảy ba bước: giậm chân nào thì nhịp một rơi xuống đúng chân đó, nhịp hai rơi xuống chân kia, nhịp ba bay vào hố cát. Ván cách hố cát 13 m (nam) hoặc 11 m (nữ) ở giải lớn. Bật JavaScript để xem minh họa.',
+  src='Nguồn: Gothenburg 7/8/1995: World Athletics, <a href="https://en.wikipedia.org/wiki/Triple_jump" rel="noopener">Wikipedia</a> · Lực và thời gian tiếp đất: Perttunen và cộng sự 2000 (<a href="https://doi.org/10.1080/026404100402421" rel="noopener">J Sports Sci</a>, qua PubMed) · Kỷ lục thế giới và Việt Nam: World Athletics, <a href="https://en.wikipedia.org/wiki/List_of_world_records_in_athletics" rel="noopener">Wikipedia</a>, báo chí trong nước (xem 12/2026) · Đại hội Thể thao toàn quốc 2026: <a href="https://thethao.sggp.org.vn/nhieu-ky-luc-trong-ngay-ap-chot-mon-dien-kinh-post884468.html" rel="noopener">SGGP</a>. Tỉ lệ ba nhịp trong hình là giả định.',
+  more=doc_tiep_dk('nhay-ba-buoc-cho-nguoi-moi')),
  dict(slug='the-hinh-cho-nguoi-moi', date='22/12/2026', data='the-hinh', stage='stage-the-hinh.js', pre='stage-chung.js', three=False, back='#phong-tap', backtxt='← Phòng tập',
   title='Thể hình cho người mới: điểm càng thấp càng thắng | HLV Sức Khỏe',
   desc='Thể hình (bodybuilding) cho người chưa biết gì: bảy thế bắt buộc, giám khảo nhìn gì, cách tính điểm theo thứ hạng, các nội dung thi. Vì sao Samson Dauda thắng đêm chung kết Mr. Olympia 2026 mà vẫn về nhì. Thể hình Việt Nam và giải nào để xem.',
@@ -755,7 +887,7 @@ def page(p):
     from ba_nha import html as ba_nha_html
     more = ''.join(f'<a href="{s}.html"><b>{t}</b><span>{d}</span></a>' for s, t, d in p['more'] if s != p['slug'])
     stage_js = (IMPORTMAP + f'\n<script type="module" src="../js/guides/{p["stage"]}"></script>') if p['three'] else f'<script src="../js/guides/{p["stage"]}" defer></script>'
-    if p.get('pre'): stage_js = ''.join(f'<script src="../js/guides/{x}"></script>\n' for x in ([p['pre']] if isinstance(p['pre'], str) else p['pre'])) + stage_js
+    if p.get('pre'): stage_js = ''.join(f'<script src="../js/guides/{x}"></script>\n' for x in (p['pre'].split() if isinstance(p['pre'], str) else p['pre'])) + stage_js  # nhiều tệp: danh sách, hoặc chuỗi cách nhau bằng dấu cách
     return f'''<!DOCTYPE html>
 <html lang="vi">
 <head>
