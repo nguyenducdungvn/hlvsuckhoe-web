@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/bida.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bida cho người mới: ba băng, cách đứng, cách nhìn đường bi | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Bida ba băng cho người chưa biết gì: luật ba dòng, cách đứng và làm cầu tay, nhìn góc bật băng, buổi tập một giờ. Tự đánh trên bàn mô phỏng đúng tỉ lệ. Từ chung kết thế giới toàn Việt Nam 2023.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bida ba băng: con đường vòng">
+<meta property="og:description" content="Lệch 1,5 độ là mất điểm. Tự đánh thử một cú.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/bida-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/bida-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bida ba băng: con đường vòng">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/bida-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/bida-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nha-thi-dau">← Nhà thi đấu</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Nhà thi đấu · Cho người mới</span>
+    <h1>Bida ba băng: <em>con đường vòng</em></h1>
+    <p class="dek">Bi của bạn phải đi thăm ba bức tường rồi mới được tới bi thứ hai. Bài này cho bạn ngắm và đánh trên bàn mô phỏng, đếm băng như trọng tài, và xem lại đêm hai người Việt tranh chức vô địch thế giới.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="bida-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Bàn 2,84 × 1,42 mét nhìn từ trên</h2><p>Bấm lên bàn để chọn hướng · Dưới: chuỗi băng và bi mà bi chủ đã chạm</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Cú mẫu</span><button type="button" data-the="truoc" aria-pressed="true">▶ Ba băng trước</button><button type="button" data-the="sau" aria-pressed="false">▶ Bi trước, băng sau</button><button type="button" data-the="thieu" aria-pressed="false">▶ Thiếu băng</button></div><div class="row"><span class="lab">Tự đánh</span><button type="button" data-act="lechtrai" aria-pressed="false">↺ Lệch trái</button><button type="button" data-act="lechphai" aria-pressed="false">↻ Lệch phải</button><button type="button" data-act="danh" aria-pressed="false" class="hot">▶ Đánh</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="ankara" aria-pressed="false" class="hot">▶ Ankara 2023</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Bida ba băng: bi chủ phải chạm cả hai bi kia, và chạm băng ít nhất ba lần trước khi tới bi thứ hai. Bật JavaScript để tự đánh.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: hai người Việt, một bàn, một chức vô địch</h2><p>Ankara, Thổ Nhĩ Kỳ, 10/9/2023. Chung kết bida ba băng thế giới. Hai người cầm cơ đều đến từ Việt Nam. Bao Phương Vinh thắng Trần Quyết Chiến <b>50 – 34</b>. </p></section><section><h2>Vẻ đẹp: con đường vòng</h2><p>Hai trái bi nằm cách nhau một gang tay. Người mới đánh thẳng. Người giỏi cho bi chạy đi thăm ba bức tường rồi mới quay về. </p></section><section><h2>Đứng, cầm cơ, và một cây cầu bằng tay</h2><ul><li>Đứng sao cho cằm ở ngay trên cây cơ.</li><li>Tay trước làm <b>cầu</b>: đặt chắc xuống bàn, cơ trượt qua ngón cái và ngón trỏ.</li><li>Tay sau cầm lỏng như cầm một con chim.</li><li>Đẩy cơ <b>đi qua</b> bi, đừng chọc rồi giật lại.</li></ul></section><section><h2>Bida nào là bida nào</h2><ul><li><b>Bida lỗ</b> (pool): sáu lỗ, đẩy bi vào lỗ. Dễ vui ngay buổi đầu.</li><li><b>Carom</b>: bàn không lỗ, ba bi. Bi của bạn phải chạm cả hai bi kia.</li><li><b>Snooker</b>: bàn to, lỗ nhỏ, 22 bi. Khó nhất với người mới.</li></ul></section><section><h2>Luật ba băng trong ba dòng</h2><ul><li>Ba bi: trắng, vàng, đỏ. Bạn đánh một bi, gọi là <b>bi chủ</b>.</li><li>Bi chủ phải chạm <b>cả hai bi kia</b>.</li><li>Trước khi chạm bi thứ hai, nó phải chạm băng <b>ít nhất ba lần</b>. </li></ul><p>Được thì một điểm và đánh tiếp. Hụt thì ngồi xuống.</p></section><section><h2>Buổi tập một giờ</h2><ol><li>10 phút: đánh bi chủ thẳng tới băng xa, cho nó <b>quay về đúng đầu cơ</b>.</li><li>20 phút: libre, chỉ cần chạm hai bi.</li><li>20 phút: một băng.</li><li>10 phút: ba băng, cho vui.</li></ol></section><section><h2>Nhìn ra đường đi</h2><p>Bi chạm băng thì bật ra gần giống ánh sáng gặp gương: vào góc nào ra góc ấy. </p><p>Hãy bấm thẳng lên bàn trong hình để tự chọn hướng.</p></section><section><h2>Vào quán bida cho đúng phép</h2><ul><li>Không đi ngang tầm mắt người đang ngắm.</li><li>Không đặt ly nước lên thành bàn.</li><li>Không ngồi lên bàn. Mặt bàn là đá, vải là thứ đắt tiền.</li><li>Đối thủ đánh hay thì gõ nhẹ cơ hoặc khen một tiếng.</li></ul></section><section><h2>Thuật ngữ</h2><ul><li><b>Bi chủ</b>: bi bạn đánh.</li><li><b>Băng</b>: thành bàn có cao su.</li><li><b>Cơ</b>: cây gậy.</li><li><b>Lượt cơ</b>: một lần đứng đánh tới khi hụt.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Ba băng mạnh ở <b>Bỉ, Hà Lan, Thổ Nhĩ Kỳ, Hàn Quốc</b> và <b>Việt Nam</b>. TP.HCM có chặng Cúp thế giới hằng năm.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch thế giới đồng đội</td><td>18 – 21/2/2027</td><td>Viersen, Đức</td><td>trang và kênh trực tuyến UMB công bố</td></tr><tr><td>Cúp thế giới chặng TP.HCM</td><td>17 – 23/5/2027</td><td>TP.HCM</td><td>mua vé tới xem, rất gần bàn</td></tr><tr><td>SEA Games 34, snooker và bida</td><td>18 – 29/9/2027</td><td>Penang, Malaysia</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Vô địch thế giới cá nhân</td><td>20 – 24/10/2027</td><td>Ankara, Thổ Nhĩ Kỳ</td><td>trang và kênh trực tuyến UMB công bố</td></tr></table></section><section><h2>Lời kết: trở lại Ankara</h2><p>Xem lại đường điểm. Khi tỷ số sát nhất, Vinh đánh một lượt <b>tám điểm</b>. </p></section><div class="warn"><p><b>Giữ mình ở quán bida</b></p><ul><li>Đứng cúi lâu dễ mỏi lưng và cổ. Cứ 30 phút đứng thẳng, xoay vai, đi vài vòng.</li><li>Chọn quán không khói thuốc. Khói của người khác cũng là khói.</li><li>Đánh ăn tiền là đánh bạc, vừa phạm luật vừa hỏng tình bạn.</li><li>Trẻ em chơi có người lớn đi cùng, và về đúng giờ.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="bida-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="yoga-cho-nguoi-moi.html"><b>Yoga: đưa sàn nhà lên gần tay</b><span>Thể thao · phòng tập · cho người mới</span></a><a href="cau-may-cho-nguoi-moi.html"><b>Cầu mây: Nagoya, hiệp ba</b><span>Thể thao · nhà thi đấu · cho người mới</span></a><a href="futsal-cho-nguoi-moi.html"><b>Futsal: phút 39 ở Litva</b><span>Thể thao · nhà thi đấu · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Chung kết 2023: <a href="https://tv.kozoom.com/en/all-cue-sports/news/what-a-sensational-world-champion-phuong-vinh-bao" rel="noopener">Kozoom</a>, <a href="https://vietnamnews.vn/sports/1594123/the-cue-master-vinh-s-unexpected-path-to-success.html" rel="noopener">Việt Nam News</a>, <a href="https://e.vnexpress.net/news/sports/vietnamese-player-beats-compatriot-wins-world-billiards-championship-in-1st-attempt-4651826.html" rel="noopener">VnExpress</a> · Các đời vô địch: <a href="https://en.wikipedia.org/wiki/UMB_World_Three-cushion_Championship" rel="noopener">Wikipedia</a> · Đồng đội 2026: <a href="https://dtinews.dantri.com.vn/culture-and-sport/vietnam-defeat-hosts-germany-to-win-world-billiards-championship-20260302073119263.htm" rel="noopener">Dân trí</a> · Luật, bàn, bi: <a href="https://en.wikipedia.org/wiki/Three-cushion_billiards" rel="noopener">Wikipedia</a> · Lịch 2027: <a href="https://www.umb-carom.org/calendar" rel="noopener">UMB</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/bida.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-bida.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/da-cau.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đá cầu cho người mới: tâng cầu, luật hai chạm, cú cúp | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Đá cầu cho người mới: bốn chỗ để tâng, vì sao quả cầu khựng lại giữa trời, luật hai chạm, bốn chạm, cúp và chắn. Thử từng đòn trên sân đúng tỉ lệ. Từ bảy huy chương vàng thế giới của Việt Nam năm 2026.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Đá cầu: bảy vàng ở Hagen">
+<meta property="og:description" content="Trò chơi giờ ra chơi có vua của nó. Và vua là mình.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/da-cau-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/da-cau-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Đá cầu: bảy vàng ở Hagen">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/da-cau-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/da-cau-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nha-thi-dau">← Nhà thi đấu</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Nhà thi đấu · Cho người mới</span>
+    <h1>Đá cầu: <em>bảy vàng</em> ở Hagen</h1>
+    <p class="dek">Từ vòng tròn sân trường tới tấm lưới. Bài này cho bạn tâng bằng bốn chỗ khác nhau, đếm chạm như trọng tài, so quả cầu với quả bóng, và thử bộ ba cúp, chắn, bỏ nhỏ.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="da-cau-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Sân đá cầu nhìn ngang</h2><p>Lưới nam 1,60 m, đúng tỉ lệ · Dưới: đường bay của cầu và bóng, số chạm</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Tâng bằng</span><button type="button" data-tang="trong" aria-pressed="true">Má trong</button><button type="button" data-tang="dui" aria-pressed="false">Đùi</button><button type="button" data-tang="mu" aria-pressed="false">Mu bàn chân</button><button type="button" data-tang="nguc" aria-pressed="false">Ngực</button></div><div class="row"><span class="lab">Luật</span><button type="button" data-luat="hai" aria-pressed="false">▶ Hai chạm</button><button type="button" data-luat="ba" aria-pressed="false">▶ Ba chạm</button></div><div class="row"><span class="lab">Trên lưới</span><button type="button" data-don="cup" aria-pressed="false" class="hot">▶ Cúp</button><button type="button" data-don="chan" aria-pressed="false" class="hot">▶ Chắn</button><button type="button" data-don="nho" aria-pressed="false" class="hot">▶ Bỏ nhỏ</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="so" aria-pressed="false">Cầu và bóng</button><button type="button" data-act="hagen" aria-pressed="false" class="hot">▶ Hagen 2026</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Đá cầu: dùng chân, đùi, ngực, đầu, không dùng tay; mỗi người tối đa hai chạm liên tiếp; lưới nam 1,60 m, nữ 1,50 m. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: bảy trận chung kết ở Hagen</h2><p>Hagen, nước Đức, 30/8/2026. Giải đá cầu vô địch thế giới. Việt Nam vào chung kết bảy nội dung và <b>thắng cả bảy</b>. </p><p>Trò chơi của sân trường, giờ ra chơi, có vua của nó. Và vua là mình.</p></section><section><h2>Vẻ đẹp: giữ cho nó đừng rơi</h2><p>Vòng tròn năm người, một quả cầu. Không ai thắng, không ai thua. Cả nhóm chỉ có một việc: đừng để nó chạm đất. </p></section><section><h2>Bốn chỗ để tâng</h2><ul><li><b>Má trong</b> bàn chân: dễ nhất, học trước. </li><li><b>Đùi</b>: đỡ cầu cao, đưa nó về trước mặt. </li><li><b>Mu bàn chân</b>: cứu cầu thấp. </li><li><b>Ngực</b>: chặn cầu tới nhanh. </li></ul><p>Tay và cánh tay thì <b>không được</b>.</p></section><section><h2>Bốn tuần từ 3 quả lên 30 quả</h2><ol><li>Tuần 1: thả cầu bằng tay, đá một cái, <b>bắt lại</b>. 50 lần.</li><li>Tuần 2: đá hai cái rồi bắt.</li><li>Tuần 3: năm cái liền.</li><li>Tuần 4: đổi chân, xen đùi.</li></ol></section><section><h2>Vì sao quả cầu bay lạ vậy</h2><p>Đế nặng, lông nhẹ. Đá kiểu gì nó cũng tự xoay cho <b>đế đi trước</b>.</p><p>Nó bay lên nhanh, rồi bỗng chậm lại, rồi rơi gần như thẳng đứng. </p></section><section><h2>Cầu, giày và chỗ chơi</h2><p>Một quả cầu, một đôi giày đế bằng, một khoảng trống bằng cái chiếu. Hết. Đây là lý do nó sống trong mọi sân trường.</p></section><section><h2>Có lưới thì tính thế nào</h2><ul><li>Sân dài <b>11,88 m</b>, rộng <b>6,1 m</b>, giống sân cầu lông đôi hụt hai đầu.</li><li>Lưới nam cao <b>1,60 m</b>, nữ <b>1,50 m</b>.</li><li>Cầu rơi bên nào, bên kia được điểm.</li></ul></section><section><h2>Cú cúp và người chắn</h2><p>Đòn đẹp nhất: đứng quay lưng về lưới, vung chân qua đầu, đập cầu <b>cắm xuống</b> sân bên kia. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Tâng</b>: đá giữ cầu trên không. </li><li><b>Phát</b>: đá mở đầu.</li><li><b>Chạm</b>: một lần cầu đụng người. </li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất: <b>Việt Nam, Trung Quốc, Hồng Kông</b>. Ở châu Âu có <b>Đức, Hungary</b>.</p><p>Trong nước, đá cầu có ở giờ thể dục, công viên, hội khỏe và Đại hội Thể thao toàn quốc.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Giải vô địch thế giới</td><td>chưa thấy công bố cho 2027</td><td>năm 2026 ở Hagen, Đức</td><td>tìm “shuttlecock world championship” trên YouTube</td></tr><tr><td>Vô địch quốc gia, giải trẻ</td><td>hằng năm</td><td>luân phiên các tỉnh</td><td>theo lịch của Cục Thể dục thể thao</td></tr><tr><td>Hội khỏe Phù Đổng</td><td>theo năm học</td><td>các trường, các tỉnh</td><td>tới sân trường xem tận mắt</td></tr></table></section><section><h2>Lời kết: trở lại Hagen</h2><p>Bảy trận chung kết, bảy lần quốc ca. Xem lại, và nhớ rằng mỗi người trong số họ từng tâng được đúng ba quả. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Khởi động háng, gối, cổ chân ít nhất năm phút. Động tác mở gối hay làm căng cơ háng.</li><li>Sàn khô, không sỏi. Lau mồ hôi rơi trên sàn.</li><li>Cú cúp chỉ tập khi đã đứng vững một chân, trên thảm hoặc cỏ, có người trông.</li><li>Cầu bay ra đường thì <b>để đó</b>, nhìn xe rồi hãy nhặt. Dặn trẻ câu này trước mọi câu khác.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="da-cau-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="bida-cho-nguoi-moi.html"><b>Bida ba băng: con đường vòng</b><span>Thể thao · nhà thi đấu · cho người mới</span></a><a href="yoga-cho-nguoi-moi.html"><b>Yoga: đưa sàn nhà lên gần tay</b><span>Thể thao · phòng tập · cho người mới</span></a><a href="cau-may-cho-nguoi-moi.html"><b>Cầu mây: Nagoya, hiệp ba</b><span>Thể thao · nhà thi đấu · cho người mới</span></a><a href="futsal-cho-nguoi-moi.html"><b>Futsal: phút 39 ở Litva</b><span>Thể thao · nhà thi đấu · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Giải thế giới 2026: <a href="https://english.vov.vn/en/sports/vietnam-tops-world-shuttlecock-championships-with-seven-gold-medals-post1328971.vov" rel="noopener">VOV</a>, <a href="https://thethao.congan.com.vn/tin-tuc/giai-da-cau-vo-dich-the-gioi-2026-viet-nam-dung-nhat-toan-doan-gianh-7-hcv-1-hcb-1-hcd_197139.html" rel="noopener">Công an TP.HCM</a> · Luật và quả cầu: <a href="https://thethaothientruong.vn/tin-tuc/luat-da-cau.html" rel="noopener">Thể thao Thiên Trường</a>, <a href="https://seasia.co/2026/12/18/badminton-without-rackets-viet-nam-has-been-doing-it-for-centuries" rel="noopener">Seasia</a> · Lịch sử giải: <a href="https://en.wikipedia.org/wiki/Jianzi" rel="noopener">Wikipedia</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/da-cau.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-da-cau.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
