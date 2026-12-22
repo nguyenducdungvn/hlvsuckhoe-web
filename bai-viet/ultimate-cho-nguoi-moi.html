@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/ultimate.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ultimate cho người mới: ném đĩa, luật, hàng dọc, tự xử lỗi | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Ultimate, ném đĩa đồng đội cho người mới: trái tay, búng, nghiêng đĩa để cong, đếm mười, hàng dọc, tự xử lỗi không trọng tài, chỗ chơi ở Việt Nam. Từ điểm cuối 13 – 12 ở World Games 2025.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ultimate: môn đấu không trọng tài">
+<meta property="og:description" content="Mười hai đều. Không ai thổi còi.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/ultimate-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/ultimate-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ultimate: môn đấu không trọng tài">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/ultimate-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/ultimate-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-co">← Bãi cỏ</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Bãi cỏ · Cho người mới</span>
+    <h1>Ultimate: môn đấu <em>không trọng tài</em></h1>
+    <p class="dek">Chung kết một đại hội thế giới, tỉ số 12 – 12, và có lỗi thì hai người tự nói chuyện với nhau. Bài này cho bạn ném năm kiểu đĩa, đếm tới mười, và nghe một cuộc cãi nhau lịch sự.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="ultimate-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Sân 100 × 37 mét</h2><p>Dưới trái: đĩa nghiêng · Dưới phải: số đếm</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Ném</span><button type="button" data-nem="traitay" aria-pressed="false" class="hot">▶ Trái tay</button><button type="button" data-nem="bung" aria-pressed="false">▶ Búng</button><button type="button" data-nem="congtrai" aria-pressed="false">▶ Nghiêng trái</button><button type="button" data-nem="congphai" aria-pressed="false">▶ Nghiêng phải</button><button type="button" data-nem="dai" aria-pressed="false">▶ Ném dài</button></div><div class="row"><span class="lab">Chơi</span><button type="button" data-chien="hangdoc" aria-pressed="false">▶ Hàng dọc</button><button type="button" data-chien="demmuoi" aria-pressed="false">▶ Đếm mười</button><button type="button" data-chien="roi" aria-pressed="false">▶ Đĩa rơi</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="tuxu" aria-pressed="false" class="hot">▶ Tự xử lỗi</button><button type="button" data-act="thanhdo" aria-pressed="false">▶ Thành Đô 2025</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Ultimate: bảy người mỗi đội ném đĩa cho nhau, cầm đĩa không được chạy, bắt được trong vùng cuối sân là một điểm, không có trọng tài. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: mười hai đều, không có trọng tài</h2><p>Thành Đô, 17/8/2025. Chung kết <b>ultimate</b>, môn ném đĩa đồng đội, ở World Games. Mỹ và Canada, <b>12 – 12</b>. Ai ghi điểm kế tiếp thì có vàng.</p><p>Trên sân có mười bốn người. Không ai thổi còi. Có lỗi thì hai người tự nói chuyện với nhau. </p></section><section><h2>Vẻ đẹp: thứ biết đợi</h2><p>Bóng rơi thì rơi. Cái đĩa thì <b>đợi</b>. Nó nằm trên không khí thêm một, hai giây, đủ cho một người đang chạy hết sức nghĩ rằng mình kịp. </p></section><section><h2>Bắt đầu ở Việt Nam</h2><ul><li>Có nhóm chơi ở <b>TP.HCM</b>, <b>Hà Nội</b>, Đà Nẵng, và câu lạc bộ ở RMIT, VinUni.</li><li>Tìm chữ “ultimate” hoặc “ném đĩa” trên mạng xã hội, nhắn trước rồi tới.</li><li>Mang giày đá bóng sân cỏ, hai cái áo: một sáng một tối.</li></ul></section><section><h2>Luật: bắt đĩa ở cuối sân là một điểm</h2><ul><li>Mỗi đội <b>7 người</b> trên cỏ, 5 người trong nhà hoặc trên cát.</li><li>Cầm đĩa thì <b>không được chạy</b>, chỉ xoay trên một chân.</li><li>Có <b>10 giây</b> để ném. </li><li>Đĩa chạm đất hoặc bị chặn: đổi bên. </li><li>Bắt được đĩa trong vùng cuối sân: 1 điểm.</li></ul></section><section><h2>Hai cú ném cần học</h2><ul><li><b>Trái tay</b> (backhand): như phẩy một lá bài. </li><li><b>Búng</b> (flick): hai ngón kẹp trong vành, búng cổ tay. </li></ul></section><section><h2>Tinh thần: ai có lỗi thì tự nói</h2><p>Không trọng tài. Bạn thấy bị phạm lỗi thì hô “foul”. Người kia đồng ý, hoặc cãi. Mỗi người nói mười lăm giây. Không xong thì <b>đĩa quay về người ném trước</b>, chơi lại. </p></section><section><h2>Chạy chỗ: xếp hàng rồi cắt ra</h2><p>Cả bảy người chạy loạn thì không ai ném được. Người ta đứng thành <b>hàng dọc</b> giữa sân. Từng người một tách ra, nhận đĩa. </p></section><section><h2>Cái đĩa: nửa cánh, nửa con quay</h2><p>Đĩa thi đấu nặng <b>175 gram</b>, to hơn đĩa đồ chơi. Giá vài trăm nghìn, dùng được nhiều năm.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Backhand, forehand/flick</b>: trái tay, búng.</li><li><b>Pull</b>: cú ném mở màn mỗi điểm.</li><li><b>Turnover</b>: mất đĩa. </li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất: <b>Mỹ, Canada</b>, rồi Pháp, Đức, Nhật Bản, Úc. Đông Nam Á có Philippines, Singapore. Việt Nam có tên trong Liên đoàn Đĩa bay Thế giới.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch thế giới dưới 24 tuổi</td><td>19 – 26/6/2027</td><td>Logroño, Tây Ban Nha</td><td>kênh của WFDF</td></tr><tr><td>Xem lại chung kết World Games</td><td>17/8/2025, Mỹ 13 – 12 Canada</td><td>Thành Đô</td><td>tìm “TWG 2025 ultimate final”</td></tr><tr><td>TOUC, giải mở ở TP.HCM</td><td>năm 2026 vào 5 – 7/6; lịch 2027 chưa thấy công bố</td><td>TP.HCM</td><td>vào xem miễn phí hay không thì hỏi ban tổ chức</td></tr></table></section><section><h2>Lời kết: trở lại Thành Đô</h2><p>12 – 12. Một cái đĩa 175 gram nằm trên không khí. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Khởi động đùi sau, cổ chân. Nước rút và quay ngoắt là lúc đau.</li><li>Nhìn đường chạy trước khi nhìn đĩa. Hai người cùng ngước lên trời là tai nạn nặng nhất ở đây.</li><li>Chưa biết cách thì đừng bay người. Tập trên cỏ mềm, tiếp đất bằng ngực và bụng, không chống tay thẳng.</li><li>Trời nóng: nước, mũ, nghỉ giữa điểm. Có sấm thì về.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="ultimate-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="vat-cho-nguoi-moi.html"><b>Vật: giữ lưng khỏi thảm</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: World Games 2025: <a href="https://wfdf.sport/2025/08/team-usa-wins-ultimate-gold-medal-in-thrilling-final-at-the-world-games-2025-chengdu/" rel="noopener">WFDF</a>, <a href="https://www.theworldgames.org/news/Six-Months-On-Remembering-USA-s-dramatic-gold-medal-run-at-TWG-2025-2782" rel="noopener">The World Games</a> · Luật: <a href="https://en.wikipedia.org/wiki/Ultimate_(sport)" rel="noopener">Wikipedia</a> · TP.HCM 2026: <a href="https://plo.vn/hon-200-vdv-tu-5-quoc-gia-tranh-tai-o-giai-nem-dia-lon-nhat-nam-post911699.html" rel="noopener">Pháp Luật TP.HCM</a> · Giải 2027: <a href="https://wfdf.sport/2026/10/wfdf-confirms-venue-change-for-2027-world-under-24-ultimate-championships/" rel="noopener">WFDF</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/ultimate.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-ultimate.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

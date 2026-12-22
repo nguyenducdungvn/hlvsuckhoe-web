@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/floorball.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Floorball cho người mới: luật, gậy, sút, bật thành, thủ môn | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Floorball cho người mới: gậy dưới đầu gối, bóng 23 gram, sút vẩy, chuyền ngang, bật thành, năm đánh bốn, vì sao thủ môn không cầm gậy. Từ chung kết thế giới Tampere tháng 12/2026.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Floorball: quả bóng 23 gram">
+<meta property="og:description" content="Thủ môn có 0,07 giây. Và không có gậy.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/floorball-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/floorball-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Floorball: quả bóng 23 gram">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/floorball-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/floorball-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nha-thi-dau">← Nhà thi đấu</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Nhà thi đấu · Cho người mới</span>
+    <h1>Floorball: quả bóng <em>23 gram</em></h1>
+    <p class="dek">Khúc côn cầu trong nhà bằng gậy nhựa, và một đội vừa vô địch thế giới lần đầu sau 22 năm đuổi theo. Bài này cho bạn sút, bật thành, đánh hơn người, và tính xem thủ môn có bao nhiêu thời gian.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="floorball-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Sân 40 × 20 mét</h2><p>Dưới trái: độ cao của gậy · Dưới phải: bóng bay tới gôn</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Với bóng</span><button type="button" data-bong="sut" aria-pressed="false" class="hot">▶ Sút</button><button type="button" data-bong="chuyen" aria-pressed="false">▶ Chuyền ngang</button><button type="button" data-bong="thanhsan" aria-pressed="false">▶ Bật thành</button></div><div class="row"><span class="lab">Luật</span><button type="button" data-luat="gaycao" aria-pressed="false">▶ Gậy cao</button><button type="button" data-luat="thieunguoi" aria-pressed="false">▶ Năm đánh bốn</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="phanxa" aria-pressed="false" class="hot">▶ Phản xạ</button><button type="button" data-act="tampere" aria-pressed="false">▶ Tampere 2026</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Floorball: năm người và một thủ môn không gậy mỗi đội, gậy giữ dưới đầu gối, bóng nhựa thủng lỗ, bật thành được. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: còn ba phút bốn mươi lăm</h2><p>Tampere, Phần Lan, 13/12/2026. Chung kết thế giới <b>floorball</b> nam, trước 12.072 khán giả. Cộng hòa Séc gặp Thụy Điển. Séc chưa bao giờ vô địch. Thụy Điển đã mười lần.</p><p>Tỉ số 1 – 1, còn <b>3 phút 45 giây</b>. Bóng tới gậy <b>Matěj Havlas</b>. </p></section><section><h2>Vẻ đẹp: tiếng lách cách</h2><p>Quả bóng nặng <b>23 gram</b>, có 26 lỗ. Nó lăn kêu lách cách trên sàn gỗ, nảy vào thành sân thấp, quay lại đúng gậy bạn. </p></section><section><h2>Luật: gọn trong năm dòng</h2><ul><li>Mỗi đội <b>6 người</b>, kể cả thủ môn.</li><li>Ba hiệp, mỗi hiệp 20 phút.</li><li>Gậy không giơ cao quá <b>đầu gối</b> khi chơi bóng. </li><li>Không đánh vào gậy, không đẩy sau lưng, không nằm chắn.</li><li>Không dùng tay, không đánh đầu.</li></ul></section><section><h2>Gậy và bóng</h2><p>Gậy nặng tối đa 350 gram, đứng thẳng thì dài tới <b>ngang rốn</b>. Tay thuận nắm giữa hay nắm trên đều được, thử cả hai rồi hãy chọn.</p></section><section><h2>Ba việc với bóng</h2><ul><li><b>Giữ</b>: úp lưỡi gậy lên bóng, đẩy qua lại.</li><li><b>Chuyền</b>: đẩy dài theo sàn. </li><li><b>Sút</b>: kéo bóng từ sau hông ra trước rồi vẩy. </li></ul></section><section><h2>Sân: cái thành thấp là đồng đội</h2><p>Sân 40 × 20 mét, quây bằng thành cao <b>50 phân</b>, góc bo tròn. Bóng đập thành vẫn chơi tiếp. </p></section><section><h2>Đội hình: chạy một phút, nghỉ hai phút</h2><p>Hai hậu vệ, một trung tâm, hai tiền đạo. Chạy hết sức chừng một phút rồi ra. Thay người không cần xin phép.</p></section><section><h2>Bắt đầu ở Việt Nam</h2><p>Cần: một phòng tập sàn phẳng, gậy nhựa, bóng thủng lỗ. Không có thành thì dùng ghế băng nằm ngang.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Stick, blade</b>: gậy, lưỡi gậy.</li><li><b>Rink</b>: thành sân.</li><li><b>Face-off</b>: hai người tranh bóng giữa sân.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất: <b>Thụy Điển, Phần Lan, Séc, Thụy Sĩ</b>. Ở Đông Nam Á: Singapore, Thái Lan, Philippines, Malaysia.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch thế giới nữ 2027</td><td>tháng 12/2027; ngày chi tiết chưa kiểm được</td><td>Turku, Phần Lan</td><td>kênh YouTube của IFF</td></tr><tr><td>Xem lại chung kết nam 2026</td><td>13/12/2026</td><td>Tampere, Phần Lan</td><td>tìm “WFC 2026 final Czechia Sweden”</td></tr><tr><td>Giải quốc nội Thụy Điển, Phần Lan</td><td>tháng 9 tới tháng 4</td><td>Bắc Âu</td><td>trích đoạn trên YouTube</td></tr></table></section><section><h2>Lời kết: trở lại Tampere</h2><p>3 phút 45 giây. Một đường chuyền của đội trưởng Filip Langer, một cú sút của Havlas. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Mắt là chỗ phải lo nhất: bóng nhỏ, gậy vung. Trẻ em nên đeo kính bảo hộ.</li><li>Gậy luôn dưới gối, cả lúc vung ra sau.</li><li>Giày đế trong nhà. Trẹo cổ chân là chấn thương hay gặp.</li><li>Thủ môn cần mũ có lưới, đệm gối. Không ai đứng gôn với cái đầu trần.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="floorball-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="ultimate-cho-nguoi-moi.html"><b>Ultimate: môn đấu không trọng tài</b><span>Thể thao · bãi cỏ · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Tampere 2026: <a href="https://floorball.sport/czechia-are-new-world-floorball-champions-for-the-first-time-ever/" rel="noopener">IFF</a>, <a href="https://www.flashscore.com.au/news/czech-republic-stun-sweden-with-late-winner-to-take-maiden-world-floorball-title/r76DeEnJ/" rel="noopener">Flashscore</a> · Luật: <a href="https://en.wikipedia.org/wiki/Floorball" rel="noopener">Wikipedia</a> · Việt Nam: <a href="https://bongdaplus.vn/sea-games/gioi-thieu-mon-floorball-tai-sea-games-2023-3976032304.html" rel="noopener">Bongdaplus</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/floorball.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-floorball.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
