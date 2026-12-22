@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/soft-tennis.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Soft tennis (quần vợt mềm) cho người mới: bóng, luật, cách đếm điểm, đánh đôi | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Soft tennis cho người mới: bóng cao su 30 gam, vì sao bay chậm, đếm điểm một hai ba bốn, một mặt vợt cho cả hai bên, đánh đôi giữ và săn. Từ chung kết đôi nam nữ Asiad 2026.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Soft tennis: quả bóng biết bẹp">
+<meta property="og:description" content="Ba lần thua 1-4, ba lần quay lại.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/soft-tennis-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/soft-tennis-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Soft tennis: quả bóng biết bẹp">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/soft-tennis-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/soft-tennis-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nha-thi-dau">← Nhà thi đấu</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Nhà thi đấu · Cho người mới</span>
+    <h1>Soft tennis: quả bóng <em>biết bẹp</em></h1>
+    <p class="dek">Đánh mạnh mấy nó cũng chậm lại giữa đường. Bài này so đường bay của quả bóng mềm với bóng tennis, cho bạn xem quả bóng bẹp trên dây, và kể lại chín ván của trận chung kết ở Nagoya.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="soft-tennis-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Cùng sân tennis, bóng nặng một nửa</h2><p>Dưới trái: quả bóng phóng to · Dưới phải: tốc độ hoặc tỉ số</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Quả bóng</span><button type="button" data-bong="nhe" aria-pressed="false" class="hot">▶ Bóng nhẹ</button><button type="button" data-bong="dep" aria-pressed="false" class="hot">▶ Bóng bẹp</button><button type="button" data-bong="xoay" aria-pressed="false">▶ Xoáy</button></div><div class="row"><span class="lab">Cách chơi</span><button type="button" data-choi="motmatvot" aria-pressed="false">▶ Một mặt vợt</button><button type="button" data-choi="doi" aria-pressed="false">▶ Đánh đôi</button><button type="button" data-choi="nagoya" aria-pressed="false" class="hot">▶ Nagoya 2026</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Soft tennis: chơi trên sân tennis bằng bóng cao su rỗng 30 đến 31 gam, mỗi ván 4 điểm, trận 7 hoặc 9 ván, ván quyết định 7 điểm. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: ván thứ chín ở Nagoya</h2><p>Asiad, Nagoya, 21/9/2026. Chung kết đôi nam nữ môn <b>soft tennis</b>, quần vợt mềm. Đài Loan gặp chủ nhà Nhật Bản, trên quê hương của môn này.</p><p>Bốn ván đều. Còn đúng <b>một ván</b>. </p></section><section><h2>Vẻ đẹp: quả bóng biết bẹp</h2><p>Khi chạm vợt, bóng <b>bẹp dí</b> như cái bánh. Rồi phồng lại, và bay. </p></section><section><h2>Khác tennis chỗ nào</h2><ul><li>Bóng <b>cao su, rỗng, không nỉ</b>, nặng 30 tới 31 gam. Bóng tennis nặng chừng 58.</li><li>Sân và luật chung gần như tennis.</li><li>Vợt nhẹ, căng dây lỏng hơn.</li></ul></section><section><h2>Một mặt vợt cho cả hai bên</h2><p>Cầm vợt như <b>nhặt cái chảo</b> nằm úp trên sàn. Thuận tay hay trái tay đều đánh bằng <b>cùng một mặt vợt</b>. </p></section><section><h2>Cú đánh</h2><p>Vung <b>dài và qua</b>, đừng đập. Đánh mạnh ngắn thì bóng bẹp rồi bay lung tung. </p></section><section><h2>Tính điểm: 1, 2, 3, 4</h2><p>Không có 15, 30, 40. Đếm <b>một, hai, ba, bốn</b>. Bốn điểm là được một ván. 3-3 thì phải hơn hai.</p></section><section><h2>Đôi: một người đánh, một người săn</h2><p>Đánh đôi là linh hồn của môn này. Một người ở <b>cuối sân</b> giữ bóng, một người ở <b>lưới</b> chờ cắt. </p></section><section><h2>Bắt đầu ở Việt Nam</h2><ul><li>Môn này còn hiếm ở ta. Nhưng sân thì có sẵn: <b>sân tennis nào cũng được</b>.</li><li>Mua bóng soft tennis qua mạng. Vợt tennis cũ của trẻ em dùng tạm được.</li><li>Hỏi các cộng đồng người Nhật, người Hàn ở Hà Nội, TP.HCM.</li></ul></section><section><h2>Thuật ngữ</h2><ul><li><b>Ván</b> (game): tới 4 điểm.</li><li><b>Ván quyết định</b>: tới 7 điểm. </li><li><b>Lob</b>: bóng bổng sâu.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Ra đời ở <b>Nhật Bản năm 1884</b>, khi bóng tennis thật còn đắt và hiếm. Mạnh nhất: Nhật, Hàn Quốc, Đài Loan. Liên đoàn quốc tế có 60 thành viên tính tới 2022.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Asiad 2030</td><td>lịch thi đấu chưa thấy công bố</td><td>Doha, Qatar</td><td>xem lại Nagoya 2026 trên kênh của ban tổ chức</td></tr><tr><td>Giải vô địch thế giới</td><td>bốn năm một lần; kỳ gần nhất 2024 ở Anseong, Hàn Quốc</td><td>kỳ sau chưa thấy công bố</td><td>softtennis-istf.com</td></tr><tr><td>Giải học sinh toàn Nhật</td><td>mùa hè hằng năm</td><td>Nhật Bản</td><td>tìm “ソフトテニス インターハイ”</td></tr></table></section><section><h2>Lời kết: trở lại ván thứ chín</h2><p>4-4. Một ván nữa. Họ nhìn nhau, gật một cái. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Khởi động vai, cổ tay. Bóng nhẹ nhưng vung vẫn nhiều.</li><li>Đánh đôi: thống nhất ai bắt quả giữa sân, kêu to.</li><li>Sân ướt thì nghỉ. Bóng cao su trên sân ướt trượt rất xa, người cũng vậy.</li><li>Đau khuỷu kéo dài trên hai tuần thì đi khám, đừng chỉ đổi môn.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="soft-tennis-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="bong-da-bai-bien-cho-nguoi-moi.html"><b>Bóng đá bãi biển: đừng để bóng chạm đất</b><span>Thể thao · núi và biển · cho người mới</span></a><a href="rugby-15-cho-nguoi-moi.html"><b>Rugby 15: những người làm ra khe hở</b><span>Thể thao · sân vận động · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Chung kết 2026: <a href="https://focustaiwan.tw/sports/202609210023" rel="noopener">Focus Taiwan</a> · Luật: <a href="https://softtennis-istf.com/technical-rules/" rel="noopener">Liên đoàn Soft Tennis Quốc tế</a> · Lịch sử: <a href="https://en.wikipedia.org/wiki/Soft_tennis" rel="noopener">Wikipedia</a> · SEA Games 2023: <a href="https://en.wikipedia.org/wiki/Soft_tennis_at_the_2023_SEA_Games" rel="noopener">Wikipedia</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/soft-tennis.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-soft-tennis.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/bong-da-bai-bien.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bóng đá bãi biển cho người mới: luật, đá phạt không hàng rào, hất bóng, xe đạp chổng ngược | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Bóng đá bãi biển cho người mới: 5 người, 3 hiệp 12 phút, đá phạt không hàng rào, hất bóng khỏi cát, đội hình thoi, chơi an toàn trên cát nóng. Từ bàn thắng phút cuối ở Seychelles 2025.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bóng đá bãi biển: đừng để bóng chạm đất">
+<meta property="og:description" content="Ngã không đau thì người ta dám.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/bong-da-bai-bien-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/bong-da-bai-bien-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bóng đá bãi biển: đừng để bóng chạm đất">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/bong-da-bai-bien-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/bong-da-bai-bien-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nui-bien">← Núi và biển</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Núi và biển · Cho người mới</span>
+    <h1>Bóng đá bãi biển: đừng để bóng <em>chạm đất</em></h1>
+    <p class="dek">Còn một phút, 3-3, một người sút từ giữa sân. Bài này cho bạn thấy vì sao trên cát đó là nước đi hợp lý, vì sao đá phạt không ai được chắn, và vì sao ai cũng dám ngã ngửa móc bóng.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="bong-da-bai-bien-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Chân trần, năm người</h2><p>Dưới trái: sân nhìn từ trên · Dưới phải: tỉ số hoặc đồng hồ thủ môn</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Trên cát</span><button type="button" data-ky="nay" aria-pressed="false" class="hot">▶ Bóng nảy trên cát</button><button type="button" data-ky="hat" aria-pressed="false">▶ Hất rồi sút</button><button type="button" data-ky="xedap" aria-pressed="false" class="hot">▶ Xe đạp chổng ngược</button></div><div class="row"><span class="lab">Luật và trận đấu</span><button type="button" data-act="phat" aria-pressed="false">▶ Đá phạt</button><button type="button" data-act="seychelles" aria-pressed="false" class="hot">▶ Chung kết 2025</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Bóng đá bãi biển: 5 người mỗi đội, chân trần, 3 hiệp 12 phút, không việt vị, đá phạt không có hàng rào và do chính người bị phạm lỗi thực hiện. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: một phút cuối, từ giữa sân</h2><p>Seychelles, tháng 5/2025. Chung kết World Cup <b>bóng đá bãi biển</b>: Brazil gặp Belarus, 3-3, còn khoảng một phút.</p><p>Rodrigo sút từ <b>giữa sân</b>. Vào. </p></section><section><h2>Vẻ đẹp: ngã vẫn vui</h2><p>Trên cỏ, ngã ngửa để móc bóng là chuyện liều mạng. Trên cát, ngã xuống là <b>cái nệm</b>. </p></section><section><h2>Nhấc bóng khỏi cát</h2><p>Đừng dẫn bóng lăn. Đưa ngón chân xuống <b>dưới</b> bóng, hất lên ngang gối, rồi sút khi nó còn trên không. </p></section><section><h2>Luật trong một phút</h2><ul><li>Mỗi đội <b>5 người</b>, tính cả thủ môn. Chân trần.</li><li>Ba hiệp, mỗi hiệp <b>12 phút</b>, bóng chết thì dừng đồng hồ.</li><li>Không việt vị. Thay người bao nhiêu cũng được.</li></ul></section><section><h2>Cát làm gì với chân bạn</h2><p>Mỗi bước chân lún, và cát <b>nuốt mất</b> phần lực đáng lẽ đẩy bạn đi. Mười phút trên cát mệt như nửa tiếng trên cỏ.</p></section><section><h2>Đá phạt: không ai được đứng chắn</h2><p>Luật hay nhất của môn này: <b>không hàng rào</b>. Chỉ người đá và thủ môn. </p></section><section><h2>Đội hình: một, hai, một</h2><p>Thủ môn, một người sau, hai cánh, một người trên. Đứng thành <b>hình thoi</b>.</p></section><section><h2>Bắt đầu ở Việt Nam</h2><ul><li>Mười người, bốn cái áo làm khung thành, một quả bóng xì bớt hơi.</li><li>Dọn sân trước: vỏ ốc, chai, đá.</li><li>Đá lúc sáu giờ sáng hoặc sau bốn giờ chiều.</li></ul></section><section><h2>Thuật ngữ</h2><ul><li><b>Xe đạp chổng ngược</b>: ngã ngửa móc bóng qua đầu. </li><li><b>Hiệp phụ</b>: 3 phút.</li><li><b>Bóng nảy</b>: thứ không ai tin. </li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Brazil, dĩ nhiên: <b>bảy lần</b> vô địch World Cup FIFA. Rồi Bồ Đào Nha, Nga, Belarus, Iran, Tahiti, Senegal, UAE.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>World Cup bóng đá bãi biển 2027</td><td>ngày chưa công bố; nước chủ nhà được chọn ngày 16/12/2026</td><td>El Salvador</td><td>FIFA+</td></tr><tr><td>Giải vô địch quốc gia</td><td>kỳ 2026 là 23/7 – 1/8; lịch 2027 chưa thấy công bố</td><td>kỳ 2026 ở Quy Nhơn</td><td>đến tận bãi biển, vào tự do</td></tr><tr><td>Xem lại chung kết 2025</td><td>Brazil 4-3 Belarus</td><td>Seychelles</td><td>FIFA+</td></tr></table></section><section><h2>Lời kết: trở lại một phút cuối</h2><p>3-3. Giữa sân. Không ai chuyền an toàn cả. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Cát trưa hè có thể bỏng chân. Đặt mu bàn tay xuống năm giây, không chịu được thì đừng đá.</li><li>Dọn mảnh chai, vỏ ốc, lưỡi câu. Mang dép tới tận mép sân.</li><li>Uống nước mỗi lần thay người. Chóng mặt, thôi đổ mồ hôi: vào bóng râm, gọi giúp ngay.</li><li>Móc bóng ngã ngửa: tiếp đất bằng lưng trên, thu cằm, không chống tay thẳng. Và nhìn xem sau lưng có ai.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="bong-da-bai-bien-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="rugby-15-cho-nguoi-moi.html"><b>Rugby 15: những người làm ra khe hở</b><span>Thể thao · sân vận động · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Chung kết 2025: <a href="https://beachsoccer.com/brazil-defend-their-fifa-beach-soccer-world-cup-title-in-seychelles" rel="noopener">Beach Soccer Worldwide</a> · Luật: <a href="https://inside.fifa.com/news/brief-guide-to-beach-soccer-rules" rel="noopener">FIFA</a>, <a href="https://en.wikipedia.org/wiki/Beach_soccer" rel="noopener">Wikipedia</a> · World Cup 2027: <a href="https://inside.fifa.com/news/el-salvador-make-history-hosting-beach-soccer-world-cup-2027" rel="noopener">FIFA</a> · Giải quốc gia 2026: <a href="https://tienphong.vn/da-nang-ha-hue-len-ngoi-vo-dich-bong-da-bai-bien-quoc-gia-post1864557.tpo" rel="noopener">Tiền Phong</a> · Chạy trên cát: <a href="https://pubmed.ncbi.nlm.nih.gov/9622579/" rel="noopener">Lejeune và cộng sự, 1998</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/bong-da-bai-bien.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-bong-da-bai-bien.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
