@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/nghi-12-tuan.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nghỉ ngơi khi tập thể hình: ngủ mấy tiếng, cách mấy ngày, tuần nhẹ, tắm đá | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Nghỉ ngơi trong kế hoạch tập 12 tuần: ngủ bao nhiêu để giữ cơ, cách mấy ngày tập lại một nhóm cơ, tuần nhẹ làm thế nào, tắm đá có hại không, nghỉ Tết có mất cơ không. Có đèn báo tập hay nghỉ.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Nghỉ ngơi trong 12 tuần">
+<meta property="og:description" content="Cơ lớn lên lúc bạn không làm gì.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/nghi-12-tuan-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/nghi-12-tuan-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nghỉ ngơi trong 12 tuần">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/nghi-12-tuan-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/nghi-12-tuan-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#phong-tap">← Phòng tập</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể hình · Kế hoạch 12 tuần · Phòng tập</span>
+    <h1>Nghỉ ngơi 12 tuần: cơ lớn lên lúc bạn <em>không làm gì</em></h1>
+    <p class="dek">Cùng khẩu phần, khác giờ ngủ: một bên mất mỡ, một bên mất phần nạc. Bài này coi nghỉ là một phần của giáo án, có liều lượng hẳn hoi, và cho bạn một cái đèn xanh đỏ để hỏi mỗi sáng.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="nghi-12-tuan-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Đèn báo buổi sáng, và những con số về nghỉ</h2><p>Bảng đèn và đường cong hồi phục là mô hình của người viết · các biểu đồ khác là số đo</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Sáng nay</span><button type="button" data-dh="nguit" aria-pressed="false">Ngủ ít</button><button type="button" data-dh="nhuc" aria-pressed="false">Nhức lâu</button><button type="button" data-dh="tatut" aria-pressed="false">Tạ tụt</button><button type="button" data-dh="cau" aria-pressed="false">Chán tập</button><button type="button" data-dh="khop" aria-pressed="false">Đau khớp</button><button type="button" data-dh="timnhanh" aria-pressed="false">Tim nhanh</button></div><div class="row"><span class="lab">Tập lại sau</span><button type="button" data-cach="g24" aria-pressed="false">24 giờ</button><button type="button" data-cach="g72" aria-pressed="false" class="hot">72 giờ</button><button type="button" data-cach="g168" aria-pressed="false">7 ngày</button></div><div class="row"><span class="lab">Đã đo</span><button type="button" data-xem="ngu14" aria-pressed="false" class="hot">▶ Ngủ và mỡ</button><button type="button" data-xem="motdem" aria-pressed="false">▶ Đêm trắng</button><button type="button" data-xem="tamda" aria-pressed="false">▶ Tắm đá</button><button type="button" data-xem="tuannhe" aria-pressed="false">▶ Tuần nhẹ</button><button type="button" data-xem="nghi10" aria-pressed="false">Nghỉ 10 tuần</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Nghỉ khi tập tạ: ngủ từ bảy tiếng, cách hai ba ngày mới tập lại cùng nhóm cơ, tuần 6 và 12 bớt nửa số hiệp, đừng tắm đá ngay sau buổi tạ, nghỉ hai tuần gần như không mất cơ. Bật JavaScript để xem hình.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: mười người, hai lần mười bốn đêm</h2><p>Mười người thừa cân vào ở trong một phòng nghiên cứu tại Chicago. Họ ăn kiêng hai đợt, mỗi đợt <b>14 ngày</b>, cùng khẩu phần. Chỉ một thứ khác: đợt này được nằm ngủ 8 tiếng rưỡi, đợt kia 5 tiếng rưỡi.</p><p>Cân giảm gần như nhau. Nhưng khi ngủ ít, thứ mất đi phần lớn <b>không phải mỡ</b>. </p></section><section><h2>Vẻ đẹp: cơ lớn lên lúc bạn không làm gì</h2><p>Trong phòng tập, bạn chỉ <b>đặt hàng</b>. Hàng được làm ở nhà, lúc ăn, lúc ngủ, lúc ngồi nhìn mưa. </p></section><section><h2>Ngủ: bài tập số một</h2><p>Người lớn cần <b>từ bảy tiếng trở lên</b>. Đang tập nặng thì nhắm tới bảy tiếng rưỡi, tám tiếng. </p><p>Một đêm thức trắng không phá hỏng gì lớn, nhưng hôm sau đừng tập nặng. </p></section><section><h2>Sáng nay tập hay nghỉ?</h2><p>Bấm những dấu hiệu đúng với bạn sáng nay. <b>Đèn xanh</b> thì đi tập, <b>vàng</b> thì tập nửa buổi, <b>đỏ</b> thì nghỉ hoặc đi bộ.   </p></section><section><h2>Bao lâu thì tập lại cùng một nhóm cơ?</h2><p>Khoảng <b>hai tới ba ngày</b>. Trong lúc ấy cứ tập nhóm khác: hôm nay ngực, mai chân, là ổn.  </p></section><section><h2>Ngày nghỉ làm gì?</h2><p>Đi bộ 20 – 40 phút, nấu ăn cho mấy hôm tới, ngủ trưa một chút. <b>Vẫn ăn đủ đạm</b>: cơ đang xây trong hôm nay, không phải hôm qua. </p></section><section><h2>Tuần 6 và tuần 12: tuần nhẹ</h2><p>Vẫn tới phòng tập đủ buổi. <b>Bớt một nửa số hiệp</b>, bớt tạ một chút. Về sớm, ngủ sớm. </p></section><section><h2>Tắm đá, xoa bóp, giãn cơ, xông hơi</h2><ul><li><b>Xoa bóp</b>: đỡ nhức thật.</li><li><b>Đi bộ nhẹ</b>: miễn phí, dễ chịu.</li><li><b>Tắm đá ngay sau buổi tạ</b>: đỡ nhức, nhưng cơ lên kém hơn. </li></ul></section><section><h2>Nghỉ dài có mất cơ không?</h2><p>Về quê ăn Tết hai tuần: <b>gần như không mất gì</b>. Quần áo thấy lỏng ra vì cơ bớt nước, vài buổi là đầy lại. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Hồi phục</b>: khoảng thời gian để cơ thể lấy lại sức.</li><li><b>Tuần nhẹ</b>: tuần tập ít hơn có chủ ý.</li><li><b>Phần nạc</b>: mọi thứ không phải mỡ: cơ, nước, nội tạng, xương.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Không có giải nào chấm ai nghỉ giỏi hơn. Nhưng ở mọi giải <b>thể hình</b>, người nghỉ sai trong tuần cuối lộ ra ngay trên sân khấu: da phù, cơ xẹp, mặt mệt.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Arnold Sports Festival (thể hình, strongman, nhiều môn tạ)</td><td>4–7/3/2027</td><td>Columbus, Ohio, Mỹ</td><td>trang arnoldsports.com; tìm tên giải trên YouTube</td></tr><tr><td>Thể hình ở SEA Games 34</td><td>trong khoảng 18–29/9/2027</td><td>Malaysia</td><td>truyền hình và kênh thể thao trong nước; lịch từng nội dung công bố sau</td></tr><tr><td>Mr. Olympia</td><td>7–10/10/2027</td><td>Las Vegas, Mỹ</td><td>kênh chính thức của Mr. Olympia; truyền trực tiếp thường phải trả phí</td></tr><tr><td>Vô địch thể hình châu Á (WBPF)</td><td>2027, chưa công bố ngày</td><td>Việt Nam, dự kiến Quảng Ninh</td><td>xem tại chỗ</td></tr><tr><td>Vô địch thể hình thế giới (WBPF) lần 18</td><td>cuối 2027</td><td>Thimphu, Bhutan</td><td>trang của WBPF và báo thể thao trong nước</td></tr></table></section><section><h2>Lời kết: ba tiếng mỗi đêm</h2><p>Mười người ở Chicago không tập thêm gì, không ăn khác gì. Họ chỉ được nằm trên giường thêm ba tiếng, và cơ thể chọn đốt mỡ thay vì đốt phần nạc. Tối nay, đi ngủ sớm nhé. </p></section><div class="warn"><p><b>Lưu ý sức khỏe</b></p><ul><li>Mất ngủ quá ba tháng, ngủ ngáy kèm ngưng thở, ban ngày gật gù: đi khám giấc ngủ.</li><li>Mệt kéo dài nhiều tuần dù đã nghỉ, sụt cân, hồi hộp, mất kinh: đi khám, không phải chuyện giáo án.</li><li>Đừng dùng thuốc giảm đau để tập xuyên qua cơn đau khớp.</li><li>Ngâm nước lạnh, xông hơi nóng: người bệnh tim, huyết áp cao, đang mang thai cần hỏi bác sĩ. Không làm một mình, không làm sau khi uống rượu.</li><li>Nhức dữ dội, cơ sưng, nước tiểu sẫm màu: đi cấp cứu.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="nghi-12-tuan-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Khó ngủ sau ngày dài? Thử <a href="https://gieomamsuckhoe.com/bai-viet/tho-4-7-8-truoc-khi-ngu.html" rel="noopener">thở 4-7-8 trước khi ngủ</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="an-12-tuan-cho-nguoi-moi.html"><b>Thực đơn 12 tuần: bạn không phải nhà vô địch</b><span>Thể hình · kế hoạch 12 tuần</span></a><a href="tap-nguc-cho-nguoi-moi.html"><b>Tập ngực: nằm xuống, rồi đẩy</b><span>Thể hình · nhóm cơ</span></a><a href="tap-lung-cho-nguoi-moi.html"><b>Tập lưng: cùng chỗ, cùng đèn</b><span>Thể hình · nhóm cơ</span></a><a href="tap-vai-cho-nguoi-moi.html"><b>Tập vai: cú đẩy bị khai tử</b><span>Thể hình · nhóm cơ</span></a><a href="tap-tay-cho-nguoi-moi.html"><b>Tập tay: thứ đổi được</b><span>Thể hình · nhóm cơ</span></a><a href="tap-dui-cho-nguoi-moi.html"><b>Tập đùi và bắp chân: thêm một lần nữa</b><span>Thể hình · nhóm cơ</span></a><a href="tap-mong-cho-nguoi-moi.html"><b>Tập mông và đùi sau: động cơ phía sau</b><span>Thể hình · nhóm cơ</span></a><a href="tap-bung-cho-nguoi-moi.html"><b>Tập bụng: bốn mươi giây là đủ</b><span>Thể hình · nhóm cơ</span></a><a href="lich-12-tuan-cho-nguoi-moi.html"><b>Lịch tập 12 tuần: viết cho người ở tuần thứ chín</b><span>Thể hình · kế hoạch 12 tuần</span></a><a href="tap-ta-cho-nguoi-moi.html"><b>Tập tạ: năm động tác, tám tuần</b><span>Thể hình · chưa tập bao giờ thì đọc trước</span></a><a href="co-lon-len-the-nao.html"><b>Cơ lớn lên thế nào</b><span>Thể hình · hiểu cơ thể</span></a><a href="an-de-len-co.html"><b>Ăn để lên cơ</b><span>Thể hình · dinh dưỡng</span></a></div>
+    <div class="src">
+      <p>Nguồn: Nghiên cứu tra qua PubMed: ngủ và ăn kiêng <a href="https://doi.org/10.7326/0003-4819-153-7-201010050-00006" rel="noopener">Nedeltcheva 2010</a>, một đêm trắng <a href="https://doi.org/10.14814/phy2.14660" rel="noopener">Lamon 2021</a>, tuần nhẹ <a href="https://doi.org/10.1186/s40798-024-00691-y" rel="noopener">Rogerson 2024</a> và <a href="https://doi.org/10.7717/peerj.16777" rel="noopener">Coleman 2024</a>, nước lạnh <a href="https://doi.org/10.1113/JP270570" rel="noopener">Roberts 2015</a>, các cách hồi phục <a href="https://doi.org/10.3389/fphys.2018.00403" rel="noopener">Dupuy 2018</a>, nghỉ mười tuần <a href="https://doi.org/10.1111/sms.14739" rel="noopener">Halonen 2024</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/nghi-12-tuan.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-nghi-12-tuan.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
