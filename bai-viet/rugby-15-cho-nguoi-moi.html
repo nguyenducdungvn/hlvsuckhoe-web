@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/rugby-15.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rugby 15 cho người mới: luật, scrum, lineout, ruck, maul, ôm vật an toàn | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Rugby 15 người cho người mới: chuyền lùi, bốn cách ghi điểm, scrum, lineout, ruck, maul, luật hạ mức ôm vật từ 2026, World Cup 2027 ở Úc. Từ cú chạy của Ellie Kildunne trước 81.885 khán giả.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Rugby 15: những người làm ra khe hở">
+<meta property="og:description" content="Máy quay theo người chạy. Ta nhìn người nằm lại.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/rugby-15-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/rugby-15-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rugby 15: những người làm ra khe hở">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/rugby-15-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/rugby-15-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-bong">← Sân vận động</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Sân vận động · Cho người mới</span>
+    <h1>Rugby 15: những người <em>làm ra khe hở</em></h1>
+    <p class="dek">Tám mươi mốt nghìn người đứng dậy khi Kildunne chạy xuyên hàng thủ. Bài này cho bạn xem khe hở ấy ở đâu ra: scrum, lineout, ruck, maul, và những người không bao giờ lên hình.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="rugby-15-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Mười lăm người mỗi bên</h2><p>Dưới trái: cách ghi điểm · Dưới phải: vùng được ôm vật</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Giành bóng</span><button type="button" data-khoi="scrum" aria-pressed="false" class="hot">▶ Scrum</button><button type="button" data-khoi="lineout" aria-pressed="false">▶ Lineout</button><button type="button" data-khoi="ruck" aria-pressed="false" class="hot">▶ Ruck</button><button type="button" data-khoi="maul" aria-pressed="false">▶ Maul</button></div><div class="row"><span class="lab">Luật</span><button type="button" data-luat="om" aria-pressed="false">▶ Vùng ôm vật</button><button type="button" data-luat="chon" aria-pressed="false">▶ Bạn chọn</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="kildunne" aria-pressed="false" class="hot">▶ Kildunne 2025</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Rugby 15: mỗi đội 15 người, 2 hiệp 40 phút, tay chỉ chuyền ngang hoặc lùi, try 5 điểm, đá thêm 2, đá phạt và đá rơi 3; chỉ ôm vật người cầm bóng. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: tám mươi mốt nghìn người, và một khe hở</h2><p>Twickenham, London, 27/9/2025. Chung kết World Cup <b>rugby nữ</b>, Anh gặp Canada. 81.885 người trên khán đài, đông nhất từ trước tới nay cho một trận rugby nữ.</p><p>Phút thứ 5, Canada dẫn trước. Phút thứ 8, Ellie Kildunne nhận bóng giữa một rừng người. </p></section><section><h2>Vẻ đẹp: ai cũng có chỗ</h2><p>Người cao hai mét. Người một mét sáu lăm. Người trăm hai chục ký. Người chạy nhanh như gió. <b>Môn này cần tất cả.</b></p></section><section><h2>Luật trong một phút</h2><ul><li>Mỗi đội <b>15 người</b>. Hai hiệp, mỗi hiệp 40 phút.</li><li>Tay chỉ được chuyền <b>ngang hoặc lùi</b>. Chân thì đá tới thoải mái.</li><li>Chỉ được ôm vật người <b>đang cầm bóng</b>.</li></ul></section><section><h2>Điểm: 5, 2, 3, 3</h2><ul><li><b>Try</b>, đặt bóng xuống sau vạch: 5 điểm.</li><li><b>Đá thêm</b> sau try: 2.</li><li><b>Đá phạt</b>: 3.</li><li><b>Đá rơi</b> giữa trận: 3.</li></ul></section><section><h2>Scrum: tám người thành một</h2><p>Tám người mỗi bên khoác vai, cúi xuống, khóa vào nhau và <b>đẩy</b>. Bóng lăn vào giữa. </p></section><section><h2>Lineout: nhấc nhau lên trời</h2><p>Hai hàng người đứng song song. Người ném đưa bóng vào giữa. Mỗi bên <b>nhấc bổng</b> một người lên bắt. </p></section><section><h2>Ôm vật: thấp, và khóa tay</h2><p>Vai chạm <b>đùi hoặc hông</b>, hai tay khóa chặt, đầu nằm phía ngoài. </p></section><section><h2>Bắt đầu ở Việt Nam</h2><ul><li>Bắt đầu bằng <b>touch rugby</b>, chạm là dừng. Không ôm vật.</li><li>Hanoi Dragons, Saigon Geckos, đội ở Đà Nẵng nhận người mới, nam lẫn nữ.</li><li>Giày đinh, bọc răng. Thế là đủ.</li></ul></section><section><h2>Thuật ngữ</h2><ul><li><b>Try</b>: đặt bóng xuống sau vạch.</li><li><b>Scrum</b>: khối đẩy. </li><li><b>Ruck</b>: giành bóng dưới đất. </li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>New Zealand, Nam Phi, Pháp, Anh, Ireland, Wales, Scotland, Úc, Argentina, Nhật, Fiji. World Cup nam 2027 lần đầu có <b>24 đội</b>.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>World Cup nam 2027</td><td>1/10 – 13/11/2027</td><td>Úc; khai mạc ở Perth, chung kết ở Sydney</td><td>trận tối ở Úc là buổi chiều ở Việt Nam</td></tr><tr><td>Six Nations</td><td>tháng 2 – 3 hằng năm</td><td>châu Âu</td><td>đêm thứ Bảy, Chủ nhật giờ Việt Nam</td></tr><tr><td>Hanoi 10s</td><td>kỳ 2025 là 22/3; kỳ sau xem trang ban tổ chức</td><td>Hà Nội</td><td>trang Đại Việt Rugby</td></tr></table></section><section><h2>Lời kết: trở lại khe hở</h2><p>Kildunne chạy qua. Cả sân đứng dậy. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Không tự tập scrum hay ôm vật khi chưa có người dạy. Cổ là chỗ không sửa được.</li><li>Nghi chấn động não thì ra sân ngay, không quay lại hôm đó, và đi khám.</li><li>Bọc răng vừa khít. Tháo nhẫn, khuyên tai, đồng hồ.</li><li>Ôm vật: đầu ở phía ngoài người ta, mắt mở, không cúi mặt.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="rugby-15-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="vat-cho-nguoi-moi.html"><b>Vật: giữ lưng khỏi thảm</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Chung kết nữ 2025: <a href="https://www.skysports.com/rugby-union/news/12504/13439113/england-33-13-canada-red-roses-prove-clinical-in-history-making-womens-rugby-world-cup-final-at-twickenham" rel="noopener">Sky Sports</a> · Luật ôm vật 2026: <a href="https://www.world.rugby/news/1044753/world-rugby-lowers-legal-tackle-height-in-community-rugby" rel="noopener">World Rugby</a> · World Cup 2027: <a href="https://www.world.rugby/news/1017765/rugby-world-cup-2027-all-you-need-to-know-about-the-draw-format-pools-and-dates" rel="noopener">World Rugby</a>, <a href="https://en.wikipedia.org/wiki/2027_Rugby_World_Cup" rel="noopener">Wikipedia</a> · Ở Việt Nam: <a href="https://en.qdnd.vn/culture-sports/sports/measures-sought-to-boost-development-of-rugby-in-vietnam-582319" rel="noopener">Quân đội Nhân dân</a>, <a href="https://rugbyasia247.com/hanoi-10s-2025-everything-you-need-to-know" rel="noopener">Rugby Asia 247</a> · Luật chung: <a href="https://en.wikipedia.org/wiki/Rugby_union" rel="noopener">Wikipedia</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/rugby-15.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-rugby-15.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
