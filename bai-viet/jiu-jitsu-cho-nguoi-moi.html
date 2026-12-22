@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/jiu-jitsu.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jiu-jitsu cho người mới: bốn vị trí, cách tính điểm, tap | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Jiu-jitsu Brazil cho người chưa biết gì: đánh ngã 2 điểm, vượt chân 3, cưỡi ngực và lấy lưng 4, giữ ba giây, lật từ dưới, vỗ tay xin dừng. Đi từng bậc trên hình. Từ trận 57 giây ở Denver năm 1993.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Jiu-jitsu: Denver, 57 giây">
+<meta property="og:description" content="Người nhỏ thắng người to bằng cách nào? Leo từng bậc một.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/jiu-jitsu-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/jiu-jitsu-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jiu-jitsu: Denver, 57 giây">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/jiu-jitsu-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/jiu-jitsu-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#vo-duong">← Võ đường</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Võ đường · Cho người mới</span>
+    <h1>Jiu-jitsu: Denver, <em>57 giây</em></h1>
+    <p class="dek">Hai người ôm nhau lăn dưới sàn, trông như lộn xộn. Thật ra họ đang leo một cái thang bốn bậc. Bài này cho bạn đi từng bậc, đếm ba giây cùng trọng tài, và thấy vì sao nằm dưới chưa phải là thua.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="jiu-jitsu-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Tấm thảm nhìn ngang</h2><p>Dưới trái: điểm cộng dồn · Dưới phải: đồng hồ ba giây</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Leo thang</span><button type="button" data-vt="danhnga" aria-pressed="false" class="hot">▶ Đánh ngã · 2</button><button type="button" data-vt="vuotchan" aria-pressed="false">▶ Vượt chân · 3</button><button type="button" data-vt="cuoinguc" aria-pressed="false">▶ Cưỡi ngực · 4</button><button type="button" data-vt="saulung" aria-pressed="false">▶ Lấy lưng · 4</button></div><div class="row"><span class="lab">Tình huống</span><button type="button" data-act="thieu" aria-pressed="false">▶ Giữ chưa đủ</button><button type="button" data-act="latnguoc" aria-pressed="false" class="hot">▶ Lật từ dưới · 2</button><button type="button" data-act="siet" aria-pressed="false">▶ Siết và vỗ tay</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="denver" aria-pressed="false" class="hot">▶ Denver 1993</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Jiu-jitsu: đánh ngã 2 điểm, vượt chân 3, cưỡi ngực 4, lấy lưng 4, lật 2, phải giữ ba giây; đối thủ vỗ tay là hết trận. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: Denver, 57 giây</h2><p>Denver, Mỹ, ngày 12/11/1993. Tám võ sĩ của tám môn vào một cái lồng, đánh loại trực tiếp trong một đêm, không chia hạng cân. Có một anh gầy mặc áo judo trắng tên <b>Royce Gracie</b>. Ít người để ý anh. </p><p>Bán kết, anh gặp Ken Shamrock cơ bắp cuồn cuộn. Năm mươi bảy giây sau, Shamrock vỗ tay xuống sàn xin thua.</p></section><section><h2>Vẻ đẹp: ván cờ bằng cơ thể</h2><p>Người ngoài nhìn vào thấy hai người ôm nhau lăn dưới đất. Người trong nghề thấy một <b>ván cờ</b>: anh đưa tay ra đây thì tôi luồn chân vào kia. </p></section><section><h2>Nằm dưới không phải là thua</h2><p>Nằm ngửa mà hai chân còn quấn quanh người đối thủ, bạn đang ở thế <b>guard</b>. Chân khỏe hơn tay, và chân bạn đang rảnh. </p></section><section><h2>Cái thang bốn bậc</h2><ol><li><b>Đánh ngã</b>: 2 điểm. </li><li><b>Vượt qua chân</b> đối thủ: 3 điểm. </li><li><b>Cưỡi ngực</b>: 4 điểm. </li><li><b>Lấy lưng</b>: 4 điểm. </li></ol></section><section><h2>Khóa và siết</h2><p><b>Siết</b> là ép vào cổ. <b>Khóa</b> là bẻ khớp quá chiều. Cả hai dừng lại ngay khi người kia vỗ tay. </p></section><section><h2>Muốn học thì bắt đầu thế nào</h2><p>Buổi đầu chỉ cần quần áo thể thao gọn, không khóa kéo, cắt móng tay chân, tháo nhẫn. Có hai kiểu: mặc áo (<b>gi</b>) và không mặc (<b>no-gi</b>). Học kiểu nào trước cũng được.</p></section><section><h2>Luật thi đấu</h2><ul><li>Đai trắng người lớn đánh <b>5 phút</b>, đai đen 10 phút, một hiệp duy nhất.</li><li>Đối thủ vỗ tay xin thua là hết trận, bất kể điểm. </li><li>Không đấm, không đá.</li></ul></section><section><h2>Năm màu đai, khoảng mười năm</h2><p>Người lớn: trắng, xanh, tím, nâu, đen. Tới đai đen trung bình <b>khoảng mười năm</b>. Không có đường tắt, và không ai giục.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Tap</b>: vỗ xin dừng. </li><li><b>Guard</b>: thế dùng chân giữ đối thủ.</li><li><b>Mount</b>: cưỡi ngực. </li><li><b>Roll</b>: lăn, đấu tập.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất là <b>Brazil</b> và <b>Mỹ</b>. Ở châu Á có Các Tiểu vương quốc Ả Rập, nơi môn này được dạy trong trường học, rồi Nhật, Hàn Quốc, Kazakhstan.</p><p>Ở <b>Việt Nam</b>, các thành phố lớn đều có phòng tập, nhiều nơi có lớp cho nữ và trẻ em.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch châu Âu IBJJF</td><td>13–23/1/2027</td><td>xem trang ibjjf.com</td><td>trang của IBJJF và kênh trực tuyến trả phí</td></tr><tr><td>Vô địch thế giới IBJJF</td><td>17–20/6/2027 (theo Elite Sports)</td><td>Long Beach, California, Mỹ</td><td>trang của IBJJF và kênh trực tuyến trả phí</td></tr><tr><td>Vô địch thế giới, châu Á của JJIF</td><td>hằng năm</td><td>đổi nước chủ nhà</td><td>kênh YouTube của JJIF</td></tr><tr><td>Giải quốc gia và giải mở</td><td>nhiều lần trong năm</td><td>Hà Nội, TP.HCM</td><td>đến xem trực tiếp</td></tr></table></section><section><h2>Lời kết: trở lại Denver</h2><p>Gần tám mươi năm trước đêm ấy, một võ sư Nhật tên Maeda, cao 1 mét 64, đặt chân tới Brazil. Từ thầy tới trò, một ý tưởng đi vòng quanh trái đất rồi mới vào cái lồng ở Denver. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li><b>Không thử siết cổ, khóa khớp ở nhà</b>, kể cả đùa. Chỉ tập khi có thầy.</li><li>Vỗ sớm, buông ngay. Nghe tiếng “bụp” ở gối hay khuỷu thì dừng tập và đi khám.</li><li>Da nổi mẩn tròn, mụn mủ: nghỉ tới khi khỏi. Bệnh da lây rất nhanh trên thảm.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="jiu-jitsu-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="wushu-cho-nguoi-moi.html"><b>Wushu: hai phần trăm điểm</b><span>Thể thao · võ đường · cho người mới</span></a><a href="pencak-silat-cho-nguoi-moi.html"><b>Pencak silat: ngã bốn lần ở Jakarta</b><span>Thể thao · võ đường · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: UFC 1: <a href="https://www.sherdog.com/events/ufc-1-the-beginning-7" rel="noopener">Sherdog</a>, <a href="https://www.ufc.com/news/revisiting-ufc-1" rel="noopener">UFC</a> · Điểm và luật IBJJF: <a href="https://gymdesk.com/blog/jiu-jitsu-point-system" rel="noopener">Gymdesk</a> · Lịch sử, chấn thương: <a href="https://en.wikipedia.org/wiki/Brazilian_jiu-jitsu" rel="noopener">Wikipedia</a>, <a href="https://en.wikipedia.org/wiki/Mitsuyo_Maeda" rel="noopener">Mitsuyo Maeda</a> · Phùng Thị Huệ: <a href="https://vietnamnews.vn/sports/1785791/phung-thi-hue-targets-asiad-spot-after-double-jujitsu-gold.html" rel="noopener">Việt Nam News</a> · Lịch 2027: <a href="https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027" rel="noopener">IBJJF</a>, <a href="https://www.elitesports.com/blogs/news/ibjjf-worlds-2027-dates-venue-registration" rel="noopener">Elite Sports</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/jiu-jitsu.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/san-vo.js"></script>
+<script src="../js/guides/stage-jiu-jitsu.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -1,5 +1,5 @@
 /* Người có khớp cho các sân minh họa SVG (nạp sau stage-chung.js, từ 22/12/2026: quyền Anh, taekwondo, judo, bóng rổ…).
-   var a = NguoiKhop(K, svg, {ao:'#dc2626', quan:'#fff', dai:'#111', gang:'#dc2626', mu:1, tl:1});
+   var a = NguoiKhop(K, svg, {ao:'#dc2626', quan:'#fff', dai:'#111', gang:'#dc2626', mu:1, sooc: màu quần ngắn, tl:1});
    a.dat(tư thế); tư thế = {x, y: hông trên sân; r: xoay cả người (độ, theo chiều kim đồng hồ); g: 1 nhìn sang phải, -1 nhìn sang trái;
    l: nghiêng thân (độ, dương là đổ tới trước); t1, t2: bàn tay so với vai; c1, c2: bàn chân so với hông; kt, kc: chiều gập khuỷu, gối}
    Số đo khi nhìn sang phải, y hướng xuống. NguoiKhop.tron(a, b, u) pha hai tư thế; NguoiKhop.dien([[t, tư thế], …], t) lấy tư thế ở giây t. */
@@ -18,7 +18,7 @@
     function duong(n, c, w) { L[n] = K.el('path', { stroke: c, 'stroke-width': w, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', fill: 'none' }, G); }
     duong('tay2', o.tay || da, 15); if (o.gang) L.g2 = K.el('circle', { r: 17, fill: o.gang, opacity: .85 }, G);
     duong('chan2', quan, 21); duong('ban2', o.giay || da, 13); duong('than', ao, 42); if (o.dai) duong('dai', o.dai, 9);
-    duong('chan1', quan, 22); duong('ban1', o.giay || da, 14);
+    duong('chan1', quan, 22); duong('ban1', o.giay || da, 14); if (o.sooc) { duong('sooc2', o.sooc, 30); duong('sooc1', o.sooc, 32); }
     L.dau = K.el('circle', { r: 22, fill: da, stroke: '#0f1a2c', 'stroke-width': 1.5 }, G); L.toc = K.el('path', { fill: o.mu ? ao : '#1f2937' }, G);
     duong('tay1', o.tay || da, 16); if (o.gang) L.g1 = K.el('circle', { r: 18, fill: o.gang, stroke: '#0f1a2c', 'stroke-width': 1.5 }, G);
     var A = { g: G, tt: du() };
@@ -27,7 +27,8 @@
       function f(v) { return v.toFixed(1); }
       function chi(n, ax, ay, to, l1, l2, si) { var q = ik(ax, ay, ax + to[0], ay + to[1], l1, l2, si); L[n].setAttribute('d', 'M' + f(ax) + ' ' + f(ay) + 'L' + f(q[0]) + ' ' + f(q[1]) + 'L' + f(q[2]) + ' ' + f(q[3])); return q; }
       function ban(n, q) { var c = Math.atan2(q[3] - q[1], q[2] - q[0]) - 1.35; L[n].setAttribute('d', 'M' + f(q[2]) + ' ' + f(q[3]) + 'l' + f(20 * Math.cos(c)) + ' ' + f(20 * Math.sin(c))); }
-      ban('ban1', chi('chan1', 3, 0, p.c1, DUI, CANG, p.kc)); ban('ban2', chi('chan2', -3, 0, p.c2, DUI, CANG, p.kc));
+      var k1 = chi('chan1', 3, 0, p.c1, DUI, CANG, p.kc), k2 = chi('chan2', -3, 0, p.c2, DUI, CANG, p.kc); ban('ban1', k1); ban('ban2', k2);
+      if (o.sooc) [1, 2].forEach(function (i) { var m = (i === 1 ? k1 : k2), a = i === 1 ? 3 : -3; L['sooc' + i].setAttribute('d', 'M' + a + ' 0L' + f(a + (m[0] - a) * .62) + ' ' + f(m[1] * .62)); });
       L.than.setAttribute('d', 'M0 -4L' + f(vx * .9) + ' ' + f(vy * .9)); if (L.dai) L.dai.setAttribute('d', 'M' + f(-20 + vx * .12) + ' ' + f(vy * .12) + 'h40');
       var h1 = chi('tay1', vx, vy + 8, p.t1, TAY, CT, p.kt), h2 = chi('tay2', vx, vy + 8, p.t2, TAY, CT, p.kt);
       if (o.gang) { K.set(L.g1, { cx: f(h1[2]), cy: f(h1[3]) }); K.set(L.g2, { cx: f(h2[2]), cy: f(h2[3]) }); }
