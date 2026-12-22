@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/yoyo.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yoyo cho người mới: ném, ngủ, ba trò đầu tiên, mua quả nào | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Yoyo cho người mới: ném thế nào cho ngủ, vì sao quả thi đấu không tự lên, ba trò đầu tiên, mua quả nào, năm nội dung thi. Thử trục liền và bạc đạn. Từ chức vô địch thứ tư liên tiếp của Mir Kim.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Yoyo: ba phút ở Himeji">
+<meta property="og:description" content="Quả yoyo giỏi nhất là quả không chịu lên.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/yoyo-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/yoyo-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Yoyo: ba phút ở Himeji">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/yoyo-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/yoyo-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#khu-tro-choi">← Khu trò chơi</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Khu trò chơi · Cho người mới</span>
+    <h1>Yoyo: <em>ba phút</em> ở Himeji</h1>
+    <p class="dek">Quả yoyo hồi nhỏ xuống rồi lên. Quả của nhà vô địch xuống rồi ở lại. Bài này cho bạn ném thử, so hai loại trục, xem ba trò đầu tiên và năm nội dung thi, rồi trở lại sân khấu ở Nhật.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="yoyo-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Bàn tay, sợi dây và quả yoyo</h2><p>Thời gian ngủ là mức thường gặp · Dưới: hai loại trục và năm nội dung thi</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Ném</span><button type="button" data-nem="ngu" aria-pressed="false">Ném cho ngủ</button><button type="button" data-nem="len" aria-pressed="false">Ném rồi giật lên</button><button type="button" data-nem="thu" aria-pressed="false">Bó dây</button></div><div class="row"><span class="lab">Trục</span><button type="button" data-truc="go" aria-pressed="false">Trục liền</button><button type="button" data-truc="bi" aria-pressed="true">Bạc đạn</button></div><div class="row"><span class="lab">Trò</span><button type="button" data-tro="cho" aria-pressed="false">▶ Dắt chó</button><button type="button" data-tro="noi" aria-pressed="false">▶ Xích đu em bé</button><button type="button" data-tro="vong" aria-pressed="false">▶ Vòng quanh thế giới</button></div><div class="row"><span class="lab">Nội dung thi</span><button type="button" data-nd="a1" aria-pressed="true">1A</button><button type="button" data-nd="a2" aria-pressed="false">2A</button><button type="button" data-nd="a3" aria-pressed="false">3A</button><button type="button" data-nd="a4" aria-pressed="false">4A</button><button type="button" data-nd="a5" aria-pressed="false">5A</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="mir" aria-pressed="false" class="hot">▶ Mir Kim, Himeji 2026</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Yoyo: ném mạnh và thẳng, để yên tay cho quả ngủ, rồi giật nhẹ cho lên; loại thi đấu phải bó dây mới lên. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: lần thứ tư liên tiếp</h2><p>Himeji, Nhật Bản, tháng 8/2026, giải yoyo thế giới. Mir Kim, người Hàn Quốc, bước ra với một quả yoyo và một bản nhạc. Ba phút sau, Mir Kim là nhà vô địch thế giới <b>lần thứ tư liên tiếp</b>. </p><p>Còn quả yoyo hồi nhỏ của bạn thì xuống được, và không chịu lên.</p></section><section><h2>Vẻ đẹp: một sợi dây, và những hình không ở lại</h2><p>Yoyo ngủ ở cuối dây. Hai bàn tay luồn vào, sợi dây thành cái nôi, thành ngôi sao, thành tháp. Rồi buông ra, mất sạch. </p></section><section><h2>Ba việc đầu tiên: ném, ngủ, thu</h2><ol><li><b>Ném</b>: gập tay như khoe bắp, thả xuống qua lưng bàn tay. </li><li><b>Ngủ</b>: tới cuối dây thì để yên tay, đừng giật. </li><li><b>Thu</b>: giật nhẹ cho nó lên.</li></ol></section><section><h2>Mua quả nào</h2><p>Người mới mua loại <b>có thể giật lên</b> (responsive), trục bạc đạn hẹp. Đừng mua ngay loại thi đấu, bạn sẽ tưởng nó hỏng.</p><p>Dây dài tới rốn là vừa. </p></section><section><h2>Ba trò đầu tiên</h2><ul><li><b>Dắt chó đi dạo</b>: ngủ, hạ chạm sàn, đi theo. </li><li><b>Xích đu em bé</b>: căng dây thành nôi. </li><li><b>Vòng quanh thế giới</b>: quay cả vòng lớn. </li></ul></section><section><h2>Vì sao nó ngủ được</h2><p>Dây không buộc cứng vào trục, nó chỉ <b>vòng lỏng</b> quanh trục. Vì vậy trục quay được bên trong cái vòng ấy. </p><p>Quả có <b>bạc đạn</b> thì trơn hơn nhiều, ngủ rất lâu. </p></section><section><h2>Năm nội dung thi</h2><ul><li><b>1A</b>: một quả, trò với dây. </li><li><b>2A</b>: hai quả, quay liên tục. </li><li><b>3A</b>: hai quả ngủ dài. </li><li><b>4A</b>: quả rời hẳn dây. </li><li><b>5A</b>: đầu dây gắn vật nặng thay vì ngón tay. </li></ul></section><section><h2>Từ bình gốm Hy Lạp tới Santa Barbara</h2><p>Một chiếc bình Hy Lạp khoảng năm 440 trước Công nguyên vẽ một cậu bé chơi yoyo. Món này già hơn hầu hết các đồ chơi trong nhà bạn, cộng lại.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Ngủ</b> (sleeper): quay ở cuối dây. </li><li><b>Trục</b>: thanh nối hai nửa.</li><li><b>Khe</b>: chỗ dây nằm.</li><li><b>Bạc đạn</b>: vòng bi quanh trục.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất là <b>Nhật Bản</b>, nước có nhiều chức vô địch thế giới nhất. Sau đó là <b>Mỹ</b>, <b>Hàn Quốc</b>, và nhiều người giỏi ở châu Á.</p><p><b>Việt Nam</b> có giải vô địch quốc gia. Giải 2025 diễn ra ở Quận 4 cũ, TP.HCM, ngày 7/12.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Giải yoyo thế giới 2027</td><td>4–7/8/2027</td><td>Calgary, Canada</td><td>kênh YouTube của giải</td></tr><tr><td>Vô địch châu Á – Thái Bình Dương</td><td>hằng năm</td><td>đổi thành phố</td><td>kênh YouTube của ban tổ chức</td></tr><tr><td>Vô địch Việt Nam</td><td>2025: 7/12; các năm sau xem thông báo</td><td>TP.HCM</td><td>các hội nhóm yoyo Việt Nam, vào xem tận nơi</td></tr></table></section><section><h2>Lời kết: trở lại Himeji</h2><p>Xem lại bài diễn. Lần này bạn biết quả yoyo đang ngủ, và nó sẽ không tự về. </p></section><div class="warn"><p><b>Chơi cho an toàn</b></p><ul><li>Dang tay quay một vòng, không chạm ai mới bắt đầu. Đứng xa kính, ti vi và đầu em bé.</li><li>Dây xơ là dây sắp đứt. Quả kim loại văng ra ở cuối dây rất đau. Quả kim loại không dành cho trẻ nhỏ.</li><li>Dây đeo ngón giữa, nằm giữa khớp một và khớp hai. Ngón tím hay tê thì nới ra ngay.</li><li>Tập trò khó gần mặt thì đeo kính.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="yoyo-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="phi-tieu-cho-nguoi-moi.html"><b>Phi tiêu: hai người, chín mũi</b><span>Thể thao · nhà thi đấu · cho người mới</span></a><a href="cheo-kayak-va-sup-cho-nguoi-moi.html"><b>Chèo kayak và SUP: đọc gió trước đã</b><span>Thể thao · bến thuyền · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Giải thế giới 2026: <a href="https://forums.yoyoexpert.com/t/world-yoyo-contest-2026-results/451038" rel="noopener">YoYoExpert</a> · Mir Kim: <a href="https://yoyoarchive.org/profiles/mir-kim" rel="noopener">YoYo Archive</a> · Luật chấm: <a href="https://iyyf.org/?p=2081" rel="noopener">IYYF</a> · Lịch sử: <a href="https://en.wikipedia.org/wiki/Yo-yo" rel="noopener">Wikipedia</a> · Việt Nam 2025: <a href="https://forums.yoyoexpert.com/t/vietnam-national-yo-yo-championship-2025/435570" rel="noopener">YoYoExpert</a> · Giải thế giới 2027: <a href="https://www.netjuggler.net/En/event/317-world-yo-yo-contest-2027-championnat-du-monde-de-yo-yo-a-calgary.html" rel="noopener">NetJuggler</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/yoyo.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-yoyo.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

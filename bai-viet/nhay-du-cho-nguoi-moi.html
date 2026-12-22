@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/nhay-du.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nhảy dù cho người mới: rơi nhanh bao nhiêu, có an toàn không, học ở đâu | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Nhảy dù cho người chưa biết gì: rơi tự do bao lâu, vì sao có hai cái dù, đáp thế nào, nguy hiểm tới mức nào, ở Việt Nam học ở đâu. Thử đổi tư thế và độ cao mở dù. Từ cú nhảy không dù của Luke Aikins.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Nhảy dù: người bước ra không mang dù">
+<meta property="og:description" content="Rơi 195 km/giờ mà không thấy mình đang rơi.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/nhay-du-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/nhay-du-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nhảy dù: người bước ra không mang dù">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/nhay-du-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/nhay-du-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nui-bien">← Núi và biển</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Núi và biển · Cho người mới</span>
+    <h1>Nhảy dù: <em>người bước ra</em> không mang dù</h1>
+    <p class="dek">Mười giây đầu tăng tốc, rồi nằm trên gió, rồi im lặng. Bài này cho bạn chọn tư thế, chọn độ cao mở dù, kéo phanh lúc đáp, và xem lại hai phút lạ nhất của môn này.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="nhay-du-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Từ cửa máy bay tới mặt đất</h2><p>Thời gian được nén, sức cản là mô hình đơn giản · Dưới: lúc đáp và bốn người xếp hình</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Tư thế</span><button type="button" data-the="bung" aria-pressed="true">Nằm sấp</button><button type="button" data-the="lao" aria-pressed="false">Cắm đầu</button></div><div class="row"><span class="lab">Mở dù ở</span><button type="button" data-mo="m1200" aria-pressed="true">1.200 m</button><button type="button" data-mo="m750" aria-pressed="false">750 m</button><button type="button" data-mo="m225" aria-pressed="false">Quên mở</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="nhay" aria-pressed="false" class="hot">▶ Nhảy</button><button type="button" data-act="aikins" aria-pressed="false" class="hot">▶ Aikins không dù, 2016</button></div><div class="row"><span class="lab">Kéo phanh</span><button type="button" data-cham="dung" aria-pressed="true">Đúng lúc</button><button type="button" data-cham="som" aria-pressed="false">Sớm</button><button type="button" data-cham="muon" aria-pressed="false">Muộn</button></div><div class="row"><span class="lab">Xếp hình</span><button type="button" data-xep="sao" aria-pressed="true">Ngôi sao</button><button type="button" data-xep="nhan" aria-pressed="false">Vòng tròn</button><button type="button" data-xep="hang" aria-pressed="false">Hàng ngang</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Nhảy dù: rơi sấp khoảng 195 km/giờ, mở dù quanh 1.200 mét, có dù chính, dù phụ và hộp tự mở. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: người bước ra không mang dù</h2><p>California, 30/7/2016. Ở độ cao 7.600 mét, Luke Aikins bước ra khỏi máy bay. Anh <b>không mang dù</b>. Bên dưới, đợi anh, là một tấm lưới rộng 30 × 30 mét. </p><p>Hai phút sau anh nằm trong lưới. Rồi đứng dậy.</p></section><section><h2>Vẻ đẹp: không có cảm giác rơi</h2><p>Ai cũng tưởng sẽ thấy hẫng như tàu lượn. Người nhảy thì kể: chỉ có gió. Sau mười giây, bạn <b>nằm trên không khí</b>, như nằm trên một cái đệm rất ồn. </p></section><section><h2>Rơi nhanh tới đâu thì thôi</h2><p>Mười giây đầu nhanh dần. Rồi gió đẩy lên mạnh bằng sức nặng kéo xuống, tốc độ <b>đứng lại</b>. Nằm sấp: khoảng 195 km/giờ. </p><p>Cắm đầu thì nhanh hơn nhiều. </p></section><section><h2>Nguy hiểm tới mức nào</h2><p>Ở Mỹ năm 2025 có khoảng 3,47 triệu cú nhảy, <b>16 người chết</b>. Tức chưa tới nửa người trên một trăm nghìn cú nhảy.</p><p>Hiếm, nhưng không phải không có. Và nó phụ thuộc nơi bạn chọn.</p></section><section><h2>Đáp: nơi hay bị thương nhất</h2><p>Gần đất, kéo hai tay cầm xuống cho dù ngóc lên. Đúng lúc thì chạm nhẹ như bước xuống bậc thềm. </p><p>Sớm quá hay muộn quá đều đau.  </p></section><section><h2>Hai cái dù và một cái hộp nhỏ</h2><p>Trên lưng có <b>hai</b> cái dù: chính và phụ. Dù chính trục trặc thì cắt bỏ, mở dù phụ.</p><p>Thêm một hộp điện tử nhỏ. Nếu tới gần đất mà vẫn rơi quá nhanh, nó tự bung dù phụ. </p></section><section><h2>Người Việt muốn nhảy thì làm sao</h2><p>Trong nước chỉ có hai nơi học nhảy dù: <b>Câu lạc bộ Hàng không phía Bắc</b> và <b>phía Nam</b>. Mỗi năm một khóa, chừng 50 đến 60 người, học khoảng bốn tháng.</p><p>Chưa có dịch vụ nhảy đôi cho khách du lịch như ở Thái Lan.</p></section><section><h2>Thi nhảy dù là thi gì</h2><ul><li><b>Xếp hình</b>: bốn hoặc tám người, đếm số hình trong thời gian quy định. </li><li><b>Tốc độ</b>: ai rơi nhanh nhất. </li><li><b>Đáp chính xác</b>: đặt gót chân vào một đích nhỏ bằng đồng xu lớn.</li></ul></section><section><h2>Thuật ngữ</h2><ul><li><b>Rơi tự do</b>: đoạn trước khi mở dù. </li><li><b>Dù chính, dù phụ</b>: hai cái dù trên lưng.</li><li><b>Nhảy đôi</b>: khách buộc trước ngực huấn luyện viên.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Đông nhất ở <b>Mỹ</b>, rồi Pháp, Đức, Anh, Úc. Du khách châu Á hay nhảy đôi ở <b>Thái Lan</b>.</p><p><b>Việt Nam</b>: hai câu lạc bộ hàng không, nhảy theo khóa và trong các dịp lễ.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Giải thế giới trong hầm gió</td><td>15–20/3/2027</td><td>Taufkirchen, gần Munich, Đức</td><td>phát trên mạng của Liên đoàn hàng không quốc tế (FAI)</td></tr><tr><td>Giải thế giới ngoài trời</td><td>hai năm một lần (2026: 18–24/10 ở Eloy, Mỹ)</td><td>đổi nước</td><td>phim và kết quả trên trang FAI</td></tr><tr><td>Cúp thế giới 2027</td><td>chưa xác nhận được ngày</td><td>chưa xác nhận</td><td>xem lịch của FAI</td></tr><tr><td>Nhảy dù trình diễn dịp lễ</td><td>theo năm</td><td>một số tỉnh, thành ở Việt Nam</td><td>báo địa phương đưa tin trước, tới xem miễn phí</td></tr></table></section><section><h2>Lời kết: trở lại tấm lưới</h2><p>Xem lại Aikins. Bây giờ bạn biết anh đang nằm trên gió, và lái bằng tay, bằng vai. </p></section><div class="warn"><p><b>Nói rõ</b></p><ul><li>Bài này để hiểu và để xem, <b>không dạy nhảy dù</b>. Chỉ nhảy với đơn vị được cấp phép và huấn luyện viên có chứng chỉ.</li><li>Không nên nhảy khi có bệnh tim, động kinh, vấn đề cột sống, đang mang thai, hoặc mới phẫu thuật. Hỏi bác sĩ trước.</li><li>Không nhảy sau khi lặn biển có bình khí trong vòng 24 giờ, và không nhảy sau khi uống rượu.</li><li>Tai đang nghẹt, đang cảm nặng thì hoãn: đổi áp suất nhanh rất đau tai.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="nhay-du-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="nhay-day-cho-nguoi-moi.html"><b>Nhảy dây: 238 lần trong 30 giây</b><span>Thể thao · phòng tập · cho người mới</span></a><a href="rubik-cho-nguoi-moi.html"><b>Rubik: từ 22,95 xuống 2,51 giây</b><span>Thể thao · khu trò chơi · cho người mới</span></a><a href="yoyo-cho-nguoi-moi.html"><b>Yoyo: ba phút ở Himeji</b><span>Thể thao · khu trò chơi · cho người mới</span></a><a href="phi-tieu-cho-nguoi-moi.html"><b>Phi tiêu: hai người, chín mũi</b><span>Thể thao · nhà thi đấu · cho người mới</span></a><a href="cheo-kayak-va-sup-cho-nguoi-moi.html"><b>Chèo kayak và SUP: đọc gió trước đã</b><span>Thể thao · bến thuyền · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Luke Aikins: <a href="https://www.npr.org/sections/thetwo-way/2016/07/30/488083554/luke-aikins-becomes-first-person-to-jump-from-a-plane-without-a-parachute" rel="noopener">NPR</a>, <a href="https://www.scientificamerican.com/article/how-a-skydiver-jumped-without-a-parachute-on-purpose-and-lived/" rel="noopener">Scientific American</a> · An toàn: <a href="https://uspa.org/find/faqs/safety" rel="noopener">USPA</a> · Giải thế giới 2026: <a href="https://www.skydiveaz.com/blog/2026-fai-world-skydiving-championships-recap/" rel="noopener">Skydive Arizona</a> · Khóa học trong nước: <a href="https://afamily.vn/toan-bo-trai-nghiem-hoc-nhay-du-4-thang-luyen-tap-nhu-trong-quan-doi-gay-sot-gan-ngay-le-30-4-20250421075317778.chn" rel="noopener">aFamily</a> · Hầm gió 2027: <a href="https://www.jochen-schweizer-arena.de/en/indoor-skydiving-championship-2027/" rel="noopener">Jochen Schweizer Arena</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/nhay-du.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-nhay-du.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

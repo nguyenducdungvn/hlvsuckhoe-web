@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/phi-tieu.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phi tiêu cho người mới: luật 501, nhắm vào đâu, cách ném | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Phi tiêu cho người chưa biết gì: luật 501, vòng đôi vòng ba, người mới nên nhắm vào đâu thay vì 20, cách đứng và ném. Ném thử 100 mũi trên hình. Từ ván chín mũi của Michael Smith.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Phi tiêu: hai người, chín mũi">
+<meta property="og:description" content="Người mới đừng nhắm 20. Xem bản đồ chỗ nhắm.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/phi-tieu-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/phi-tieu-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Phi tiêu: hai người, chín mũi">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/phi-tieu-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/phi-tieu-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nha-thi-dau">← Nhà thi đấu</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Nhà thi đấu · Cho người mới</span>
+    <h1>Phi tiêu: hai người, <em>chín mũi</em></h1>
+    <p class="dek">Vòng rộng 8 mm, đứng cách 2,37 mét. Bài này cho bạn chọn tay ném, chọn chỗ nhắm, ném một trăm mũi rồi đọc điểm trung bình, và xem lại ván phi tiêu kinh ngạc nhất ở chung kết thế giới 2023.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="phi-tieu-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Bảng phi tiêu đúng kích thước</h2><p>Độ tản của tay ném là giả định · Bản đồ màu: nhắm vào đâu thì được bao nhiêu điểm</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Tay ném</span><button type="button" data-tay="moi" aria-pressed="true">Người mới</button><button type="button" data-tay="kha" aria-pressed="false">Chơi đều</button><button type="button" data-tay="gioi" aria-pressed="false">Thi đấu</button></div><div class="row"><span class="lab">Nhắm</span><button type="button" data-nham="t20" aria-pressed="true">Ba lần 20</button><button type="button" data-nham="t19" aria-pressed="false">Ba lần 19</button><button type="button" data-nham="bull" aria-pressed="false">Tâm</button><button type="button" data-nham="trai" aria-pressed="false">Góc dưới trái</button></div><div class="row"><span class="lab">Ném</span><button type="button" data-nem="ba" aria-pressed="false" class="hot">▶ Ba mũi</button><button type="button" data-nem="tram" aria-pressed="false">▶ 100 mũi</button><button type="button" data-ban="bando" aria-pressed="false">Bản đồ điểm</button></div><div class="row"><span class="lab">Kết ván</span><button type="button" data-ket="k170" aria-pressed="false">170</button><button type="button" data-ket="k121" aria-pressed="false">121</button><button type="button" data-ket="k32" aria-pressed="false">32</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="smith" aria-pressed="false" class="hot">▶ Ván chín mũi, 2023</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Phi tiêu 501: mỗi người bắt đầu với 501 điểm, mỗi lượt ba mũi, trừ dần về 0, mũi cuối phải trúng vòng đôi hoặc tâm đỏ. Bật JavaScript để ném thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: hai người, chín mũi, một ván</h2><p>Luân Đôn, 3/1/2023, chung kết thế giới. Michael van Gerwen ném tám mũi hoàn hảo liên tiếp. Còn một mũi nữa là xong một ván đẹp nhất đời người. Mũi ấy trật, cách sợi dây thép một chút xíu. </p><p>Michael Smith bước lên. Anh cũng đã ném sáu mũi hoàn hảo.</p></section><section><h2>Vẻ đẹp: im lặng nửa giây</h2><p>Khán phòng hàng nghìn người hát hò, đội mũ hóa trang. Người ném đứng im. Cánh tay gập lại, duỗi ra, <i>cộc</i>. Ba lần như thế, rồi cả nhà nổ tung: “Một trăm tám mươi!” </p></section><section><h2>Người mới nên nhắm vào đâu</h2><p>Đừng nhắm 20. Tay còn tản thì phần lớn mũi rơi vào 1 và 5. Hãy nhắm <b>góc dưới bên trái</b>, quanh số 16 và số 8.     </p></section><section><h2>Cách ném</h2><ul><li>Đứng cách mặt bảng <b>2,37 m</b>. Tâm bảng cao <b>1,73 m</b>.</li><li>Cùng chân với tay ném đứng trước.</li><li>Khuỷu tay <b>đứng yên</b>, chỉ cẳng tay gập và duỗi.</li><li>Buông xong bàn tay vẫn chỉ vào đích.</li></ul></section><section><h2>Luật 501</h2><ul><li>Mỗi người bắt đầu với <b>501 điểm</b>, trừ dần về 0.</li><li>Mỗi lượt ba mũi. </li><li>Mũi cuối cùng phải trúng <b>vòng đôi</b> ngoài cùng, hoặc tâm đỏ. </li></ul></section><section><h2>Cái bảng và những con số khó chịu</h2><ul><li>Vòng hẹp ngoài cùng: <b>gấp đôi</b>.</li><li>Vòng hẹp ở giữa: <b>gấp ba</b>.</li><li>Tâm xanh 25, tâm đỏ 50.</li></ul><p>Điểm to nhất một mũi không phải tâm đỏ, mà là ba lần 20: <b>60</b>. </p></section><section><h2>Kết ván: để lại số đẹp</h2><p>Số được yêu nhất là <b>32</b>, tức đôi 16. Trật vào 16 đơn thì còn 16, ném đôi 8. Lại trật thì còn 8, ném đôi 4. Cứ chia đôi được mãi. </p></section><section><h2>Dựng một góc ném ở nhà</h2><p>Cần: một bảng sợi thùa, một vòng xốp quanh bảng để đỡ mũi lạc, một tấm thảm dưới sàn. Treo ở chỗ <b>không có cửa mở ra phía sau</b> và không ai đi ngang.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Bull</b>: tâm. </li><li><b>Double, treble</b>: gấp đôi, gấp ba.</li><li><b>180</b>: ba mũi T20, cao nhất một lượt.</li><li><b>Oche</b> (đọc “óc-ki”): vạch đứng ném.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Quê ở các quán rượu <b>Anh</b>. Đông khán giả nhất: <b>Anh, Hà Lan, Đức</b>. Ở châu Á có <b>Philippines, Nhật Bản, Hồng Kông</b>.</p><p>Giải thế giới <b>đang diễn ra</b> ở Luân Đôn, chung kết ngày 3/1/2027.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch thế giới PDC 2026/27</td><td>11/12/2026 – 3/1/2027</td><td>Alexandra Palace, Luân Đôn</td><td>đài có bản quyền; đoạn hay trên kênh YouTube của PDC</td></tr><tr><td>Premier League</td><td>4/2 – 27/5/2027</td><td>khai mạc ở Glasgow, chung kết ở Luân Đôn</td><td>kênh YouTube của PDC</td></tr><tr><td>Cúp thế giới (đôi, theo nước)</td><td>10–13/6/2027</td><td>Frankfurt, Đức</td><td>kênh YouTube của PDC</td></tr><tr><td>World Matchplay</td><td>17–25/7/2027</td><td>Blackpool, Anh</td><td>kênh YouTube của PDC</td></tr><tr><td>Grand Slam</td><td>6–14/11/2027</td><td>Wolverhampton, Anh</td><td>kênh YouTube của PDC</td></tr></table></section><section><h2>Lời kết: trở lại mũi thứ chín</h2><p>Bây giờ xem lại mũi thứ chín của Van Gerwen. Bạn biết vòng ấy chỉ rộng 8 mm, đứng cách 2,37 mét. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Mũi thép là vật nhọn. Không ai đứng trước vạch khi có người đang ném. Đợi đủ ba mũi rồi mới lên rút.</li><li>Rút từng mũi, xoay nhẹ, một tay chặn mặt bảng.</li><li>Trẻ em dùng mũi nhựa, có người lớn trông. Cất mũi thép trong hộp có nắp.</li><li>Đi giày hoặc dép: mũi bật ra rơi trúng chân là tai nạn hay gặp nhất.</li><li>Đã uống rượu bia thì thôi ném.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="phi-tieu-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="cheo-kayak-va-sup-cho-nguoi-moi.html"><b>Chèo kayak và SUP: đọc gió trước đã</b><span>Thể thao · bến thuyền · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Chung kết 2023: <a href="https://www.si.com/extra-mustard/2023/01/03/world-darts-championship-final-back-and-forth" rel="noopener">Sports Illustrated</a>, <a href="https://www.skysports.com/darts/news/12288/12779247/world-darts-championship-michael-smith-defeats-michael-van-gerwen-to-claim-glory-at-alexandra-palace" rel="noopener">Sky Sports</a> · Kích thước: <a href="https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts" rel="noopener">Bang Tây Úc</a> · Chỗ nhắm tốt nhất: <a href="https://www.stat.cmu.edu/~ryantibs/papers/darts-signif.pdf" rel="noopener">Tibshirani và cộng sự</a> · Giải 2026/27: <a href="https://arynews.tv/bigger-crowd-5m-pot-128-contenders-complete-guide-to-the-2027-pdc-world-darts-championship" rel="noopener">ARY News</a> · Lịch 2027: <a href="https://pdpa.co.uk/news/2027-pdc-calendar/" rel="noopener">PDPA</a> · Châu Á 2026: <a href="https://dartsnews.com/pdc/macau-darter-pulls-off-a-stunning-upset-with-world-darts-championship-qualification-paolo-nebrida-wins-asian-championship-and-clinches-a-second-world-darts-championship-berth" rel="noopener">DartsNews</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/phi-tieu.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-phi-tieu.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
