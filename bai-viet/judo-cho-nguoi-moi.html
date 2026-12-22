@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/judo.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Judo cho người mới: ippon, bốn cú ném, cách ngã | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Judo cho người chưa biết gì: ippon, waza-ari, yuko, ghì 5 – 10 – 20 giây, và vì sao phải kéo lệch trước khi ném. Thử bốn đòn với ba chiều kéo. Từ vòng quay rút thăm trong chung kết đồng đội Pháp – Nhật ở Paris 2024.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Judo: kéo trước, ném sau">
+<meta property="og:description" content="Chọn chiều kéo, chọn đòn. Sai chiều thì mạnh mấy cũng không ném được.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/judo-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/judo-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Judo: kéo trước, ném sau">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/judo-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/judo-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#vo-duong">← Võ đường</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Đối kháng · Cho người mới</span>
+    <h1>Judo: <em>kéo</em> trước, ném sau</h1>
+    <p class="dek">Người đứng vững nặng như tảng đá. Người nhón gót nhẹ như cái ghế. Cả môn judo nằm ở khoảng cách giữa hai câu ấy. Bài này cho bạn tự kéo, tự chọn đòn, và tự thấy vì sao vào đòn sai chiều thì không ném được ai.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="judo-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Thảm judo · trắng ném xanh</h2><p>Trên: nhìn ngang · Dưới: trọng tâm và hai bàn chân của người xanh, nhìn từ trên · động tác đã giản lược</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Kéo</span><button type="button" data-keo="dung" aria-pressed="true">Đứng vững</button><button type="button" data-keo="truoc" aria-pressed="false">Kéo về trước</button><button type="button" data-keo="sau" aria-pressed="false">Đẩy về sau</button></div><div class="row"><span class="lab">Vào đòn</span><button type="button" data-don="osoto" aria-pressed="false" class="hot">▶ O-soto-gari</button><button type="button" data-don="ouchi" aria-pressed="false" class="hot">▶ O-uchi-gari</button><button type="button" data-don="seoi" aria-pressed="false" class="hot">▶ Ippon-seoi-nage</button><button type="button" data-don="uchi" aria-pressed="false" class="hot">▶ Uchi-mata</button></div><div class="row"><span class="lab">Tiếp thảm</span><button type="button" data-diem="ippon" aria-pressed="true">Ippon</button><button type="button" data-diem="waza" aria-pressed="false">Waza-ari</button><button type="button" data-diem="yuko" aria-pressed="false">Yuko</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="ghi" aria-pressed="false">▶ Ghì 20 giây</button><button type="button" data-act="thoat" aria-pressed="false">▶ Thoát ở giây 13</button><button type="button" data-act="paris" aria-pressed="false" class="hot">▶ Paris 2024</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Judo: trận 4 phút. Ném đối thủ ngửa trọn lưng là ippon, thắng ngay. Gần trọn là waza-ari, hai lần thành ippon. Tiếp thảm bằng sườn là yuko. Ghì 5 giây yuko, 10 giây waza-ari, 20 giây ippon. Ba shido là thua. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: vòng quay ở Paris</h2><p>Ngày 3/8/2024, chung kết judo đồng đội Olympic, Pháp gặp Nhật. Sau sáu trận, hai bên hòa <b>3 – 3</b>. Phải đánh thêm một trận, và hạng cân do máy rút thăm.</p><p>Vòng quay trên màn hình dừng lại: trên 90 kg. Cả nhà thi đấu gào lên, vì đó là hạng của Teddy Riner. </p></section><section><h2>Vẻ đẹp: mượn sức</h2><p><b>Ju</b> là mềm, nhường. <b>Do</b> là con đường. Người ta đẩy mình thì mình kéo, người ta kéo thì mình bước theo, và người to lớn tự ngã vì chính sức của mình. </p></section><section><h2>Bí mật nằm trước cú ném</h2><p>Người đang đứng vững thì nặng như tảng đá.  Người đang nhón gót thì nhẹ như cái ghế. </p><p>Judo gọi việc làm mất thăng bằng là <b>kuzushi</b>. Không có nó thì không có gì hết.</p></section><section><h2>Bốn cú ném nên biết mặt</h2><ul><li><b>O-soto-gari</b>: gạt chân từ phía ngoài, đối thủ ngã ngửa. </li><li><b>O-uchi-gari</b>: gạt từ phía trong. </li><li><b>Ippon-seoi-nage</b>: vác qua vai. </li><li><b>Uchi-mata</b>: hất bằng đùi. </li></ul></section><section><h2>Bài học đầu tiên là ngã</h2><p>Vài tuần đầu bạn sẽ học <b>ukemi</b>: ngã nghiêng, ngã ngửa, lăn vai, tay đập thảm, cằm thu vào ngực. Đây có lẽ là kỹ năng hữu ích nhất đời, vì ai cũng sẽ có lúc trượt chân trong nhà tắm.</p><p>Chọn lớp có thảm dày và thầy bắt học ngã trước.</p></section><section><h2>Luật trong một phút</h2><ol><li>Trận dài <b>4 phút</b>. Nắm áo nhau và tìm cách ném.</li><li>Ném đối thủ <b>ngửa lưng</b>, mạnh và gọn: <b>ippon</b>, thắng ngay.</li><li>Gần được như thế: <b>waza-ari</b>. Hai lần thành ippon.</li><li>Nằm đất thì ghì, siết hoặc khóa khuỷu.</li></ol><p> </p></section><section><h2>Ngã thế nào thì mất mấy điểm</h2><ul><li>Ngửa trọn lưng: <b>ippon</b>, hết trận. </li><li>Gần trọn lưng: <b>waza-ari</b>. </li><li>Nghiêng sườn, chạm mông: <b>yuko</b>. </li></ul></section><section><h2>Khi cả hai nằm xuống</h2><p>Ném chưa trọn thì tiếp tục dưới đất, gọi là <b>ne-waza</b>. Có ba cách thắng: <b>ghì</b> đủ giây, <b>siết</b> cổ bằng cổ áo, <b>khóa</b> khuỷu tay. </p><p>Chịu không nổi thì vỗ hai cái. Vỗ là xong, không ai cười.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Hajime</b>: bắt đầu. <b>Matte</b>: dừng.</li><li><b>Dojo</b>: võ đường.</li><li><b>Ippon</b>: điểm trọn, thắng ngay.</li><li><b>Judoka</b>: người tập judo.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Hai trung tâm lớn nhất là <b>Nhật Bản</b> và <b>Pháp</b>. Ngoài ra là Georgia, Brazil, Hàn Quốc, Azerbaijan, Uzbekistan, Ý.</p><p>Ở <b>Việt Nam</b>, judo phát triển ở TP.HCM, Hà Nội và nhiều tỉnh. Hoàng Thị Tình là đại diện judo Việt Nam ở Olympic Paris 2024, hạng 48 kg. Năm 2026, đội Việt Nam giành 33 huy chương vàng giải Đông Nam Á.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch thế giới</td><td>7–14/6/2027</td><td>Astana, Kazakhstan</td><td>JudoTV và kênh YouTube của IJF</td></tr><tr><td>Grand Slam Paris</td><td>đầu tháng 2 hằng năm</td><td>Paris, khán đài náo nhiệt nhất</td><td>JudoTV; đoạn hay trên YouTube</td></tr><tr><td>Grand Slam Tokyo</td><td>cuối năm hằng năm</td><td>Tokyo</td><td>JudoTV; đoạn hay trên YouTube</td></tr><tr><td>SEA Games 34</td><td>18–29/9/2027</td><td>Malaysia (xem danh sách môn khi công bố)</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Olympic Los Angeles</td><td>14–30/7/2028</td><td>Mỹ · 14 hạng cân và đồng đội hỗn hợp</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại vòng quay</h2><p>Bốn phút giằng co, rồi một nhịp là hết. Giờ bạn biết trong nhịp ấy có ba việc: kéo lệch, vào thế, ném. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Chưa biết ngã thì không cho ai ném. Không ném nhau trên nền gạch, cát cứng, cỏ.</li><li>Đập đầu rồi đau đầu tăng, nôn, lơ mơ: đi cấp cứu. Đau cổ, tê tay chân: nằm yên, gọi 115.</li><li>Siết và khóa: vỗ sớm, và thả ngay khi bạn tập vỗ.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="judo-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: <a href="https://www.ijf.org/news/show/new-rules-what-to-remember" rel="noopener">luật mới chu kỳ 2025 – 2028</a> (IJF), <a href="https://en.wikipedia.org/wiki/Judo_rules" rel="noopener">Judo rules</a> · Chung kết đồng đội Paris 3/8/2024: <a href="https://www.ijf.org/news/show/the-paris-olympic-mixed-team-champions-are-france" rel="noopener">IJF</a>, <a href="https://en.wikipedia.org/wiki/Judo_at_the_2024_Summer_Olympics_%E2%80%93_Mixed_team" rel="noopener">Wikipedia</a> · Giải thế giới 2027: <a href="https://allsportdb.com/Events/2027-World-Judo-Championships-21153" rel="noopener">AllSportDB</a> · Judo Việt Nam: Lao Động, VietnamNet. Mức lệch trọng tâm trong minh họa là minh họa, không phải số đo.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/judo.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-judo.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

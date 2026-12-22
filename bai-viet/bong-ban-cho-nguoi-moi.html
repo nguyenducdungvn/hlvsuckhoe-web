@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/bong-ban.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bóng bàn cho người mới: đọc xoáy và đỡ giao bóng | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Bóng bàn cho người chưa biết gì: luật 11 điểm, đổi giao, xoáy lên và xoáy xuống, khi nào ngửa vợt, khi nào úp vợt. Tự đỡ chín kiểu trên bàn đúng tỉ lệ. Từ cây vợt gãy của Vương Sở Khâm ở Paris 2024.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bóng bàn: quả bóng nói dối">
+<meta property="og:description" content="Ba kiểu xoáy, ba cách để vợt, chín kết quả. Tìm đủ ba ô vào bàn.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/bong-ban-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/bong-ban-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bóng bàn: quả bóng nói dối">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/bong-ban-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/bong-ban-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nha-thi-dau">← Nhà thi đấu</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Vợt · Cho người mới</span>
+    <h1>Bóng bàn: quả bóng <em>nói dối</em></h1>
+    <p class="dek">Quả bóng bay chậm, nhìn hiền khô, bạn đưa vợt ra đỡ và nó rơi thẳng xuống lưới. Bóng không hỏng, tay bạn cũng không hỏng. Bài này cho bạn thấy xoáy đã làm gì, và nghiêng vợt bao nhiêu thì đỡ được.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="bong-ban-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Bàn 2,74 m · lưới 15,25 cm</h2><p>Trên: nhìn ngang, đúng tỉ lệ · Dưới: chín cách kết hợp xoáy và mặt vợt · hệ số nảy và ma sát là giá trị hợp lý, không phải số đo</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Quả giao</span><button type="button" data-xoay="len" aria-pressed="false">Xoáy lên</button><button type="button" data-xoay="khong" aria-pressed="false">Không xoáy</button><button type="button" data-xoay="xuong" aria-pressed="true">Xoáy xuống</button></div><div class="row"><span class="lab">Mặt vợt của bạn</span><button type="button" data-vot="up" aria-pressed="false">Úp vợt</button><button type="button" data-vot="thang" aria-pressed="true">Vợt đứng</button><button type="button" data-vot="mo" aria-pressed="false">Ngửa vợt</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="danh" aria-pressed="false" class="hot">▶ Đỡ lại</button><button type="button" data-act="ba" aria-pressed="false">So ba quả giao</button><button type="button" data-act="luot" aria-pressed="false">Ai đang giao?</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Bóng bàn: ván tới 11 điểm, hơn 2 điểm mới thắng, cứ 2 điểm đổi người giao. Gặp xoáy xuống thì ngửa vợt, gặp xoáy lên thì úp vợt, không xoáy thì để vợt gần như đứng. Bật JavaScript để đỡ thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: cây vợt gãy ở Paris</h2><p>Ngày 30/7/2024, Vương Sở Khâm (Wang Chuqin) vừa thắng huy chương vàng đôi nam nữ Olympic. Trong lúc các phóng viên chen nhau chụp ảnh, có người vô tình làm gãy cây vợt chính của anh.</p><p>Hôm sau, tay vợt số một thế giới cầm vợt dự phòng ra đấu với Truls Möregårdh, người Thụy Điển hạng 26. Và thua 2 – 4. </p></section><section><h2>Vẻ đẹp: cuộc trò chuyện bằng xoáy</h2><p>Nhìn từ xa, bóng bàn là hai người gõ qua gõ lại. Lại gần, bạn sẽ thấy họ đang <b>lừa nhau</b>: quả bóng bay chậm rì, đối thủ đưa vợt ra đỡ, và bóng rơi thẳng xuống lưới. </p></section><section><h2>Ba thứ xoáy cần biết</h2><ul><li><b>Xoáy lên</b>: bóng bay cong xuống, chạm bàn rồi chồm tới. </li><li><b>Xoáy xuống</b>: bay phẳng, nảy xong đi chậm, chạm vợt thì rơi. </li><li><b>Không xoáy</b>: hiền, và vì vậy cũng dùng để lừa. </li></ul></section><section><h2>Luật trong một phút</h2><ol><li>Giao bóng: bóng nảy bàn mình một lần, qua lưới, nảy bàn đối phương.</li><li>Sau đó mỗi bên đánh sang thẳng bàn kia. Để bóng nảy <b>hai lần</b> bên mình là thua điểm.</li><li>Ván tới <b>11 điểm</b>, phải hơn 2.</li><li>Cứ <b>2 điểm</b> thì đổi người giao.</li></ol><p> </p></section><section><h2>Ba quả đầu quyết định</h2><p>Đa số điểm ở trình độ cao kết thúc rất sớm. Người giao đánh quả thứ nhất và <b>quả thứ ba</b>, nên quả giao tốt là quả làm cho quả thứ ba dễ.</p><p>Người mới chỉ cần: giao ngắn, xoáy xuống, sát lưới. Đối phương khó đập. </p></section><section><h2>Đọc xoáy bằng mắt</h2><p>Nhìn <b>cây vợt</b> của đối phương lúc chạm bóng, đừng nhìn quả bóng.</p><ul><li>Vợt miết <b>xuống dưới</b> bóng: xoáy xuống.</li><li>Vợt miết <b>lên trên</b>: xoáy lên.</li><li>Vợt chạm thẳng, nghe tiếng “cốc”: ít xoáy.</li></ul><p> </p></section><section><h2>Cây vợt</h2><p>Vợt có hai mặt: một <b>đen</b>, một <b>màu sáng</b> để đối phương biết bạn đánh bằng mặt nào. Người mới mua vợt dán sẵn loại “đủ dùng”, vài trăm nghìn đồng. Vợt quá nhanh làm bạn học chậm.</p></section><section><h2>Vì sao hợp với cả nhà</h2><p>Chỗ hẹp vẫn chơi được, mưa vẫn chơi được, bảy tuổi và bảy mươi tuổi đứng cùng bàn được. Nửa giờ đánh qua lại nhẹ nhàng tương đương đi bộ nhanh.</p><p>Lịch bốn tuần: mỗi tuần ba buổi, mỗi buổi 20 phút chỉ đánh qua lại cho đều. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Thuận tay, trái tay</b>: đánh bằng mặt trước hay mặt sau bàn tay.</li><li><b>Gò</b> (push): đẩy nhẹ bóng xoáy xuống trả lại.</li><li><b>Chặn</b> (block): đặt vợt cho bóng bật về.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất là <b>Trung Quốc</b>, rồi Nhật Bản, Hàn Quốc, Đức, Pháp, Thụy Điển, Đài Loan. Ở Trung Quốc, bàn bóng bằng xi măng có ở hầu hết công viên và trường học.</p><p>Ở <b>Việt Nam</b>, đôi Đinh Anh Hoàng – Trần Mai Ngọc giành huy chương vàng đôi nam nữ SEA Games 32 năm 2023, lần đầu sau hơn hai mươi năm.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch thế giới (đơn, đôi)</td><td>cuối tháng 5/2027</td><td>Astana, Kazakhstan</td><td>kênh YouTube của WTT và ITTF</td></tr><tr><td>Cúp thế giới (đơn)</td><td>29/3–4/4/2027 (dự kiến)</td><td>Montpellier, Pháp</td><td>kênh YouTube của WTT</td></tr><tr><td>Singapore Smash</td><td>18–28/2/2027 (dự kiến)</td><td>Singapore, giải lớn gần Việt Nam nhất</td><td>kênh YouTube của WTT; mua vé xem tại chỗ</td></tr><tr><td>China Smash</td><td>30/9–10/10/2027 (dự kiến)</td><td>Trung Quốc</td><td>kênh YouTube của WTT</td></tr><tr><td>Olympic Los Angeles</td><td>14–30/7/2028</td><td>Mỹ · có thêm đồng đội hỗn hợp</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại cây vợt gãy</h2><p>Một cây vợt gãy không giải thích hết một trận thua. Nhưng giờ bạn đã tự thấy: cùng một quả bóng, mặt vợt nghiêng khác đi một chút là từ vào bàn thành rúc lưới. </p></section><div class="warn"><p><b>An toàn và giữ sức</b></p><ul><li>Chừa ít nhất hai mét sau bàn, dọn ghế và quạt đứng. Ngã khi lùi là tai nạn hay gặp.</li><li>Đau khuỷu, đau vai kéo dài hơn hai tuần thì nghỉ và đi khám.</li><li>Người lớn tuổi đứng lên ngồi xuống nhặt bóng nhiều dễ chóng mặt. Dùng lưới hoặc rổ nhiều bóng để đỡ phải cúi.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="bong-ban-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: luật rút gọn theo ITTF · Vương Sở Khâm – Möregårdh, 31/7/2024: <a href="https://www.ittf.com/2025/07/31/one-year-ago-the-day-truls-moregard-stunned-the-world-no" rel="noopener">ITTF</a>, <a href="https://sports.inquirer.net/577311/paris-olympics-china-world-no-1-loses-after-table-tennis-bat-broken/amp" rel="noopener">AFP qua Inquirer</a> · SEA Games 32: Nhân Dân, Tuổi Trẻ · Lịch 2027: ITTF, <a href="https://www.globalgameguide.com/article/2027-wtt-ittf-table-tennis-schedule" rel="noopener">Global Game Guide</a> (dự kiến, xem lại trước ngày thi đấu). Đường bay trong minh họa tính theo trọng lực, lực cản và lực Magnus với hệ số giả định.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/bong-ban.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-bong-ban.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
