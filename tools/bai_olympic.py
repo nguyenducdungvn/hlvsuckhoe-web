@@ -14,6 +14,11 @@ LOAT = [
   ('quyen-anh-cho-nguoi-moi', 'Quyền Anh: đếm đòn trúng', 'Thể thao · đối kháng · cho người mới'),
   ('taekwondo-cho-nguoi-moi', 'Taekwondo: đòn sáu điểm và cái giá của nó', 'Thể thao · đối kháng · cho người mới'),
   ('judo-cho-nguoi-moi', 'Judo: kéo trước, ném sau', 'Thể thao · đối kháng · cho người mới'),
+  ('vat-cho-nguoi-moi', 'Vật: giữ lưng khỏi thảm', 'Thể thao · đối kháng · cho người mới'),
+  ('dau-kiem-cho-nguoi-moi', 'Đấu kiếm: một giây dài nhất', 'Thể thao · đối kháng · cho người mới'),
+  ('cu-ta-cho-nguoi-moi', 'Cử tạ: ba lần, không hơn', 'Thể thao · sức mạnh · cho người mới'),
+  ('ban-sung-cho-nguoi-moi', 'Bắn súng: không ai đứng yên được', 'Thể thao · chính xác · cho người mới'),
+  ('the-duc-dung-cu-cho-nguoi-moi', 'Thể dục dụng cụ: khó cộng đẹp', 'Thể thao · biểu diễn · cho người mới'),
 ]
 BU = [('tennis-cho-nguoi-moi', 'Tennis: trận đấu không có đồng hồ', 'Thể thao · vợt · cho người mới'),
       ('cau-long-cho-nguoi-moi', 'Cầu lông: quả cầu biết phanh', 'Thể thao · vợt · cho người mới'),
@@ -92,4 +97,66 @@ TRANG = [
        +row('Xem', b('data-act','ghi','▶ Ghì 20 giây')+b('data-act','thoat','▶ Thoát ở giây 13')+b('data-act','paris','▶ Paris 2024',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
   noscript='Judo: trận 4 phút. Ném đối thủ ngửa trọn lưng là ippon, thắng ngay. Gần trọn là waza-ari, hai lần thành ippon. Tiếp thảm bằng sườn là yuko. Ghì 5 giây yuko, 10 giây waza-ari, 20 giây ippon. Ba shido là thua. Bật JavaScript để thử.',
   src='Nguồn: <a href="https://www.ijf.org/news/show/new-rules-what-to-remember" rel="noopener">luật mới chu kỳ 2025 – 2028</a> (IJF), <a href="https://en.wikipedia.org/wiki/Judo_rules" rel="noopener">Judo rules</a> · Chung kết đồng đội Paris 3/8/2024: <a href="https://www.ijf.org/news/show/the-paris-olympic-mixed-team-champions-are-france" rel="noopener">IJF</a>, <a href="https://en.wikipedia.org/wiki/Judo_at_the_2024_Summer_Olympics_%E2%80%93_Mixed_team" rel="noopener">Wikipedia</a> · Giải thế giới 2027: <a href="https://allsportdb.com/Events/2027-World-Judo-Championships-21153" rel="noopener">AllSportDB</a> · Judo Việt Nam: Lao Động, VietnamNet. Mức lệch trọng tâm trong minh họa là minh họa, không phải số đo.'),
+ # đợt 2
+ trang('vat',
+  title='Vật cho người mới: vật tự do, vật cổ điển, cách tính điểm | HLV Sức Khỏe',
+  desc='Môn vật Olympic cho người chưa biết gì: ghim hai vai, đòn 1 – 2 – 4 – 5 điểm, vật tự do khác vật cổ điển chỗ nào, vì sao có trận dừng sớm. Thử từng đòn. Từ đôi giày Mijaín López để lại trên thảm Paris 2024.',
+  ogt='Vật: giữ lưng khỏi thảm', ogd='Năm cách lấy điểm, hai kiểu vật. Một đòn được phép ở kiểu này lại bị cấm ở kiểu kia.',
+  kicker='Thể thao · Đối kháng · Cho người mới', h1='Vật: giữ <em>lưng</em> khỏi thảm',
+  dek='Không đấm, không đá, không có áo để nắm. Cả môn vật xoay quanh một câu hỏi: lưng ai chạm thảm trước. Bài này cho bạn thử từng đòn, cộng điểm, rồi tìm cách thắng trước khi hết giờ.',
+  read='Đọc và thử 6–12 phút', stitle='Thảm vật · đỏ ra đòn, xanh chống', ssub='Điểm cộng dồn tới khi đủ chênh lệch để dừng trận · động tác đã giản lược',
+  tools=row('Kiểu vật', b('data-kieu','tudo','Vật tự do',True)+b('data-kieu','codien','Vật cổ điển'))
+       +row('Ra đòn', b('data-don','chan','▶ Ôm chân · 2',cls='hot')+b('data-don','lan','▶ Lăn · 2',cls='hot')+b('data-don','quat','▶ Ném bổng · 5',cls='hot')+b('data-don','bien','▶ Đẩy ra ngoài · 1'))
+       +row('Xem', b('data-act','vai','▶ Ghim hai vai')+b('data-act','giay','▶ Paris 2024',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Vật: hai hiệp 3 phút. Ghim hai vai đối thủ xuống thảm là thắng ngay. Đẩy ra ngoài 1 điểm, quật ngã 2, ném bổng 4 hoặc 5. Vật tự do hơn 10 điểm là dừng, vật cổ điển hơn 8. Vật cổ điển cấm dùng chân và nắm dưới thắt lưng. Bật JavaScript để thử.',
+  src='Nguồn: luật rút gọn theo <a href="https://uww.org" rel="noopener">UWW</a> · Chung kết 130 kg Paris 6/8/2024: <a href="https://abcnews.go.com/Sports/wireStory/cuban-greco-roman-wrestler-mijain-lopez-wins-record-112619192" rel="noopener">AP qua ABC News</a>, <a href="https://en.wikipedia.org/wiki/Mija%C3%ADn_L%C3%B3pez" rel="noopener">Wikipedia</a> · Giải thế giới 2027: <a href="https://uww.org/article/las-vegas-host-2027-world-championships" rel="noopener">UWW</a> · SEA Games 33: <a href="https://en.qdnd.vn/culture-sports/sports/sea-games-33-vietnam-add-golds-in-esports-and-fencing-as-wrestling-delivers-breakthrough-success-585945" rel="noopener">Quân đội Nhân dân</a> · SEA Games 34 bỏ môn vật: <a href="https://english.vov.vn/en/sports/vietnam-faces-major-medal-losses-as-sea-games-34-drops-key-sports-post1346261.vov" rel="noopener">VOV</a>.'),
+ trang('dau-kiem',
+  title='Đấu kiếm cho người mới: ba loại kiếm, quyền tấn công | HLV Sức Khỏe',
+  desc='Đấu kiếm cho người chưa biết gì: kiếm liễu, kiếm ba cạnh, kiếm chém khác nhau ra sao, chạm chỗ nào được tính, hai đèn cùng sáng thì ai có điểm. Từ một giây dài nhất của Shin A-lam ở London 2012.',
+  ogt='Đấu kiếm: một giây dài nhất', ogd='Chọn kiếm, chọn chỗ chạm, xem đèn nào sáng.',
+  kicker='Thể thao · Đối kháng · Cho người mới', h1='Đấu kiếm: một <em>giây</em> dài nhất',
+  dek='Hai người áo trắng, hai cái đèn, và trọng tài nói tiếng Pháp. Bài này tách môn đấu kiếm thành ba câu hỏi: kiếm gì, chạm vào đâu, và nếu cùng chạm thì ai được điểm.',
+  read='Đọc và thử 6–12 phút', stitle='Đường đấu 14 m · kiếm nối điện', ssub='Trên: hai kiếm thủ · Dưới: chỗ tính điểm tô màu lục · tư thế và khoảng cách đã giản lược',
+  tools=row('Loại kiếm', b('data-kiem','lieu','Kiếm liễu',True)+b('data-kiem','bacanh','Kiếm ba cạnh')+b('data-kiem','chem','Kiếm chém'))
+       +row('Chạm vào', b('data-cham','than','▶ Thân',True)+b('data-cham','tay','▶ Tay')+b('data-cham','dau','▶ Đầu')+b('data-cham','dui','▶ Đùi'))
+       +row('Tình huống', b('data-act','cung','▶ Cùng chạm',cls='hot')+b('data-act','gat','▶ Gạt và đánh trả',cls='hot')+b('data-act','giay','▶ London 2012',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Đấu kiếm: kiếm liễu chỉ tính phần thân, kiếm ba cạnh tính cả người, kiếm chém tính từ hông trở lên. Cùng chạm thì ở kiếm ba cạnh cả hai có điểm, ở hai loại kia chỉ người có quyền tấn công được điểm. Vòng loại trực tiếp đấu tới 15 điểm. Bật JavaScript để thử.',
+  src='Nguồn: <a href="https://static.fie.org/uploads/35/179354-technical%20rules%20ang.pdf" rel="noopener">luật kỹ thuật FIE</a> · London 30/7/2012: <a href="https://en.wikipedia.org/wiki/Fencing%27s_Never-Ending_Second" rel="noopener">Wikipedia</a>, <a href="https://en.wikipedia.org/wiki/Shin_A-lam" rel="noopener">Shin A-lam</a>, <a href="https://fencing.net/5742/the-longest-second/" rel="noopener">fencing.net</a> · Giải thế giới 2027: <a href="https://allsportdb.com/Events/2027-World-Fencing-Championships-20467" rel="noopener">AllSportDB</a> · LA 2028: <a href="https://fencing.net/guides/los-angeles-2028-olympics/" rel="noopener">fencing.net</a> · SEA Games 33: Quân đội Nhân dân · SEA Games 34: VOV.'),
+ trang('cu-ta', back='#phong-tap', backtxt='← Phòng tập',
+  title='Cử tạ cho người mới: cử giật, cử đẩy, chọn mức tạ | HLV Sức Khỏe',
+  desc='Cử tạ Olympic cho người chưa biết gì: cử giật, cử đẩy, ba lần cử, vì sao không được giảm tạ, đọc mức tạ bằng màu đĩa. Tự chọn mức mở màn. Từ ba lần 128 kg của Trịnh Văn Vinh ở Paris 2024.',
+  ogt='Cử tạ: ba lần, không hơn', ogd='Mở màn an toàn hay sát giới hạn? Bạn chọn, rồi xem ba lần cử.',
+  kicker='Thể thao · Sức mạnh · Cho người mới', h1='Cử tạ: <em>ba lần</em>, không hơn',
+  dek='Nhìn thì tưởng ai khỏe hơn là thắng. Thật ra người ta không nâng tạ qua đầu mà chui xuống dưới nó, và trận đấu nằm một nửa ở con số viết trên giấy. Bài này cho bạn xem kỹ thuật, rồi cho bạn ngồi ghế huấn luyện viên.',
+  read='Đọc và thử 6–12 phút', stitle='Bục cử tạ · nhìn ngang', ssub='Chấm vàng: đường đi của thanh tạ · Dưới: đĩa tạ đúng màu · khả năng thành công là số giả định',
+  tools=row('Kỹ thuật', b('data-cu','giat','▶ Cử giật',True)+b('data-cu','day','▶ Cử đẩy'))
+       +row('Mở màn', b('data-muc','nhe','▶ 120, an toàn',cls='hot')+b('data-muc','vua','▶ 126, vừa sức',cls='hot')+b('data-muc','nang','▶ 130, sát giới hạn',cls='hot')+b('data-act','nghin','1.000 buổi'))
+       +row('Xem', b('data-act','vinh','▶ Paris 2024',cls='hot')+b('data-act','mau','Đọc màu đĩa')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Cử tạ: cử giật và cử đẩy, mỗi phần ba lần, lấy lần tốt nhất cộng lại thành tổng cử. Hỏng thì chỉ được cử lại mức đó hoặc nặng hơn. Đĩa đỏ 25 kg, xanh lam 20, vàng 15, lục 10. Bật JavaScript để thử.',
+  src='Nguồn: luật rút gọn theo <a href="https://iwf.sport/weightlifting_/competition-flow/" rel="noopener">IWF</a> · Trịnh Văn Vinh 7/8/2024: <a href="https://tuoitre.vn/vi-sao-luc-si-trinh-van-vinh-khong-vuot-qua-chinh-minh-tai-olympic-2024-20240808110101396.htm" rel="noopener">Tuổi Trẻ</a> · Hạng cân LA 2028: <a href="https://iwf.sport/2025/11/03/bodyweight-categories-for-the-2028-olympics-in-los-angeles-are-defined/" rel="noopener">IWF</a> · Trần Lê Quốc Toàn: <a href="https://vietnamnet.vn/en/weightlifter-s-olympic-medal-arrives-9-years-late-2068471.html" rel="noopener">VietNamNet</a> · Trần Minh Trí ở ASIAD 2026: <a href="https://english.vov.vn/en/sports/asiad-20-vietnam-weightlifting-wins-first-medal-in-mens-65kg-category-post1335664.vov" rel="noopener">VOV</a> · Giải thế giới 2027: <a href="https://allsportdb.com/Events/2027-World-Weightlifting-Championships-21517" rel="noopener">AllSportDB</a>. Lực sĩ trong phần chọn mức tạ là giả định.'),
+ trang('ban-sung', pre=SAN, back='#san-co', backtxt='← Bãi cỏ',
+  title='Bắn súng cho người mới: vùng rung, bóp cò, cách tính 10,9 | HLV Sức Khỏe',
+  desc='Bắn súng thể thao cho người chưa biết gì: vòng 10 rộng 11,5 mm, vì sao điểm ngắm luôn rung, bóp cò êm, chung kết loại dần. Tự bắn trên bia đúng tỉ lệ. Từ viên 10,7 của Hoàng Xuân Vinh ở Rio 2016.',
+  ogt='Bắn súng: không ai đứng yên được', ogd='Điểm ngắm đang rung. Canh vùng xanh rồi bóp cò.',
+  kicker='Thể thao · Chính xác · Cho người mới', h1='Bắn súng: không ai <em>đứng yên</em> được',
+  dek='Vòng 10 rộng bằng cái cúc áo, cách bạn mười mét, và tay bạn đang run. Tay nhà vô địch Olympic cũng run. Bài này cho bạn cầm thử điểm ngắm ấy, rồi kể xem người giỏi làm khác bạn ở chỗ nào.',
+  read='Đọc và thử 6–12 phút', stitle='Bia súng ngắn hơi 10 m', ssub='Vòng 10 rộng 11,5 mm, đúng tỉ lệ · thanh bên phải: thời gian giữ súng · độ rung là giả định',
+  tools=row('Người bắn', b('data-ai','moi','Người mới',True)+b('data-ai','thu','Xạ thủ')+b('data-ai','run','Tim đập nhanh'))
+       +row('Ngón tay', b('data-co','em','Bóp êm',True)+b('data-co','giat','Giật cò'))
+       +row('Bắn', b('data-act','bop','Bóp cò',cls='hot')+b('data-act','muoi','▶ Mười viên')+b('data-act','rio','▶ Rio 2016',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Bắn súng ngắn hơi: đứng, cầm một tay, cách bia 10 m. Vòng 10 rộng 11,5 mm. Vòng loại 60 viên, tám người vào chung kết, người thấp điểm bị loại dần. Chung kết tính tới phần mười, tối đa 10,9 mỗi viên. Bật JavaScript để bắn thử.',
+  src='Nguồn: <a href="https://en.wikipedia.org/wiki/ISSF_10_meter_air_pistol" rel="noopener">10 m súng ngắn hơi</a> · Rio 6/8/2016: <a href="https://en.wikipedia.org/wiki/Shooting_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_10_metre_air_pistol" rel="noopener">Wikipedia</a>; London 2012: <a href="https://en.wikipedia.org/wiki/Ho%C3%A0ng_Xu%C3%A2n_Vinh" rel="noopener">Hoàng Xuân Vinh</a>; cách tập: <a href="https://news.tuoitre.vn/shooter-hoang-xuan-vinh-vietnams-first-olympic-gold-medalist-is-actually-short-sighted-1035142.htm" rel="noopener">Tuổi Trẻ News</a> · Trịnh Thu Vinh 11/2026: <a href="https://znews.vn/viet-nam-co-suat-du-olympic-2028-dau-tien-post1695547.html" rel="noopener">Znews</a> · Lịch 2027: <a href="https://www.issf-sports.org/news/4846" rel="noopener">ISSF</a> · Thay đổi chung kết: <a href="https://www.ssusa.org/content/la28-shooting-event-finals-will-be-faster-and-better-built-for-broadcast/" rel="noopener">SSUSA</a>. Độ rung và người bắn trong hình là giả định.'),
+ trang('the-duc-dung-cu', back='#phong-tap', backtxt='← Phòng tập',
+  title='Thể dục dụng cụ cho người mới: điểm D, điểm E, tám dụng cụ | HLV Sức Khỏe',
+  desc='Thể dục dụng cụ cho người chưa biết gì: điểm khó cộng điểm đẹp, ngã trừ một điểm, tám dụng cụ của nam và nữ, vì sao chọn bài khó hay bài chắc. Từ lượt ngựa vòng cuối cùng của Nedoroscik ở Paris 2024.',
+  ogt='Thể dục dụng cụ: khó cộng đẹp', ogd='Chọn bài dễ, vừa hay khó. Rồi xem có đứng được không.',
+  kicker='Thể thao · Biểu diễn · Cho người mới', h1='Thể dục dụng cụ: <em>khó</em> cộng đẹp',
+  dek='Ai cũng bay, ai cũng đẹp, mà người 13 điểm, người 15 điểm. Bài này cho bạn chọn bài thi, làm giám khảo trừ điểm, và hiểu vì sao có lúc người ta cố tình không làm động tác khó nhất của mình.',
+  read='Đọc và thử 6–12 phút', stitle='Xà đơn và tám dụng cụ', ssub='Trên: một bài xà đơn rút gọn · Dưới: tám dụng cụ · mức điểm và khả năng ngã là số giả định',
+  tools=row('Chọn bài', b('data-bai','de','▶ Dễ',cls='hot')+b('data-bai','trung','▶ Vừa',cls='hot')+b('data-bai','kho','▶ Khó',cls='hot')+b('data-act','nghin','1.000 lượt'))
+       +row('Trừ điểm E', b('data-loi','nho','−0,1')+b('data-loi','vuaphai','−0,3')+b('data-loi','lon','−0,5')+b('data-loi','nga','Ngã −1,0')+b('data-loi','xoa','Làm lại'))
+       +row('Dụng cụ', b('data-dc','san','Sàn')+b('data-dc','ngua','Ngựa vòng')+b('data-dc','vong','Vòng treo')+b('data-dc','chong','Nhảy chống')+b('data-dc','kep','Xà kép')+b('data-dc','don','Xà đơn',True)+b('data-dc','lech','Xà lệch')+b('data-dc','cau','Cầu thăng bằng'))
+       +row('Xem', b('data-act','paris','▶ Paris 2024',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Thể dục dụng cụ: điểm bằng độ khó D cộng thực hiện E. E bắt đầu từ 10, lỗi nhỏ trừ 0,1, vừa 0,3, lớn 0,5, ngã 1,0. Nam thi sáu dụng cụ, nữ thi bốn. Chung kết đồng đội mỗi dụng cụ ba người, tính cả ba. Bật JavaScript để thử.',
+  src='Nguồn: <a href="https://www.insidegymnastics.com/news-features/breaking-down-the-2028-code-mens-gymnastics-olympics/" rel="noopener">thay đổi luật tính điểm nam 2025 – 2028</a>, FIG Code of Points · Nedoroscik 29/7/2024: <a href="https://www.ksl.com/article/51083312/stephen-nedoroscik-waited-his-whole-life-for-one-routine-the-us-pommel-horse-specialist-nailed-it" rel="noopener">AP qua KSL</a>, <a href="https://www.cbsnews.com/news/stephen-nedoroscik-pommel-horse-final-2024-paris-olympics" rel="noopener">CBS News</a> · Khiếu nại ở chung kết sàn nữ: <a href="https://www.npr.org/2024/08/11/g-s1-16509/us-gymnast-jordan-chiles-bronze-medal-return" rel="noopener">NPR</a> · Việt Nam: <a href="https://nhandan.vn/buoc-chay-da-hoan-hao-post966961.html" rel="noopener">Nhân Dân</a>, <a href="https://tienphong.vn/post-1877654.html" rel="noopener">Tiền Phong</a> · Giải thế giới 2027: <a href="https://allsportdb.com/Events/2027-World-Artistic-Gymnastics-Championships-16129" rel="noopener">AllSportDB</a> · LA 2028: NBC Los Angeles.'),
 ]

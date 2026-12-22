@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/the-duc-dung-cu.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thể dục dụng cụ cho người mới: điểm D, điểm E, tám dụng cụ | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Thể dục dụng cụ cho người chưa biết gì: điểm khó cộng điểm đẹp, ngã trừ một điểm, tám dụng cụ của nam và nữ, vì sao chọn bài khó hay bài chắc. Từ lượt ngựa vòng cuối cùng của Nedoroscik ở Paris 2024.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Thể dục dụng cụ: khó cộng đẹp">
+<meta property="og:description" content="Chọn bài dễ, vừa hay khó. Rồi xem có đứng được không.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/the-duc-dung-cu-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/the-duc-dung-cu-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Thể dục dụng cụ: khó cộng đẹp">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/the-duc-dung-cu-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/the-duc-dung-cu-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#phong-tap">← Phòng tập</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Biểu diễn · Cho người mới</span>
+    <h1>Thể dục dụng cụ: <em>khó</em> cộng đẹp</h1>
+    <p class="dek">Ai cũng bay, ai cũng đẹp, mà người 13 điểm, người 15 điểm. Bài này cho bạn chọn bài thi, làm giám khảo trừ điểm, và hiểu vì sao có lúc người ta cố tình không làm động tác khó nhất của mình.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="the-duc-dung-cu-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Xà đơn và tám dụng cụ</h2><p>Trên: một bài xà đơn rút gọn · Dưới: tám dụng cụ · mức điểm và khả năng ngã là số giả định</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Chọn bài</span><button type="button" data-bai="de" aria-pressed="false" class="hot">▶ Dễ</button><button type="button" data-bai="trung" aria-pressed="false" class="hot">▶ Vừa</button><button type="button" data-bai="kho" aria-pressed="false" class="hot">▶ Khó</button><button type="button" data-act="nghin" aria-pressed="false">1.000 lượt</button></div><div class="row"><span class="lab">Trừ điểm E</span><button type="button" data-loi="nho" aria-pressed="false">−0,1</button><button type="button" data-loi="vuaphai" aria-pressed="false">−0,3</button><button type="button" data-loi="lon" aria-pressed="false">−0,5</button><button type="button" data-loi="nga" aria-pressed="false">Ngã −1,0</button><button type="button" data-loi="xoa" aria-pressed="false">Làm lại</button></div><div class="row"><span class="lab">Dụng cụ</span><button type="button" data-dc="san" aria-pressed="false">Sàn</button><button type="button" data-dc="ngua" aria-pressed="false">Ngựa vòng</button><button type="button" data-dc="vong" aria-pressed="false">Vòng treo</button><button type="button" data-dc="chong" aria-pressed="false">Nhảy chống</button><button type="button" data-dc="kep" aria-pressed="false">Xà kép</button><button type="button" data-dc="don" aria-pressed="true">Xà đơn</button><button type="button" data-dc="lech" aria-pressed="false">Xà lệch</button><button type="button" data-dc="cau" aria-pressed="false">Cầu thăng bằng</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="paris" aria-pressed="false" class="hot">▶ Paris 2024</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Thể dục dụng cụ: điểm bằng độ khó D cộng thực hiện E. E bắt đầu từ 10, lỗi nhỏ trừ 0,1, vừa 0,3, lớn 0,5, ngã 1,0. Nam thi sáu dụng cụ, nữ thi bốn. Chung kết đồng đội mỗi dụng cụ ba người, tính cả ba. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: người chờ tới lượt cuối</h2><p>Paris, 29/7/2024, chung kết đồng đội nam. Suốt buổi tối, một người đeo kính ngồi ở ghế đội Mỹ, không thi gì cả. Dụng cụ cuối cùng là ngựa vòng. Người cuối cùng của đội là anh: Stephen Nedoroscik.</p><p>Anh bỏ kính ra, đi tới con ngựa, và làm một bài duy nhất. <b>14,866</b>. </p></section><section><h2>Vẻ đẹp: giấu đi cái khó</h2><p>Trong hầu hết các môn, người ta cho bạn thấy họ cố gắng tới đâu. Ở đây, để lộ cố gắng là <b>mất điểm</b>. Bài hay nhất là bài trông như không tốn sức. </p></section><section><h2>Điểm từ đâu ra</h2><p><b>Điểm = D + E.</b> D là độ khó, cộng dần lên. E là độ đẹp, bắt đầu từ 10 rồi trừ dần xuống. </p></section><section><h2>Xem gì cho ra lỗi</h2><p>Nhìn ba chỗ: <b>mũi chân</b> có duỗi không, <b>hai gối</b> có sát nhau không, <b>tiếp đất</b> có bước không. Mỗi thứ sai là một lần trừ. </p></section><section><h2>Tám dụng cụ</h2><p>Nam sáu:      </p><p>Nữ bốn:    </p></section><section><h2>Bài khó hay bài chắc?</h2><p>Bấm thử ba bài:   . Bài khó có trần cao nhất, và hay kết thúc bằng cái mông chạm thảm.</p></section><section><h2>Thi đồng đội và những luật ít ai kể</h2><p>Đội có <b>5 người</b>. Chung kết: mỗi dụng cụ 3 người lên, tính cả 3. </p><p>Ngoài đồng đội còn có toàn năng (một người thi hết) và chung kết từng dụng cụ.</p></section><section><h2>Cho trẻ, và cho người lớn</h2><p>Trẻ 4 – 6 tuổi học lộn, treo, giữ thăng bằng là nền tốt cho <b>mọi môn</b> về sau. Lớp tốt là lớp trẻ cười nhiều, và có nhiều nệm.</p><p>Người lớn bắt đầu được, với mục tiêu khác: treo xà, chống đẩy, trồng chuối dựa tường.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>D-score, E-score</b>: điểm khó, điểm thực hiện.</li><li><b>Toàn năng</b>: một người thi hết các dụng cụ.</li><li><b>Stick</b>: tiếp đất đứng im. </li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Nam: <b>Nhật Bản, Trung Quốc</b>, rồi Anh, Mỹ, Ukraina. Nữ: <b>Mỹ, Brazil, Ý</b>, Romania, Trung Quốc.</p><p><b>Việt Nam</b> có chỗ đứng ở từng dụng cụ: Nguyễn Văn Khánh Phong (vòng treo), Đặng Ngọc Xuân Thiện (ngựa vòng), Nguyễn Thị Quỳnh Như vừa thắng nhảy chống ở World Challenge Cup 2026 với 13,175 điểm.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch thế giới</td><td>29/9–8/10/2027 (dự kiến)</td><td>Thành Đô, Trung Quốc</td><td>đoạn hay trên kênh YouTube của FIG</td></tr><tr><td>Cúp thế giới từng dụng cụ</td><td>từ tháng 2 tới tháng 4</td><td>mỗi chặng một thành phố</td><td>xem lịch và kết quả ở trang FIG</td></tr><tr><td>SEA Games 34</td><td>18–29/9/2027</td><td>Malaysia</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Olympic Los Angeles</td><td>14–30/7/2028</td><td>Mỹ · có thêm đồng đội nam nữ</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại con ngựa</h2><p>14,866 giờ không còn là một con số trống. Nó là điểm khó cộng điểm đẹp, không một lần chạm chân, không một lần khựng, sau cả một buổi tối ngồi chờ. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Không tự tập lộn, nhào, trồng chuối tự do khi không có người đỡ và nệm. Ngã đập cổ: giữ nguyên tư thế, gọi 115.</li><li>Trẻ đau cổ tay, đau gót kéo dài quá hai tuần: nghỉ tập và đi khám.</li><li>Kiểm tra xà treo ở nhà trước khi dùng. Loại kẹp khung cửa hay tuột.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="the-duc-dung-cu-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="vat-cho-nguoi-moi.html"><b>Vật: giữ lưng khỏi thảm</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: <a href="https://www.insidegymnastics.com/news-features/breaking-down-the-2028-code-mens-gymnastics-olympics/" rel="noopener">thay đổi luật tính điểm nam 2025 – 2028</a>, FIG Code of Points · Nedoroscik 29/7/2024: <a href="https://www.ksl.com/article/51083312/stephen-nedoroscik-waited-his-whole-life-for-one-routine-the-us-pommel-horse-specialist-nailed-it" rel="noopener">AP qua KSL</a>, <a href="https://www.cbsnews.com/news/stephen-nedoroscik-pommel-horse-final-2024-paris-olympics" rel="noopener">CBS News</a> · Khiếu nại ở chung kết sàn nữ: <a href="https://www.npr.org/2024/08/11/g-s1-16509/us-gymnast-jordan-chiles-bronze-medal-return" rel="noopener">NPR</a> · Việt Nam: <a href="https://nhandan.vn/buoc-chay-da-hoan-hao-post966961.html" rel="noopener">Nhân Dân</a>, <a href="https://tienphong.vn/post-1877654.html" rel="noopener">Tiền Phong</a> · Giải thế giới 2027: <a href="https://allsportdb.com/Events/2027-World-Artistic-Gymnastics-Championships-16129" rel="noopener">AllSportDB</a> · LA 2028: NBC Los Angeles.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/the-duc-dung-cu.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-the-duc-dung-cu.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

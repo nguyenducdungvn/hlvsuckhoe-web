@@ -9,7 +9,7 @@ Từ bản 3.0.0, trang chủ là **tổ hợp thể thao – văn hoá**: bấm
 |---|---|---|
 | Sân bóng, Bể bơi, Sân golf | `#san-bong`, `#be-boi`, `#san-golf` | bong-da, bong-bau-duc-my, khuc-con-cau, boi-loi, nhay-cau, golf |
 | Nhà thi đấu (cầu lông, tennis, bóng bàn, pickleball, bóng chuyền, bóng rổ, bóng ném) | `#nha-thi-dau` | cau-long, tennis, bong-ban, pickleball, bong-chuyen, bong-ro, bong-nem |
-| Võ đường | `#vo-duong` | quyen-anh, taekwondo, judo |
+| Võ đường | `#vo-duong` | quyen-anh, taekwondo, judo, vat, dau-kiem |
 | Núi và biển (dù lượn, lướt sóng, trượt tuyết) | `#nui-bien` | du-luon, luot-song, truot-tuyet |
 | Trường đua | `#truong-dua` | dua-mo-to, dua-o-to |
 | Bãi cỏ | `#san-co` | ban-cung, cuoi-ngua, bi-sat |
@@ -27,7 +27,7 @@ Từ bản 3.0.0, trang chủ là **tổ hợp thể thao – văn hoá**: bấm
 - Bản 2.9.0 (căn phòng mỗi ngày) vẫn còn trong lịch sử git và các tệp `css/home.css`, `js/home.js`.
 
 ## Phiên bản (mới)
-- **3.6.0** (22/12/2026): đợt 1 của loạt **các môn Olympic còn thiếu** – **Bóng rổ**, **Bóng bàn** (Nhà thi đấu), **Quyền Anh**, **Taekwondo**, **Judo** (khu mới **Võ đường**, `#vo-duong`). Trang của loạt này khai ở `tools/bai_olympic.py`, `make_guides.py` tự nạp. Hình người có khớp dùng chung: `js/guides/nguoi-khop.js`.
+- **3.7.0** (22/12/2026): mười bài đầu của loạt **các môn Olympic còn thiếu** – **Bóng rổ**, **Bóng bàn** (Nhà thi đấu); **Quyền Anh**, **Taekwondo**, **Judo**, **Vật**, **Đấu kiếm** (khu mới **Võ đường**, `#vo-duong`); **Cử tạ**, **Thể dục dụng cụ** (Phòng tập); **Bắn súng** (Bãi cỏ). Trang của loạt này khai ở `tools/bai_olympic.py`, `make_guides.py` tự nạp. Hình người có khớp dùng chung: `js/guides/nguoi-khop.js`.
 - **3.5.0** (22/12/2026): khu mới **Phòng tập** (`#phong-tap`) với năm bài: **Thể hình thi đấu**, **Tập tạ**, **Cơ lớn lên thế nào**, **Ăn để lên cơ**, **Thể hình sạch và cái giá của đường tắt**. `stage-chung.js` thêm tùy chọn `chuaCho`: nhãn kết luận có chỗ riêng, không che tiêu đề hình.
 - **3.4.0** (22/12/2026): mười ba bài mới – **Bóng ném**, **Football kiểu Mỹ**, **Khúc côn cầu**, **Trượt tuyết**, **Chạy các cự ly**, **Marathon các cự ly**, **Bắn cung**, **Cưỡi ngựa**, **Bi sắt**, **Đua mô tô**, **Đua ô tô**, **Đua thuyền buồm**, **Đua thuyền**; ba khu mới **Trường đua** (`#truong-dua`), **Bãi cỏ** (`#san-co`), **Bến thuyền** (`#ben-thuyen`). Khung `stage-chung.js` thêm phim có tốc độ chậm (`K.movie`), hình người (`K.actor`), mũi tên và nút trong bài gọi thẳng nút dưới sân (`K.cueButtons`).
 - **3.3.0** (22/12/2026): năm bài mới – **Tennis** (Nhà thi đấu), **Khiêu vũ thể thao** (Sân khấu múa), **Nhảy cầu** (Bể bơi), **Dù lượn** và **Lướt sóng** (khu mới **Núi và biển**, `#nui-bien`). Năm sân minh họa dùng chung khung `js/guides/stage-chung.js` (nạp trước sân bằng `pre=` trong `make_guides.py`). Nút chọn môn `data-sw` nay đổi thẻ luật trong đúng tòa nhà chứa nó.
