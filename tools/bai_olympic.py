@@ -89,6 +89,10 @@ LOAT = [
   ('kendo-cho-nguoi-moi', 'Kendo: đánh trúng chưa phải là xong', 'Thể thao · võ đường · cho người mới'),
   ('aikido-cho-nguoi-moi', 'Aikido: đổi hướng thay vì chặn', 'Thể thao · võ đường · cho người mới'),
   ('kabaddi-cho-nguoi-moi', 'Kabaddi: một hơi, đi rồi về', 'Thể thao · võ đường · cho người mới'),
+  ('teqball-cho-nguoi-moi', 'Teqball: người bẻ cong cái bàn', 'Thể thao · nhà thi đấu · cho người mới'),
+  ('netball-cho-nguoi-moi', 'Netball: mỗi người một ô', 'Thể thao · nhà thi đấu · cho người mới'),
+  ('floorball-cho-nguoi-moi', 'Floorball: quả bóng 23 gram', 'Thể thao · nhà thi đấu · cho người mới'),
+  ('ultimate-cho-nguoi-moi', 'Ultimate: môn đấu không trọng tài', 'Thể thao · bãi cỏ · cho người mới'),
 ]
 BU = [('tennis-cho-nguoi-moi', 'Tennis: trận đấu không có đồng hồ', 'Thể thao · vợt · cho người mới'),
       ('cau-long-cho-nguoi-moi', 'Cầu lông: quả cầu biết phanh', 'Thể thao · vợt · cho người mới'),
@@ -1117,4 +1121,53 @@ TRANG = [
        +row('Xem', b('data-act','aichi','▶ Asiad 2026')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
   noscript='Kabaddi: một người sang sân đối phương trong một hơi, chạm người rồi về vạch giữa để ghi điểm; bảy người bên kia tìm cách giữ lại. Bật JavaScript để xem.',
   src='Nguồn: Asiad 2026: <a href="https://www.outlookindia.com/sports/others/india-vs-iran-asian-games-2026-mens-kabaddi-final-indian-team-gold-medal-match-report" rel="noopener">Outlook India</a>, <a href="https://en.wikipedia.org/wiki/Kabaddi_at_the_2026_Asian_Games" rel="noopener">Wikipedia</a> · Luật: <a href="https://en.wikipedia.org/wiki/Kabaddi" rel="noopener">Wikipedia</a> · SEA Games 33: <a href="https://bongdaplus.vn/sea-games/gioi-thieu-mon-kabaddi-sea-games-33-4854882511.html" rel="noopener">Bongdaplus</a> · Pro Kabaddi 13: <a href="https://khelnow.com/kabaddi/pkl-13-not-in-2026-likely-june-july-2027" rel="noopener">Khel Now</a>.'),
+ trang('teqball', pre=KHOP, back='#nha-thi-dau', backtxt='← Nhà thi đấu',
+  title='Teqball cho người mới: luật ba chạm, bàn cong, giao bóng, đánh đôi | HLV Sức Khỏe',
+  desc='Teqball cho người mới: vì sao bàn phải cong, luật ba chạm, không lặp chỗ, giao bóng, đánh đôi, tập ở Việt Nam. Từ tấm huy chương đầu tiên của đoàn Việt Nam ở Asiad 2026.',
+  ogt='Teqball: người bẻ cong cái bàn', ogd='Ba lần chạm, không dùng tay, không lặp chỗ.',
+  kicker='Thể thao · Nhà thi đấu · Cho người mới', h1='Teqball: người <em>bẻ cong</em> cái bàn',
+  dek='Tấm huy chương đầu tiên của Việt Nam ở Asiad 2026 tới từ một môn mới mười hai tuổi. Bài này cho bạn thả bóng xuống bàn phẳng rồi bàn cong, đếm ba chạm, và xem một lỗi mà ai tâng bóng giỏi cũng mắc.',
+  read='Đọc và thử 6–12 phút', stitle='Cái bàn cong 3 mét', ssub='Dưới trái: góc nảy · Dưới phải: số lần chạm',
+  tools=row('Mặt bàn', b('data-ban','phang','▶ Bàn phẳng')+b('data-ban','cong','▶ Bàn cong',cls='hot')+b('data-ban','satluoi','▶ Sát lưới'))
+       +row('Chạm bóng', b('data-cham','bacham','▶ Ba chạm',cls='hot')+b('data-cham','haidui','▶ Lặp chỗ')+b('data-cham','danhdoi','▶ Đánh đôi'))
+       +row('Xem', b('data-act','giaobong','▶ Giao bóng')+b('data-act','dap','▶ Cú đập')+b('data-act','asiad','▶ Asiad 2026',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Teqball: đá bóng qua bàn cong, tối đa ba chạm, không dùng tay, không chạm hai lần liền bằng cùng một chỗ; ván 12 điểm. Bật JavaScript để xem.',
+  src='Nguồn: Asiad 2026: <a href="https://e.vnexpress.net/news/sports/teqball-players-secure-first-medal-for-vietnam-at-2026-asian-games-5122504.html" rel="noopener">VnExpress</a>, <a href="https://thanhnien.vn/hanh-trinh-ky-dieu-cua-gia-nghi-minh-tan-va-tam-hcd-asiad-quy-nhu-vang-vui-qua-hanh-phuc-qua-185260920101733423.htm" rel="noopener">Thanh Niên</a>, <a href="https://tuoitre.vn/teqball-dong-nam-a-thong-tri-tai-asiad-vi-sao-100260920192234094.htm" rel="noopener">Tuổi Trẻ</a> · Luật: <a href="https://www.fiteq.org/about-us/teqball/rules-of-the-game" rel="noopener">FITEQ</a> · Bàn, lịch sử: <a href="https://en.wikipedia.org/wiki/Teqball" rel="noopener">Wikipedia</a>.'),
+ trang('netball', pre=KHOP, back='#nha-thi-dau', backtxt='← Nhà thi đấu',
+  title='Netball cho người mới: bảy vị trí, luật ba giây, ném không bảng | HLV Sức Khỏe',
+  desc='Netball cho người mới: bảy vị trí và ô của từng người, luật ba giây, bước chân, 90 phân, ném vào vành không bảng, khác bóng rổ ở đâu. Từ chung kết Glasgow 2026 và World Cup Sydney 2027.',
+  ogt='Netball: mỗi người một ô', ogd='Sinh ra từ một lần đọc nhầm bản vẽ.',
+  kicker='Thể thao · Nhà thi đấu · Cho người mới', h1='Netball: <em>mỗi người một ô</em>',
+  dek='Giống bóng rổ mà không bảng, không dẫn bóng, và không ai được ra khỏi ô của mình. Bài này cho bạn xem ô của bảy vị trí, thử ba lỗi hay gặp, và so cú ném vòng cao với vòng thấp.',
+  read='Đọc và thử 6–12 phút', stitle='Sân 30,5 × 15,25 mét', ssub='Dưới trái: bóng tới vành · Dưới phải: đồng hồ ba giây',
+  tools=row('Vị trí', b('data-vt','gs','GS')+b('data-vt','ga','GA')+b('data-vt','wa','WA')+b('data-vt','c-giua','C',cls='hot')+b('data-vt','wd','WD')+b('data-vt','gd','GD')+b('data-vt','gk','GK'))
+       +row('Lỗi', b('data-loi','bagiay','▶ Ba giây')+b('data-loi','motbuoc','▶ Bước chân')+b('data-loi','chinmuoi','▶ 90 phân'))
+       +row('Ném', b('data-nem','vongcao','▶ Vòng cao',cls='hot')+b('data-nem','vongthap','▶ Vòng thấp'))
+       +row('Xem', b('data-act','chuyen','▶ Lên bóng',cls='hot')+b('data-act','glasgow','▶ Glasgow 2026')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Netball: bảy người, mỗi người một ô trên sân; giữ bóng tối đa ba giây, không chạy khi cầm bóng, đứng cách 90 phân; ném vào vành không có bảng. Bật JavaScript để xem.',
+  src='Nguồn: Glasgow 2026: <a href="https://www.silverferns.co.nz/silver-ferns/news/latest-news/glasgow-gold-for-nz-netball-team.html" rel="noopener">Silver Ferns</a> · Luật, lịch sử: <a href="https://en.wikipedia.org/wiki/Netball" rel="noopener">Wikipedia</a> · World Cup 2027: <a href="https://netball.sport/event/netball-world-cup-sydney-2027/" rel="noopener">World Netball</a>, <a href="https://en.wikipedia.org/wiki/2027_Netball_World_Cup" rel="noopener">Wikipedia</a>.'),
+ trang('floorball', pre=KHOP, back='#nha-thi-dau', backtxt='← Nhà thi đấu',
+  title='Floorball cho người mới: luật, gậy, sút, bật thành, thủ môn | HLV Sức Khỏe',
+  desc='Floorball cho người mới: gậy dưới đầu gối, bóng 23 gram, sút vẩy, chuyền ngang, bật thành, năm đánh bốn, vì sao thủ môn không cầm gậy. Từ chung kết thế giới Tampere tháng 12/2026.',
+  ogt='Floorball: quả bóng 23 gram', ogd='Thủ môn có 0,07 giây. Và không có gậy.',
+  kicker='Thể thao · Nhà thi đấu · Cho người mới', h1='Floorball: quả bóng <em>23 gram</em>',
+  dek='Khúc côn cầu trong nhà bằng gậy nhựa, và một đội vừa vô địch thế giới lần đầu sau 22 năm đuổi theo. Bài này cho bạn sút, bật thành, đánh hơn người, và tính xem thủ môn có bao nhiêu thời gian.',
+  read='Đọc và thử 6–12 phút', stitle='Sân 40 × 20 mét', ssub='Dưới trái: độ cao của gậy · Dưới phải: bóng bay tới gôn',
+  tools=row('Với bóng', b('data-bong','sut','▶ Sút',cls='hot')+b('data-bong','chuyen','▶ Chuyền ngang')+b('data-bong','thanhsan','▶ Bật thành'))
+       +row('Luật', b('data-luat','gaycao','▶ Gậy cao')+b('data-luat','thieunguoi','▶ Năm đánh bốn'))
+       +row('Xem', b('data-act','phanxa','▶ Phản xạ',cls='hot')+b('data-act','tampere','▶ Tampere 2026')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Floorball: năm người và một thủ môn không gậy mỗi đội, gậy giữ dưới đầu gối, bóng nhựa thủng lỗ, bật thành được. Bật JavaScript để xem.',
+  src='Nguồn: Tampere 2026: <a href="https://floorball.sport/czechia-are-new-world-floorball-champions-for-the-first-time-ever/" rel="noopener">IFF</a>, <a href="https://www.flashscore.com.au/news/czech-republic-stun-sweden-with-late-winner-to-take-maiden-world-floorball-title/r76DeEnJ/" rel="noopener">Flashscore</a> · Luật: <a href="https://en.wikipedia.org/wiki/Floorball" rel="noopener">Wikipedia</a> · Việt Nam: <a href="https://bongdaplus.vn/sea-games/gioi-thieu-mon-floorball-tai-sea-games-2023-3976032304.html" rel="noopener">Bongdaplus</a>.'),
+ trang('ultimate', pre=SAN, back='#san-co', backtxt='← Bãi cỏ',
+  title='Ultimate cho người mới: ném đĩa, luật, hàng dọc, tự xử lỗi | HLV Sức Khỏe',
+  desc='Ultimate, ném đĩa đồng đội cho người mới: trái tay, búng, nghiêng đĩa để cong, đếm mười, hàng dọc, tự xử lỗi không trọng tài, chỗ chơi ở Việt Nam. Từ điểm cuối 13 – 12 ở World Games 2025.',
+  ogt='Ultimate: môn đấu không trọng tài', ogd='Mười hai đều. Không ai thổi còi.',
+  kicker='Thể thao · Bãi cỏ · Cho người mới', h1='Ultimate: môn đấu <em>không trọng tài</em>',
+  dek='Chung kết một đại hội thế giới, tỉ số 12 – 12, và có lỗi thì hai người tự nói chuyện với nhau. Bài này cho bạn ném năm kiểu đĩa, đếm tới mười, và nghe một cuộc cãi nhau lịch sự.',
+  read='Đọc và thử 6–12 phút', stitle='Sân 100 × 37 mét', ssub='Dưới trái: đĩa nghiêng · Dưới phải: số đếm',
+  tools=row('Ném', b('data-nem','traitay','▶ Trái tay',cls='hot')+b('data-nem','bung','▶ Búng')+b('data-nem','congtrai','▶ Nghiêng trái')+b('data-nem','congphai','▶ Nghiêng phải')+b('data-nem','dai','▶ Ném dài'))
+       +row('Chơi', b('data-chien','hangdoc','▶ Hàng dọc')+b('data-chien','demmuoi','▶ Đếm mười')+b('data-chien','roi','▶ Đĩa rơi'))
+       +row('Xem', b('data-act','tuxu','▶ Tự xử lỗi',cls='hot')+b('data-act','thanhdo','▶ Thành Đô 2025')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Ultimate: bảy người mỗi đội ném đĩa cho nhau, cầm đĩa không được chạy, bắt được trong vùng cuối sân là một điểm, không có trọng tài. Bật JavaScript để xem.',
+  src='Nguồn: World Games 2025: <a href="https://wfdf.sport/2025/08/team-usa-wins-ultimate-gold-medal-in-thrilling-final-at-the-world-games-2025-chengdu/" rel="noopener">WFDF</a>, <a href="https://www.theworldgames.org/news/Six-Months-On-Remembering-USA-s-dramatic-gold-medal-run-at-TWG-2025-2782" rel="noopener">The World Games</a> · Luật: <a href="https://en.wikipedia.org/wiki/Ultimate_(sport)" rel="noopener">Wikipedia</a> · TP.HCM 2026: <a href="https://plo.vn/hon-200-vdv-tu-5-quoc-gia-tranh-tai-o-giai-nem-dia-lon-nhat-nam-post911699.html" rel="noopener">Pháp Luật TP.HCM</a> · Giải 2027: <a href="https://wfdf.sport/2026/10/wfdf-confirms-venue-change-for-2027-world-under-24-ultimate-championships/" rel="noopener">WFDF</a>.'),
 ]
