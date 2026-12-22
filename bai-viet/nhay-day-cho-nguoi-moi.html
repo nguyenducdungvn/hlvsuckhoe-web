@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/nhay-day.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nhảy dây cho người mới: chọn dây, nhảy êm, lịch tập bốn tuần | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Nhảy dây cho người mới: đo dây thế nào, vì sao nên nhảy thấp, nhảy đơn tới nhảy kép, lịch tập bốn tuần. Thử nhảy cao và nhảy thấp để so lực đáp. Từ 238 lần trong 30 giây của Cen Xiaolin.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Nhảy dây: 238 lần trong 30 giây">
+<meta property="og:description" content="Nhảy thấp mới là nhảy giỏi. So lực đáp ngay trên hình.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/nhay-day-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/nhay-day-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nhảy dây: 238 lần trong 30 giây">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/nhay-day-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/nhay-day-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#phong-tap">← Phòng tập</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Phòng tập · Cho người mới</span>
+    <h1>Nhảy dây: <em>238 lần</em> trong 30 giây</h1>
+    <p class="dek">Một sợi dây, một mét vuông, và 60 giây là thở dốc. Bài này cho bạn đo dây, so nhảy cao với nhảy thấp, học ba kiểu nhảy đầu tiên, và đứng cạnh người nhảy nhanh nhất thế giới.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="nhay-day-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Người nhảy và lực đáp</h2><p>Nhịp, độ cao và lực là ước lượng · Dưới: lực mỗi lần chạm đất</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Kiểu nhảy</span><button type="button" data-kieu="don" aria-pressed="true">Nhảy đơn</button><button type="button" data-kieu="luan" aria-pressed="false">Đổi chân</button><button type="button" data-kieu="kep" aria-pressed="false">Nhảy kép</button></div><div class="row"><span class="lab">Độ cao</span><button type="button" data-cao="thap" aria-pressed="true">Nhảy thấp</button><button type="button" data-cao="cao" aria-pressed="false">Nhảy cao</button></div><div class="row"><span class="lab">Chiều dài dây</span><button type="button" data-day="ngan" aria-pressed="false">Ngắn</button><button type="button" data-day="vua" aria-pressed="true">Vừa</button><button type="button" data-day="dai" aria-pressed="false">Dài</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="cen" aria-pressed="false" class="hot">▶ 238 lần, Kawasaki 2025</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Nhảy dây: dây dài tới nách khi giẫm một chân, khuỷu tay sát hông, cổ tay quay, nhảy thấp vài phân, đáp nửa bàn chân trước. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: 238 lần trong 30 giây</h2><p>Kawasaki, Nhật Bản, hè 2025, giải nhảy dây thế giới. Cen Xiaolin, Trung Quốc, bắt đầu chạy tại chỗ với một sợi cáp mảnh. Ba mươi giây sau: <b>238 lần</b>. Gần tám lần mỗi giây. </p><p>Mắt thường không thấy sợi dây. Chỉ nghe tiếng rít.</p></section><section><h2>Vẻ đẹp: tiếng dây chạm đất</h2><p>Tạch, tạch, tạch. Khi đã vào nhịp, bạn không còn nghĩ tới chân nữa. Trẻ con ở đâu cũng hát theo tiếng ấy, mỗi nước một bài. </p></section><section><h2>Chọn dây và đo dây</h2><p>Giẫm một chân lên giữa dây, kéo hai tay cầm lên. Tới khoảng <b>nách</b> là vừa. </p><p>Ngắn quá thì vướng mũi giày, dài quá thì nảy lung tung.  </p></section><section><h2>Dáng: cổ tay quay, chân chỉ hé</h2><ul><li>Khuỷu tay sát hông. Chỉ <b>cổ tay</b> quay. </li><li>Nhảy thấp, vài phân thôi. </li><li>Đáp bằng nửa bàn chân trước, gối mềm.</li><li>Mắt nhìn thẳng.</li></ul></section><section><h2>Bốn tuần đầu</h2><table><tr><th>Tuần</th><th>Nhảy</th><th>Nghỉ</th><th>Số lần</th></tr><tr><td>1</td><td>20 giây</td><td>40 giây</td><td>8</td></tr><tr><td>2</td><td>30 giây</td><td>30 giây</td><td>8</td></tr><tr><td>3</td><td>40 giây</td><td>20 giây</td><td>8</td></tr><tr><td>4</td><td>60 giây</td><td>30 giây</td><td>8</td></tr></table><p>Tuần ba buổi, cách ngày.</p></section><section><h2>Từ nhảy đơn tới nhảy kép</h2><p>Học theo thứ tự:</p><ol><li><b>Nhảy đơn</b>, hai chân cùng lúc. </li><li><b>Chạy tại chỗ</b>, đổi chân. </li><li><b>Nhảy kép</b>, dây qua hai vòng. </li></ol></section><section><h2>Tập nặng tới đâu</h2><p>Nhảy dây ở nhịp bình thường nặng cỡ <b>chạy bộ khá nhanh</b>. Vì vậy người mới chỉ cần 20 giây nhảy, 40 giây nghỉ, làm tám lần. Tám phút là đủ mệt.</p></section><section><h2>Thi nhảy dây là thi gì</h2><ul><li><b>Tốc độ</b>: 30 giây hoặc 3 phút, đếm số lần. </li><li><b>Tự do</b>: một bài có nhạc.</li><li><b>Double dutch</b>: hai dây, nhiều người.</li></ul></section><section><h2>Thuật ngữ</h2><ul><li><b>Nhảy đơn</b>: một cú, một vòng dây. </li><li><b>Nhảy kép</b>: một cú, hai vòng. </li><li><b>Hiệp</b>: một lượt nhảy rồi nghỉ.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất: <b>Trung Quốc, Hồng Kông, Nhật Bản, Hàn Quốc</b>, rồi Mỹ và Bỉ. Ở Trung Quốc, nhảy dây nằm trong bài kiểm tra thể lực ở trường, nên người giỏi nhiều vô kể.</p><p><b>Việt Nam</b>: có trong giờ thể dục và hội thao trường. Tôi chưa tìm thấy giải vô địch quốc gia nào.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Giải nhảy dây thế giới 2027</td><td>27/6 – 4/7/2027</td><td>Oslofjord, Na Uy</td><td>kênh YouTube của IJRU</td></tr><tr><td>Các giải châu lục</td><td>xen giữa các năm</td><td>châu Á, châu Âu, châu Mỹ</td><td>kênh YouTube của liên đoàn từng châu</td></tr><tr><td>Hội thao, hội khỏe trường</td><td>theo năm học</td><td>khắp Việt Nam</td><td>tới sân trường, đứng gần mà nghe tiếng dây</td></tr></table></section><section><h2>Lời kết: trở lại Kawasaki</h2><p>Xem lại 30 giây ấy. Nhìn bàn chân: chúng gần như không rời sàn. </p></section><div class="warn"><p><b>Trước khi nhảy</b></p><ul><li>Chọn sàn hơi đàn hồi: sàn gỗ, thảm mỏng, sân nhựa. Tránh xi măng cứng và nền trơn ướt.</li><li>Đi giày có đệm phía trước. Trần nhà và quạt trần phải cao hơn dây.</li><li>Có bệnh tim, tăng huyết áp chưa ổn, đau khớp gối, mới sinh hoặc đang mang thai: hỏi bác sĩ trước.</li><li>Đau ngực, choáng, khó thở bất thường thì dừng ngay và gọi người giúp. Cấp cứu: <b>115</b>.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="nhay-day-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="rubik-cho-nguoi-moi.html"><b>Rubik: từ 22,95 xuống 2,51 giây</b><span>Thể thao · khu trò chơi · cho người mới</span></a><a href="yoyo-cho-nguoi-moi.html"><b>Yoyo: ba phút ở Himeji</b><span>Thể thao · khu trò chơi · cho người mới</span></a><a href="phi-tieu-cho-nguoi-moi.html"><b>Phi tiêu: hai người, chín mũi</b><span>Thể thao · nhà thi đấu · cho người mới</span></a><a href="cheo-kayak-va-sup-cho-nguoi-moi.html"><b>Chèo kayak và SUP: đọc gió trước đã</b><span>Thể thao · bến thuyền · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Kỷ lục: <a href="https://ijru.sport/world-records" rel="noopener">IJRU</a> · Cách đếm: <a href="https://rules.ijru.sport/judging-manual/speed/counting.html" rel="noopener">IJRU</a> · 238 lần: <a href="https://www.freepressjournal.in/viral/238-jumps-in-30-seconds-chinese-man-breaks-world-record-at-2025-world-jump-rope-championship-watch-video" rel="noopener">Free Press Journal</a> · Năng lượng: <a href="https://pubmed.ncbi.nlm.nih.gov/7421480/" rel="noopener">PubMed</a> · Giải thế giới 2027: <a href="https://ijru.sport/2027-world-championships" rel="noopener">IJRU</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/nhay-day.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-nhay-day.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

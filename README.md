@@ -10,7 +10,7 @@ Từ bản 3.0.0, trang chủ là **tổ hợp thể thao – văn hoá**: bấm
 | Sân bóng, Bể bơi, Sân golf | `#san-bong`, `#be-boi`, `#san-golf` | bong-da, bong-bau-duc-my, khuc-con-cau, boi-loi, nhay-cau, bong-nuoc, golf |
 | Nhà thi đấu (cầu lông, tennis, bóng bàn, pickleball, bóng chuyền, bóng rổ, bóng ném) | `#nha-thi-dau` | cau-long, tennis, bong-ban, pickleball, bong-chuyen, bong-ro, bong-nem |
 | Võ đường | `#vo-duong` | quyen-anh, taekwondo, judo, vat, dau-kiem |
-| Băng và tuyết | `#bang-tuyet` | truot-bang-nghe-thuat, truot-bang-toc-do, truot-bang-cu-ly-ngan, curling, biathlon, truot-tuyet-bang-dong, nhay-tuyet, xe-truot-long-mang, luge-va-skeleton, truot-tuyet-tu-do, van-truot-tuyet, leo-nui-truot-tuyet, the-duc-nhip-dieu, trampoline, boi-nghe-thuat, boi-duong-dai, canoe-vuot-thac, bong-chuyen-bai-bien, rugby-7, squash, xe-dap-dia-hinh, bmx, bong-mem, cricket, lacrosse, flag-football, ba-mon, nam-mon, vuot-rao, di-bo, muoi-mon |
+| Băng và tuyết | `#bang-tuyet` | truot-bang-nghe-thuat, truot-bang-toc-do, truot-bang-cu-ly-ngan, curling, biathlon, truot-tuyet-bang-dong, nhay-tuyet, xe-truot-long-mang, luge-va-skeleton, truot-tuyet-tu-do, van-truot-tuyet, leo-nui-truot-tuyet, the-duc-nhip-dieu, trampoline, boi-nghe-thuat, boi-duong-dai, canoe-vuot-thac, bong-chuyen-bai-bien, rugby-7, squash, xe-dap-dia-hinh, bmx, bong-mem, cricket, lacrosse, flag-football, ba-mon, nam-mon, vuot-rao, di-bo, muoi-mon, co-vay, nhay-du, nhay-day, rubik, yoyo, phi-tieu, cheo-kayak-va-sup |
 | Núi và biển (dù lượn, lướt sóng, trượt tuyết) | `#nui-bien` | du-luon, luot-song, truot-tuyet, leo-nui, truot-van |
 | Trường đua | `#truong-dua` | dua-mo-to, dua-o-to, xe-dap-duong-truong, xe-dap-long-chao |
 | Bãi cỏ | `#san-co` | ban-cung, cuoi-ngua, bi-sat |
@@ -29,6 +29,7 @@ Từ bản 3.0.0, trang chủ là **tổ hợp thể thao – văn hoá**: bấm
 - Bản 2.9.0 (căn phòng mỗi ngày) vẫn còn trong lịch sử git và các tệp `css/home.css`, `js/home.js`.
 
 ## Phiên bản (mới)
+- **3.16.0** (22/12/2026): bảy bài mới – **Cờ vây** (chơi 9 × 9 với máy), **Nhảy dù**, **Nhảy dây**, **Rubik**, **Yoyo**, **Phi tiêu**, **Chèo kayak và SUP**.
 - **3.15.0** (22/12/2026): các môn phối hợp và đường chạy, đủ bộ các môn Olympic – **Ba môn phối hợp**, **Năm môn phối hợp hiện đại**, **Vượt rào và chướng ngại**, **Đi bộ thể thao**, **Mười và bảy môn phối hợp**.
 - **3.14.0** (22/12/2026): các môn trở lại hoặc mới có ở Olympic 2028, khu Sân vận động – **Bóng mềm**, **Cricket**, **Lacrosse**, **Flag football**.
 - **3.13.0** (22/12/2026): các môn Olympic mùa hè, đợt năm – **Bóng chuyền bãi biển** (Núi và biển), **Rugby 7** (Sân vận động), **Squash** (Nhà thi đấu), **Xe đạp địa hình**, **BMX** (Trường đua). Hình xe đạp nhìn ngang dùng chung: `js/guides/xe-dap-khop.js`.
