@@ -93,6 +93,9 @@ LOAT = [
   ('netball-cho-nguoi-moi', 'Netball: mỗi người một ô', 'Thể thao · nhà thi đấu · cho người mới'),
   ('floorball-cho-nguoi-moi', 'Floorball: quả bóng 23 gram', 'Thể thao · nhà thi đấu · cho người mới'),
   ('ultimate-cho-nguoi-moi', 'Ultimate: môn đấu không trọng tài', 'Thể thao · bãi cỏ · cho người mới'),
+  ('chay-dinh-huong-cho-nguoi-moi', 'Chạy định hướng: một tờ giấy và khu rừng', 'Thể thao · núi và biển · cho người mới'),
+  ('vat-tay-cho-nguoi-moi', 'Vật tay: ván cờ trong lòng bàn tay', 'Thể thao · phòng tập · cho người mới'),
+  ('polo-cho-nguoi-moi', 'Polo: đường kẻ không ai được cắt', 'Thể thao · bãi cỏ · cho người mới'),
 ]
 BU = [('tennis-cho-nguoi-moi', 'Tennis: trận đấu không có đồng hồ', 'Thể thao · vợt · cho người mới'),
       ('cau-long-cho-nguoi-moi', 'Cầu lông: quả cầu biết phanh', 'Thể thao · vợt · cho người mới'),
@@ -1170,4 +1173,41 @@ TRANG = [
        +row('Xem', b('data-act','tuxu','▶ Tự xử lỗi',cls='hot')+b('data-act','thanhdo','▶ Thành Đô 2025')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
   noscript='Ultimate: bảy người mỗi đội ném đĩa cho nhau, cầm đĩa không được chạy, bắt được trong vùng cuối sân là một điểm, không có trọng tài. Bật JavaScript để xem.',
   src='Nguồn: World Games 2025: <a href="https://wfdf.sport/2025/08/team-usa-wins-ultimate-gold-medal-in-thrilling-final-at-the-world-games-2025-chengdu/" rel="noopener">WFDF</a>, <a href="https://www.theworldgames.org/news/Six-Months-On-Remembering-USA-s-dramatic-gold-medal-run-at-TWG-2025-2782" rel="noopener">The World Games</a> · Luật: <a href="https://en.wikipedia.org/wiki/Ultimate_(sport)" rel="noopener">Wikipedia</a> · TP.HCM 2026: <a href="https://plo.vn/hon-200-vdv-tu-5-quoc-gia-tranh-tai-o-giai-nem-dia-lon-nhat-nam-post911699.html" rel="noopener">Pháp Luật TP.HCM</a> · Giải 2027: <a href="https://wfdf.sport/2026/10/wfdf-confirms-venue-change-for-2027-world-under-24-ultimate-championships/" rel="noopener">WFDF</a>.'),
+ trang('chay-dinh-huong', pre=SAN, back='#nui-bien', backtxt='← Núi và biển',
+  title='Chạy định hướng cho người mới: đọc bản đồ, xoay bản đồ, chọn đường, không lạc | HLV Sức Khỏe',
+  desc='Chạy định hướng (orienteering) cho người mới: đọc màu bản đồ, xoay bản đồ, chọn đường nhanh, điểm tựa, lạc thì làm gì, tự tổ chức trong công viên. Từ chung kết Kuopio 2025 cách nhau chín giây.',
+  ogt='Chạy định hướng: một tờ giấy và khu rừng', ogd='Thắng bằng chân. Thua bằng đầu.',
+  kicker='Thể thao · Núi và biển · Cho người mới', h1='Chạy định hướng: <em>một tờ giấy</em> và khu rừng',
+  dek='Sau một tiếng rưỡi trong rừng, hai người giỏi nhất thế giới cách nhau chín giây, vì một lần đi nhầm. Bài này cho bạn thử ba con đường giữa hai lá cờ, xoay bản đồ theo hướng chạy, và học cách lạc cho đàng hoàng.',
+  read='Đọc và thử 6–12 phút', stitle='Từ trạm 1 sang trạm 2', ssub='Dưới trái: bản đồ trên tay · Dưới phải: thời gian từng đường',
+  tools=row('Đường đi', b('data-duong','thang','▶ Trèo thẳng')+b('data-duong','theosuoi','▶ Men suối')+b('data-duong','vongmon','▶ Vòng lối mòn',cls='hot'))
+       +row('Kỹ năng', b('data-ky','docmau','▶ Đọc màu',cls='hot')+b('data-ky','xoay','▶ Xoay bản đồ',cls='hot')+b('data-ky','diemtan','▶ Điểm tựa')+b('data-ky','laclai','▶ Lạc'))
+       +row('Xem', b('data-act','kuopio','▶ Kuopio 2025')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Chạy định hướng: nhận bản đồ lúc xuất phát, tìm đủ các trạm có cờ trắng cam đúng thứ tự, tự chọn đường, nhanh nhất thì thắng. Bật JavaScript để xem.',
+  src='Nguồn: Kuopio 2025: <a href="https://woc2025.fi/" rel="noopener">WOC 2025</a>, <a href="https://orienteering.sport/" rel="noopener">Liên đoàn Định hướng Quốc tế</a> · Luật, lịch sử: <a href="https://en.wikipedia.org/wiki/Orienteering" rel="noopener">Wikipedia</a> · Bản đồ: <a href="https://en.wikipedia.org/wiki/Orienteering_map" rel="noopener">Wikipedia</a> · Giải 2027: <a href="https://en.wikipedia.org/wiki/World_Orienteering_Championships" rel="noopener">Wikipedia</a> · Nghiên cứu ở Việt Nam: <a href="https://vjol.info.vn/index.php/tctbgd/article/view/124950" rel="noopener">Tạp chí Thiết bị Giáo dục</a>.'),
+ trang('vat-tay', pre=KHOP, back='#phong-tap', backtxt='← Phòng tập',
+  title='Vật tay cho người mới: luật, toproll, hook, press, tư thế tránh gãy tay | HLV Sức Khỏe',
+  desc='Vật tay cho người mới: tư thế tránh gãy xương cánh tay, luật khuỷu và đệm, toproll, hook, press, buộc dây khi tuột, câu lạc bộ và giải ở Việt Nam. Từ hành trình tám năm của Nguyễn Tiến Đạt.',
+  ogt='Vật tay: ván cờ trong lòng bàn tay', ogd='Học tư thế gãy tay trước. Rồi mới học thắng.',
+  kicker='Thể thao · Phòng tập · Cho người mới', h1='Vật tay: <em>ván cờ</em> trong lòng bàn tay',
+  dek='Một người thua hoài gần Hồ Gươm, bỏ đi làm công trình, rồi quay lại lấy huy chương vàng. Bài này cho bạn xem trước hết tư thế làm gãy xương, rồi ba cách thắng, và vì sao cổ tay quan trọng hơn bắp tay.',
+  read='Đọc và thử 6–12 phút', stitle='Khuỷu trên đệm', ssub='Dưới trái: góc đè · Dưới phải: tay so với vai',
+  tools=row('An toàn', b('data-tu','nguy','▶ Tư thế nguy hiểm',cls='hot')+b('data-tu','dung','▶ Tư thế đúng',cls='hot'))
+       +row('Ba cách thắng', b('data-don','toproll','▶ Toproll',cls='hot')+b('data-don','hook','▶ Hook')+b('data-don','press','▶ Press'))
+       +row('Lỗi', b('data-loi','khuyu','▶ Nhấc khuỷu')+b('data-loi','som','▶ Đi trước tiếng Go')+b('data-loi','tuot','▶ Tuột tay'))
+       +row('Xem', b('data-act','tamnam','▶ Từ 2018 tới 2026')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Vật tay: khuỷu ở trên đệm, tay kia nắm cọc, đè tay đối thủ chạm đệm là thắng, hai lỗi là thua; luôn giữ bàn tay trước ngực để tránh gãy xương. Bật JavaScript để xem.',
+  src='Nguồn: Nguyễn Tiến Đạt: <a href="https://danviet.vn/tung-gac-dam-me-de-muu-sinh-o-cong-truong-chang-trai-tro-lai-va-gianh-vang-vat-tay-ngoai-hang-d1470976.html" rel="noopener">Dân Việt</a> · Giải trong nước: <a href="https://tdtt.gov.vn/" rel="noopener">Cục Thể dục thể thao</a>, <a href="https://vtv.vn/the-thao/khoi-tranh-giai-vat-tay-ifa-viet-nam-2025-101251225123232734.htm" rel="noopener">VTV</a> · Luật, chấn thương: <a href="https://en.wikipedia.org/wiki/Arm_wrestling" rel="noopener">Wikipedia</a> · Giải thế giới 2027: <a href="https://www.teamcanadaarmwrestling.ca/2027-world-championships" rel="noopener">Team Canada</a>.'),
+ trang('polo', pre=SAN, back='#san-co', backtxt='← Bãi cỏ',
+  title='Polo cho người mới: luật, đường bóng, ép vai, móc gậy, handicap | HLV Sức Khỏe',
+  desc='Polo cho người mới: bốn người bốn ngựa, chukka 7 phút, đường bóng không được cắt ngang, ép vai, móc gậy, đổi sân sau mỗi bàn, handicap từ −2 tới 10. Từ chung kết Palermo tháng 12/2026.',
+  ogt='Polo: đường kẻ không ai được cắt', ogd='51 tuổi, vô địch lần thứ hai mươi, cùng con trai.',
+  kicker='Thể thao · Bãi cỏ · Cho người mới', h1='Polo: đường kẻ <em>không ai được cắt</em>',
+  dek='Tám con ngựa chạy hết sức mà không con nào đâm con nào, nhờ một đường vô hình. Bài này cho bạn thấy đường ấy, xem vì sao cắt ngang là lỗi nặng nhất, và đo xem con ngựa cần bao xa để dừng.',
+  read='Đọc và thử 6–12 phút', stitle='Sân 274 × 146 mét', ssub='Dưới trái: quãng dừng · Dưới phải: handicap hoặc tỉ số',
+  tools=row('Đường bóng', b('data-duong','dunglan','▶ Đường bóng',cls='hot')+b('data-duong','catngang','▶ Cắt ngang',cls='hot')+b('data-duong','phanh','▶ Quãng dừng'))
+       +row('Chơi', b('data-choi','epngua','▶ Ép vai')+b('data-choi','moc','▶ Móc gậy')+b('data-choi','doichieu','▶ Đổi sân'))
+       +row('Xem', b('data-act','diem','▶ Handicap')+b('data-act','palermo','▶ Palermo 2026',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Polo: mỗi đội bốn người cưỡi ngựa, hiệp 7 phút, không được cắt ngang đường bóng, đổi sân sau mỗi bàn thắng. Bật JavaScript để xem.',
+  src='Nguồn: Palermo 2026: <a href="https://pololine.com/highlight/133rd-argentine-open-la-natividad-la-dolfina-did-it-again/" rel="noopener">Pololine</a>, <a href="https://poloplus10.com/133rd-argentine-open-cathedral-of-polo-final/" rel="noopener">POLO+10</a>, <a href="https://buenosairesherald.com/sports/polo/polo-legend-adolfo-cambiaso-wins-record-tying-20th-title-in-palermo" rel="noopener">Buenos Aires Herald</a> · Luật: <a href="https://www.uspolo.org/sport/rules" rel="noopener">USPA</a>, <a href="https://www.snowpolo-stmoritz.com/tournament-2027/rules/" rel="noopener">Snow Polo St. Moritz</a> · SEA Games 2027: <a href="https://berita.rtm.gov.my/arena/senarai-berita-arena/senarai-artikel/skuad-ekuestrian-polo-sasar-tiga-emas/" rel="noopener">RTM</a> · Lịch sử: <a href="https://en.wikipedia.org/wiki/Polo" rel="noopener">Wikipedia</a>.'),
 ]
