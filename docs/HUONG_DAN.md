@@ -241,7 +241,6 @@ SELECT k, n FROM totals WHERE k LIKE 'view:%' OR k LIKE 'like:%' ORDER BY k;
 | Quả bóng | Thể thao (vòng tròn: Khởi động & giãn cơ, Bóng đá, Golf, Bơi lội) | `#goc-the-thao` |
 | Quả địa cầu | Du lịch & khám phá | `#goc-du-lich` |
 | Kính thiên văn | Ngắm sao (trăng, mưa sao băng, Xưởng kính) | `#bau-troi` |
-| Bình thủy tinh vàng | Phân kim (Phù thủy Phân kim) | `#goc-phan-kim` |
 | Chùm chìa khóa | Lái xe an toàn | `#goc-lai-xe` |
 | Giá sách | Đọc sách (sách hôm nay, bài viết) | `#bai-viet` |
 | Bàn cờ, rubik | Giải đố (câu đố hôm nay, Kiểm Đếm Ca Đêm Mùa 1 và Mùa 2; vòng tròn: Vòng xoắn Ulam) | `#goc-giai-do` |
@@ -262,7 +261,6 @@ SELECT k, n FROM totals WHERE k LIKE 'view:%' OR k LIKE 'like:%' ORDER BY k;
 | BreathSync | https://tho.hlvsuckhoe.com/ | breathsync |
 | Xưởng kính thiên văn | https://thienvan.hlvsuckhoe.com/ | xuong-kinh-thien-van |
 | Tôi & Gia Đình | https://giadinh.hlvsuckhoe.com/ | giadinh (riêng tư, chạy trên Netlify) |
-| Phù thủy Phân kim | https://phankim.hlvsuckhoe.com/ | phu-thuy-phan-kim |
 | Kiểm Đếm Ca Đêm | https://kiemdem.hlvsuckhoe.com/ | kiem-dem-ca-dem |
 | Kiểm Đếm Ca Đêm · Mùa 2 | https://kiemdem2.hlvsuckhoe.com/ | kiem-dem-mua-2 |
 

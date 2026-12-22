@@ -80,7 +80,6 @@ svg=f'''<svg viewBox="0 0 1200 630" role="group" aria-label="Căn phòng HLV S�
 {spot('#goc-chia-se','Chia sẻ',1040,170,cork,'Góc chia sẻ')}
 <g aria-hidden="true">{lamp}{desk}</g>
 {spot('#goc-nghe-nghiep','Nghề nghiệp',960,410,laptop)}
-{spot('#goc-phan-kim','Phân kim',1056,300,flask,'Phân kim – Phù thủy Phân kim')}
 {spot('#goc-nha-o','Nhà ở',546,250,house,'Góc nhà ở – mô hình ngôi nhà mơ ước')}
 {spot('#goc-giai-do','Giải đố',150,500,table)}
 {spot('#van-dong','Luyện tập',735,548,mat,'Góc luyện tập')}
