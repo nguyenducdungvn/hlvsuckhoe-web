@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/nem-ta-xich.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ném tạ xích cho người mới: ôm quả tạ mà xoay | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Ném tạ xích (ném búa) cho người chưa biết gì: ba vòng hay bốn vòng, lực kéo mấy trăm ký, buông sớm và buông muộn, lồng lưới mười mét. Katzberg 84,70 mét ở Tokyo 2025, kỷ lục 86,74 của Sedykh từ 1986, kỷ lục Việt Nam 2026.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ném tạ xích: ôm quả tạ mà xoay">
+<meta property="og:description" content="Xoay ba hay bốn vòng, xem lực kéo tăng từng vòng, rồi buông sớm, đúng, muộn.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/nem-ta-xich-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/nem-ta-xich-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ném tạ xích: ôm quả tạ mà xoay">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/nem-ta-xich-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/nem-ta-xich-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-dien-kinh">← Sân điền kinh</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Điền kinh · Cho người mới</span>
+    <h1>Ném tạ xích: <em>ôm quả tạ</em> mà xoay</h1>
+    <p class="dek">Cùng quả tạ 7,26 kg: đẩy thì được hai mươi ba mét, buộc dây rồi xoay thì hơn tám mươi. Bài này cho bạn xoay từng vòng, xem lực kéo lên hai tay, và thử buông sớm một phần mười vòng.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 7–14 phút</span></div>
+    <div class="post-actions" data-slug="nem-ta-xich-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Vòng ném và lồng lưới, nhìn từ trên xuống</h2><p>Vòng ném đúng tỉ lệ · tốc độ từng vòng là mô hình · lực kéo tính từ khối lượng, tốc độ, bán kính</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Số vòng</span><button type="button" data-vong="v3" aria-pressed="false">▶ Ba vòng</button><button type="button" data-vong="v4" aria-pressed="true">▶ Bốn vòng</button></div><div class="row"><span class="lab">Lúc buông</span><button type="button" data-tha="som" aria-pressed="false" class="hot">▶ Sớm một chút</button><button type="button" data-tha="dung" aria-pressed="true">▶ Đúng lúc</button><button type="button" data-tha="muon" aria-pressed="false" class="hot">▶ Muộn một chút</button></div><div class="row"><span class="lab">Tokyo 2025</span><button type="button" data-act="tokyo" aria-pressed="false" class="hot">▶ Bốn người quá 82 mét</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Ném tạ xích, còn gọi ném búa: quả tạ 7,26 kg (nữ 4 kg) buộc dây thép dài khoảng 1,2 m, xoay ba hoặc bốn vòng trong vòng tròn 2,135 m có lồng lưới rồi buông. Bật JavaScript để xem minh họa.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: đêm bốn người qua tám mươi hai mét</h2><p>Tokyo, 16/9/2025, chung kết giải vô địch thế giới. Merlin Hummel ném 82,77 mét, xa nhất đời anh. Ở hầu hết các năm, thế là vô địch. Đêm ấy Ethan Katzberg, 23 tuổi, ném <b>84,70</b>. </p></section><section><h2>Vẻ đẹp: hai vật ôm nhau mà xoay</h2><p>Nắm tay một đứa trẻ rồi xoay tròn, bạn phải <b>ngả ra sau</b> để nó khỏi kéo bạn đi. Ném tạ xích là đúng trò ấy, với một đứa trẻ bằng sắt nặng hơn bảy ký. </p></section><section><h2>Ba vòng hay bốn vòng</h2><p>Vung tạ qua đầu hai, ba lần lấy trớn. Rồi xoay cả người <b>ba hoặc bốn vòng</b>, mỗi vòng nhanh hơn vòng trước, và buông.  </p></section><section><h2>Tạ xích, búa: tên gọi</h2><p>Tiếng Anh gọi là <b>hammer</b>, cái búa. Sách Việt Nam gọi là <b>ném tạ xích</b> hay ném búa. Dụng cụ gồm quả tạ sắt, sợi dây thép và tay cầm. Không phải xích, cũng chẳng phải búa. </p></section><section><h2>Luật: cái lồng cao mười mét</h2><ul><li>Vòng ném 2,135 m, bằng vòng đẩy tạ, không có bục.</li><li>Phải buông cho tạ rơi trong hình quạt.  </li><li>Được đeo găng tay.</li></ul></section><section><h2>Con số đứng từ năm 1986</h2><table><tr><th></th><th>Thế giới</th><th>Việt Nam</th></tr><tr><td>Nam, 7,26 kg</td><td>86,74 m</td><td>58,79 m</td></tr><tr><td>Nữ, 4 kg</td><td>82,98 m</td><td>*</td></tr></table><p>* Lê Thị Thu Ngân ném 50,44 m, kỷ lục Đại hội Thể thao toàn quốc 2026.</p></section><section><h2>Muốn thử: tìm người dạy trước</h2><p>Môn này <b>không tự học</b>. Nhưng cảm giác xoay thì thử được: cầm dây buộc một quả bóng nhẹ trong túi lưới, đứng giữa bãi cỏ trống, xoay chậm một vòng rồi buông. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Tay cầm</b>: khung thép tam giác ở đầu dây.</li><li><b>Lồng</b>: lưới cao quanh vòng ném.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh lâu đời: <b>Ba Lan, Hungary</b>, các nước Liên Xô cũ. Mới nổi: <b>Canada</b>, vô địch Olympic Paris cả nam lẫn nữ. Ở <b>Việt Nam</b> số người tập còn ít, nhưng kỷ lục đang nhích.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Continental Tour, loạt giải ném tạ xích</td><td>mùa hè 2027</td><td>chủ yếu châu Âu</td><td>trang World Athletics; kênh YouTube của giải</td></tr><tr><td>Vô địch thế giới</td><td>11–19/9/2027</td><td>Bắc Kinh, giờ gần giống Việt Nam</td><td>đài có bản quyền; kênh YouTube “World Athletics”</td></tr><tr><td>SEA Games 34</td><td>18–29/9/2027</td><td>Malaysia</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Vô địch quốc gia</td><td>thường nửa cuối năm</td><td>Việt Nam</td><td>đến sân, ngồi chéo sau lồng</td></tr><tr><td>Olympic Los Angeles</td><td>tháng 7/2028</td><td>Mỹ</td><td>kênh YouTube “Olympics”; đài có bản quyền</td></tr></table></section><section><h2>Lời kết: trở lại Tokyo</h2><p>Katzberg vô địch thế giới lần đầu năm 21 tuổi, vô địch Olympic năm 22, rồi có đêm Tokyo này. Anh cao và gầy hơn hầu hết đối thủ. </p></section><div class="warn"><p><b>Trước khi nghĩ tới việc ném</b></p><ul><li>Tạ xích chỉ ném <b>trong lồng lưới</b>, có huấn luyện viên. Không ném ở sân trường, công viên.</li><li>Kiểm tra dây, móc, tay cầm trước mỗi lượt.</li><li>Người xem đứng ngoài khu cấm, mắt không rời quả tạ.</li><li>Tai nạn do tạ: gọi 115 ngay, không kéo nạn nhân dậy.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="nem-ta-xich-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="day-ta-cho-nguoi-moi.html"><b>Đẩy tạ: ba người trong một xăng-ti-mét</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nem-dia-cho-nguoi-moi.html"><b>Ném đĩa: làm bạn với gió ngược</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nem-lao-cho-nguoi-moi.html"><b>Ném lao: cú ném làm đổi luật</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-sao-cho-nguoi-moi.html"><b>Nhảy sào: mỗi lần một xăng-ti-mét</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-cao-cho-nguoi-moi.html"><b>Nhảy cao: chàng trai quay lưng lại</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-xa-cho-nguoi-moi.html"><b>Nhảy xa: loạt nhảy hay nhất vẫn thua</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-ba-buoc-cho-nguoi-moi.html"><b>Nhảy ba bước: hai kỷ lục trong hai mươi phút</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="chay-cac-cu-ly-cho-nguoi-moi.html"><b>Chạy các cự ly: năm phần nghìn giây</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="tap-ta-cho-nguoi-moi.html"><b>Tập tạ: năm động tác, tám tuần</b><span>Thể hình · tập luyện · cho người mới</span></a></div>
+    <div class="src">
+      <p>Nguồn: luật và kết quả Tokyo 2025: World Athletics · Sức cản không khí: Dapena và cộng sự 2003 (<a href="https://doi.org/10.1080/0264041031000070921" rel="noopener">J Sports Sci</a>); tốc độ quả tạ: Dapena và Feltner 1989 (<a href="https://doi.org/10.1016/0021-9290(89)90008-0" rel="noopener">J Biomech</a>), qua PubMed · Kỷ lục thế giới và Việt Nam: World Athletics, <a href="https://en.wikipedia.org/wiki/List_of_world_records_in_athletics" rel="noopener">Wikipedia</a>, báo chí trong nước (xem 12/2026) · Kỷ lục quốc gia 58,79 m: Dân trí, Tuổi Trẻ 11/2026. Tốc độ từng vòng trong hình là mô hình.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/nem-ta-xich.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-dien-kinh.js"></script>
+<script src="../js/guides/stage-nem-ta-xich.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

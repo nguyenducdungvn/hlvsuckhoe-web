@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/nhay-xa.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nhảy xa cho người mới: loạt nhảy hay nhất vẫn thua | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Nhảy xa cho người chưa biết gì: chạy đà, giậm ván, ba kiểu trên không, vì sao góc tốt nhất chỉ khoảng 20 độ, đo từ đâu, thế nào là hỏng. Powell 8,95 mét và Carl Lewis ở Tokyo 1991. Kỷ lục Việt Nam và cách đo đà cho người mới.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Nhảy xa: loạt nhảy hay nhất vẫn thua">
+<meta property="og:description" content="Chọn góc bay, chọn kiểu trên không, xem quá vạch một xăng-ti-mét, và cả đêm Tokyo 1991.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/nhay-xa-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/nhay-xa-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nhảy xa: loạt nhảy hay nhất vẫn thua">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/nhay-xa-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/nhay-xa-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-dien-kinh">← Sân điền kinh</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Điền kinh · Cho người mới</span>
+    <h1>Nhảy xa: loạt nhảy hay nhất <em>vẫn thua</em></h1>
+    <p class="dek">Bốn lần liền trên 8,80 mét, chưa ai làm được, và vẫn về nhì. Bài này cho bạn thử góc 15, 21, 45 độ, ba kiểu trên không, và phóng to mép ván nơi một phần ba số cú nhảy bị bỏ.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 7–14 phút</span></div>
+    <div class="post-actions" data-slug="nhay-xa-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Ván giậm và hố cát, nhìn ngang</h2><p>Dài và cao cùng tỉ lệ · tốc độ và góc là giả định của mô hình · kết quả Tokyo 1991 là số thật</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Tokyo 1991</span><button type="button" data-ai="powell" aria-pressed="true">▶ Powell, 8,95 m</button><button type="button" data-act="tokyo" aria-pressed="false" class="hot">▶ Từng lượt với Lewis</button></div><div class="row"><span class="lab">Góc bay</span><button type="button" data-goc="g15" aria-pressed="false">15°</button><button type="button" data-goc="g21" aria-pressed="false">21°</button><button type="button" data-goc="g45" aria-pressed="false">45°</button></div><div class="row"><span class="lab">Trên không</span><button type="button" data-bay="ngoi" aria-pressed="false">▶ Ngồi</button><button type="button" data-bay="uon" aria-pressed="false">▶ Ưỡn thân</button><button type="button" data-bay="keo" aria-pressed="false">▶ Cắt kéo</button></div><div class="row"><span class="lab">Luật</span><button type="button" data-act="van" aria-pressed="false">▶ Phóng to mép ván</button><button type="button" data-loi="pham" aria-pressed="false" class="hot">▶ Quá vạch</button><button type="button" data-loi="tay" aria-pressed="false" class="hot">▶ Chống tay ra sau</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Nhảy xa: chạy đà, giậm một chân lên ván 20 cm, bay và rơi xuống hố cát. Đo từ mép ván tới vết chạm cát gần nhất. Mũi giày qua mép ván là hỏng. Góc bay tốt nhất chỉ hơn 20 độ. Bật JavaScript để xem minh họa.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: người nhảy hay nhất đêm ấy lại thua</h2><p>Tokyo, 30/8/1991, chung kết nhảy xa giải vô địch thế giới. Carl Lewis đã mười năm không thua ai. Đêm ấy anh nhảy bốn lần liền trên 8,80 mét. Chưa ai từng làm được thế.</p><p>Và anh <b>thua</b>. </p></section><section><h2>Vẻ đẹp: trò chơi cũ nhất sân trường</h2><p>Nhảy qua vũng nước. Ai cũng từng chơi. Nhảy xa là đúng trò ấy, chỉ khác là vũng nước rộng <b>tám mét</b>. </p></section><section><h2>Luật: mép ván và vết gần nhất</h2><ul><li>Không được giậm quá <b>mép ván</b>. </li><li>Đo từ mép ván tới vết chạm cát <b>gần nhất</b>. </li><li>Giậm trước ván thì vẫn tính, chỉ thiệt.</li></ul></section><section><h2>Bốn việc: chạy, giậm, bay, chạm</h2><ul><li><b>Chạy</b> chừng 40 mét, nhanh nhất ở bước cuối.</li><li><b>Giậm</b> một chân lên ván trắng.</li><li><b>Bay</b>, giữ thân khỏi đổ.</li><li><b>Chạm cát</b> bằng gót. </li></ul></section><section><h2>Ba kiểu trên không</h2><ul><li><b>Ngồi</b>: co hai chân. Dễ nhất. </li><li><b>Ưỡn</b>: mở ngực, vòng tay. </li><li><b>Cắt kéo</b>: chạy trên không. </li></ul></section><section><h2>Xa tới đâu</h2><table><tr><th></th><th>Thế giới</th><th>Việt Nam</th></tr><tr><td>Nam</td><td>8,95 m</td><td>7,98 m</td></tr><tr><td>Nữ</td><td>7,52 m</td><td>6,68 m</td></tr></table><p>Kỷ lục Việt Nam: Nguyễn Tiến Trọng (2019) và Bùi Thị Thu Thảo (2017). </p></section><section><h2>Bay dốc bao nhiêu</h2><p>Sách nói 45 độ là xa nhất. Người nhảy xa giậm chỉ quanh <b>20 độ</b>. Thử xem.   </p></section><section><h2>Muốn thử: đo đà bằng bước chân</h2><p>Hố cát xới tơi, sâu, không đá. Bắt đầu với đà <b>7 – 9 bước</b>, nhảy kiểu ngồi. Tìm chân giậm: chân nào bạn đưa ra khi trượt trên sàn trơn thì chân kia thường là chân giậm. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Ván giậm</b>: tấm trắng rộng 20 cm.</li><li><b>Đà</b>: đoạn chạy lấy tốc độ.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh gần đây: <b>Hy Lạp, Jamaica, Ý, Mỹ</b>, nữ có Đức, Mỹ. Ở <b>Việt Nam</b>, nhảy xa là một trong những môn điền kinh gần gũi nhất: trường nào có hố cát là có nhảy xa.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Diamond League</td><td>tháng 5 – 8/2027</td><td>nhiều thành phố</td><td>YouTube chính thức có đoạn hay; đài có bản quyền</td></tr><tr><td>Vô địch thế giới</td><td>11–19/9/2027</td><td>Bắc Kinh, giờ gần giống Việt Nam</td><td>đài có bản quyền; kênh YouTube “World Athletics”</td></tr><tr><td>SEA Games 34</td><td>18–29/9/2027</td><td>Malaysia</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Vô địch quốc gia</td><td>thường nửa cuối năm</td><td>Việt Nam</td><td>đến sân, ngồi ngang hố cát</td></tr><tr><td>Olympic Los Angeles</td><td>tháng 7/2028</td><td>Mỹ</td><td>kênh YouTube “Olympics”; đài có bản quyền</td></tr></table></section><section><h2>Lời kết: trở lại Tokyo</h2><p>Trước đêm ấy, Powell gặp Lewis mười lăm lần, thua cả mười lăm. Lượt cuối anh để hỏng, rồi ngồi nhìn Lewis nhảy nốt. </p></section><div class="warn"><p><b>Trước khi nhảy</b></p><ul><li>Xới cát, nhặt đá, thủy tinh. Cát nén cứng dễ làm gãy cổ chân.</li><li>Khởi động kỹ bắp đùi sau, chỗ hay rách nhất khi giậm.</li><li>Đau gót, đau gân gót kéo dài: nghỉ giậm nhảy vài tuần.</li><li>Không lộn nhào vào hố cát. Đập gáy: nằm yên, giữ cổ, gọi 115.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="nhay-xa-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="day-ta-cho-nguoi-moi.html"><b>Đẩy tạ: ba người trong một xăng-ti-mét</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nem-dia-cho-nguoi-moi.html"><b>Ném đĩa: làm bạn với gió ngược</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nem-lao-cho-nguoi-moi.html"><b>Ném lao: cú ném làm đổi luật</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nem-ta-xich-cho-nguoi-moi.html"><b>Ném tạ xích: ôm quả tạ mà xoay</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-sao-cho-nguoi-moi.html"><b>Nhảy sào: mỗi lần một xăng-ti-mét</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-cao-cho-nguoi-moi.html"><b>Nhảy cao: chàng trai quay lưng lại</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-ba-buoc-cho-nguoi-moi.html"><b>Nhảy ba bước: hai kỷ lục trong hai mươi phút</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="chay-cac-cu-ly-cho-nguoi-moi.html"><b>Chạy các cự ly: năm phần nghìn giây</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="tap-ta-cho-nguoi-moi.html"><b>Tập tạ: năm động tác, tám tuần</b><span>Thể hình · tập luyện · cho người mới</span></a></div>
+    <div class="src">
+      <p>Nguồn: Tokyo 1991: <a href="https://worldathletics.org/news/feature/mike-powell-long-jump-world-record-tokyo-1991-carl-lewis" rel="noopener">World Athletics</a> · Vùng giậm 40 cm: <a href="https://www.irishexaminer.com/sport/othersport/arid-41753544.html" rel="noopener">Irish Examiner</a> 12/2025 · Góc bay: Linthorne và cộng sự 2005 (<a href="https://doi.org/10.1080/02640410400022011" rel="noopener">J Sports Sci</a>, qua PubMed) · Kỷ lục thế giới và Việt Nam: World Athletics, <a href="https://en.wikipedia.org/wiki/List_of_world_records_in_athletics" rel="noopener">Wikipedia</a>, báo chí trong nước (xem 12/2026). Đường bay trong hình là mô hình.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/nhay-xa.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-dien-kinh.js"></script>
+<script src="../js/guides/stage-nhay-xa.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

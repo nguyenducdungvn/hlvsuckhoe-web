@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/nhay-ba-buoc.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nhảy ba bước cho người mới: hai kỷ lục trong hai mươi phút | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Nhảy ba bước (nhảy tam cấp) cho người chưa biết gì: cùng chân, khác chân, rồi vào cát; chia ba nhịp thế nào, sai chân là hỏng, lực dội gấp 15 lần cân nặng. Edwards 18,29 mét năm 1995. Kỷ lục Việt Nam và cách tập nhẹ trên cỏ.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Nhảy ba bước: hai kỷ lục trong hai mươi phút">
+<meta property="og:description" content="Đếm chân: cùng, khác, cát. Chia mười tám mét làm ba nhịp và xem tham nhịp đầu thì mất gì.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/nhay-ba-buoc-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/nhay-ba-buoc-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nhảy ba bước: hai kỷ lục trong hai mươi phút">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/nhay-ba-buoc-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/nhay-ba-buoc-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-dien-kinh">← Sân điền kinh</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Điền kinh · Cho người mới</span>
+    <h1>Nhảy ba bước: hai kỷ lục trong <em>hai mươi phút</em></h1>
+    <p class="dek">Một người đàn ông 71 ký phá kỷ lục thế giới, nghỉ hai mươi phút, rồi phá tiếp. Bài này giúp bạn đếm đúng chân, chia quãng đường làm ba, và hiểu vì sao mỗi lần chạm đất đều phải trả giá.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 7–14 phút</span></div>
+    <div class="post-actions" data-slug="nhay-ba-buoc-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Ván giậm, đường chạy và hố cát, nhìn ngang</h2><p>Dài và cao cùng tỉ lệ · cách chia ba nhịp là giả định · tổng độ dài ghi tên người là số thật</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Ai nhảy</span><button type="button" data-ai="edwards" aria-pressed="true">▶ Edwards, 18,29 m</button><button type="button" data-ai="nu" aria-pressed="false">▶ Vũ Thị Mến, 14,15 m</button></div><div class="row"><span class="lab">Chia ba nhịp</span><button type="button" data-ti="can" aria-pressed="false">Đều nhau</button><button type="button" data-ti="dau" aria-pressed="false">Dồn nhịp đầu</button><button type="button" data-ti="cuoi" aria-pressed="false">Để dành cuối</button><button type="button" data-ti="tham" aria-pressed="false" class="hot">▶ Quá tham</button></div><div class="row"><span class="lab">Luật</span><button type="button" data-loi="saichan" aria-pressed="false" class="hot">▶ Rơi sai chân</button></div><div class="row"><span class="lab">Con số</span><button type="button" data-act="luc" aria-pressed="false">▶ Lực dội</button><button type="button" data-act="haimuoi" aria-pressed="false" class="hot">▶ Hai mươi phút</button><button type="button" data-act="motcm" aria-pressed="false" class="hot">▶ Hơn nhau 1 cm</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Nhảy ba bước: giậm chân nào thì nhịp một rơi xuống đúng chân đó, nhịp hai rơi xuống chân kia, nhịp ba bay vào hố cát. Ván cách hố cát 13 m (nam) hoặc 11 m (nữ) ở giải lớn. Bật JavaScript để xem minh họa.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: hai mươi phút ở Gothenburg</h2><p>Gothenburg, Thụy Điển, 7/8/1995. Jonathan Edwards, người Anh, cao 1,82 mét mà nặng có 71 ký, chạy lượt đầu tiên và bay <b>18,16 mét</b>. Kỷ lục thế giới. </p></section><section><h2>Vẻ đẹp: hòn đá thia lia</h2><p>Ném hòn đá dẹt xuống ao, nó nảy, nảy, nảy rồi mới chìm. Nhảy ba bước giỏi trông đúng như vậy: người <b>lướt</b> trên đường chạy, chạm nhẹ hai cái rồi bay vào cát. </p></section><section><h2>Cùng, khác, cát</h2><ul><li><b>Bước nhảy</b>: giậm chân nào, rơi xuống <b>đúng chân đó</b>.</li><li><b>Bước bộ</b>: rơi xuống <b>chân kia</b>.</li><li><b>Nhảy</b>: bay vào cát. </li></ul></section><section><h2>Chia mười tám mét làm ba</h2><p>Nhịp giữa luôn <b>ngắn nhất</b>, khoảng ba phần mười tổng quãng đường. Hai nhịp kia chia nhau phần còn lại. </p></section><section><h2>Luật: ván xa hơn, đúng chân</h2><ul><li>Ván giậm cách hố cát ít nhất <b>13 mét</b> với nam, <b>11 mét</b> với nữ ở giải lớn. </li><li>Phải đúng chân. </li><li>Quá mép ván là hỏng, như nhảy xa.</li></ul></section><section><h2>Xa tới đâu</h2><table><tr><th></th><th>Thế giới</th><th>Việt Nam</th></tr><tr><td>Nam</td><td>18,29 m</td><td>16,67 m</td></tr><tr><td>Nữ</td><td>15,74 m</td><td>14,15 m</td></tr></table><p>Kỷ lục Việt Nam: Nguyễn Văn Hùng (2013) và Vũ Thị Mến (2017). </p></section><section><h2>Cái giá mỗi lần chạm đất</h2><p>Đang bay nhanh cỡ một chiếc xe máy trong phố, rơi xuống <b>một chân</b>, và phải bật lên ngay. Chân ở trên đất chưa tới hai phần mười giây. </p></section><section><h2>Muốn thử: trên cỏ, thật nhẹ</h2><p>Đứng trên <b>cỏ mềm</b>, không chạy đà. Đọc to “cùng, khác, đáp” và nhảy theo. Chỉ cần đúng chân, chưa cần xa. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Bước nhảy</b> (hop): cùng chân.</li><li><b>Bước bộ</b> (step): khác chân.</li><li><b>Nhảy</b> (jump): vào cát.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất: <b>Cuba</b> và những người gốc Cuba nhảy cho Tây Ban Nha, Bồ Đào Nha, Ý; nữ có <b>Venezuela, Dominica, Cuba</b>. Ở <b>Việt Nam</b>, đây là môn ta hay có huy chương SEA Games, cả nam lẫn nữ.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Diamond League</td><td>tháng 5 – 8/2027</td><td>nhiều thành phố</td><td>YouTube chính thức có đoạn hay; đài có bản quyền</td></tr><tr><td>Vô địch thế giới</td><td>11–19/9/2027</td><td>Bắc Kinh, giờ gần giống Việt Nam</td><td>đài có bản quyền; kênh YouTube “World Athletics”</td></tr><tr><td>SEA Games 34</td><td>18–29/9/2027</td><td>Malaysia</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Vô địch quốc gia</td><td>thường nửa cuối năm</td><td>Việt Nam</td><td>đến sân, ngồi ngang ván giậm</td></tr><tr><td>Olympic Los Angeles</td><td>tháng 7/2028</td><td>Mỹ</td><td>kênh YouTube “Olympics”; đài có bản quyền</td></tr></table></section><section><h2>Lời kết: trở lại Gothenburg</h2><p>Ngày ấy Edwards bỏ qua phần lớn các lượt còn lại. Người về nhì, Brian Wellman, đạt 17,62 mét (có gió mạnh hơn mức cho phép), một thành tích rất tốt, và kém gần bảy mươi xăng-ti-mét. </p></section><div class="warn"><p><b>Trước khi nhảy</b></p><ul><li>Đừng nhảy ba bước trên xi măng, gạch.</li><li>Chọn ván gần, chắc chắn tới được hố cát.</li><li>Trẻ em chỉ tập nhẹ trên cỏ, không thi hết sức.</li><li>Đau gót, đau ống chân, đau gối khi giậm: nghỉ. Đau khi đi bộ hoặc về đêm: đi khám.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="nhay-ba-buoc-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="day-ta-cho-nguoi-moi.html"><b>Đẩy tạ: ba người trong một xăng-ti-mét</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nem-dia-cho-nguoi-moi.html"><b>Ném đĩa: làm bạn với gió ngược</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nem-lao-cho-nguoi-moi.html"><b>Ném lao: cú ném làm đổi luật</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nem-ta-xich-cho-nguoi-moi.html"><b>Ném tạ xích: ôm quả tạ mà xoay</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-sao-cho-nguoi-moi.html"><b>Nhảy sào: mỗi lần một xăng-ti-mét</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-cao-cho-nguoi-moi.html"><b>Nhảy cao: chàng trai quay lưng lại</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-xa-cho-nguoi-moi.html"><b>Nhảy xa: loạt nhảy hay nhất vẫn thua</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="chay-cac-cu-ly-cho-nguoi-moi.html"><b>Chạy các cự ly: năm phần nghìn giây</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="tap-ta-cho-nguoi-moi.html"><b>Tập tạ: năm động tác, tám tuần</b><span>Thể hình · tập luyện · cho người mới</span></a></div>
+    <div class="src">
+      <p>Nguồn: Gothenburg 7/8/1995: World Athletics, <a href="https://en.wikipedia.org/wiki/Triple_jump" rel="noopener">Wikipedia</a> · Lực và thời gian tiếp đất: Perttunen và cộng sự 2000 (<a href="https://doi.org/10.1080/026404100402421" rel="noopener">J Sports Sci</a>, qua PubMed) · Kỷ lục thế giới và Việt Nam: World Athletics, <a href="https://en.wikipedia.org/wiki/List_of_world_records_in_athletics" rel="noopener">Wikipedia</a>, báo chí trong nước (xem 12/2026) · Đại hội Thể thao toàn quốc 2026: <a href="https://thethao.sggp.org.vn/nhieu-ky-luc-trong-ngay-ap-chot-mon-dien-kinh-post884468.html" rel="noopener">SGGP</a>. Tỉ lệ ba nhịp trong hình là giả định.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/nhay-ba-buoc.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-dien-kinh.js"></script>
+<script src="../js/guides/stage-nhay-ba-buoc.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

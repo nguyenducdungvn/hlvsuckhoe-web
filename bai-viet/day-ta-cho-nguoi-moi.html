@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/day-ta.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đẩy tạ cho người mới: ba người trong một xăng-ti-mét | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Đẩy tạ cho người chưa biết gì: kiểu trượt và kiểu xoay, vì sao góc tốt nhất thấp hơn 45 độ, vòng đẩy 2,135 m, thế nào là hỏng. Chung kết Doha 2019 với 22,91, 22,90 và 22,90 mét. Kỷ lục thế giới, Việt Nam và cách tập an toàn.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Đẩy tạ: ba người trong một xăng-ti-mét">
+<meta property="og:description" content="Chọn kiểu đẩy, chọn góc, xem quả tạ 7,26 kg bay tới đâu và vì sao 45 độ không phải là xa nhất.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/day-ta-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/day-ta-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Đẩy tạ: ba người trong một xăng-ti-mét">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/day-ta-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/day-ta-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-dien-kinh">← Sân điền kinh</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Điền kinh · Cho người mới</span>
+    <h1>Đẩy tạ: ba người trong <em>một xăng-ti-mét</em></h1>
+    <p class="dek">Sáu lần vào vòng, mỗi lần hai giây, và ba người đàn ông kết thúc cách nhau một xăng-ti-mét. Bài này cho bạn chọn kiểu đẩy, đổi góc, phạm lỗi thử, rồi hiểu vì sao chân mới là thứ đẩy tạ.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 7–14 phút</span></div>
+    <div class="post-actions" data-slug="day-ta-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Vòng đẩy tạ, nhìn ngang</h2><p>Độ dài đúng tỉ lệ · đường bay tính từ góc và tốc độ · tốc độ là giả định của mô hình</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Kiểu đẩy</span><button type="button" data-kieu="truot" aria-pressed="false">▶ Trượt</button><button type="button" data-kieu="xoay" aria-pressed="true">▶ Xoay</button></div><div class="row"><span class="lab">Góc đẩy</span><button type="button" data-goc="g30" aria-pressed="false">30°</button><button type="button" data-goc="g37" aria-pressed="true">37°</button><button type="button" data-goc="g45" aria-pressed="false">45°</button></div><div class="row"><span class="lab">Phạm lỗi</span><button type="button" data-loi="buc" aria-pressed="false" class="hot">▶ Giẫm lên bục</button><button type="button" data-loi="nem" aria-pressed="false" class="hot">▶ Tạ ra sau vai</button></div><div class="row"><span class="lab">Doha 2019</span><button type="button" data-act="doha" aria-pressed="false" class="hot">▶ 22,91 và hai lần 22,90</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Đẩy tạ: đứng trong vòng tròn 2,135 m, tạ kề cổ, đẩy bằng một tay. Tạ nam 7,26 kg, nữ 4 kg. Góc đẩy tốt nhất thường dưới 45 độ. Giẫm lên bục hay đưa tạ ra sau vai là hỏng. Bật JavaScript để xem minh họa.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: ba người, một xăng-ti-mét</h2><p>Doha, tối 5/10/2019, chung kết đẩy tạ nam giải vô địch thế giới. Tom Walsh dẫn đầu từ quả đẩy đầu tiên: 22,90 mét. Tới lượt cuối cùng, Joe Kovacs đẩy <b>22,91</b>. Ryan Crouser bước vào sau anh, đẩy <b>22,90</b>. </p></section><section><h2>Vẻ đẹp: người to xoay như múa</h2><p>Người đẩy tạ giỏi thường nặng trên một trăm ký. Vậy mà họ xoay một vòng rưỡi trong cái vòng tròn rộng hơn hai mét, rồi <b>đứng khựng</b> lại ngay sát mép. </p></section><section><h2>Đẩy cao bao nhiêu thì xa nhất</h2><p>Ai học lý cũng nhớ góc 45 độ. Người đẩy tạ giỏi lại đẩy <b>thấp hơn thế</b>.  </p></section><section><h2>Hai kiểu đẩy</h2><ul><li><b>Trượt</b>: quay lưng về hướng đẩy, trượt lùi một bước rồi bật dậy. </li><li><b>Xoay</b>: quay một vòng rưỡi như ném đĩa. </li></ul></section><section><h2>Luật: vòng, bục, cổ</h2><ul><li>Đẩy trong vòng tròn đường kính <b>2,135 m</b>. Phía trước có bục cao 10 cm.</li><li>Tạ phải <b>kề cổ hoặc cằm</b>, không được đưa ra sau vai. </li><li>Giẫm lên bục hay ra ngoài là hỏng. </li></ul></section><section><h2>Xa tới đâu</h2><table><tr><th></th><th>Thế giới</th><th>Việt Nam</th></tr><tr><td>Nam, 7,26 kg</td><td>23,56 m</td><td>17,39 m</td></tr><tr><td>Nữ, 4 kg</td><td>22,63 m</td><td>*</td></tr></table><p>* Kim Thị Huyền đẩy 15,92 m, huy chương đồng SEA Games 33.</p></section><section><h2>Muốn thử: bắt đầu bằng quả bóng</h2><p>Đừng bắt đầu bằng tạ sắt. Lấy <b>bóng nhồi 1 – 2 kg</b>, đứng quay ngang, gối hơi chùng. Đạp chân, xoay hông, rồi mới đẩy tay. Mười quả, nghỉ, thêm mười quả. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Bục</b>: thanh gỗ cong màu trắng ở mép trước vòng.</li><li><b>Vòng đẩy</b>: vòng tròn 2,135 m.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất hiện nay là <b>Mỹ</b>, thêm New Zealand, Ý, Đức; nữ có Trung Quốc, Canada, Hà Lan. Ở <b>Việt Nam</b>, đẩy tạ có trong sách thể dục và có ở mọi kỳ Đại hội Thể thao toàn quốc.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Diamond League</td><td>tháng 5 – 8/2027</td><td>nhiều thành phố</td><td>YouTube chính thức có đoạn hay; đài có bản quyền</td></tr><tr><td>Vô địch thế giới</td><td>11–19/9/2027</td><td>Bắc Kinh, giờ gần giống Việt Nam</td><td>đài có bản quyền; kênh YouTube “World Athletics”</td></tr><tr><td>SEA Games 34</td><td>18–29/9/2027</td><td>Malaysia</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Vô địch quốc gia</td><td>thường nửa cuối năm</td><td>Việt Nam</td><td>đến sân, ngồi gần khu ném</td></tr><tr><td>Olympic Los Angeles</td><td>tháng 7/2028</td><td>Mỹ</td><td>kênh YouTube “Olympics”; đài có bản quyền</td></tr></table></section><section><h2>Lời kết: trở lại Doha</h2><p>Kovacs thắng bằng quả cuối cùng của cả mùa giải. Hai quả hợp lệ trước đó của anh chỉ 21,63 và 21,95. </p></section><div class="warn"><p><b>Trước khi đẩy</b></p><ul><li>Không ai đứng trong khu tạ rơi. Người đẩy hô to, nhìn, rồi mới đẩy. Nhặt tạ khi tất cả đã dừng.</li><li>Trẻ em dùng bóng nhồi hoặc tạ nhẹ theo tuổi, có người lớn trông.</li><li>Sân ướt thì nghỉ. Vòng trơn dễ trẹo gối.</li><li>Tạ rơi trúng đầu hay ngực: không di chuyển nạn nhân, gọi 115.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="day-ta-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="nem-dia-cho-nguoi-moi.html"><b>Ném đĩa: làm bạn với gió ngược</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nem-lao-cho-nguoi-moi.html"><b>Ném lao: cú ném làm đổi luật</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nem-ta-xich-cho-nguoi-moi.html"><b>Ném tạ xích: ôm quả tạ mà xoay</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-sao-cho-nguoi-moi.html"><b>Nhảy sào: mỗi lần một xăng-ti-mét</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-cao-cho-nguoi-moi.html"><b>Nhảy cao: chàng trai quay lưng lại</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-xa-cho-nguoi-moi.html"><b>Nhảy xa: loạt nhảy hay nhất vẫn thua</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="nhay-ba-buoc-cho-nguoi-moi.html"><b>Nhảy ba bước: hai kỷ lục trong hai mươi phút</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="chay-cac-cu-ly-cho-nguoi-moi.html"><b>Chạy các cự ly: năm phần nghìn giây</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="tap-ta-cho-nguoi-moi.html"><b>Tập tạ: năm động tác, tám tuần</b><span>Thể hình · tập luyện · cho người mới</span></a></div>
+    <div class="src">
+      <p>Nguồn: chung kết Doha 2019: <a href="https://worldathletics.org/news/report/world-championships-doha-2019-mens-shot-put-r" rel="noopener">World Athletics</a> · Góc đẩy: Linthorne 2001 (<a href="https://doi.org/10.1080/02640410152006135" rel="noopener">J Sports Sci</a>, qua PubMed) · Kỷ lục thế giới và Việt Nam: World Athletics, <a href="https://en.wikipedia.org/wiki/List_of_world_records_in_athletics" rel="noopener">Wikipedia</a>, báo chí trong nước (xem 12/2026) · Đại hội Thể thao toàn quốc 2026: <a href="https://thethao.sggp.org.vn/nhieu-ky-luc-trong-ngay-ap-chot-mon-dien-kinh-post884468.html" rel="noopener">SGGP</a>. Đường bay trong hình là mô hình có sức cản không khí, không phải số đo một cú đẩy thật.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/day-ta.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-dien-kinh.js"></script>
+<script src="../js/guides/stage-day-ta.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
