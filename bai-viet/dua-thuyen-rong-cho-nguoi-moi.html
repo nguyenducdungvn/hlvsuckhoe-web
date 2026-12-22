@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/dua-thuyen-rong.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đua thuyền rồng cho người mới: chỗ ngồi, mái chèo, nhịp, luật | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Đua thuyền rồng, bơi chải cho người mới: ai ngồi đâu, chôn mái rồi mới kéo, vì sao lệch nhịp mất 13 giây, luật xuất phát, hội làng Việt Nam. Từ 0,256 giây ở Tam Á 2026.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Đua thuyền rồng: chín mươi phân">
+<meta property="og:description" content="Hai mươi mái chèo, một tiếng nước.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/dua-thuyen-rong-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/dua-thuyen-rong-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Đua thuyền rồng: chín mươi phân">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/dua-thuyen-rong-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/dua-thuyen-rong-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#ben-thuyen">← Bến thuyền</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Bến thuyền · Cho người mới</span>
+    <h1>Đua thuyền rồng: <em>chín mươi phân</em></h1>
+    <p class="dek">Một trăm mét, thua 0,256 giây, chưa bằng một mái chèo. Bài này cho bạn làm cả thuyền lệch nhịp rồi đều lại, cắm mái nông và sâu, và xem hai mũi rồng tới vạch.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="dua-thuyen-rong-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Thuyền mười hàng chèo</h2><p>Dưới trái: lúc mái chèo ở dưới nước · Dưới phải: tốc độ</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Cả thuyền</span><button type="button" data-deu="deu" aria-pressed="true">Đều</button><button type="button" data-deu="loan" aria-pressed="false" class="hot">Lệch</button></div><div class="row"><span class="lab">Mái chèo</span><button type="button" data-mai="cam" aria-pressed="false">Cắm sâu</button><button type="button" data-mai="nong" aria-pressed="false">Cắm nông</button></div><div class="row"><span class="lab">Nhịp</span><button type="button" data-spm="n60" aria-pressed="false">Chậm, 55</button><button type="button" data-spm="n90" aria-pressed="false">Nhanh, 90</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="tama" aria-pressed="false" class="hot">▶ Tam Á 2026</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Đua thuyền rồng: hai mươi người chèo nhìn hàng đầu mà theo, chôn mái chèo trước rồi mới kéo; đầu rồng chạm vạch là về đích. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: chín mươi phân</h2><p>Sông Tam Á, Trung Quốc, 24/4/2026. Chung kết 100 mét nữ. Thuyền Việt Nam sốt ruột quá, chèo trước lệnh. Trọng tài gọi cả bốn thuyền quay lại vạch.</p><p>Xuất phát lần hai. Chủ nhà về đích <b>28,260</b> giây. Việt Nam <b>28,516</b>. </p></section><section><h2>Vẻ đẹp: hai mươi mái chèo, một tiếng nước</h2><p>Đứng trên bờ, nhắm mắt. Thuyền chưa đều nghe <i>lộp bộp</i> như mưa rào. Thuyền đều nghe <b>một</b> tiếng. Phập. Rồi im. Rồi phập.  </p></section><section><h2>Một mái chèo: với, cắm, kéo, rút</h2><ol><li><b>Với</b>: xoay hông, vươn tay ra trước.</li><li><b>Cắm</b>: thả lưỡi chèo ngập hẳn xuống nước.</li><li><b>Kéo</b>: ngả thân, đưa thuyền tới chỗ mái chèo.</li><li><b>Rút</b>: nhấc lên khi tay ngang hông.</li></ol><p>  </p></section><section><h2>Nhịp: nhìn, đừng nghe</h2><p>Ai cũng tưởng cả thuyền chèo theo trống. Thật ra họ nhìn <b>mái chèo của hàng đầu</b>. Trống giúp khán giả, và giúp cả thuyền thở cùng nhau. </p></section><section><h2>Con thuyền: ai ngồi đâu</h2><ul><li><b>Hai mươi</b> người chèo, ngồi mười hàng đôi.</li><li>Một người <b>đánh trống</b> ở mũi, quay mặt lại.</li><li>Một người <b>lái</b> đứng ở đuôi.</li></ul><p>Có thuyền nhỏ mười người chèo. Hội làng thì mỗi nơi một kiểu. </p></section><section><h2>Một cuộc đua: ba đoạn</h2><p>Lệnh là “chú ý… <b>xuất phát</b>”. Chèo trước lệnh thì bị nhắc, lần hai là bị loại. Thuyền về đích khi <b>đầu rồng</b> chạm vạch, đủ người trên thuyền. </p></section><section><h2>Bắt đầu: ngồi vào thuyền</h2><ul><li>Phải biết bơi, và vẫn mặc <b>áo phao</b>.</li><li>Tìm câu lạc bộ ở Hà Nội, Đà Nẵng, TP.HCM, Cần Thơ. Nhiều công ty có đội.</li><li>Mang giày cũ, áo mau khô, găng nếu da tay mỏng.</li></ul></section><section><h2>Bơi chải: thuyền của làng</h2><p>Người Bắc gọi là <b>bơi chải</b>. Đua thuyền ở hội làng có trước mọi liên đoàn: để cầu mưa, để nhớ một vị tướng giỏi thủy chiến, để tạ ơn sông.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Bơi chải</b>: đua thuyền ở miền Bắc.</li><li><b>Mạn</b>: bên thuyền. Bạn chèo mạn trái hoặc mạn phải.</li><li><b>Mái</b>: một nhịp chèo.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất là <b>Trung Quốc</b>, <b>Indonesia</b>, Thái Lan, Myanmar, Philippines. Canada, Đức, Mỹ có hàng trăm câu lạc bộ.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Hội làng, đua thuyền Tết</td><td>từ Tết 2027 (6/2)</td><td>khắp các tỉnh có sông</td><td>đứng trên bờ, đến sớm</td></tr><tr><td>Giải bơi chải thuyền rồng Hà Nội mở rộng</td><td>năm 2026 vào đầu tháng 10; lịch 2027 chưa thấy công bố</td><td>hồ Tây, Hà Nội</td><td>miễn phí, dọc đường ven hồ</td></tr><tr><td>Vô địch thế giới IDBF</td><td>16 – 24/10/2027</td><td>Hồng Kông</td><td>kênh của ban tổ chức</td></tr><tr><td>Vô địch thế giới các câu lạc bộ ICF</td><td>28 – 31/10/2027</td><td>Puerto Princesa, Philippines</td><td>kênh của liên đoàn</td></tr><tr><td>Đua ghe ngo, lễ Ok Om Bok</td><td>rằm tháng 10 âm lịch, giữa tháng 11/2027</td><td>Nam Bộ</td><td>đài truyền hình địa phương</td></tr></table></section><section><h2>Lời kết: trở lại sông Tam Á</h2><p>Chín mươi phân. Lần này thua. Ở Kampot, còn ít hơn thế nhiều, lại thắng. </p></section><div class="warn"><p><b>Trước khi rời bến</b></p><ul><li>Ai cũng mặc áo phao, kể cả người bơi giỏi. Thuyền đông người mà lật là chuyện khác hẳn bơi một mình.</li><li>Lật thì bám thuyền, đếm người ngồi cạnh trước, rồi đếm cả thuyền.</li><li>Dông, sét, gió giật thì vào bờ. Không có cuộc đua nào đáng.</li><li>Đau vai, đau lưng dưới kéo dài: đổi mạn chèo, nghỉ, đi khám. Chèo mãi một mạn làm người lệch.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="dua-thuyen-rong-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="vat-cho-nguoi-moi.html"><b>Vật: giữ lưng khỏi thảm</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Tam Á 2026: <a href="https://oca.asia/news/7194-china-unfazed-by-false-start-to-take-womens-100m-dragon-boat-gold.html" rel="noopener">Hội đồng Olympic châu Á</a> · SEA Games 32: <a href="https://www.vietnamplus.vn/sea-games-32-dua-thuyen-truyen-thong-gay-bat-ngo-lon-sau-20-nam-post862463.vnp" rel="noopener">VietnamPlus</a> · Luật: <a href="https://cdn.paddleworldwide.com/media/2025_icf_competition_rules_dragon_boats_final.pdf" rel="noopener">ICF 2025</a> · Hồ Tây 2026: <a href="https://dantri.com.vn/the-thao/tranh-tai-kich-tinh-giai-dua-thuyen-rong-tren-ho-tay-20261004203416216.htm" rel="noopener">Dân trí</a> · Phục hồi sau ung thư vú: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC134200" rel="noopener">PMC</a> · Lịch 2027: <a href="https://www.dragonboat.sport/news/bulletin-1-18th-idbf-world-dragon-boat-racing-championships-hong-kong-china/" rel="noopener">IDBF</a>, <a href="https://paddleworldwide.com/competitions/2027-dragon-boat-club-crew-world-championships" rel="noopener">ICF</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/dua-thuyen-rong.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-dua-thuyen-rong.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
