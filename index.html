@@ -17,7 +17,7 @@
 <style>
 /* VOICE: một huấn luyện viên vui tính dẫn bạn đi một vòng tổ hợp.
    IDEA: tổ hợp thể thao – văn hoá nhìn từ trên cao; mỗi toà nhà là một góc, bấm vào thì toà nhà toả ra.
-   PICTURE: bản đồ tổ hợp: sân bóng, bể bơi, sân golf, nhà thi đấu, đường chạy, nhà hát, phòng tranh, sân khấu múa, trạm du lịch, bảng tỉ số, quầy cà phê, phòng chiếu.
+   PICTURE: bản đồ tổ hợp: sân bóng, bể bơi, sân golf, nhà thi đấu, đường chạy, nhà hát, phòng tranh, sân khấu múa, trạm du lịch, bảng tỉ số, quầy rủ bạn, phòng chiếu.
    COLOUR and TYPE: xanh sân cứng, cam đất nện, vạch vôi, nền cát; Barlow Condensed nghiêng + Be Vietnam Pro.
    LAYOUT: dải ba nhà, tiêu đề + bảng ngày, bản đồ đầy dải, dải nút, lịch kênh, bộ đếm, chân trang. */
 :root{color-scheme:light dark;
@@ -78,7 +78,7 @@ footer a{display:block;text-decoration:none;padding:3px 0;color:#cfd6e4}footer b
 </style>
 <script>
 window.NHA_CONFIG={site:'home',mienTru:'HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.',mienTruPhong:true,counterUrl:'https://hlv-dem.nddzungx.workers.dev',
-cafe:{tieuDe:'Mời HLV một ly cà phê',loi:'Tổ hợp mở cửa miễn phí. Thấy hữu ích thì mời Dũng một ly nhé.',ten:'NGUYEN DUC DUNG',nganHang:'SHB',maNH:'SHB',soTk:'0983041223',noiDung:'Moi HLV ca phe',paypal:'ndd.phateco@gmail.com'}};
+moi:{tieuDe:'Rủ một người bạn vào sân nhé?',loi:'Tổ hợp mở cửa miễn phí, không quảng cáo. Thấy hữu ích thì chia sẻ cho một người bạn quan tâm.',url:'https://hlvsuckhoe.com/',ten:'HLV · Hiểu Luật, Vào Sân'}};
 </script>
 <script src="js/daily.js" defer></script>
 <script src="nha-chung/nha-chung.js" defer></script>
@@ -197,19 +197,19 @@ cafe:{tieuDe:'Mời HLV một ly cà phê',loi:'Tổ hợp mở cửa miễn ph�
 <g transform="translate(500 48)"><circle r="31" fill="#2563eb"/><circle r="21" fill="#fff"/><circle r="11" fill="#dc2626"/><g transform="translate(66 6)"><ellipse rx="19" ry="12" fill="#64748b"/><path d="M-8 -10H8" stroke="#facc15" stroke-width="7" stroke-linecap="round"/></g></g>
 <g transform="translate(800 48)"><circle cx="0" r="14" fill="#fff" stroke="#0F1A2B" stroke-width="4"/><circle cx="40" r="14" fill="#fff" stroke="#0F1A2B" stroke-width="4"/><circle cx="80" r="14" fill="#fff" stroke="#0F1A2B" stroke-width="4"/><circle cx="120" r="14" fill="#0F1A2B" stroke="#0F1A2B" stroke-width="4"/><circle cx="160" r="14" fill="#0F1A2B" stroke="#0F1A2B" stroke-width="4"/></g><path d="M1000 74l22 -44l22 44z" fill="#2f6b4a"/>
 <g class="lb" transform="translate(550 -4)"><rect x="-66" y="-16" width="132" height="28" rx="14"/><text text-anchor="middle" y="3">Băng và tuyết</text></g></g>
-<!-- bảng tỉ số, cà phê, phòng chiếu quanh vòng xoay -->
+<!-- bảng tỉ số, rủ bạn, phòng chiếu quanh vòng xoay -->
 <g class="obj" tabindex="0" role="button" aria-label="Bảng tỉ số – ngày và lịch nghỉ lễ" data-mo="bang-tin" transform="translate(500 270)">
 <rect width="70" height="44" rx="6" fill="#0F1A2B"/><text x="35" y="31" text-anchor="middle" font-family="Barlow Condensed" font-style="italic" font-weight="800" font-size="26" fill="#ffb497" id="bangSo">01</text></g>
 <g class="obj" tabindex="0" role="button" aria-label="Phòng chiếu – xem mô phỏng trong lúc chờ video" data-mo="kenh" transform="translate(632 270)">
 <rect width="70" height="44" rx="6" fill="#e62117"/><path d="M28 12 l18 10 l-18 10z" fill="#fff"/></g>
-<g class="obj" tabindex="0" role="button" aria-label="Quầy cà phê" data-mo="cafe" transform="translate(566 392)">
-<rect width="68" height="44" rx="8" fill="#a8743f"/><path d="M22 12 h20 l-3 20 h-14z" fill="#fff"/></g>
+<g class="obj" tabindex="0" role="button" aria-label="Rủ bạn – chia sẻ trang cho một người bạn quan tâm" data-mo="chia-se" transform="translate(566 392)">
+<rect width="68" height="44" rx="8" fill="#a8743f"/><g transform="translate(20 9) scale(.68)"><path d="M4 16 h32 v26 h-32z M0 6 h40 v11 h-40z" fill="#fff"/><path d="M17 6 h6 v36 h-6z" fill="#C8502A"/><path d="M20 6 q-16 -2 -11 -9 q7 -5 11 9 q4 -14 11 -9 q5 7 -11 9z" fill="none" stroke="#C8502A" stroke-width="3"/></g></g>
 </svg>
 <div class="go">
 <span class="lbl">Thể thao</span><button data-mo="san-bong"><span class="d"></span>Sân bóng</button><button data-mo="be-boi"><span class="d"></span>Bể bơi</button><button data-mo="san-golf"><span class="d"></span>Sân golf</button><button data-mo="nha-thi-dau"><span class="d"></span>Nhà thi đấu</button><button data-mo="nui-bien"><span class="d"></span>Núi và biển</button><button data-mo="duong-chay"><span class="d"></span>Đường chạy &amp; Garmin</button><button data-mo="truong-dua"><span class="d"></span>Trường đua</button><button data-mo="san-co"><span class="d"></span>Bãi cỏ</button><button data-mo="ben-thuyen"><span class="d"></span>Bến thuyền</button><button data-mo="phong-tap"><span class="d"></span>Phòng tập</button><button data-mo="vo-duong"><span class="d"></span>Võ đường</button><button data-mo="bang-tuyet"><span class="d"></span>Băng và tuyết</button><button data-mo="san-dien-kinh"><span class="d"></span>Sân điền kinh</button>
 <span class="lbl">Văn hoá</span><button data-mo="nha-hat" style="--c:var(--clay)"><span class="d"></span>Nhà hát</button><button data-mo="phong-tranh" style="--c:var(--clay)"><span class="d"></span>Phòng tranh</button><button data-mo="san-khau" style="--c:var(--clay)"><span class="d"></span>Sân khấu múa</button><button data-mo="du-lich" style="--c:var(--clay)"><span class="d"></span>Du lịch</button>
 <span class="lbl">Giải trí</span><button data-mo="khu-tro-choi" style="--c:#3a2a5a"><span class="d"></span>Khu trò chơi</button><button data-mo="ga-ra" style="--c:#8a94a6"><span class="d"></span>Ga ra công nghệ</button>
-<span class="lbl">Quầy chung</span><button data-mo="kenh" style="--c:#e62117"><span class="d"></span>Phòng chiếu</button><button data-mo="bang-tin" style="--c:#0F1A2B"><span class="d"></span>Bảng ngày</button><button data-mo="cafe" style="--c:#a8743f"><span class="d"></span>Cà phê</button>
+<span class="lbl">Quầy chung</span><button data-mo="kenh" style="--c:#e62117"><span class="d"></span>Phòng chiếu</button><button data-mo="bang-tin" style="--c:#0F1A2B"><span class="d"></span>Bảng ngày</button><button data-mo="chia-se" style="--c:#a8743f"><span class="d"></span>Rủ bạn</button>
 </div>
 </div></section>
 
@@ -364,7 +364,7 @@ cafe:{tieuDe:'Mời HLV một ly cà phê',loi:'Tổ hợp mở cửa miễn ph�
 <p><a class="more" id="cnLink" href="https://gieomamsuckhoe.com/" style="display:inline-flex;min-height:44px;align-items:center;padding:0 18px;border-radius:99px;background:#0F8A5F;color:#fff;text-decoration:none;font-weight:700">Sang Gieo Mầm Sức Khỏe →</a></p></section>
 
 <section class="nha-phong" id="bang-tin" aria-labelledby="h-bt"><p class="kick">Bảng tỉ số</p><h2 id="h-bt">Hôm nay</h2><div data-nha="ngay"></div></section>
-<section class="nha-phong" id="cafe" aria-labelledby="h-cf"><p class="kick">Quầy cà phê</p><h2 id="h-cf">Nghỉ giữa hiệp</h2><div data-nha="cafe"></div></section>
+<section class="nha-phong" id="chia-se" aria-labelledby="h-cf"><p class="kick">Rủ bạn</p><h2 id="h-cf">Nghỉ giữa hiệp</h2><div data-nha="moi"></div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap"><div data-nha="dem"></div></div></section>
 <footer class="band"><div class="wrap cols">
@@ -496,7 +496,7 @@ var tb=document.getElementById('travelBox');if(tb&&D.travel){var h='';for(var i=
 var SONG=[["kheo","VtI6BtRhSJE","Thở đi nhẹ một kiếp người","Vui đi để có nụ cười thênh thang"],["kheo","V5P-Joy1Ijs","Tiếng đập của trái tim","Lắng nghe nhịp tim của chính mình"],["kheo","La9AQ3DEC1k","Quên tuổi già đi nhé","Sống trẻ, sống vui mỗi ngày"],["kheo","YSdnwC8Q5y0","Sống để cảm nhận","Chậm lại để thấy cuộc sống đẹp"],["kheo","YY8ey5o27f0","Em ơi, đừng có bồn chồn!","Tuổi dậy thì qua một bài hát vui"],["tam","KNAxpNzfKf0","Hồ tâm tỉnh thức","Hợp khi ngồi thiền, tập thở"],["tam","6F7CPCdVhSE","Thảnh thơi giữa cõi hồng trần","Thương người cũng biết thương mình"],["tam","-0W8LDwrTzs","Hạnh phúc ở trong ta","Bình an từ bên trong"],["tam","5OuXsuIBrnE","Định tâm đường","Giữa đời sáng tâm"],["tam","uHCGTpGyv_0","Phép màu tâm trí","Sức mạnh của suy nghĩ tích cực"],["luc","ERhYwAMWOkg","Con thuyền trong giông gió","Nghị lực, niềm tin, vượt qua thử thách"],["luc","y9WGK9tOt10","Khoảng trời xanh trong tim","Giai điệu tươi sáng cho buổi đi bộ"],["luc","DYeSyiU0AKU","Học hỏi mỗi ngày","Mỗi ngày tiến bộ một chút"],["nha","5JOihj8f0yc","Vợ là sếp – chồng là nhất!","Nhạc vợ chồng vui nhộn, nhịp cha cha cha"],["nha","NrNw7Oyc8ow","So sánh – ai hơn ai?","Song ca hài hước đàn ông vs đàn bà"],["nha","p8jLZq9B_s0","Bước chung một đời","Đồng hành bên nhau"],["nha","HGOeH0XOBUk","Mẹ – người kiến tạo thế hệ","Tri ân mẹ"],["tri","STZmnOtoyVg","Mỗi người đều là người thầy","Tri ân những người thầy trong cuộc đời"],["tri","XbP5bXaJJCY","Mọi phát minh đều bắt đầu từ một câu hỏi","Khoa học tự nhiên qua bài hát"],["tri","kle8n6qSqkY","Giả thuyết Riemann – giấc mơ 167 năm","Cho người mê toán học và khoa học"]];
 var sb=document.getElementById('songBox');function songs(f){sb.innerHTML=SONG.filter(function(s){return f==='all'||s[0]===f}).map(function(s){return '<a class="card song" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v='+esc(s[1])+'"><i>▶</i><span><b>'+esc(s[2])+'</b><br><span class="s mute">'+esc(s[3])+'</span></span></a>'}).join('')}
 songs('all');document.querySelectorAll('#songChips button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('#songChips button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});songs(b.getAttribute('data-f'))})});
-var CU={'am-nhac':'nha-hat','an':'nha-hat','goc-sang-tac':'nha-hat','goc-nghe-thuat':'phong-tranh','goc-the-thao':'san-bong','goc-du-lich':'du-lich','goc-giai-do':'khu-tro-choi','goc-phan-kim':'khu-tro-choi','goc-nghe-nghiep':'khu-tro-choi','goc-lai-xe':'ga-ra','goc-cong-nghe':'ga-ra','ung-ho':'cafe','goc-chia-se':'cafe'};
+var CU={'am-nhac':'nha-hat','an':'nha-hat','goc-sang-tac':'nha-hat','goc-nghe-thuat':'phong-tranh','goc-the-thao':'san-bong','goc-du-lich':'du-lich','goc-giai-do':'khu-tro-choi','goc-phan-kim':'khu-tro-choi','goc-nghe-nghiep':'khu-tro-choi','goc-lai-xe':'ga-ra','goc-cong-nghe':'ga-ra','ung-ho':'chia-se','cafe':'chia-se','goc-chia-se':'chia-se'};
 var SANG={'thien':'tam','th':'tam','van-dong':'than','vd':'than','vi-chat':'than','vc':'than','goc-than-tam-tri':'','cm':'','goc-gia-dinh':'gia-dinh','app-giadinh':'gia-dinh','goc-an-toan':'an-toan','goc-nha-o':'gia-dinh','goc-toan-hoc':'tri','bau-troi':'tri','bt':'tri','habits':'','goc-so-thich':''};
 function cu(){var h=location.hash.slice(1);if(CU[h]&&window.NHA){NHA.mo(CU[h],null)}else if(h in SANG&&window.NHA){document.getElementById('cnLink').href='https://gieomamsuckhoe.com/'+(SANG[h]?'#'+SANG[h]:'');NHA.mo('chuyen-nha',null)}else if(/^(bai-viet|bv|ud|ung-dung|cai-dat|nhan-tin|nt|gioi-thieu|gt|huong-dan)$/.test(h)){var e=document.getElementById('bai-moi');if(e)e.scrollIntoView()}}
 setTimeout(cu,50);window.addEventListener('hashchange',cu);

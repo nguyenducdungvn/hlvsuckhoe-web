@@ -122,7 +122,7 @@ Vì sao cần: EmailOctopus (và mọi dịch vụ gửi thư) đòi địa ch�
 2. 2–3 mục ngắn, mỗi mục 1–2 câu + 1 nút bấm.
 3. Một mẹo sống khỏe trong tuần.
 4. Hiện tượng thiên văn sắp tới (nếu có).
-5. Lời mời cà phê (một dòng, không nài).
+5. Lời mời chia sẻ cho một người bạn quan tâm (một dòng, không nài). Không mời cà phê, không để số tài khoản.
 - Luôn bấm **Send test** gửi cho chính mình, xem trên điện thoại, rồi mới **Send**.
 - Tiêu đề thư ngắn, nói rõ nội dung: `Bài hát mới + 3 cách ngủ ngon hơn`. Tránh chữ HOA toàn bộ, nhiều dấu chấm than, chữ "miễn phí!!!" – dễ vào Spam.
 
