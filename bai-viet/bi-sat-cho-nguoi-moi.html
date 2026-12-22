@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/bi-sat.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bi sắt cho người mới: ai gần hơn bi gỗ | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Bi sắt (pétanque) cho người chưa biết gì: đứng trong vòng, ai xa hơn thì ném tiếp, đếm điểm, tới 13. Lăn, nửa bổng, bổng, bắn và carreau. Đấu thử một đợt với máy. Bi sắt nữ Việt Nam vô địch thế giới và giải nào để xem.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bi sắt: gần hơn một gang tay">
+<meta property="og:description" content="Đấu thử một đợt ba bi với máy: lăn, nửa bổng, bổng hay bắn. Tập đếm điểm và xem cú carreau.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/bi-sat-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/bi-sat-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bi sắt: gần hơn một gang tay">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/bi-sat-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/bi-sat-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-co">← Bãi cỏ</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Chính xác · Cho người mới</span>
+    <h1>Bi sắt: <em>gần hơn</em> một gang tay</h1>
+    <p class="dek">Không cần chạy, không cần trẻ, không cần sân đẹp. Chỉ cần đứng yên trong một vòng tròn và ném viên bi của mình gần bi gỗ hơn người kia. Bài này cho bạn đấu thử một đợt với máy, rồi học cách đếm điểm mà không cãi nhau.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 5–10 phút</span></div>
+    <div class="post-actions" data-slug="bi-sat-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Sân bi sắt · bi gỗ cách 6–10 m</h2><p>Trên: nhìn ngang, thấy đường bay · Dưới: nhìn từ trên, thấy chỗ bi dừng · độ lệch tay là ngẫu nhiên</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Ném</span><button type="button" data-nem="lan" aria-pressed="false">▶ Lăn</button><button type="button" data-nem="nua" aria-pressed="false">▶ Nửa bổng</button><button type="button" data-nem="bong" aria-pressed="false">▶ Bổng</button><button type="button" data-nem="ban" aria-pressed="false" class="hot">▶ Bắn</button></div><div class="row"><span class="lab">Mặt sân</span><button type="button" data-mat="cung" aria-pressed="true">Đất nện</button><button type="button" data-mat="soi" aria-pressed="false">Sỏi</button></div><div class="row"><span class="lab">Xem mẫu</span><button type="button" data-mau="carreau" aria-pressed="false" class="hot">▶ Carreau</button><button type="button" data-mau="truot" aria-pressed="false" class="hot">▶ Bắn trượt</button><button type="button" data-mau="dem" aria-pressed="false">Cách đếm điểm</button></div><div class="row"><span class="lab">Trận</span><button type="button" data-mau="moi" aria-pressed="false">Đợt mới</button><button type="button" data-layer="vong" aria-pressed="false">◎ Vòng tính điểm</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Bi sắt: đứng trong vòng tròn, ném bi sắt gần bi gỗ cách 6–10 m. Đội đang xa hơn ném tiếp. Hết bi, đội gần nhất được một điểm cho mỗi bi gần hơn bi tốt nhất của đối phương. Tới 13 điểm là thắng. Bật JavaScript để chơi thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: người đàn ông không chạy được nữa</h2><p>La Ciotat, một thị trấn biển miền nam nước Pháp, khoảng năm 1907 – 1910. Jules Lenoir từng chơi bi rất giỏi, kiểu chơi phải chạy ba bước lấy đà. Bệnh thấp khớp làm ông không chạy được nữa, chỉ ngồi nhìn.</p><p>Một người bạn, Ernest Pitiot, đề nghị: <b>thôi thì đứng yên mà ném</b>. Môn bi sắt ra đời từ đó. </p></section><section><h2>Vẻ đẹp: ông và cháu cùng một sân</h2><p>Hiếm môn nào người bảy mươi thắng người hai mươi một cách sòng phẳng như bi sắt. Không cần khỏe hơn, chỉ cần <b>đều hơn</b>.</p><p>Và có tiếng “cạch” khi hai viên bi chạm nhau. Ai chơi rồi sẽ nhớ tiếng đó. </p></section><section><h2>Vì sao hợp với người lớn tuổi</h2><p>Đi lại nhẹ, đứng thăng bằng, cúi nhặt, tính toán, và quan trọng nhất: <b>có bạn</b>. Một buổi chơi hai tiếng là vài nghìn bước chân mà không ai để ý.</p><p>Đau lưng thì dùng nam châm buộc dây để nhặt bi, khỏi cúi. </p></section><section><h2>Luật trong một phút</h2><ol><li>Vẽ vòng tròn, đứng vào, hai chân không rời đất.</li><li>Ném <b>bi gỗ</b> ra xa 6 – 10 m.</li><li>Ném bi sắt của mình sao cho gần bi gỗ.</li><li>Bên nào <b>đang xa hơn thì ném tiếp</b>, tới khi gần hơn hoặc hết bi.</li><li>Tới <b>13 điểm</b> là thắng.</li></ol><p> </p></section><section><h2>Đếm điểm không cãi nhau</h2><p>Hết bi, xem viên nào <b>gần bi gỗ nhất</b>. Đội có viên ấy được điểm, đội kia 0.</p><p>Được mấy điểm? Đếm số bi của đội đó nằm gần hơn viên <b>tốt nhất của đối phương</b>. </p></section><section><h2>Ba kiểu ném gần</h2><ul><li><b>Lăn</b>: thả thấp, chạm đất sớm, lăn dài. </li><li><b>Nửa bổng</b>: rơi ở nửa đường. </li><li><b>Bổng</b>: bay cao, rơi gần đích rồi đứng lại. </li></ul><p>Úp lòng bàn tay xuống khi thả. Bi sẽ xoáy ngược và dừng nhanh hơn.</p></section><section><h2>Bi, sân và cách bắt đầu</h2><p>Một bộ ba bi tập giá vài trăm nghìn đồng. Sân là bất cứ khoảnh đất nào dài khoảng 12 – 15 m: sân đình, công viên, sân trường.</p><p>Bi nặng 650 – 800 gam. Tay nhỏ thì chọn bi nhỏ. </p></section><section><h2>Bắn</h2><p>Đối phương có viên quá sát? Ném thẳng vào nó cho văng đi. Đó là <b>bắn</b>.</p><p>Đẹp nhất là <b>carreau</b>: bi của mình bắn trúng rồi đứng lại đúng chỗ ấy.  </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Bi gỗ</b> (cochonnet, “con heo con”): đích ngắm, 30 mm.</li><li><b>Đặt</b>: ném cho gần.</li><li><b>Bắn</b>: đánh văng bi đối phương.</li><li><b>Đợt</b> (mène): ném hết bi là một đợt.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất là <b>Pháp</b>, rồi <b>Thái Lan</b>, Madagascar, Bỉ, Tây Ban Nha, Campuchia, Lào. Ở Thái Lan, môn này lan rộng nhờ hoàng thái hậu Srinagarindra yêu thích.</p><p><b>Việt Nam vô địch thế giới</b>: ngày 12/10/2025 ở Pháp, bốn cô gái Nguyễn Thị Thi, Lại Thị Dung, Nguyễn Thị Thúy Kiều, Nguyễn Thị Như Ý thắng Thái Lan 13 – 1 ở chung kết bộ ba nữ.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch thế giới (đơn, đôi, đôi nam nữ)</td><td>2–5/9/2027</td><td>Gothenburg, Thụy Điển</td><td>trang và kênh YouTube của FIPJP</td></tr><tr><td>Mondial La Marseillaise</td><td>đầu tháng 7 hằng năm</td><td>Marseille, hơn mười nghìn người dự</td><td>truyền hình Pháp; đoạn hay trên YouTube</td></tr><tr><td>Masters de Pétanque</td><td>mùa hè hằng năm</td><td>nhiều thành phố ở Pháp</td><td>YouTube, tìm “Masters de Pétanque”</td></tr><tr><td>SEA Games 34</td><td>18–29/9/2027</td><td>Malaysia (xem danh sách môn khi công bố)</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Giải vô địch quốc gia, giải các tỉnh</td><td>hằng năm</td><td>Việt Nam</td><td>đến xem trực tiếp, thường vào cửa tự do</td></tr></table></section><section><h2>Lời kết: trở lại La Ciotat</h2><p>Sân bóng ở La Ciotat nơi Lenoir ném những viên đầu tiên giờ vẫn còn, mang tên ông. Một người bạn chịu đổi luật vì một người khác, và hàng triệu người được chơi theo. </p></section><div class="warn"><p><b>An toàn quanh sân bi</b></p><ul><li>Viên bi nặng hơn nửa ký. Không ai đứng gần đích hay đi ngang khi có người ném, trẻ nhỏ đứng sau người ném.</li><li>Bi trúng đầu: chườm lạnh, theo dõi 24 giờ, đi khám ngay nếu nôn, lơ mơ, nhức đầu tăng.</li><li>Chơi trưa nắng: mũ, nước, nghỉ trong bóng râm. Chóng mặt thì ngồi xuống ngay.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="bi-sat-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="ban-cung-cho-nguoi-moi.html"><b>Bắn cung: 4,9 milimét ở 70 mét</b><span>Thể thao · chính xác · cho người mới</span></a><a href="cuoi-ngua-cho-nguoi-moi.html"><b>Cưỡi ngựa: hai vận động viên, sáu chân</b><span>Thể thao · cùng con vật · cho người mới</span></a><a href="truot-tuyet-cho-nguoi-moi.html"><b>Trượt tuyết: một phần trăm giây</b><span>Thể thao · mùa đông · cho người mới</span></a><a href="chay-cac-cu-ly-cho-nguoi-moi.html"><b>Chạy các cự ly: năm phần nghìn giây</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="marathon-cac-cu-ly-cho-nguoi-moi.html"><b>Marathon các cự ly: bức tường ở km 30</b><span>Thể thao · đường dài · cho người mới</span></a><a href="dua-mo-to-cho-nguoi-moi.html"><b>Đua mô tô: nghiêng để khỏi ngã</b><span>Thể thao · tốc độ · cho người mới</span></a><a href="du-luon-cho-nguoi-moi.html"><b>Dù lượn: bay mà không có động cơ</b><span>Thể thao · trên không · cho người mới</span></a><a href="khieu-vu-the-thao-cho-nguoi-moi.html"><b>Khiêu vũ thể thao: mười điệu, một nhịp thở</b><span>Thể thao · khiêu vũ · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a></div>
+    <div class="src">
+      <p>Nguồn: luật rút gọn theo FIPJP (bi 70,5–80 mm, 650–800 g; bi gỗ 30 mm; 6–10 m; 13 điểm) · Lịch sử La Ciotat: <a href="https://en.wikipedia.org/wiki/P%C3%A9tanque" rel="noopener">Pétanque (Wikipedia)</a> · Giải vô địch thế giới nữ 2025: Báo Lào Cai, VietnamPlus · Lịch 2027 theo FIPJP, xem lại trước ngày thi đấu. Độ lệch của các kiểu ném trong minh họa là giá trị giả định.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/bi-sat.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-bi-sat.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

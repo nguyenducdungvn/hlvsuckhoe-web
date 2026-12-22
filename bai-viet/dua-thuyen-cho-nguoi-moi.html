@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/dua-thuyen.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đua thuyền cho người mới: từ ghe ngo đến Olympic | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Đua thuyền cho người chưa biết gì: rowing, canoe, kayak, thuyền rồng và ghe ngo khác nhau thế nào; một nhịp chèo, vì sao phải đều. Steve Redgrave và huy chương vàng thứ năm, cách 0,38 giây. Ghe ngo Sóc Trăng, thuyền Việt Nam ở ASIAD 2026, giải nào để xem.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Đua thuyền: từ ghe ngo đến Olympic">
+<meta property="og:description" content="Xem một nhịp chèo từng pha, thử chèo lệch nhịp, so sáu loại thuyền, và 60 mét cuối ở Sydney 2000.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/dua-thuyen-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/dua-thuyen-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Đua thuyền: từ ghe ngo đến Olympic">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/dua-thuyen-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/dua-thuyen-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#ben-thuyen">← Bến thuyền</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Sông nước · Cho người mới</span>
+    <h1>Đua thuyền: <em>cùng một nhịp</em></h1>
+    <p class="dek">Năm mươi người trên một chiếc ghe ngo ở Sóc Trăng và bốn người trên một chiếc thuyền mỏng ở Sydney thắng bằng cùng một thứ: vào nước cùng lúc, ra nước cùng lúc. Bài này tách từng nhịp chèo cho bạn xem, rồi cho bạn làm hỏng nó.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="dua-thuyen-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Nhịp chèo và sáu loại thuyền</h2><p>Nhìn ngang và nhìn từ trên · chiều dài thuyền đúng tỉ lệ · tốc độ điển hình</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Nhịp chèo</span><button type="button" data-nhip="deu" aria-pressed="true">▶ Đều nhịp</button><button type="button" data-nhip="lech" aria-pressed="false" class="hot">▶ Lệch nhịp</button></div><div class="row"><span class="lab">Nhịp/phút</span><button type="button" data-rate="r20" aria-pressed="false">20</button><button type="button" data-rate="r30" aria-pressed="true">30</button><button type="button" data-rate="r40" aria-pressed="false">40</button></div><div class="row"><span class="lab">Thuyền</span><button type="button" data-canh="loai" aria-pressed="false">▶ So sáu loại thuyền</button></div><div class="row"><span class="lab">Sydney 2000</span><button type="button" data-canh="sydney" aria-pressed="false" class="hot">▶ 60 mét cuối</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Rowing: ngồi quay lưng, mái chèo gắn vào thuyền. Canoe, kayak, thuyền rồng, ghe ngo: nhìn về phía trước, mái chèo cầm rời. Một nhịp có bốn pha: vào nước, kéo, ra nước, trả tay. Bật JavaScript để xem minh họa.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: nếu thấy tôi lại gần con thuyền</h2><p>Năm 1996, vừa giành huy chương vàng Olympic thứ tư, Steve Redgrave thở không ra hơi nói với phóng viên: “Ai thấy tôi lại gần một con thuyền thì cứ bắn tôi đi”.</p><p>Bốn năm sau, ở Sydney, ông 38 tuổi, mắc tiểu đường, và lại ngồi trên thuyền. </p></section><section><h2>Vẻ đẹp: biến mất vào người khác</h2><p>Khi cả thuyền kéo đúng cùng một lúc, có cảm giác nó <b>nhấc lên</b> và tự chạy. Dân chèo gọi đó là <i>swing</i>. Có người chèo cả mùa chỉ gặp vài phút, và nhớ suốt đời. </p></section><section><h2>Ba họ nhà chèo</h2><ul><li><b>Rowing</b>: ngồi quay lưng về đích, mái chèo <b>gắn</b> vào thuyền.</li><li><b>Canoe, kayak</b>: nhìn về phía trước, mái <b>cầm tay</b>. Kayak có hai đầu mái, canoe một đầu.</li><li><b>Thuyền rồng, ghe ngo</b>: đông người, có trống hoặc còi giữ nhịp.</li></ul><p> </p></section><section><h2>Sáu phút chia làm bốn</h2><p>Xuất phát dồn dập, rồi hạ xuống nhịp đều, giữ, và nước rút.   </p><p>Đến phút thứ ba thì ai cũng muốn dừng. Môn này bắt đầu từ đó.</p></section><section><h2>Vì sao phải đều</h2><p>Hai người kéo lệch nhau thì thuyền <b>giật và lắc</b>. Sức vẫn tốn y nguyên mà thuyền chậm hẳn.  </p></section><section><h2>Một nhịp chèo có bốn phần</h2><ol><li><b>Vào nước</b>: thả mái xuống.</li><li><b>Kéo</b>: đạp chân, ngả lưng, rồi mới co tay.</li><li><b>Ra nước</b>: nhấc mái.</li><li><b>Trả tay</b>: trượt lên lại, thong thả.</li></ol><p> </p></section><section><h2>Ghe ngo và thuyền rồng</h2><p>Mỗi rằm tháng Mười âm lịch, lễ <b>Óc Om Bóc</b> của đồng bào Khmer Nam Bộ, hàng chục ghe ngo đua trên sông Maspero. Ghe dài <b>22 – 27 mét</b>, hơn năm mươi tay chèo, vẽ hình con vật ở mũi. </p></section><section><h2>Muốn thử</h2><p>Dễ nhất là <b>kayak ngồi trên</b> ở hồ, sông êm: mười phút là đi được. Mặc áo phao, đi hai người, đi buổi sáng ít gió.</p><p>Không gần nước thì ra phòng tập tìm <b>máy chèo</b>. Nhớ thứ tự: chân, lưng, tay; về thì ngược lại. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Nhịp</b>: số lần kéo mỗi phút. </li><li><b>Mái đôi, mái đơn</b>: mỗi người hai mái hay một mái.</li><li><b>Cox</b>: người cầm lái và hô.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Rowing mạnh ở <b>Anh, Hà Lan, Romania, New Zealand, Đức, Ý</b>. Canoe, kayak: <b>Hungary, Đức</b>, Trung Quốc. Thuyền rồng: cả vùng Đông Á, Đông Nam Á.</p><p><b>Việt Nam</b> chèo giỏi hơn nhiều người nghĩ: rowing nữ nhiều năm có huy chương châu Á. Tháng 9/2026, Nguyễn Thị Hương và Diệp Thị Hương giành huy chương đồng ASIAD, tấm huy chương canoe đầu tiên của ta ở đấu trường này.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Oxford – Cambridge</td><td>khoảng cuối tháng 3 – đầu tháng 4</td><td>sông Thames, London</td><td>YouTube “The Boat Race”; đài có bản quyền</td></tr><tr><td>Cúp thế giới canoe, kayak</td><td>27–30/5/2027</td><td>Duisburg, Đức</td><td>YouTube “Planet Canoe”</td></tr><tr><td>Vô địch thế giới rowing</td><td>23–29/8/2027</td><td>Lucerne, Thụy Sĩ</td><td>YouTube và trang của World Rowing</td></tr><tr><td>Hội đua ghe ngo Óc Om Bóc</td><td>rằm tháng Mười âm lịch, khoảng giữa tháng 11</td><td>Sóc Trăng, Cần Thơ</td><td>ra bờ sông Maspero từ sáng sớm; đài địa phương</td></tr><tr><td>SEA Games 34</td><td>18–29/9/2027</td><td>Malaysia (xem danh sách môn khi công bố)</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại Sydney</h2><p>Vừa qua đích, Pinsent bò dọc thuyền về phía Redgrave, ôm ông, rồi rơi xuống nước. Năm huy chương vàng, năm kỳ Olympic liên tiếp, hai mươi năm. </p></section><div class="warn"><p><b>An toàn trên nước</b></p><ul><li>Áo phao cho mọi người, cả người bơi giỏi. Không uống rượu bia trước khi chèo, kể cả ngày hội.</li><li>Lật thuyền: bám vào thuyền, giơ tay gọi. Đừng bỏ thuyền bơi vào bờ.</li><li>Đuối nước không còn thở: thổi ngạt và ép tim ngay, gọi 115. <b>Không dốc ngược nạn nhân.</b></li><li>Người tiểu đường, bệnh tim: hỏi bác sĩ trước khi tập nặng, luôn mang theo đường.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="dua-thuyen-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-bau-duc-my-cho-nguoi-moi.html"><b>Football kiểu Mỹ: bốn lượt, mười yard</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khuc-con-cau-cho-nguoi-moi.html"><b>Khúc côn cầu: một cây gậy, hai mặt sân</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bi-sat-cho-nguoi-moi.html"><b>Bi sắt: gần hơn một gang tay</b><span>Thể thao · chính xác · cho người mới</span></a><a href="ban-cung-cho-nguoi-moi.html"><b>Bắn cung: 4,9 milimét ở 70 mét</b><span>Thể thao · chính xác · cho người mới</span></a><a href="cuoi-ngua-cho-nguoi-moi.html"><b>Cưỡi ngựa: hai vận động viên, sáu chân</b><span>Thể thao · cùng con vật · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="luot-song-cho-nguoi-moi.html"><b>Lướt sóng: chờ, chèo, đứng dậy</b><span>Thể thao · biển · cho người mới</span></a><a href="nhay-cau-cho-nguoi-moi.html"><b>Nhảy cầu: một giây rưỡi trên không</b><span>Thể thao · dưới nước · cho người mới</span></a></div>
+    <div class="src">
+      <p>Nguồn: <a href="https://www.olympedia.org/" rel="noopener">Olympedia</a> (bốn mái chèo không lái, Sydney 23/9/2000) · Ghe ngo và giải 11/2026: Báo Đại biểu Nhân dân · Đua thuyền Việt Nam ở ASIAD 2026: báo trong nước · Lịch 2027: World Rowing, ICF, xem lại trước ngày thi đấu. Đường tốc độ trong một nhịp và tốc độ các loại thuyền là giá trị điển hình.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/dua-thuyen.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-dua-thuyen.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

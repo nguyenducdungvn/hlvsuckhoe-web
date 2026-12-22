@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/marathon-cac-cu-ly.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marathon các cự ly 5 km đến 100 km: bức tường ở km 30 | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="5 km, 10 km, bán marathon 21,1 km, marathon 42,195 km và siêu marathon 100 km: nhịp chạy, phân sức, “đụng tường”, ăn uống trên đường. Sabastian Sawe chạy 1:59:30 ở London 2026. Kế hoạch tập, dấu hiệu phải dừng, giải chạy ở Việt Nam.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Marathon các cự ly: bức tường ở km 30">
+<meta property="og:description" content="Chọn cự ly, chọn cách phân sức, xem kho đường cạn dần và xem mình có đụng tường không.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/marathon-cac-cu-ly-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/marathon-cac-cu-ly-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Marathon các cự ly: bức tường ở km 30">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/marathon-cac-cu-ly-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/marathon-cac-cu-ly-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#duong-chay">← Đường chạy</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Đường dài · Cho người mới</span>
+    <h1>Marathon các cự ly: <em>bức tường</em> ở km 30</h1>
+    <p class="dek">Tháng 4/2026, lần đầu tiên một người chạy marathon trong một cuộc đua chính thức dưới hai giờ, và nửa sau anh chạy nhanh hơn nửa đầu. Bài này cho bạn thử điều ngược lại: hăng lúc đầu, rồi xem chuyện gì xảy ra quanh km 30.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 7–14 phút</span></div>
+    <div class="post-actions" data-slug="marathon-cac-cu-ly-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Đường chạy · từ 5 km đến 100 km</h2><p>Mô hình cho người 65 kg chạy phong trào · thời gian tua nhanh · con số chỉ để minh họa</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Cự ly</span><button type="button" data-cu="k5" aria-pressed="false">5 km</button><button type="button" data-cu="k10" aria-pressed="false">10 km</button><button type="button" data-cu="k21" aria-pressed="false">21,1 km</button><button type="button" data-cu="k42" aria-pressed="true">42,2 km</button><button type="button" data-cu="k100" aria-pressed="false">100 km</button></div><div class="row"><span class="lab">Phân sức</span><button type="button" data-cach="deu" aria-pressed="true">▶ Chạy đều</button><button type="button" data-cach="nhanh" aria-pressed="false" class="hot">▶ Hăng lúc đầu</button><button type="button" data-cach="cham" aria-pressed="false">▶ Chậm trước, nhanh sau</button></div><div class="row"><span class="lab">Ăn uống</span><button type="button" data-gel="gel" aria-pressed="false">Ăn gel mỗi 7 km</button></div><div class="row"><span class="lab">London 2026</span><button type="button" data-act="sawe" aria-pressed="false" class="hot">▶ Sawe, 1:59:30</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="play" aria-pressed="false" class="hot">▶ Chạy lại</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="2.5" aria-pressed="false">Nhanh</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Các cự ly đường dài: 5 km, 10 km, bán marathon 21,0975 km, marathon 42,195 km, siêu marathon trên 42,195 km. Chạy quá nhanh lúc đầu làm cạn đường dự trữ, thường quanh km 30. Bật JavaScript để thử phân sức.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: một giờ, năm mươi chín phút</h2><p>London, ngày 26/4/2026. Sabastian Sawe của Kenya chạy hết 42,195 km trong <b>1 giờ 59 phút 30 giây</b>. Lần đầu tiên có người chạy marathon dưới hai giờ trong một cuộc đua thật, có đối thủ, có đủ luật.</p><p>Suốt mấy chục năm, nhiều người tin chuyện đó sẽ không xảy ra trong đời mình. </p></section><section><h2>Vẻ đẹp: thi cùng nhà vô địch</h2><p>Không ai được đá chung kết World Cup cùng Messi. Nhưng ở marathon, bạn chạy <b>cùng con đường, cùng buổi sáng</b> với kỷ lục gia. Chỉ là họ tắm xong rồi thì bạn mới tới nửa đường. </p></section><section><h2>Muốn chạy giải đầu tiên</h2><ul><li>Từ chưa chạy tới <b>5 km</b>: khoảng 8 tuần.</li><li>Từ 5 tới <b>10 km</b>: thêm 8 tuần.</li><li>Tới <b>21 km</b>: thêm 3 – 4 tháng.</li><li>Tới <b>42 km</b>: nên có ít nhất một năm chạy đều đặn.</li></ul><p>Đi bộ xen kẽ là được. Không ai lấy lại huy chương của bạn. </p></section><section><h2>Năm cự ly ngoài đường</h2><ul><li><b>5 km</b>: khởi đầu cho mọi người. </li><li><b>10 km</b>: đã phải biết giữ sức. </li><li><b>Bán marathon 21,1 km</b>. </li><li><b>Marathon 42,195 km</b>. </li><li><b>Siêu dài</b>: 50, 100 km và hơn nữa. </li></ul></section><section><h2>Chia sức</h2><p>Ba cách chạy, cùng một người:</p><ul><li><b>Lao nhanh</b> rồi tắt. </li><li><b>Đều</b>. </li><li><b>Nhẹ đầu, nhanh cuối</b>. </li></ul><p>Cự ly càng dài, cách đầu tiên càng đắt.</p></section><section><h2>Nước, nóng, và dạ dày</h2><p>Uống khi <b>khát</b>, từng ngụm. Uống quá ít thì kiệt sức, uống quá nhiều thì loãng máu, nguy hiểm hơn. Trời nóng thì chạy chậm lại, đừng cố giữ giờ đã đặt.</p><p>Đừng thử món gì lần đầu vào ngày thi. </p></section><section><h2>Bức tường</h2><p>Cơ bắp chạy bằng <b>đường dự trữ</b>. Kho ấy đủ cho khoảng 30 cây số. Hết kho, chân nặng như chì, đầu óc lờ mờ, tốc độ rơi. Đó là bức tường. </p></section><section><h2>Xem marathon trên truyền hình</h2><p>Hai tiếng xem người ta chạy, có gì hay? Hãy nhìn <b>nhóm dẫn đầu nhỏ dần</b>: mười người, bảy, bốn, hai. Mỗi lần có người rơi là một câu chuyện. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>FM, HM</b>: marathon, bán marathon.</li><li><b>Bib</b>: số đeo trước ngực, có chip đo giờ.</li><li><b>Pace</b>: phút cho mỗi cây số.</li><li><b>COT</b>: giờ đóng đường, tới đó chưa xong thì phải lên xe.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Kỷ lục nằm trong tay <b>Kenya</b> và <b>Ethiopia</b>. Phong trào thì đâu cũng có: <b>Nhật</b> mê marathon tới mức giải tiếp sức ekiden đầu năm cả nước xem.</p><p>Ở <b>Việt Nam</b>, gần như cuối tuần nào cũng có giải, từ 5 km tới 42 km. Nhiều giải có cự ly trẻ em.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vietnam Highlands Trail</td><td>8–10/1/2027</td><td>Đà Lạt, 5 – 100 km</td><td>đăng ký chạy hoặc ra đường cổ vũ</td></tr><tr><td>Tokyo, Boston, London</td><td>7/3, 19/4, 25/4/2027</td><td>ba giải lớn mùa xuân</td><td>đài có bản quyền; đoạn hay trên YouTube</td></tr><tr><td>Tiền Phong Marathon</td><td>tháng 3/2027</td><td>Bắc Ninh</td><td>truyền trực tuyến trên báo Tiền Phong</td></tr><tr><td>Comrades và UTMB</td><td>13/6 và 22–28/8/2027</td><td>Nam Phi (khoảng 91 km); Chamonix, Pháp</td><td>YouTube chính thức của giải</td></tr><tr><td>Sydney, Berlin, Chicago, New York</td><td>29/8, 26/9, 10/10, 7/11/2027</td><td>bốn giải lớn cuối năm</td><td>đài có bản quyền; đoạn hay trên YouTube</td></tr></table></section><section><h2>Lời kết: trở lại London</h2><p>Khi Sawe về đích, đồng hồ đọc 1:59:30. Phía sau anh, trên cùng con đường, còn hơn năm mươi nghìn người, nhiều người trong số họ sẽ chạy thêm bốn tiếng nữa. </p></section><div class="warn"><p><b>Đường dài và trái tim</b></p><ul><li>Đột tử khi chạy hiếm: khoảng 1 trên 100.000 người chạy marathon bị ngừng tim, ít hơn ở 21 km (Kim, NEJM 2012). Hiếm không phải là không có: đau ngực, từng ngất, nhà có người đột tử trẻ thì khám trước.</li><li>Đang sốt, vừa ốm dậy: <b>bỏ giải</b>. Còn giải khác.</li><li>Thấy người gục: gọi 115, ép tim ngay, tìm máy sốc điện.</li><li>Không uống thuốc giảm đau chống viêm trước khi chạy dài, dễ hại thận và dạ dày.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="marathon-cac-cu-ly-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="dua-mo-to-cho-nguoi-moi.html"><b>Đua mô tô: nghiêng để khỏi ngã</b><span>Thể thao · tốc độ · cho người mới</span></a><a href="dua-o-to-cho-nguoi-moi.html"><b>Đua ô tô: đường ngắn nhất không nhanh nhất</b><span>Thể thao · tốc độ · cho người mới</span></a><a href="dua-thuyen-buom-cho-nguoi-moi.html"><b>Đua thuyền buồm: đi ngược gió</b><span>Thể thao · gió và nước · cho người mới</span></a><a href="dua-thuyen-cho-nguoi-moi.html"><b>Đua thuyền: cùng một nhịp</b><span>Thể thao · sông nước · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-bau-duc-my-cho-nguoi-moi.html"><b>Football kiểu Mỹ: bốn lượt, mười yard</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="nhay-cau-cho-nguoi-moi.html"><b>Nhảy cầu: một giây rưỡi trên không</b><span>Thể thao · dưới nước · cho người mới</span></a><a href="du-luon-cho-nguoi-moi.html"><b>Dù lượn: bay mà không có động cơ</b><span>Thể thao · trên không · cho người mới</span></a><a href="khieu-vu-the-thao-cho-nguoi-moi.html"><b>Khiêu vũ thể thao: mười điệu, một nhịp thở</b><span>Thể thao · khiêu vũ · cho người mới</span></a></div>
+    <div class="src">
+      <p>Nguồn: London Marathon 26/4/2026 và kỷ lục đường trường: World Athletics, <a href="https://en.wikipedia.org/wiki/Marathon_world_record_progression" rel="noopener">Wikipedia</a> · Ngừng tim khi chạy đường dài: Kim và cộng sự, NEJM 2012 · Hạ natri máu ở Boston 2002: Almond và cộng sự, NEJM 2005 · Lịch 2027: ban tổ chức các giải, xem lại trước khi đăng ký. Kho đường, nhịp chạy trong minh họa là mô hình đơn giản cho người 65 kg.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/marathon-cac-cu-ly.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-marathon-cac-cu-ly.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

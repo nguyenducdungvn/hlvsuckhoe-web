@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/dua-mo-to.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đua mô tô cho người mới: nghiêng để khỏi ngã | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Đua mô tô cho người chưa biết gì: vì sao xe phải nghiêng, giới hạn bám đường khô và ướt, lowside và highside, đường đua ngoài – trong – ngoài. Trận Estoril 2006 cách nhau 0,002 giây. MotoGP 2027 đổi gì. Bài học cho người đi xe máy ngoài phố.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Đua mô tô: nghiêng để khỏi ngã">
+<meta property="og:description" content="Chọn tốc độ, loại xe, đường khô hay ướt, xem xe phải nghiêng bao nhiêu độ và lúc nào thì ngã.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/dua-mo-to-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/dua-mo-to-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Đua mô tô: nghiêng để khỏi ngã">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/dua-mo-to-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/dua-mo-to-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#truong-dua">← Trường đua</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Tốc độ · Cho người mới</span>
+    <h1>Đua mô tô: <em>nghiêng</em> để khỏi ngã</h1>
+    <p class="dek">Sau 28 vòng đua, hai chiếc xe qua vạch cách nhau chừng một gang tay, và khoảng cách ấy làm mất một chức vô địch thế giới. Bài này giúp bạn hiểu góc nghiêng, thấy lốp chịu tới đâu thì buông, và mang vài điều về áp dụng cho chiếc xe máy của mình.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="dua-mo-to-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Khúc cua bán kính 50 m</h2><p>Trái: nhìn từ trên, đúng tỉ lệ · Phải: nhìn từ phía sau · góc nghiêng tính theo tốc độ và bán kính</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Tốc độ</span><button type="button" data-v="v40" aria-pressed="false">40 km/h</button><button type="button" data-v="v60" aria-pressed="true">60 km/h</button><button type="button" data-v="v80" aria-pressed="false">80 km/h</button><button type="button" data-v="v100" aria-pressed="false">100 km/h</button></div><div class="row"><span class="lab">Xe</span><button type="button" data-xe="pho" aria-pressed="true">Xe phố</button><button type="button" data-xe="dua" aria-pressed="false">Xe đua</button><button type="button" data-mat="kho" aria-pressed="true">Đường khô</button><button type="button" data-mat="uot" aria-pressed="false">Đường ướt</button></div><div class="row"><span class="lab">Ngã</span><button type="button" data-nga="lowside" aria-pressed="false" class="hot">▶ Lowside</button><button type="button" data-nga="highside" aria-pressed="false" class="hot">▶ Highside</button></div><div class="row"><span class="lab">Đường đua</span><button type="button" data-line="rong" aria-pressed="false">▶ Ngoài – trong – ngoài</button><button type="button" data-line="trong" aria-pressed="false">▶ Ôm mép trong</button></div><div class="row"><span class="lab">Estoril 2006</span><button type="button" data-act="estoril" aria-pressed="false" class="hot">▶ 0,002 giây</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="play" aria-pressed="false" class="hot">▶ Vào cua lại</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Xe hai bánh phải nghiêng để qua cua. Góc nghiêng tính theo tan θ = v² / (g × r). Vượt quá sức bám của lốp thì xe trượt. Đường ướt bám kém hơn nhiều. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: hai phần nghìn giây ở Estoril</h2><p>Bồ Đào Nha, ngày 15/10/2006. Sau 28 vòng, Toni Elias và Valentino Rossi ló ra khỏi khúc cua cuối, bánh sát bánh. Elias thắng <b>0,002 giây</b>. Một cái chớp mắt dài gấp năm mươi lần. </p></section><section><h2>Vẻ đẹp: tì khuỷu tay xuống đường</h2><p>Xe máy là phương tiện phải <b>ngả vào chỗ nguy hiểm</b> để khỏi ngã. Muốn rẽ phải thì nghiêng sang phải. Tay đua nghiêng tới mức khuỷu tay chạm mặt đường. </p></section><section><h2>Một cuộc đua diễn ra thế nào</h2><p>MotoGP là hạng cao nhất. Cuối tuần có ba phần: <b>phân hạng</b> chọn chỗ xuất phát, <b>đua ngắn</b> thứ Bảy, <b>đua chính</b> Chủ nhật khoảng 40 – 45 phút. Không vào thay lốp như ô tô, trừ khi trời đổ mưa.</p></section><section><h2>Đường chạy và vượt nhau</h2><p>Vào từ mép <b>ngoài</b>, chạm mép <b>trong</b>, thả ra <b>ngoài</b>. Cua thành rộng hơn, đi nhanh hơn.  </p></section><section><h2>Vì sao phải nghiêng</h2><p>Vào cua, có lực kéo người ra ngoài. Nghiêng xe vào trong để cân lại. Đi càng nhanh, nghiêng càng nhiều.  </p></section><section><h2>Hai kiểu ngã</h2><ul><li><b>Lowside</b>: bánh trượt, xe nằm xuống phía trong, người trượt theo sau. Thường đứng dậy được. </li><li><b>Highside</b>: bánh sau trượt rồi bất ngờ bám lại, xe bật dậy hất người lên trời. Nguy hiểm hơn nhiều. </li></ul></section><section><h2>Độ bám: ngân sách không được tiêu quá</h2><p>Chỗ lốp chạm đường chỉ bằng <b>lòng bàn tay</b>. Từng đó lo cả rẽ, phanh và tăng ga. Mưa xuống, sức bám giảm mạnh.  </p></section><section><h2>Bài học cho xe máy ngoài phố</h2><ul><li>Giảm tốc <b>trước</b> cua, trong cua giữ ga đều.</li><li>Nhìn tới chỗ muốn đến, đừng nhìn ổ gà.</li><li>Mưa: chậm lại, tránh vạch sơn, nắp cống, lá ướt.</li><li>Bóp cả hai phanh, tăng lực dần.</li></ul><p>  </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Góc nghiêng</b>: xe ngả bao nhiêu độ so với đứng thẳng.</li><li><b>Pole</b>: chỗ xuất phát đầu tiên.</li><li><b>Đỉnh cua</b>: chỗ gần mép trong nhất. </li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mê nhất là <b>Ý</b> và <b>Tây Ban Nha</b>; làm xe thì có Nhật, Ý. Ở Đông Nam Á, <b>Indonesia, Thái Lan, Malaysia</b> đều có chặng MotoGP, khán đài chật kín.</p><p>Việt Nam gần: chặng Buriram ở Thái Lan bay rồi đi xe là tới, nhiều nhóm tổ chức đi xem mỗi năm.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>MotoGP Thái Lan</td><td>5–7/3/2027</td><td>Buriram, gần Việt Nam nhất</td><td>đi xem trực tiếp; đài có bản quyền</td></tr><tr><td>MotoGP Nhật, Malaysia, Indonesia</td><td>15–17/10, 22–24/10, 29–31/10/2027</td><td>châu Á, giờ dễ xem</td><td>đài có bản quyền; đoạn hay trên YouTube “MotoGP”</td></tr><tr><td>MotoGP chặng cuối</td><td>26–28/11/2027</td><td>Valencia, Tây Ban Nha</td><td>đài có bản quyền; YouTube “MotoGP”</td></tr><tr><td>Isle of Man TT</td><td>31/5–12/6/2027</td><td>đảo Man</td><td>nền tảng trực tuyến của giải</td></tr><tr><td>Cúp quốc gia</td><td>thường dịp đầu năm</td><td>Cần Thơ và các tỉnh</td><td>đến xem trực tiếp</td></tr></table></section><section><h2>Lời kết: trở lại Estoril</h2><p>Đó là chiến thắng duy nhất của Elias ở hạng cao nhất. Một lần thắng trong đời, và nó đổi tên nhà vô địch thế giới năm ấy. </p></section><div class="warn"><p><b>Khi gặp tai nạn xe máy</b></p><ul><li>Bảo vệ hiện trường trước, gọi <b>115</b>.</li><li><b>Đừng kéo nạn nhân ngồi dậy</b>, đừng vội tháo mũ nếu người đó còn thở được: có thể gãy cổ.</li><li>Máu chảy nhiều: ép thẳng lên vết thương, giữ chặt.</li><li>Mũ bảo hiểm đã va đập mạnh thì bỏ, dù nhìn còn nguyên.</li><li>Không đua trên đường công cộng.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="dua-mo-to-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="dua-o-to-cho-nguoi-moi.html"><b>Đua ô tô: đường ngắn nhất không nhanh nhất</b><span>Thể thao · tốc độ · cho người mới</span></a><a href="dua-thuyen-buom-cho-nguoi-moi.html"><b>Đua thuyền buồm: đi ngược gió</b><span>Thể thao · gió và nước · cho người mới</span></a><a href="dua-thuyen-cho-nguoi-moi.html"><b>Đua thuyền: cùng một nhịp</b><span>Thể thao · sông nước · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-bau-duc-my-cho-nguoi-moi.html"><b>Football kiểu Mỹ: bốn lượt, mười yard</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khuc-con-cau-cho-nguoi-moi.html"><b>Khúc côn cầu: một cây gậy, hai mặt sân</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="du-luon-cho-nguoi-moi.html"><b>Dù lượn: bay mà không có động cơ</b><span>Thể thao · trên không · cho người mới</span></a><a href="khieu-vu-the-thao-cho-nguoi-moi.html"><b>Khiêu vũ thể thao: mười điệu, một nhịp thở</b><span>Thể thao · khiêu vũ · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a></div>
+    <div class="src">
+      <p>Nguồn: motogp.com và crash.net (Estoril 2006, mùa giải 2006, kỷ lục tốc độ Mugello 2026, đổi luật 2027) · Lịch 2027: MotoGP, Isle of Man TT, xem lại trước ngày thi đấu · Giải mô tô Cần Thơ 2/2026: báo trong nước. Hệ số bám trong minh họa là giá trị điển hình, đường thật còn cát, dầu, vạch sơn.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/dua-mo-to.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-dua-mo-to.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

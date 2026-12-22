@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/cuoi-ngua.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cưỡi ngựa cho người mới: hai vận động viên, sáu chân | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Cưỡi ngựa cho người chưa biết gì: bốn dáng đi và nhịp vó, vì sao nhảy đúng chỗ giậm, cách tính lỗi nhảy rào, biểu diễn và phối hợp ba nội dung. Nick Skelton vô địch Olympic ở tuổi 58. An toàn quanh ngựa, đua ngựa Bắc Hà, giải nào để xem.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cưỡi ngựa: hai vận động viên, sáu chân">
+<meta property="og:description" content="Xem bốn dáng đi theo từng móng chạm đất, cho ngựa giậm nhảy đúng chỗ, quá gần, quá xa, và cộng điểm phạt.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/cuoi-ngua-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/cuoi-ngua-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cưỡi ngựa: hai vận động viên, sáu chân">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/cuoi-ngua-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/cuoi-ngua-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-co">← Bãi cỏ</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Cùng con vật · Cho người mới</span>
+    <h1>Cưỡi ngựa: <em>hai vận động viên</em>, sáu chân</h1>
+    <p class="dek">Ông từng gãy cổ, đã giải nghệ, và 58 tuổi khi bước lên bục cao nhất Olympic. Con ngựa của ông 13 tuổi. Bài này giúp bạn nghe được bốn dáng đi, thấy vì sao một bước giậm nhảy sai là rơi thanh, và biết đứng chỗ nào quanh ngựa cho an toàn.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="cuoi-ngua-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Bãi tập ngựa · bốn dáng đi và rào nhảy</h2><p>Nhìn ngang · rào và khoảng cách đúng tỉ lệ · ngựa vẽ đơn giản hóa</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Dáng đi</span><button type="button" data-dang="buoc" aria-pressed="false">Đi bước</button><button type="button" data-dang="kieu" aria-pressed="true">Nước kiệu</button><button type="button" data-dang="phi3" aria-pressed="false">Phi nước ngắn</button><button type="button" data-dang="phi4" aria-pressed="false">Phi nước đại</button></div><div class="row"><span class="lab">Giậm nhảy</span><button type="button" data-nhay="dung" aria-pressed="false" class="hot">▶ Đúng chỗ</button><button type="button" data-nhay="gan" aria-pressed="false" class="hot">▶ Quá gần</button><button type="button" data-nhay="xa" aria-pressed="false" class="hot">▶ Quá xa</button></div><div class="row"><span class="lab">Rào</span><button type="button" data-rao="doc" aria-pressed="false">Rào đứng</button><button type="button" data-rao="doi" aria-pressed="false">Rào đôi</button><button type="button" data-rao="nuoc" aria-pressed="false">Hào nước</button></div><div class="row"><span class="lab">Cộng lỗi</span><button type="button" data-loi="roi" aria-pressed="false">+ Rơi rào</button><button type="button" data-loi="tu" aria-pressed="false">+ Từ chối</button><button type="button" data-loi="giay" aria-pressed="false">+ Quá 1 giây</button><button type="button" data-loi="xoa" aria-pressed="false">Bài thi mới</button></div><div class="row"><span class="lab">Rio 2016</span><button type="button" data-act="rio" aria-pressed="false" class="hot">▶ Sáu người nhảy lại</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.3" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Ngựa có bốn dáng đi: bước (4 nhịp), kiệu (2 nhịp), phi nước ngắn (3 nhịp), phi nước đại (4 nhịp). Nhảy rào: rơi thanh 4 điểm phạt, từ chối lần đầu 4 điểm, lần hai bị loại, quá giờ mỗi giây 1 điểm. Bật JavaScript để xem minh họa.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: ông già và con ngựa ở Rio</h2><p>Năm 2000, Nick Skelton ngã ngựa gãy cổ. Bác sĩ bảo đừng bao giờ cưỡi nữa. Ông giải nghệ.</p><p>Mười sáu năm sau, ngày 19/8/2016 ở Rio, ông <b>58 tuổi</b>, cùng con ngựa Big Star nhảy qua mọi rào không chạm một thanh, và đứng lên bục cao nhất Olympic. </p></section><section><h2>Vẻ đẹp: nói chuyện bằng sức nặng</h2><p>Người và ngựa không có chung ngôn ngữ. Họ nói bằng <b>bắp chân, hông, hơi thở</b>. Con ngựa nặng nửa tấn nghe được cả lúc người trên lưng nhìn sang trái. </p></section><section><h2>Nhảy rào: quyết định ở bước cuối</h2><p>Ngựa phải giậm nhảy <b>đúng chỗ</b>. Gần quá thì chân trước quệt rào. Xa quá thì chân sau kéo rơi thanh.   </p></section><section><h2>Cách tính điểm phạt</h2><ul><li>Rơi một thanh: <b>4 điểm phạt</b>.</li><li>Ngựa dừng, không chịu nhảy: <b>4 điểm</b>. Lần thứ hai: <b>bị loại</b>.</li><li>Ngã: bị loại.</li><li>Quá giờ: mỗi giây <b>1 điểm</b>.</li></ul><p>Ít điểm phạt nhất thì thắng.  </p></section><section><h2>Bốn dáng đi, bốn nhịp</h2><ul><li><b>Đi bước</b>: cộp, cộp, cộp, cộp. Bốn nhịp đều. </li><li><b>Nước kiệu</b>: hai nhịp, nảy lên nảy xuống. </li><li><b>Phi nước ngắn</b>: ba nhịp rồi nghỉ, như ngựa gỗ. </li><li><b>Phi nước đại</b>: bốn nhịp dồn dập. </li></ul></section><section><h2>Người cưỡi làm gì trên đó</h2><p>Không phải ngồi cho ngựa chở. Người cưỡi giữ thăng bằng bằng <b>đùi và lưng</b>, không bám vào dây cương. Gót chân hạ xuống, mắt nhìn tới chỗ muốn đi. </p></section><section><h2>Hiểu con ngựa</h2><ul><li>Tiếp cận từ <b>vai</b>, nói khẽ trước khi chạm.</li><li><b>Không đứng sau lưng</b> ngựa, cũng đừng cúi chui qua bụng nó.</li><li>Tai cụp ra sau là đang bực. Tai hướng tới là đang chú ý.</li><li>Cho ăn thì xòe phẳng bàn tay.</li></ul><p> </p></section><section><h2>Muốn thử thì thử thế nào</h2><ul><li><b>Mũ cưỡi ngựa</b> đúng chuẩn, cài quai. Mũ bảo hiểm xe máy không thay được.</li><li>Giày có gót nhỏ để chân không lọt qua bàn đạp.</li><li>Buổi đầu: có người dắt, chỉ đi bước.</li><li>Đừng quấn dây cương vào tay.</li></ul><p> </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Dây cương</b>: nói chuyện với miệng ngựa.</li><li><b>Bàn đạp</b>: chỗ để chân.</li><li><b>Rào đôi</b>: hai rào sát nhau, phải bay qua cả hai.</li><li><b>Điểm phạt</b>: càng ít càng tốt.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh ở <b>Đức, Anh, Pháp, Hà Lan, Thụy Điển, Bỉ, Mỹ</b>. Ở Mông Cổ, Kazakhstan, ngựa là đời sống hằng ngày.</p><p>Ở <b>Việt Nam</b>, nổi tiếng nhất là đua ngựa Bắc Hà (Lào Cai): nông dân cưỡi ngựa thồ, không yên, không bàn đạp. Tháng 8/2025, cuộc thi cưỡi ngựa băng đồng đầu tiên diễn ra ở Madagui, Lâm Đồng.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Chung kết World Cup nhảy rào và biểu diễn</td><td>22–28/3/2027</td><td>Gothenburg, Thụy Điển</td><td>nền tảng trực tuyến của FEI; đoạn hay trên YouTube</td></tr><tr><td>Badminton Horse Trials</td><td>5–9/5/2027</td><td>Anh</td><td>nền tảng trực tuyến của ban tổ chức</td></tr><tr><td>CHIO Aachen</td><td>25/6–4/7/2027</td><td>Đức</td><td>đài Đức; nền tảng trực tuyến quốc tế</td></tr><tr><td>Đua ngựa Bắc Hà</td><td>thường tháng 6 và dịp 2/9</td><td>Bắc Hà, Lào Cai</td><td>đến xem trực tiếp; xem lịch của huyện trước khi đi</td></tr><tr><td>Olympic Los Angeles</td><td>tháng 7/2028</td><td>Mỹ</td><td>kênh YouTube “Olympics”; đài có bản quyền</td></tr></table></section><section><h2>Lời kết: trở lại Rio</h2><p>Trên bục, Skelton khóc. Ông giải nghệ lần nữa năm sau, cùng ngày với Big Star. Hai vận động viên chia tay khán giả trong cùng một buổi lễ. </p></section><div class="warn"><p><b>Khi có người ngã ngựa</b></p><ul><li>Giữ ngựa trước, cho người khác lại gần sau.</li><li>Đau cổ, đau lưng, tê tay chân: <b>không cho ngồi dậy</b>, không tháo mũ, gọi 115.</li><li>Đập đầu thì nghỉ ít nhất trong ngày, dù thấy bình thường. Nôn, lơ mơ, nhức đầu tăng: đi cấp cứu.</li><li>Bị ngựa cắn, đá rách da: rửa sạch, khám và hỏi về tiêm uốn ván.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="cuoi-ngua-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="truot-tuyet-cho-nguoi-moi.html"><b>Trượt tuyết: một phần trăm giây</b><span>Thể thao · mùa đông · cho người mới</span></a><a href="chay-cac-cu-ly-cho-nguoi-moi.html"><b>Chạy các cự ly: năm phần nghìn giây</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="marathon-cac-cu-ly-cho-nguoi-moi.html"><b>Marathon các cự ly: bức tường ở km 30</b><span>Thể thao · đường dài · cho người mới</span></a><a href="dua-mo-to-cho-nguoi-moi.html"><b>Đua mô tô: nghiêng để khỏi ngã</b><span>Thể thao · tốc độ · cho người mới</span></a><a href="dua-o-to-cho-nguoi-moi.html"><b>Đua ô tô: đường ngắn nhất không nhanh nhất</b><span>Thể thao · tốc độ · cho người mới</span></a><a href="dua-thuyen-buom-cho-nguoi-moi.html"><b>Đua thuyền buồm: đi ngược gió</b><span>Thể thao · gió và nước · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-chay-cho-nguoi-moi.html"><b>Bóng chày: thất bại bảy lần trong mười</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="pickleball-cho-nguoi-moi.html"><b>Pickleball: trò chơi của sự kiên nhẫn</b><span>Thể thao · đánh đôi · cho người mới</span></a></div>
+    <div class="src">
+      <p>Nguồn: FEI Jumping Rules 2026 (bảng lỗi) · <a href="https://en.wikipedia.org/wiki/Nick_Skelton" rel="noopener">Nick Skelton</a> và <a href="https://en.wikipedia.org/wiki/Equestrian_at_the_2016_Summer_Olympics_%E2%80%93_Individual_jumping" rel="noopener">nhảy rào cá nhân Rio 2016 (Wikipedia)</a> · Giải cưỡi ngựa băng đồng Madagui 8/2025: báo trong nước · Lịch 2027: FEI, xem lại trước ngày thi đấu.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/cuoi-ngua.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-cuoi-ngua.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

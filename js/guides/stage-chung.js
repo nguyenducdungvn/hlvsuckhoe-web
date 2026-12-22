@@ -1,6 +1,8 @@
-/* Phần dùng chung cho các sân minh họa SVG viết từ 22/12/2026 (tennis, khiêu vũ, nhảy cầu, dù lượn, lướt sóng).
+/* Phần dùng chung cho các sân minh họa SVG viết từ 22/12/2026 (tennis, khiêu vũ, nhảy cầu, dù lượn, lướt sóng và loạt 13 bài bản 3.4.0).
    var K = SanKhau({label, hint}) → hình vẽ trong khung 1060 × 900 (K.svg); bảng chữ HTML (K.board) nằm bên phải khi màn hình rộng,
-   tự chuyển xuống dưới hình khi hẹp. K.loop(fn(dt, now)) chạy theo thời gian thực; K.cue(fn) nhận nút ▶ trong bài. */
+   tự chuyển xuống dưới hình khi hẹp. K.loop(fn(dt, now)) chạy theo thời gian thực; K.cue(fn) nhận nút ▶ trong bài.
+   Từ bản 3.4.0: K.actor (chấm người chơi có chữ), K.arrow (mũi tên), K.movie (phim ngắn theo mốc thời gian, tốc độ K.speed)
+   và K.cueButtons() – nút ▶ trong bài có data-cue="x" sẽ bấm hộ nút công cụ có thuộc tính data-…="x". */
 window.SanKhau = function (o) {
   'use strict';
   var view = document.getElementById('view'), tools = document.getElementById('tools'), out = document.getElementById('readout');
@@ -31,6 +33,26 @@ window.SanKhau = function (o) {
   K.on = function (map) { tools.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; for (var k in map) if (b.hasAttribute(k)) { map[k](b.getAttribute(k), b); return; } }); };
   K.cue = function (fn) { document.addEventListener('guide:cue', function (e) { fn(e.detail); }); };
   K.click = function (sel) { var b = tools.querySelector(sel); if (b) b.click(); };
+  /* người chơi / vật thể: chấm tròn có chữ, .at(x, y) để đặt chỗ */
+  K.actor = function (p, color, label, r, dark) {
+    var g = K.el('g', {}, p); K.el('circle', { r: r || 17, fill: color, stroke: '#0f1a2c', 'stroke-width': 2.5 }, g);
+    if (label) { var t = K.txt(g, { y: 6, 'text-anchor': 'middle', style: 'font:700 ' + ((r || 17) < 15 ? 13 : 16) + 'px "Be Vietnam Pro",sans-serif;fill:' + (dark ? '#fff' : '#0f1a2c') }, label); g.label = t; }
+    g.at = function (x, y) { g.x = x; g.y = y; g.setAttribute('transform', 'translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ')'); return g; };
+    g.show = function (on) { g.style.display = on ? '' : 'none'; return g; };
+    return g.at(0, 0);
+  };
+  K.arrow = function (p, x1, y1, x2, y2, color, w, dash) {
+    var a = Math.atan2(y2 - y1, x2 - x1), h = 6 + (w || 4) * 2, g = K.el('g', { stroke: color || '#fde68a', 'stroke-width': w || 4, fill: 'none', 'stroke-linecap': 'round' }, p);
+    K.el('path', { d: 'M' + x1 + ' ' + y1 + 'L' + x2 + ' ' + y2, 'stroke-dasharray': dash || 'none' }, g);
+    K.el('path', { d: 'M' + (x2 - h * Math.cos(a - .5)) + ' ' + (y2 - h * Math.sin(a - .5)) + 'L' + x2 + ' ' + y2 + 'L' + (x2 - h * Math.cos(a + .5)) + ' ' + (y2 - h * Math.sin(a + .5)) }, g); return g;
+  };
+  /* phim ngắn: {T: giây, map: fn(x, y) → [px, py], paths: [[actor, [[t, x, y], …]], …], events: [[t, fn], …], tick: fn(t), done: fn} */
+  var mv = null, mt = 0, mi = 0, mloop = false; K.speed = 1;
+  function where(P, t) { var n = P.length; if (t <= P[0][0]) return [P[0][1], P[0][2]]; for (var i = 1; i < n; i++) if (t <= P[i][0]) { var a = P[i - 1], b = P[i], u = (t - a[0]) / Math.max(1e-6, b[0] - a[0]); return [a[1] + (b[1] - a[1]) * u, a[2] + (b[2] - a[2]) * u]; } return [P[n - 1][1], P[n - 1][2]]; }
+  function frame() { mv.paths.forEach(function (p) { var q = where(p[1], mt); if (mv.map) q = mv.map(q[0], q[1]); p[0].at(q[0], q[1]); }); if (mv.tick) mv.tick(mt); while (mv && mv.events && mi < mv.events.length && mv.events[mi][0] <= mt) { var f = mv.events[mi++][1]; f(); } }
+  K.stop = function () { mv = null; };
+  K.movie = function (m) { mv = m; m.paths = m.paths || []; mt = 0; mi = 0; frame(); if (!mloop) { mloop = true; K.loop(function (dt) { if (!mv) return; var m0 = mv; mt = Math.max(0, Math.min(mv.T, mt + dt * K.speed)); frame(); if (mv === m0 && mt >= m0.T) { mv = null; if (m0.done) m0.done(); } }); } };
+  K.cueButtons = function () { K.cue(function (c) { var L = tools.querySelectorAll('button'); for (var i = 0; i < L.length; i++) for (var j = 0; j < L[i].attributes.length; j++) { var a = L[i].attributes[j]; if (a.name.indexOf('data-') === 0 && a.value === c) { if (/^data-(layer|gel|bu)$/.test(a.name) && L[i].getAttribute('aria-pressed') === 'true') return; L[i].click(); return; } } }); };
   function layout() {
     K.narrow = view.clientWidth < 820; K.svg.classList.toggle('hep', K.narrow); K.board.classList.toggle('duoi', K.narrow);
     K.svg.setAttribute('viewBox', K.narrow ? '0 0 1060 900' : '0 0 1600 900'); view.style.aspectRatio = K.narrow ? '1060/900' : '';
