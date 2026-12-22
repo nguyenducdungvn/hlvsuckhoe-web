@@ -20,7 +20,7 @@ Từ bản 3.0.0, trang chủ là **tổ hợp thể thao – văn hoá**: bấm
 | Đường chạy – chạy, marathon, trước khi vào sân, NhịpKhỏe | `#duong-chay` | chay-cac-cu-ly, marathon-cac-cu-ly, khoi-dong-va-gian-co |
 | Nhà hát | `#nha-hat` | nhac-co-dien, dem-guitar, sang-tac + 20 bài hát |
 | Phòng tranh, Sân khấu múa, Du lịch | `#phong-tranh`, `#san-khau`, `#du-lich` | hoi-hoa, ba-le, mua-dan-gian, khieu-vu-the-thao |
-| Khu trò chơi, Ga ra công nghệ | `#khu-tro-choi`, `#ga-ra` | Kiểm Đếm 1–2, Phân kim, Invisible Flaw, fsd-v15 |
+| Khu trò chơi, Ga ra công nghệ | `#khu-tro-choi`, `#ga-ra` | Kiểm Đếm 1–2, Phân kim, fsd-v15 |
 
 - Địa chỉ cũ của bản 2.x (`#am-nhac`, `#goc-the-thao`…) tự mở đúng toà mới; các góc sức khoẻ cũ (`#thien`, `#goc-an-toan`…) mở thông báo "đã chuyển sang Gieo Mầm".
 - `nha-chung/` – bộ khung dùng chung ba nhà (dải ba nhà, tờ lịch + thời tiết, bộ đếm, tim + chia sẻ, cà phê, phòng toả ra, nút lên đầu trang).
@@ -63,7 +63,7 @@ Trang chủ dạng **"Căn phòng mỗi ngày"** (từ 2.0.0): một căn phòng
 - Ứng dụng Xưởng kính thiên văn: **https://thienvan.hlvsuckhoe.com/** (repo `xuong-kinh-thien-van`)
 - Ứng dụng Tôi & Gia Đình: https://giadinh.hlvsuckhoe.com/ (repo `giadinh`)
 - Phù thủy Phân kim: https://phankim.hlvsuckhoe.com/ (repo `phu-thuy-phan-kim`)
-- The Invisible Flaw: https://ndtvn.com/tro-choi/invisible-flaw/ (repo `ndtvn-web`; địa chỉ cũ hvflaw.hlvsuckhoe.com chuyển hướng sang đây)
+- The Invisible Flaw đã gỡ khỏi trang này (22/12/2026), chuyển hẳn sang ndtvn.com. Giữ bản ghi DNS `hvflaw` để địa chỉ cũ còn chuyển hướng.
 - Kiểm Đếm Ca Đêm: https://kiemdem.hlvsuckhoe.com/ (repo `kiem-dem-ca-dem`)
 - Kiểm Đếm Ca Đêm · Mùa 2: https://kiemdem2.hlvsuckhoe.com/ (repo `kiem-dem-mua-2`)
 - Liên hệ: nddzungx@gmail.com
