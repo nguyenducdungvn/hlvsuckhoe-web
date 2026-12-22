@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/nem-con.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ném còn: luật chơi, cách làm quả còn, cách ném lọt vòng, hội Lồng Tồng ở đâu | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Ném còn cho người mới: quả còn làm bằng gì, cột cao bao nhiêu, vòng rộng bao nhiêu, cách quay dây và buông tay, vì sao sai 3% là trượt, hội xuân để xem.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ném còn: cả làng ngửa cổ">
+<meta property="og:description" content="Trượt thì người ta đưa lại, bảo thử nữa đi.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/nem-con-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/nem-con-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ném còn: cả làng ngửa cổ">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/nem-con-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/nem-con-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-co">← Bãi cỏ</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Bãi cỏ · Cho người mới</span>
+    <h1>Ném còn: <em>cả làng ngửa cổ</em></h1>
+    <p class="dek">Một túi hạt giống có đuôi nhiều màu, một cái vòng trên ngọn cây mai, và một niềm tin rằng ai ném lọt thì cả bản được mùa. Bài này nói cách khâu, cách ném, và cách ngắm.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="nem-con-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Dưới cây còn</h2><p>Dưới trái: mặt vòng · Dưới phải: con số</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Ném</span><button type="button" data-nem="lotvong" aria-pressed="true">▶ Lọt vòng</button><button type="button" data-nem="quacao" aria-pressed="false">▶ Quá cao</button><button type="button" data-nem="quayday" aria-pressed="false" class="hot">▶ Quay dây</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-xem="mauquacon" aria-pressed="false">▶ Quả còn</button><button type="button" data-xem="giaoduyen" aria-pressed="false" class="hot">▶ Ném cho nhau</button><button type="button" data-act="hoilang" aria-pressed="false">▶ Cả hội</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Ném còn: quay dây, buông tay cho quả còn bay lọt qua vòng rộng 50 tới 70 cm trên cột cao từ 10 m; cho quả còn tới đỉnh đường bay đúng chỗ vòng. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: cả làng ngửa cổ</h2><p>Giữa cánh đồng vừa gặt có một cây mai cao chừng ba mươi mét. Trên ngọn là một cái vòng, dán giấy, đề chữ Nhật và chữ Nguyệt. Cả làng đứng dưới, ngửa cổ.</p></section><section><h2>Vẻ đẹp: một cái đuôi nhiều màu</h2><p>Quả còn bay có đuôi. Tua vải xanh, đỏ, vàng xòe ra, uốn một đường qua nền trời xám tháng Giêng. </p></section><section><h2>Luật chơi</h2><p>Ném quả còn <b>lọt qua vòng</b> trên ngọn cột. Ai lọt trước, người ấy có thưởng. </p></section><section><h2>Cách ném</h2><ol><li>Nắm giữa dây hoặc cuối dây.</li><li>Quay vài vòng bên hông.</li><li>Buông khi quả còn đang đi lên.</li></ol><p> </p></section><section><h2>Quả còn</h2><p>Một túi vải vuông nhồi hạt, một sợi dây, mấy chùm tua. </p></section><section><h2>Ngắm sao cho lọt</h2><p>Vòng dựng đứng. Quả còn phải <b>bay ngang qua</b>, không phải rơi từ trên xuống.</p></section><section><h2>Ném cho người, ném cho trời</h2><p>Có hai kiểu. Ném qua vòng để cầu mùa. Và <b>ném cho nhau</b>, trai một bên, gái một bên. </p></section><section><h2>Bắt đầu</h2><ul><li>Một quả còn: tự khâu, hoặc mua ở hội.</li><li>Một bãi trống, không dây điện.</li><li>Một cái vòng treo cao 3 mét, rồi nâng dần.</li></ul></section><section><h2>Thuật ngữ</h2><ul><li><b>Quả còn</b>: túi vải nhồi hạt, có dây. </li><li><b>Cây còn</b>: cột tre, mai có vòng ở ngọn.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Khắp vùng núi phía Bắc và miền tây Nghệ An, Thanh Hóa: người Thái, Tày, Nùng, Mường. Mùa chính là <b>tháng Giêng</b>.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Hội Lồng Tồng Ba Bể</td><td>mùng 9 và mùng 10 tháng Giêng (năm 2027 là 14 – 15/2)</td><td>khu vực hồ Ba Bể, Thái Nguyên</td><td>tới tận nơi</td></tr><tr><td>Lễ hội ném còn ba nước</td><td>hai năm một lần; kỳ 2027 tôi chưa thấy công bố</td><td>vùng biên Việt Nam, Lào, Trung Quốc</td><td>báo và đài các tỉnh</td></tr><tr><td>Hội xuân các xã vùng cao</td><td>sau Tết</td><td>Điện Biên, Sơn La, Lạng Sơn, Cao Bằng, Tuyên Quang, Nghệ An…</td><td>hỏi trước ngày với xã</td></tr></table></section><section><h2>Lời kết: quả thứ một trăm</h2><p>Trở lại cánh đồng. Cái vòng vẫn ở đó, chưa ai làm thủng tờ giấy.</p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Tránh xa dây điện, cây cao, đường xe chạy.</li><li>Không ai đứng dưới chân cột hay sau lưng người đang quay dây.</li><li>Nhồi hạt, đừng nhồi sỏi đá.</li><li>Cột phải do người có nghề dựng, chằng dây chắc; gió lớn thì hạ.</li><li>Khởi động vai trước khi ném.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="nem-con-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="bridge-cho-nguoi-moi.html"><b>Bridge: nói mà không được nói</b><span>Thể thao · khu trò chơi · cho người mới</span></a><a href="vuot-chuong-ngai-cho-nguoi-moi.html"><b>Vượt chướng ngại vật: hai người, một con số</b><span>Thể thao · sân điền kinh · cho người mới</span></a><a href="arnis-cho-nguoi-moi.html"><b>Arnis: hai cây gậy trò chuyện</b><span>Thể thao · võ đường · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Luật, ý nghĩa: <a href="https://luatminhkhue.vn/thuyet-minh-ve-quy-tac-luat-le-trong-tro-choi-nem-con.aspx" rel="noopener">Luật Minh Khuê</a> · Niềm tin ở hội Lồng Tồng: <a href="https://vnexpress.net/hoi-long-tong-que-toi-2950133.html" rel="noopener">VnExpress</a> · Thi khâu còn: <a href="https://en.thainguyen.gov.vn/touristm/a3bad86e320af195d66640edc031f81c-250145" rel="noopener">Thái Nguyên</a> · Lễ hội ba nước: <a href="https://vietnamnews.vn/life-style/1731684/festival-of-con-throwing-highlights-cross-border-solidarity-and-culture.html" rel="noopener">Việt Nam News</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/nem-con.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-nem-con.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
