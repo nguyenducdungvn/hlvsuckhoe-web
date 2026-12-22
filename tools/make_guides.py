@@ -13,7 +13,12 @@ def b(attr, val, txt, on=False, cls=''):
 def row(lab, inner):
     return f'<div class="row"><span class="lab">{lab}</span>{inner}</div>'
 
-SPORT_MORE = [('cau-long-cho-nguoi-moi', 'Cầu lông: quả cầu biết phanh', 'Thể thao · vợt · cho người mới'),
+SPORT_MORE = [('tennis-cho-nguoi-moi', 'Tennis: trận đấu không có đồng hồ', 'Thể thao · vợt · cho người mới'),
+              ('luot-song-cho-nguoi-moi', 'Lướt sóng: chờ, chèo, đứng dậy', 'Thể thao · biển · cho người mới'),
+              ('nhay-cau-cho-nguoi-moi', 'Nhảy cầu: một giây rưỡi trên không', 'Thể thao · dưới nước · cho người mới'),
+              ('du-luon-cho-nguoi-moi', 'Dù lượn: bay mà không có động cơ', 'Thể thao · trên không · cho người mới'),
+              ('khieu-vu-the-thao-cho-nguoi-moi', 'Khiêu vũ thể thao: mười điệu, một nhịp thở', 'Thể thao · khiêu vũ · cho người mới'),
+              ('cau-long-cho-nguoi-moi', 'Cầu lông: quả cầu biết phanh', 'Thể thao · vợt · cho người mới'),
               ('bong-chay-cho-nguoi-moi', 'Bóng chày: thất bại bảy lần trong mười', 'Thể thao · đồng đội · cho người mới'),
               ('pickleball-cho-nguoi-moi', 'Pickleball: trò chơi của sự kiên nhẫn', 'Thể thao · đánh đôi · cho người mới'),
               ('bong-chuyen-cho-nguoi-moi', 'Bóng chuyền: ba chạm và một vòng xoay', 'Thể thao · đồng đội · cho người mới'),
@@ -43,6 +48,84 @@ DRIVE_MORE = [('no-khi-gas-va-no-binh-gas', 'Nổ khí gas hay nổ bình gas?',
               ('vong-xoan-ulam-so-nguyen-to', 'Vòng xoắn Ulam: khi con mắt gặp số nguyên tố', 'Khoa học · toán học')]
 
 PAGES = [
+ dict(slug='tennis-cho-nguoi-moi', date='22/12/2026', data='tennis', stage='stage-tennis.js', pre='stage-chung.js', three=False, back='#nha-thi-dau', backtxt='← Nhà thi đấu',
+  title='Tennis cho người mới: trận đấu không có đồng hồ | HLV Sức Khỏe',
+  desc='Tennis cho người chưa biết gì: 15 – 30 – 40, đều và lợi thế, tie-break; sân đơn và sân đôi; giao bóng hai cơ hội; xoáy lên, cắt, lob; cỏ, sân cứng, đất nện; phòng khuỷu tay quần vợt. Tự đánh điểm 70 – 68 của Isner và Mahut. Tennis phổ biến ở đâu, giải nào để xem.',
+  ogt='Tennis: trận đấu không có đồng hồ', ogd='Tự giao bóng, tập đọc điểm 15 – 30 – 40, so bóng xoáy với bóng phẳng và ba mặt sân trên sân minh họa.',
+  kicker='Thể thao · Vợt · Cho người mới', h1='Tennis: trận đấu <em>không có đồng hồ</em>',
+  dek='Năm 2010, một trận vòng một Wimbledon kéo dài ba ngày và làm chết cả bảng điểm. Bài này cho bạn tự giao bóng, tự bấm điểm 15 – 30 – 40, xem vì sao bóng xoáy lại rơi vào trong sân, và vì sao cùng một cú đánh mà trên cỏ khác trên đất nện.',
+  read='Đọc và thử 6–12 phút', stitle='Sân tennis · 23,77 × 8,23 m (đơn)', ssub='Nhìn từ trên cao và nhìn ngang · người và bóng phóng to · đường bay tính theo lực cản và lực xoáy (minh họa)',
+  tools=row('Giao bóng', b('data-scen','giao','▶ Giao một',True,'hot')+b('data-scen','xoay','▶ Giao hai, xoáy')+b('data-scen','let','▶ Quệt lưới (let)',cls='hot')+b('data-scen','chan','▶ Lỗi chân',cls='hot')+b('data-scen','kep','▶ Giao hỏng',cls='hot'))
+       +row('Cú đánh', b('data-scen','top','▶ Xoáy lên')+b('data-scen','phang','▶ Bỏ xoáy',cls='hot')+b('data-scen','cat','▶ Cắt')+b('data-scen','lob','▶ Lob'))
+       +row('Trong – ngoài', b('data-scen','vach','▶ Bóng chạm vạch',cls='hot')+b('data-scen','hanh','▶ Rơi vào hành lang',cls='hot')+b('data-mode','don','Đánh đơn',True)+b('data-mode','doi','Đánh đôi'))
+       +row('Mặt sân', b('data-surf','co','Cỏ')+b('data-surf','cung','Sân cứng',True)+b('data-surf','dat','Đất nện'))
+       +row('Đọc điểm', '<button type="button" data-pt="0">Bên A (bạn) thắng điểm</button><button type="button" data-pt="1">Bên B thắng điểm</button><button type="button" data-pt="g0">A thắng cả game</button><button type="button" data-pt="g1">B thắng cả game</button><button type="button" data-pt="new">Trận mới</button>')
+       +row('Set cuối', '<button type="button" data-pt="66">Vào set cuối 6 – 6</button><button type="button" class="hot" data-pt="im">Isner – Mahut 69 – 68</button>'+b('data-rule','nay','Luật từ 2022',True)+b('data-rule','cu','Luật Wimbledon 2010'))
+       +row('Lớp đo', '<button type="button" data-layer="do" aria-pressed="false">📏 Độ cao và tốc độ</button><button type="button" data-layer="ten" aria-pressed="false">Tên các vạch</button>')
+       +row('Xem', b('data-act','play','▶ Chạy lại',False,'hot')+b('data-spd','1','1×',True)+b('data-spd','0.25','¼×')),
+  noscript='Tennis: sân 23,77 m dài, rộng 8,23 m (đơn) hoặc 10,97 m (đôi); lưới 0,914 m ở giữa. Điểm 15 – 30 – 40, đều thì phải hơn hai điểm; 6 game hơn 2 là một set, 6 – 6 thì đánh tie-break 7 điểm. Giao chéo sân, có hai quả. Bóng chạm vạch là trong. Bật JavaScript để dùng sân minh họa.',
+  src='Nguồn: <a href="https://world.tennis/media/7221/2026-rules-of-tennis-english.pdf" rel="noopener">ITF Rules of Tennis 2026</a> (sân, lưới, bóng, giao bóng, tie-break, thời gian nghỉ) · <a href="https://en.wikipedia.org/wiki/Isner%E2%80%93Mahut_match_at_the_2010_Wimbledon_Championships" rel="noopener">Trận Isner – Mahut 2010 (Wikipedia)</a> · ITF Global Tennis Report 2024 (106 triệu người chơi) · Chấn thương: Pluim và cộng sự, British Journal of Sports Medicine 2006 (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2577485/" rel="noopener">PMC2577485</a>) · Sống lâu: Schnohr và cộng sự, Copenhagen City Heart Study, Mayo Clinic Proceedings 2018 (nghiên cứu quan sát) · Giải ở Phan Thiết 2026: Tuổi Trẻ · Lịch 2027 theo các ban tổ chức, xem lại trước ngày thi đấu. Đường bay, hệ số nảy và lực xoáy trong sân minh họa là mô hình đơn giản hóa.',
+  more=SPORT_MORE),
+ dict(slug='khieu-vu-the-thao-cho-nguoi-moi', date='22/12/2026', data='khieu-vu', stage='stage-khieu-vu.js', pre='stage-chung.js', three=False, back='#san-khau', backtxt='← Sân khấu múa',
+  title='Khiêu vũ thể thao cho người mới: mười điệu, một nhịp thở | HLV Sức Khỏe',
+  desc='Khiêu vũ thể thao cho người chưa biết gì: năm điệu Standard, năm điệu Latin; nghe nhịp và đếm chậm – nhanh; bước hộp waltz; giám khảo xếp hạng theo đa số; nhịp tim khi thi đấu. Tự nghe tiếng trống và xem hai bàn chân trên sàn minh họa. Phổ biến ở đâu, giải nào để xem.',
+  ogt='Khiêu vũ thể thao: mười điệu, một nhịp thở', ogd='Nghe nhịp mười điệu, xem bàn chân đặt vào phách nào, thử bước trễ nửa phách và tự đổi phiếu của giám khảo.',
+  kicker='Thể thao · Khiêu vũ · Cho người mới', h1='Khiêu vũ thể thao: mười điệu, <em>một nhịp thở</em>',
+  dek='Năm 1816, tờ The Times gọi waltz là điệu nhảy khiếm nhã. Hai thế kỷ sau, cái ôm ấy được giám khảo chấm hạng và tim người nhảy đập 170 lần một phút. Bài này cho bạn nghe nhịp mười điệu, xem bàn chân rơi vào phách nào, và tự làm giám khảo.',
+  read='Nghe và thử 6–12 phút', stitle='Sàn nhảy · bàn chân và phách nhạc', ssub='Bước cơ bản rút gọn, nhìn từ trên xuống · tiếng trống do trình duyệt tự tạo, không dùng bản nhạc nào',
+  tools=row('Standard', b('data-d','waltz','Waltz',True)+b('data-d','tango','Tango')+b('data-d','vien','Waltz Vienna')+b('data-d','fox','Slow foxtrot')+b('data-d','quick','Quickstep'))
+       +row('Latin', b('data-d','samba','Samba')+b('data-d','cha','Cha-cha-cha')+b('data-d','rumba','Rumba')+b('data-d','paso','Paso doble')+b('data-d','jive','Jive'))
+       +row('Nhịp', b('data-act','play','▶ Nhảy',False,'hot')+b('data-late','0','Đúng nhịp',True)+b('data-late','1','Bước trễ nửa phách',cls='hot')+'<button type="button" data-snd="1" aria-pressed="true">🔊 Tiếng trống</button>'+b('data-spd','1','1×',True)+b('data-spd','0.5','½×'))
+       +row('Chấm', b('data-how','da','Theo đa số',True)+b('data-how','tb','Cộng tổng hạng')+'<button type="button" class="hot" data-flip="1" aria-pressed="false">Giám khảo d đổi phiếu</button>'),
+  noscript='Khiêu vũ thể thao có mười điệu: Standard gồm waltz, tango, waltz Vienna, slow foxtrot, quickstep; Latin gồm samba, cha-cha-cha, rumba, paso doble, jive. Chung kết xếp hạng theo đa số giám khảo. Bật JavaScript để nghe nhịp và xem bước chân.',
+  src='Nguồn: WDSF Competition Rules (nhịp độ mười điệu, thời lượng bài, hệ chấm AJS 4 thành phần, Skating System) · The Times 1816 về waltz: <a href="https://www.merriam-webster.com/wordplay/your-grandparents-dirty-dancing-banned-dances-from-history" rel="noopener">Merriam-Webster</a> dẫn lại · Thể lực: Beck, Redding, Wyon, Frontiers in Psychology 2015 (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4422004/" rel="noopener">PMC4422004</a>) · Lịch sử và lịch Blackpool Dance Festival (ban tổ chức) · SEA Games 31, giải vô địch châu Á 7/2026 tại Long Hải (Báo Văn Hóa) · Lịch 2027 theo WDSF, xem lại trước ngày thi đấu. Bước chân trong minh họa là bản rút gọn để nghe nhịp, không thay cho thầy dạy.',
+  more=ART_MORE[3:5]+SPORT_MORE[:5]),
+ dict(slug='nhay-cau-cho-nguoi-moi', date='22/12/2026', data='nhay-cau', stage='stage-nhay-cau.js', pre='stage-chung.js', three=False, back='#be-boi', backtxt='← Bể bơi',
+  title='Nhảy cầu cho người mới: một giây rưỡi trên không | HLV Sức Khỏe',
+  desc='Nhảy cầu cho người chưa biết gì: cầu cứng 10 m, cầu mềm 3 m; đọc mã 407C; vì sao co người thì quay nhanh; bảy giám khảo bỏ bốn phiếu, nhân độ khó; vào nước không bắn. Xem năm lượt 466,20 điểm của Quan Hongchan. An toàn: vì sao không lao đầu xuống nước lạ.',
+  ogt='Nhảy cầu: một giây rưỡi trên không', ogd='Chọn động tác, mở người sớm hay muộn, xem nước bắn và bảy phiếu điểm đổi theo.',
+  kicker='Thể thao · Dưới nước · Cho người mới', h1='Nhảy cầu: <em>một giây rưỡi</em> trên không',
+  dek='Năm 2021, một cô bé 14 tuổi nhảy từ độ cao ba tầng nhà, và mặt nước gần như không gợn. Bài này cho bạn chọn động tác, tự quyết lúc mở người, xem nước bắn cao bao nhiêu và bảy giám khảo chấm ra sao.',
+  read='Đọc và thử 6–12 phút', stitle='Hố nhảy · cầu 10 m và 3 m', ssub='Nhìn ngang, chiều cao đúng tỉ lệ · người phóng to 1,5 lần · điểm mô phỏng, riêng năm lượt của Quan là điểm thật',
+  tools=row('Cầu mềm 3 m', b('data-dive','103B','103B lao trước',True)+b('data-dive','205B','205B lộn sau')+b('data-dive','301B','301B lao ngược'))
+       +row('Cầu cứng 10 m', b('data-dive','107B','107B lao trước')+b('data-dive','207C','207C lộn sau')+b('data-dive','407C','407C lao trong')+b('data-dive','5253B','5253B có xoắn')+b('data-dive','6243D','6243D trồng chuối'))
+       +row('Mở người', b('data-open','som','▶ Quá sớm',cls='hot')+b('data-open','dung','▶ Đúng lúc',True,'hot')+b('data-open','muon','▶ Quá muộn',cls='hot'))
+       +row('Tokyo 2020', '<button type="button" class="hot" data-act="quan">▶ Năm lượt của Quan Hongchan</button>')
+       +row('Lớp đo', '<button type="button" data-layer="do" aria-pressed="false">📏 Thời gian và tốc độ</button>')
+       +row('Xem', b('data-act','play','▶ Nhảy lại',False,'hot')+b('data-spd','1','1×',True)+b('data-spd','0.25','¼×')),
+  noscript='Nhảy cầu: cầu cứng 10 m và cầu mềm 3 m. Bảy giám khảo cho 0–10, bỏ hai điểm cao nhất và hai điểm thấp nhất, cộng ba điểm còn lại rồi nhân độ khó. Co người thì quay nhanh, duỗi ra thì quay chậm. Không lao đầu xuống chỗ nước không biết độ sâu. Bật JavaScript để dùng minh họa.',
+  src='Nguồn: World Aquatics Diving Rules (nhóm động tác, công thức độ khó, chấm điểm; bản đăng ở Swiss Aquatics) · Chung kết cầu 10 m nữ Tokyo 5/8/2021: kết quả chính thức và <a href="https://en.wikipedia.org/wiki/Quan_Hongchan" rel="noopener">Quan Hongchan (Wikipedia)</a> · Độ khó ở cầu 3 m: <a href="https://www.omegatiming.com/File/0001190101020701FFFFFFFFFFFFFF01.pdf" rel="noopener">bảng kết quả Omega Timing 2019</a> · Lực va chạm khi vào nước: nghiên cứu 2022 (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9328685/" rel="noopener">PMC9328685</a>) · Lịch 2027: World Aquatics, xem lại trước ngày thi đấu. Hoạt hình là hình tự dựng, chỉ minh họa động tác.',
+  more=SPORT_MORE),
+ dict(slug='du-luon-cho-nguoi-moi', date='22/12/2026', data='du-luon', stage='stage-du-luon.js', pre='stage-chung.js', three=False, back='#nui-bien', backtxt='← Núi và biển',
+  title='Dù lượn cho người mới: bay mà không có động cơ | HLV Sức Khỏe',
+  desc='Dù lượn cho người chưa biết gì: dù bay bằng gì, cột khí nóng và sườn đón gió, tay phanh, gió 5,5 m/s, cụp cánh và dù phụ, quy định bay ở Việt Nam, câu cần hỏi trước khi bay đôi ở Khau Phạ. Tự lái một chuyến bay minh họa. Phổ biến ở đâu, giải nào để xem.',
+  ogt='Dù lượn: bay mà không có động cơ', ogd='Đổi gió, đổi tay phanh, vào cột khí nóng, xem cụp cánh khi cao và khi sát đất trên mặt cắt sườn núi.',
+  kicker='Thể thao · Trên không · Cho người mới', h1='Dù lượn: bay mà <em>không có động cơ</em>',
+  dek='Năm 2007, một phi công bị mây dông hút lên cao hơn đỉnh Everest và sống sót. Bài này cho bạn cất cánh từ sườn núi, tự đổi gió và tay phanh, tìm cột khí nóng, và thấy vì sao với dù lượn, cao lại là an toàn.',
+  read='Đọc và thử 6–12 phút', stitle='Sườn núi nhìn ngang · bãi cất cánh và bãi đáp', ssub='Địa hình tự dựng · dù phóng to · thời gian chạy nhanh khoảng 20 lần · con số là của một cánh phổ thông giả định',
+  tools=row('Chuyến bay', b('data-scen','thang','▶ Bay về bãi',True,'hot')+b('data-scen','nhiet','▶ Cột khí nóng')+b('data-scen','suon','▶ Sườn đón gió'))
+       +row('Được – mất', b('data-scen','cup1','▶ Cụp cánh khi cao',cls='hot')+b('data-scen','cup2','▶ Cụp cánh sát đất',cls='hot')+b('data-scen','dong','▶ Vào mây dông 2007',cls='hot'))
+       +row('Gió ngược', b('data-wind','0','Lặng gió',True)+b('data-wind','3','3 m/s')+b('data-wind','5.5','5,5 m/s')+b('data-wind','11','11 m/s',cls='hot'))
+       +row('Tay điều khiển', b('data-ctl','tha','Thả tay',True)+b('data-ctl','vua','Phanh nhẹ')+b('data-ctl','sau','Phanh sâu')+b('data-ctl','ga','Đạp tăng tốc')+b('data-ctl','qua','Kéo quá tay',cls='hot'))
+       +row('Xem', b('data-act','play','▶ Bay lại',False,'hot')),
+  noscript='Dù lượn là cánh vải không động cơ: luôn rơi khoảng 1 m/s so với không khí, đi được khoảng 9 m cho mỗi mét rơi. Lên cao nhờ cột khí nóng và gió hất sườn núi. Ở Việt Nam, dù EN A, B chỉ cất cánh khi gió 0–5,5 m/s và phải có dù phụ. Bật JavaScript để bay thử.',
+  src='Nguồn: Thông tư 06/2018/TT-BVHTTDL (điều kiện điểm bay, trang thiết bị, giới hạn gió) – Thư Viện Pháp Luật · Chuyện Ewa Wiśnierska 2007: <a href="https://en.wikipedia.org/wiki/Ewa_Wi%C5%9Bnierska" rel="noopener">Wikipedia</a> (các nguồn ghi 9.946 đến khoảng 10.050 m) · Chấn thương: 283 ca ở Đức (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1478830/" rel="noopener">PMC1478830</a>) · Kỷ lục 609,9 km: Guinness World Records · Hạng EN: Flybubble · Festival Bay trên mùa vàng 2026: Báo Văn Hóa · Lịch 2027: FAI, Red Bull X-Alps, xem lại trước ngày thi đấu. Quy định có thể thay đổi; bài này không thay cho khóa học có huấn luyện viên.',
+  more=SPORT_MORE),
+ dict(slug='luot-song-cho-nguoi-moi', date='22/12/2026', data='luot-song', stage='stage-luot-song.js', pre='stage-chung.js', three=False, back='#nui-bien', backtxt='← Núi và biển',
+  title='Lướt sóng cho người mới: chờ, chèo, đứng dậy | HLV Sức Khỏe',
+  desc='Lướt sóng cho người chưa biết gì: vì sao sóng vỡ, sóng bọt trắng cho buổi đầu, lúc nào đứng dậy, ván nào cho người mới, luật một sóng một người, cách chấm hai sóng tốt nhất, và cách thoát dòng chảy xa bờ. Mùa sóng Việt Nam, giải nào để xem.',
+  ogt='Lướt sóng: chờ, chèo, đứng dậy', ogd='Đổi đáy biển để xem sóng vỡ khác đi, đứng dậy sớm hay muộn, và tập thoát dòng chảy xa bờ.',
+  kicker='Thể thao · Biển · Cho người mới', h1='Lướt sóng: chờ, chèo, <em>đứng dậy</em>',
+  dek='Tấm ảnh Gabriel Medina đứng trên không ở Tahiti năm 2024 đẹp tới mức khó tin. Bài này nói về mấy giây trước đó: sóng vỡ vì đâu, đứng dậy lúc nào, ai được quyền đi, và làm gì khi dòng nước kéo bạn ra xa.',
+  read='Đọc và thử 6–12 phút', stitle='Bãi biển · nhìn ngang và nhìn từ trên', ssub='Mặt cắt phóng đại chiều cao · sóng vỡ theo quy tắc độ sâu ≈ 1,3 × chiều cao · điểm là ví dụ',
+  tools=row('Bắt sóng', b('data-scen','dung','▶ Đứng dậy đúng lúc',True,'hot')+b('data-scen','xa','▶ Ở quá xa',cls='hot')+b('data-scen','muon','▶ Đứng dậy muộn',cls='hot')+b('data-scen','bot','▶ Sóng bọt trắng'))
+       +row('Đáy biển', b('data-bot','thoai','Cát thoải',True)+b('data-bot','ran','Rạn đá')+b('data-bot','doc','Bờ dốc',cls='hot'))
+       +row('Sóng cao', b('data-h','0.6','0,6 m')+b('data-h','1.2','1,2 m',True)+b('data-h','1.8','1,8 m'))
+       +row('Nhìn từ trên', b('data-top','uutien','Ai được đi?',True)+b('data-top','chen','▶ Chen sóng',cls='hot')+b('data-top','nguoc','▶ Bơi ngược dòng',cls='hot')+b('data-top','ngang','▶ Bơi song song bờ')+b('data-top','noi','▶ Nổi và gọi'))
+       +row('Chấm điểm', '<button type="button" data-pt="add">Bắt thêm sóng</button><button type="button" class="hot" data-pt="pen">Phạt chen sóng</button><button type="button" data-pt="new">Lượt mới</button>'),
+  noscript='Lướt sóng: sóng vỡ khi độ sâu còn khoảng 1,3 lần chiều cao sóng. Người mới tập với sóng bọt trắng ở chỗ nước ngang bụng, ván dài mềm, có dây chân. Người gần đỉnh sóng nhất được đi. Gặp dòng chảy xa bờ: đừng bơi ngược, bơi song song với bờ hoặc nổi và gọi. Bật JavaScript để dùng minh họa.',
+  src='Nguồn: Con sóng 9,90 và ảnh của Jérôme Brouillet: NPR, Olympics.com · Cách chấm và phạt cản trở: Olympics.com, ISA, Surfertoday · Dòng chảy xa bờ: <a href="https://www.weather.gov/safety/ripcurrent" rel="noopener">US National Weather Service / NOAA</a> · Sóng vỡ: Roger Williams University Pressbooks (Introduction to Oceanography), Marinespecies.org · Chấn thương: Nathanson và cộng sự 2002 · Mùa sóng Việt Nam: vietnamtourism.com, Nhân Dân · Lịch 2027: WSL (theo Carve Magazine), ISA, xem lại trước ngày thi đấu. Hình sóng và điểm số trong minh họa tự dựng.',
+  more=SPORT_MORE),
  dict(slug='pickleball-cho-nguoi-moi', date='10/12/2026', data='pickleball', stage='stage-pickleball.js', three=False, back='#nha-thi-dau', backtxt='← Nhà thi đấu',
   title='Pickleball cho người mới: trò chơi của sự kiên nhẫn | HLV Sức Khỏe',
   desc='Pickleball cho người chưa biết gì: sân, vợt, bóng; giao bóng và cách đọc điểm “0 – 0 – 2”; luật hai lần nảy và vùng bếp tự thử trên sân minh họa; bỏ nhỏ, đánh mạnh, cú thả thứ ba; chơi lâu dài không chấn thương. Năm góc nhìn, ba tầng nội dung.',

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/du-luon.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dù lượn cho người mới: bay mà không có động cơ | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Dù lượn cho người chưa biết gì: dù bay bằng gì, cột khí nóng và sườn đón gió, tay phanh, gió 5,5 m/s, cụp cánh và dù phụ, quy định bay ở Việt Nam, câu cần hỏi trước khi bay đôi ở Khau Phạ. Tự lái một chuyến bay minh họa. Phổ biến ở đâu, giải nào để xem.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Dù lượn: bay mà không có động cơ">
+<meta property="og:description" content="Đổi gió, đổi tay phanh, vào cột khí nóng, xem cụp cánh khi cao và khi sát đất trên mặt cắt sườn núi.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/du-luon-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/du-luon-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dù lượn: bay mà không có động cơ">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/du-luon-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/du-luon-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nui-bien">← Núi và biển</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Trên không · Cho người mới</span>
+    <h1>Dù lượn: bay mà <em>không có động cơ</em></h1>
+    <p class="dek">Năm 2007, một phi công bị mây dông hút lên cao hơn đỉnh Everest và sống sót. Bài này cho bạn cất cánh từ sườn núi, tự đổi gió và tay phanh, tìm cột khí nóng, và thấy vì sao với dù lượn, cao lại là an toàn.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="du-luon-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Sườn núi nhìn ngang · bãi cất cánh và bãi đáp</h2><p>Địa hình tự dựng · dù phóng to · thời gian chạy nhanh khoảng 20 lần · con số là của một cánh phổ thông giả định</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Chuyến bay</span><button type="button" data-scen="thang" aria-pressed="true" class="hot">▶ Bay về bãi</button><button type="button" data-scen="nhiet" aria-pressed="false">▶ Cột khí nóng</button><button type="button" data-scen="suon" aria-pressed="false">▶ Sườn đón gió</button></div><div class="row"><span class="lab">Được – mất</span><button type="button" data-scen="cup1" aria-pressed="false" class="hot">▶ Cụp cánh khi cao</button><button type="button" data-scen="cup2" aria-pressed="false" class="hot">▶ Cụp cánh sát đất</button><button type="button" data-scen="dong" aria-pressed="false" class="hot">▶ Vào mây dông 2007</button></div><div class="row"><span class="lab">Gió ngược</span><button type="button" data-wind="0" aria-pressed="true">Lặng gió</button><button type="button" data-wind="3" aria-pressed="false">3 m/s</button><button type="button" data-wind="5.5" aria-pressed="false">5,5 m/s</button><button type="button" data-wind="11" aria-pressed="false" class="hot">11 m/s</button></div><div class="row"><span class="lab">Tay điều khiển</span><button type="button" data-ctl="tha" aria-pressed="true">Thả tay</button><button type="button" data-ctl="vua" aria-pressed="false">Phanh nhẹ</button><button type="button" data-ctl="sau" aria-pressed="false">Phanh sâu</button><button type="button" data-ctl="ga" aria-pressed="false">Đạp tăng tốc</button><button type="button" data-ctl="qua" aria-pressed="false" class="hot">Kéo quá tay</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="play" aria-pressed="false" class="hot">▶ Bay lại</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Dù lượn là cánh vải không động cơ: luôn rơi khoảng 1 m/s so với không khí, đi được khoảng 9 m cho mỗi mét rơi. Lên cao nhờ cột khí nóng và gió hất sườn núi. Ở Việt Nam, dù EN A, B chỉ cất cánh khi gió 0–5,5 m/s và phải có dù phụ. Bật JavaScript để bay thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: gần 10.000 mét, không oxy</h2><p>Ngày 14/2/2007, ở Manilla, nước Úc, Ewa Wiśnierska đang bay tập trước giải vô địch thế giới. Hai đám mây dông nhập lại, và hút chị lên. Lên mãi, tới khoảng <b>9.946 m</b>, cao hơn đỉnh Everest. Chị ngất đi. Băng phủ kín người và cánh dù.</p><p>Hơn nửa giờ sau chị tỉnh, tự lái dù đáp xuống, cách chỗ cất cánh khoảng 60 km. Người bay cùng ngày, anh He Zhongpin, không về được. </p></section><section><h2>Vẻ đẹp: ngồi trên ghế giữa trời</h2><p>Bạn chạy vài bước xuống dốc, chân hẫng, và mặt đất từ từ lùi xa. Không tiếng máy. Chỉ có gió, và đôi khi có một con chim ưng bay vòng cùng một cột khí với bạn.</p><p>Ở Mù Cang Chải tháng Chín, bên dưới là ruộng bậc thang vàng. </p></section><section><h2>Rủi ro thật, nói thẳng</h2><p>Dù lượn là môn <b>nguy hiểm</b>, và bớt nguy hiểm đi nhiều nếu làm đúng. Phần lớn tai nạn xảy ra lúc <b>cất cánh và hạ cánh</b>, không phải lúc bay cao.</p><ul><li>Muốn thử: bay đôi với phi công có bằng, ở điểm bay được phép.</li><li>Hỏi bốn câu: bằng của phi công, dù phụ, bảo hiểm, gió hôm nay mấy m/s.</li><li>Mang giày cao cổ, mũ bảo hiểm; làm đúng lời phi công, nhất là chữ “chạy!”.</li><li>Phi công nói hôm nay không bay: cảm ơn và về.</li></ul></section><section><h2>Dù bay bằng gì?</h2><p>Dù lượn <b>không phải dù nhảy</b>. Dù nhảy dùng để rơi chậm từ máy bay. Dù lượn là một cái cánh bằng vải, có những ô hứng gió phồng lên, và nó bay tới trước như máy bay giấy.</p><p>Nó luôn rơi từ từ so với không khí. Lặng gió, mỗi mét rơi đi được khoảng 9 m. </p></section><section><h2>Gió quyết định hôm nay bay hay không</h2><p>Dù bay khoảng 38 km/h so với không khí. Gió ngược 40 km/h thì nhìn từ dưới đất, dù <b>bay lùi</b>.   </p><p>Ở Việt Nam, dù loại phổ thông chỉ được cất cánh khi gió từ 0 đến <b>5,5 m/s</b> (khoảng 20 km/h). Gió mạnh hơn thì ngồi uống trà, nói chuyện.</p></section><section><h2>Cụp cánh: chuyện ai cũng hỏi</h2><p>Khí rối có thể làm một bên cánh xẹp xuống. Nghe đáng sợ, nhưng trên dù cho người mới, nó <b>thường tự phồng lại</b> sau vài giây. </p><p>Điều quyết định là <b>độ cao</b>. Cùng cú cụp đó mà sát đất thì không kịp. </p></section><section><h2>Lái bằng hai tay</h2><p>Mỗi tay cầm một dây phanh. Kéo bên nào rẽ bên đó. Kéo cả hai thì chậm lại. Thả ra thì nhanh lên.   </p><p>Kéo quá tay thì cánh <b>ngừng bay</b> và rơi. Đó là điều đầu tiên thầy dặn. </p></section><section><h2>Luật ở Việt Nam</h2><p>Không phải có núi là bay được. Vùng trời phải <b>xin phép</b> cơ quan quân đội, và điểm bay phải đủ điều kiện. Khách đi bay đôi không phải tự lo, nhưng nên hỏi điểm bay có phép hay chưa.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Bay đôi</b>: khách ngồi trước, phi công ngồi sau lái.</li><li><b>Cột khí nóng</b>: khối không khí ấm bốc lên từ mặt đất.</li><li><b>Dù phụ</b>: dù dự phòng, ném ra khi khẩn cấp.</li><li><b>Dây phanh</b>: hai dây lái cầm ở tay.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Dù lượn mạnh nhất quanh <b>dãy Alps</b>: Pháp, Thụy Sĩ, Áo, Đức, Ý, nơi có núi, cáp treo và đồng cỏ để đáp. Ngoài ra có Brazil, Colombia, Ấn Độ (Bir Billing), Nepal (Pokhara), Hàn Quốc.</p><p>Ở <b>Việt Nam</b>, nổi tiếng nhất là đèo Khau Phạ (Mù Cang Chải), mùa lúa chín cuối tháng 8 và tháng 9. Còn có Sơn Trà (Đà Nẵng) và nhiều điểm bay quanh Hà Nội.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Giải vô địch thế giới đáp chính xác (FAI)</td><td>13–21/2/2027</td><td>Pha Tak Suea, Nong Khai, Thái Lan (ngay bên sông Mê Kông)</td><td>xem tại chỗ; kênh YouTube “FAI Air Sports”</td></tr><tr><td>Red Bull X-Alps</td><td>từ 13/6/2027, khoảng 12 ngày</td><td>xuyên dãy Alps, chỉ bay và đi bộ</td><td>redbullxalps.com có bản đồ theo dõi trực tiếp</td></tr><tr><td>Giải vô địch thế giới bay đường trường (FAI)</td><td>26/7–7/8/2027</td><td>Niš, Serbia</td><td>kênh YouTube “FAI Air Sports”; trang của ban tổ chức</td></tr><tr><td>Bay trên mùa vàng</td><td>cuối tháng 8 đến tháng 9 hằng năm</td><td>đèo Khau Phạ, Mù Cang Chải</td><td>xem tại chỗ, miễn phí từ bãi đáp hoặc bên đường</td></tr></table></section><section><h2>Lời kết: xuống đất</h2><p>Ewa Wiśnierska sau đó vẫn bay trở lại. Còn điều bạn nên nhớ từ câu chuyện ấy không phải là con số 9.946 m, mà là hôm đó phần lớn phi công khác đã tránh được đám mây. </p></section><div class="warn"><p><b>Trước khi bay</b></p><ul><li>Đang mang thai, bệnh tim, động kinh, đau cột sống, mới mổ: không bay đôi khi chưa hỏi bác sĩ. Đã uống rượu bia: không bay.</li><li>Có ai ngã từ trên cao: đừng tháo dây, đừng kéo dậy, giữ yên đầu và lưng, gọi 115.</li><li>Dù vướng cây hay dây điện: không tự gỡ. Gần dây điện thì tránh xa và gọi điện lực.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="du-luon-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Trước giờ bay mà tim đập nhanh thì tập thở: <a href="https://gieomamsuckhoe.com/bai-viet/tho-4-7-8-truoc-khi-ngu.html" rel="noopener">thở 4-7-8</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="luot-song-cho-nguoi-moi.html"><b>Lướt sóng: chờ, chèo, đứng dậy</b><span>Thể thao · biển · cho người mới</span></a><a href="nhay-cau-cho-nguoi-moi.html"><b>Nhảy cầu: một giây rưỡi trên không</b><span>Thể thao · dưới nước · cho người mới</span></a><a href="khieu-vu-the-thao-cho-nguoi-moi.html"><b>Khiêu vũ thể thao: mười điệu, một nhịp thở</b><span>Thể thao · khiêu vũ · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-chay-cho-nguoi-moi.html"><b>Bóng chày: thất bại bảy lần trong mười</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="pickleball-cho-nguoi-moi.html"><b>Pickleball: trò chơi của sự kiên nhẫn</b><span>Thể thao · đánh đôi · cho người mới</span></a><a href="bong-chuyen-cho-nguoi-moi.html"><b>Bóng chuyền: ba chạm và một vòng xoay</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="pickleball-lao-cuu-bong-hay-buong-bong.html"><b>Pickleball: lao cứu bóng hay buông bóng?</b><span>Thể thao · an toàn · bài học từ một cú ngã</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a><a href="bong-da-cho-nguoi-moi.html"><b>Bóng đá: môn của khoảng trống</b><span>Thể thao · đồng đội</span></a><a href="golf-cho-nguoi-moi.html"><b>Golf: trò chơi của sự trung thực</b><span>Thể thao · cá nhân</span></a><a href="boi-loi-cho-nguoi-moi.html"><b>Bơi lội: làm bạn với nước</b><span>Thể thao · cá nhân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Thông tư 06/2018/TT-BVHTTDL (điều kiện điểm bay, trang thiết bị, giới hạn gió) – Thư Viện Pháp Luật · Chuyện Ewa Wiśnierska 2007: <a href="https://en.wikipedia.org/wiki/Ewa_Wi%C5%9Bnierska" rel="noopener">Wikipedia</a> (các nguồn ghi 9.946 đến khoảng 10.050 m) · Chấn thương: 283 ca ở Đức (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1478830/" rel="noopener">PMC1478830</a>) · Kỷ lục 609,9 km: Guinness World Records · Hạng EN: Flybubble · Festival Bay trên mùa vàng 2026: Báo Văn Hóa · Lịch 2027: FAI, Red Bull X-Alps, xem lại trước ngày thi đấu. Quy định có thể thay đổi; bài này không thay cho khóa học có huấn luyện viên.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/du-luon.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-du-luon.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

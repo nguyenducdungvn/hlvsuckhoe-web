@@ -17,6 +17,11 @@ M={
 
 M['cau-long-cho-nguoi-moi'] = VD + ' Đánh cầu nhiều tuổi trung niên, gân và xương cần được chăm: góc <a href="'+G+'#than" rel="noopener">Thân ở Gieo Mầm</a>.'
 M['bong-chay-cho-nguoi-moi'] = VD + TRUNG
+M['tennis-cho-nguoi-moi'] = VD + THAN
+M['khieu-vu-the-thao-cho-nguoi-moi'] = VD + THAN
+M['nhay-cau-cho-nguoi-moi'] = VD + TRUNG
+M['du-luon-cho-nguoi-moi'] = 'Trước giờ bay mà tim đập nhanh thì tập thở: <a href="'+G+'bai-viet/tho-4-7-8-truoc-khi-ngu.html" rel="noopener">thở 4-7-8</a> ở Gieo Mầm Sức Khỏe.' + THAN
+M['luot-song-cho-nguoi-moi'] = VD + TRUNG
 M['co-tuong-cho-nguoi-moi'] = M['co-vua-cho-nguoi-moi'] = None  # đã có trong HTML
 
 def html(slug):
