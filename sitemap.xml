@@ -2,6 +2,11 @@
 <!-- HLV Sức Khỏe – sơ đồ trang cho Google. Thêm bài mới: chép một khối <url> và đổi đường link, ngày. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://hlvsuckhoe.com/</loc><lastmod>2026-11-25</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/tennis-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/khieu-vu-the-thao-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/nhay-cau-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/du-luon-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/luot-song-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
   <url><loc>https://hlvsuckhoe.com/bai-viet/cau-long-cho-nguoi-moi.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://hlvsuckhoe.com/bai-viet/bong-chay-cho-nguoi-moi.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://hlvsuckhoe.com/bai-viet/co-tuong-cho-nguoi-moi.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>

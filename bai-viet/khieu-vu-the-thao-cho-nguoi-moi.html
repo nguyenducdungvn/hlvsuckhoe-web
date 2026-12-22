@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/khieu-vu.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Khiêu vũ thể thao cho người mới: mười điệu, một nhịp thở | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Khiêu vũ thể thao cho người chưa biết gì: năm điệu Standard, năm điệu Latin; nghe nhịp và đếm chậm – nhanh; bước hộp waltz; giám khảo xếp hạng theo đa số; nhịp tim khi thi đấu. Tự nghe tiếng trống và xem hai bàn chân trên sàn minh họa. Phổ biến ở đâu, giải nào để xem.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Khiêu vũ thể thao: mười điệu, một nhịp thở">
+<meta property="og:description" content="Nghe nhịp mười điệu, xem bàn chân đặt vào phách nào, thử bước trễ nửa phách và tự đổi phiếu của giám khảo.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/khieu-vu-the-thao-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/khieu-vu-the-thao-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Khiêu vũ thể thao: mười điệu, một nhịp thở">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/khieu-vu-the-thao-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/khieu-vu-the-thao-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-khau">← Sân khấu múa</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Khiêu vũ · Cho người mới</span>
+    <h1>Khiêu vũ thể thao: mười điệu, <em>một nhịp thở</em></h1>
+    <p class="dek">Năm 1816, tờ The Times gọi waltz là điệu nhảy khiếm nhã. Hai thế kỷ sau, cái ôm ấy được giám khảo chấm hạng và tim người nhảy đập 170 lần một phút. Bài này cho bạn nghe nhịp mười điệu, xem bàn chân rơi vào phách nào, và tự làm giám khảo.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Nghe và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="khieu-vu-the-thao-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Sàn nhảy · bàn chân và phách nhạc</h2><p>Bước cơ bản rút gọn, nhìn từ trên xuống · tiếng trống do trình duyệt tự tạo, không dùng bản nhạc nào</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Standard</span><button type="button" data-d="waltz" aria-pressed="true">Waltz</button><button type="button" data-d="tango" aria-pressed="false">Tango</button><button type="button" data-d="vien" aria-pressed="false">Waltz Vienna</button><button type="button" data-d="fox" aria-pressed="false">Slow foxtrot</button><button type="button" data-d="quick" aria-pressed="false">Quickstep</button></div><div class="row"><span class="lab">Latin</span><button type="button" data-d="samba" aria-pressed="false">Samba</button><button type="button" data-d="cha" aria-pressed="false">Cha-cha-cha</button><button type="button" data-d="rumba" aria-pressed="false">Rumba</button><button type="button" data-d="paso" aria-pressed="false">Paso doble</button><button type="button" data-d="jive" aria-pressed="false">Jive</button></div><div class="row"><span class="lab">Nhịp</span><button type="button" data-act="play" aria-pressed="false" class="hot">▶ Nhảy</button><button type="button" data-late="0" aria-pressed="true">Đúng nhịp</button><button type="button" data-late="1" aria-pressed="false" class="hot">Bước trễ nửa phách</button><button type="button" data-snd="1" aria-pressed="true">🔊 Tiếng trống</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.5" aria-pressed="false">½×</button></div><div class="row"><span class="lab">Chấm</span><button type="button" data-how="da" aria-pressed="true">Theo đa số</button><button type="button" data-how="tb" aria-pressed="false">Cộng tổng hạng</button><button type="button" class="hot" data-flip="1" aria-pressed="false">Giám khảo d đổi phiếu</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Khiêu vũ thể thao có mười điệu: Standard gồm waltz, tango, waltz Vienna, slow foxtrot, quickstep; Latin gồm samba, cha-cha-cha, rumba, paso doble, jive. Chung kết xếp hạng theo đa số giám khảo. Bật JavaScript để nghe nhịp và xem bước chân.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: điệu nhảy từng bị báo chí mắng</h2><p>Mùa hè năm 1816, waltz lần đầu xuất hiện trong một buổi dạ vũ của triều đình Anh. Tờ <i>The Times</i> viết ngay rằng họ “đau lòng” khi thấy “điệu nhảy ngoại lai khiếm nhã” ấy. Lý do: nam nữ <b>ôm nhau</b> mà nhảy.</p><p>Hơn hai trăm năm sau, cái ôm ấy được bảy giám khảo cho điểm, và các cặp nhảy tập như vận động viên điền kinh. </p></section><section><h2>Vẻ đẹp: hai người, một trọng tâm</h2><p>Nhìn một cặp nhảy giỏi, bạn không thấy ai kéo ai. Họ di chuyển như một người có bốn chân. Phần khó nhất nằm ở chỗ không ai thấy: nghe nhau bằng cơ thể.</p><p>Và đây là môn thể thao hiếm hoi mà ông bà 70 tuổi với cô bé 7 tuổi cùng tập được trên một sàn.</p></section><section><h2>Nghe nhịp trước, bước sau</h2><p>Đừng học chân trước. Hãy vỗ tay theo nhạc trước đã.</p><ul><li>Đếm <b>1 – 2 – 3</b>, tiếng đầu nặng: waltz. </li><li>Đếm <b>1 – 2 – 3 – 4 &</b>: cha-cha-cha. </li></ul><p>Vỗ trúng tiếng nặng mười lần liền rồi hãy đứng dậy. </p></section><section><h2>Bước đầu tiên: cái hộp</h2><p>Bước cơ bản của waltz vẽ thành một hình hộp trên sàn: <b>tiến – ngang – chụm</b>, rồi <b>lùi – ngang – chụm</b>. Sáu bước, học trong mười phút. </p><p>Người theo làm ngược như soi gương: lùi trước, tiến sau.</p></section><section><h2>Mười điệu, hai nhóm</h2><p><b>Standard</b> (năm điệu, ôm nhau, đi vòng quanh sàn):     </p><p><b>Latin</b> (năm điệu, rời nhau, dùng hông nhiều):     </p></section><section><h2>Luật trên sàn</h2><p>Các cặp Standard đi <b>ngược chiều kim đồng hồ</b> quanh sàn, như xe đi quanh bùng binh. Nhiều cặp cùng nhảy một lúc, nên phải vừa nhảy vừa tránh nhau.</p><p>Mỗi bài chỉ dài 1 phút rưỡi đến 2 phút. Nghe thì ngắn, nhưng chung kết phải nhảy năm bài liền nhau. </p></section><section><h2>Mệt như chạy, đau như ba lê</h2><p>Khiêu vũ thể thao nặng hơn vẻ ngoài nhiều. Đo trong bài thi mô phỏng, tim đập trung bình khoảng <b>170 nhịp mỗi phút</b>. Nhảy vui thì nhẹ nhàng hơn hẳn, hợp với người lớn tuổi cần vận động mà ngại phòng tập.</p><p>Người mới: tập giày đế da lộn vừa chân, gót thấp, sàn gỗ. Đừng nhảy giày thể thao đế cao su, vì xoay người mà đế không xoay thì đầu gối chịu.</p></section><section><h2>Ai thắng, ai thua: phiếu đa số</h2><p>Các vòng đầu, giám khảo chỉ đánh dấu những cặp nên đi tiếp. Tới chung kết, mỗi người <b>xếp hạng</b> các cặp từ 1 trở đi. Cặp nào được <b>quá nửa</b> số giám khảo xếp nhất thì nhất.  </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Standard, Latin</b>: hai nhóm năm điệu.</li><li><b>Người dẫn, người theo</b>: ai ra tín hiệu, ai đáp lại.</li><li><b>Phách, ô nhịp</b>: tiếng đếm và một nhóm tiếng đếm (waltz: ba phách một ô).</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Khiêu vũ thể thao mạnh ở <b>châu Âu</b>: Anh là nơi đặt ra luật, còn Ý, Đức, Ba Lan, Romania và các nước Đông Âu có nhiều cặp mạnh. <b>Trung Quốc</b> và Nhật Bản đông người tập nhất châu Á.</p><p>Ở Đông Âu và Trung Quốc, trẻ em học nhảy từ mẫu giáo như học bơi. Ở Việt Nam, môn này đi hai đường: lớp nhảy của người lớn tuổi ở nhà văn hóa, và lớp thiếu nhi đi thi. Đường nào cũng đang đông.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>WDSF DanceSport Festival (có GrandSlam Standard và Latin)</td><td>6–9/5/2027</td><td>Winter Gardens, Blackpool, Anh</td><td>kênh YouTube “DanceSportTotal” của WDSF</td></tr><tr><td>Blackpool Dance Festival</td><td>27/5–4/6/2027</td><td>Blackpool, Anh</td><td>trang blackpooldancefestival.com; tìm tên giải trên YouTube</td></tr><tr><td>WDSF World Open</td><td>3/7 (Latin) và 4/7/2027 (Standard)</td><td>Wuppertal, Đức</td><td>kênh YouTube “DanceSportTotal”</td></tr><tr><td>WDSF GrandSlam Finals</td><td>tháng 12 (năm 2026: 12–13/12)</td><td>Thượng Hải, Trung Quốc (2026)</td><td>kênh YouTube “DanceSportTotal”</td></tr><tr><td>Giải vô địch quốc gia, giải trẻ</td><td>hằng năm</td><td>Việt Nam, nơi tổ chức đổi theo năm</td><td>xem tại chỗ; Liên đoàn Khiêu vũ thể thao Việt Nam</td></tr></table></section><section><h2>Lời kết: cái ôm năm 1816</h2><p>Điều làm tờ báo năm 1816 khó chịu chính là điều khiến người ta còn nhảy tới bây giờ: hai người ôm nhau và cùng nghe một bản nhạc. Bật lại điệu ấy, rủ một người đứng dậy. </p></section><div class="warn"><p><b>Lưu ý sức khỏe</b></p><ul><li>Có bệnh tim, huyết áp cao, thay khớp hay loãng xương: hỏi bác sĩ trước khi tập điệu nhanh.</li><li>Đang nhảy mà đau ngực, khó thở, choáng: dừng và gọi 115.</li><li>Đau gối khi xoay: kiểm tra đế giày trước, rồi mới trách đầu gối.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="khieu-vu-the-thao-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="ba-le-cho-nguoi-moi.html"><b>Ba lê: đối thoại với trọng lực</b><span>Nghệ thuật · múa</span></a><a href="mua-dan-gian-viet-nam.html"><b>Múa dân gian Việt: tay, nón và vòng xòe</b><span>Nghệ thuật · múa</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="luot-song-cho-nguoi-moi.html"><b>Lướt sóng: chờ, chèo, đứng dậy</b><span>Thể thao · biển · cho người mới</span></a><a href="nhay-cau-cho-nguoi-moi.html"><b>Nhảy cầu: một giây rưỡi trên không</b><span>Thể thao · dưới nước · cho người mới</span></a><a href="du-luon-cho-nguoi-moi.html"><b>Dù lượn: bay mà không có động cơ</b><span>Thể thao · trên không · cho người mới</span></a></div>
+    <div class="src">
+      <p>Nguồn: WDSF Competition Rules (nhịp độ mười điệu, thời lượng bài, hệ chấm AJS 4 thành phần, Skating System) · The Times 1816 về waltz: <a href="https://www.merriam-webster.com/wordplay/your-grandparents-dirty-dancing-banned-dances-from-history" rel="noopener">Merriam-Webster</a> dẫn lại · Thể lực: Beck, Redding, Wyon, Frontiers in Psychology 2015 (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4422004/" rel="noopener">PMC4422004</a>) · Lịch sử và lịch Blackpool Dance Festival (ban tổ chức) · SEA Games 31, giải vô địch châu Á 7/2026 tại Long Hải (Báo Văn Hóa) · Lịch 2027 theo WDSF, xem lại trước ngày thi đấu. Bước chân trong minh họa là bản rút gọn để nghe nhịp, không thay cho thầy dạy.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/khieu-vu.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-khieu-vu.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

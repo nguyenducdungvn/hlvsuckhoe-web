@@ -7,11 +7,12 @@ Từ bản 3.0.0, trang chủ là **tổ hợp thể thao – văn hoá**: bấm
 
 | Toà nhà | Địa chỉ | Bài viết |
 |---|---|---|
-| Sân bóng, Bể bơi, Sân golf | `#san-bong`, `#be-boi`, `#san-golf` | bong-da, boi-loi, golf |
-| Nhà thi đấu (cầu lông, pickleball, bóng chuyền) | `#nha-thi-dau` | – |
+| Sân bóng, Bể bơi, Sân golf | `#san-bong`, `#be-boi`, `#san-golf` | bong-da, boi-loi, nhay-cau, golf |
+| Nhà thi đấu (cầu lông, tennis, pickleball, bóng chuyền) | `#nha-thi-dau` | cau-long, tennis, pickleball, bong-chuyen |
+| Núi và biển (dù lượn, lướt sóng) | `#nui-bien` | du-luon, luot-song |
 | Đường chạy – Trước khi vào sân, NhịpKhỏe | `#duong-chay` | khoi-dong-va-gian-co |
 | Nhà hát | `#nha-hat` | nhac-co-dien, dem-guitar, sang-tac + 20 bài hát |
-| Phòng tranh, Sân khấu múa, Du lịch | `#phong-tranh`, `#san-khau`, `#du-lich` | hoi-hoa, ba-le, mua-dan-gian |
+| Phòng tranh, Sân khấu múa, Du lịch | `#phong-tranh`, `#san-khau`, `#du-lich` | hoi-hoa, ba-le, mua-dan-gian, khieu-vu-the-thao |
 | Khu trò chơi, Ga ra công nghệ | `#khu-tro-choi`, `#ga-ra` | Kiểm Đếm 1–2, Phân kim, Invisible Flaw, fsd-v15 |
 
 - Địa chỉ cũ của bản 2.x (`#am-nhac`, `#goc-the-thao`…) tự mở đúng toà mới; các góc sức khoẻ cũ (`#thien`, `#goc-an-toan`…) mở thông báo "đã chuyển sang Gieo Mầm".
@@ -21,6 +22,7 @@ Từ bản 3.0.0, trang chủ là **tổ hợp thể thao – văn hoá**: bấm
 - Bản 2.9.0 (căn phòng mỗi ngày) vẫn còn trong lịch sử git và các tệp `css/home.css`, `js/home.js`.
 
 ## Phiên bản (mới)
+- **3.3.0** (22/12/2026): năm bài mới – **Tennis** (Nhà thi đấu), **Khiêu vũ thể thao** (Sân khấu múa), **Nhảy cầu** (Bể bơi), **Dù lượn** và **Lướt sóng** (khu mới **Núi và biển**, `#nui-bien`). Năm sân minh họa dùng chung khung `js/guides/stage-chung.js` (nạp trước sân bằng `pre=` trong `make_guides.py`). Nút chọn môn `data-sw` nay đổi thẻ luật trong đúng tòa nhà chứa nó.
 - **3.2.0** (09/12/2026): bài mới **Cầu lông cho người mới** (Nhà thi đấu; đường cầu bay theo mô hình lực cản, ô giao chẵn – lẻ) và **Bóng chày cho người mới** (Sân vận động; sân kim cương đúng tỉ lệ, vùng strike, đếm bóng – strike – out). Mục cố định **"Phổ biến ở đâu – giải nào để xem"** (`window.GUIDE.where`, hiển thị trong `js/guide.js`, chép tĩnh bởi `tools/noi_dung_tinh.py`) ở mọi bài thể thao và cờ.
 - **3.1.0** (09/12/2026): hai bài mới ở Khu trò chơi – **Cờ tướng cho người mới** và **Cờ vua cho người mới** (bàn cờ SVG tự dựng `js/guides/co-ban.js`: luật đầy đủ kiểm bằng perft, máy chơi alpha-beta 3 nước, ký hiệu Việt Nam; xem lại ván 6 Deep Blue – Kasparov 1997; các thế luật đặc biệt). Hai trang này sửa trực tiếp, không sinh bằng `make_guides.py`. Khối **Ba nhà gợi ý** (liên kết Gieo Mầm Sức Khỏe, Bếp Cô Kỹ) trước "Đọc tiếp" ở 16 bài – nội dung ở `tools/ba_nha.py`, `make_guides.py` tự chèn. Trang chủ: số lượt xem · tim trên mọi thẻ Kệ bài viết (`data-post-stats`, nạp `js/config.js` + `js/post-actions.js`); Phòng chiếu đổi thành "Xem gì trong lúc chờ video" vì kênh YouTube HLV chưa có clip.
 - **3.0.1** (07/12/2026): chữ của 10 bài tương tác được chép sẵn vào HTML (`tools/noi_dung_tinh.py`) để Google đọc được mà không cần chạy JavaScript; chạy lại script sau khi sửa `js/guides/*.js` hoặc chạy `tools/make_guides.py`.

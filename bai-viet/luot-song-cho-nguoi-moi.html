@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/luot-song.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lướt sóng cho người mới: chờ, chèo, đứng dậy | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Lướt sóng cho người chưa biết gì: vì sao sóng vỡ, sóng bọt trắng cho buổi đầu, lúc nào đứng dậy, ván nào cho người mới, luật một sóng một người, cách chấm hai sóng tốt nhất, và cách thoát dòng chảy xa bờ. Mùa sóng Việt Nam, giải nào để xem.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Lướt sóng: chờ, chèo, đứng dậy">
+<meta property="og:description" content="Đổi đáy biển để xem sóng vỡ khác đi, đứng dậy sớm hay muộn, và tập thoát dòng chảy xa bờ.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/luot-song-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/luot-song-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lướt sóng: chờ, chèo, đứng dậy">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/luot-song-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/luot-song-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nui-bien">← Núi và biển</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Biển · Cho người mới</span>
+    <h1>Lướt sóng: chờ, chèo, <em>đứng dậy</em></h1>
+    <p class="dek">Tấm ảnh Gabriel Medina đứng trên không ở Tahiti năm 2024 đẹp tới mức khó tin. Bài này nói về mấy giây trước đó: sóng vỡ vì đâu, đứng dậy lúc nào, ai được quyền đi, và làm gì khi dòng nước kéo bạn ra xa.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="luot-song-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Bãi biển · nhìn ngang và nhìn từ trên</h2><p>Mặt cắt phóng đại chiều cao · sóng vỡ theo quy tắc độ sâu ≈ 1,3 × chiều cao · điểm là ví dụ</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Bắt sóng</span><button type="button" data-scen="dung" aria-pressed="true" class="hot">▶ Đứng dậy đúng lúc</button><button type="button" data-scen="xa" aria-pressed="false" class="hot">▶ Ở quá xa</button><button type="button" data-scen="muon" aria-pressed="false" class="hot">▶ Đứng dậy muộn</button><button type="button" data-scen="bot" aria-pressed="false">▶ Sóng bọt trắng</button></div><div class="row"><span class="lab">Đáy biển</span><button type="button" data-bot="thoai" aria-pressed="true">Cát thoải</button><button type="button" data-bot="ran" aria-pressed="false">Rạn đá</button><button type="button" data-bot="doc" aria-pressed="false" class="hot">Bờ dốc</button></div><div class="row"><span class="lab">Sóng cao</span><button type="button" data-h="0.6" aria-pressed="false">0,6 m</button><button type="button" data-h="1.2" aria-pressed="true">1,2 m</button><button type="button" data-h="1.8" aria-pressed="false">1,8 m</button></div><div class="row"><span class="lab">Nhìn từ trên</span><button type="button" data-top="uutien" aria-pressed="true">Ai được đi?</button><button type="button" data-top="chen" aria-pressed="false" class="hot">▶ Chen sóng</button><button type="button" data-top="nguoc" aria-pressed="false" class="hot">▶ Bơi ngược dòng</button><button type="button" data-top="ngang" aria-pressed="false">▶ Bơi song song bờ</button><button type="button" data-top="noi" aria-pressed="false">▶ Nổi và gọi</button></div><div class="row"><span class="lab">Chấm điểm</span><button type="button" data-pt="add">Bắt thêm sóng</button><button type="button" class="hot" data-pt="pen">Phạt chen sóng</button><button type="button" data-pt="new">Lượt mới</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Lướt sóng: sóng vỡ khi độ sâu còn khoảng 1,3 lần chiều cao sóng. Người mới tập với sóng bọt trắng ở chỗ nước ngang bụng, ván dài mềm, có dây chân. Người gần đỉnh sóng nhất được đi. Gặp dòng chảy xa bờ: đừng bơi ngược, bơi song song với bờ hoặc nổi và gọi. Bật JavaScript để dùng minh họa.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: người đứng trên không</h2><p>Teahupo’o, đảo Tahiti, ngày 29/7/2024. Gabriel Medina vừa chui ra khỏi một ống sóng dày như bức tường. Anh bật khỏi lưng sóng, chỉ một ngón tay lên trời. Ván dựng đứng bên cạnh, cũng lơ lửng.</p><p>Nhiếp ảnh gia Jérôme Brouillet bấm máy đúng lúc ấy, và tấm ảnh đi khắp thế giới. Giám khảo cho <b>9,90 trên 10</b>. </p></section><section><h2>Vẻ đẹp: con sóng không lặp lại</h2><p>Sân tennis lúc nào cũng vậy. Còn con sóng bạn vừa cưỡi đã đi từ một cơn bão cách đây hàng nghìn cây số, tới bờ, và biến mất. Không ai cưỡi lại nó lần nữa.</p><p>Người mới đứng dậy được hai giây đã cười như trẻ con. Tuổi nào cũng thế. </p></section><section><h2>Dòng chảy xa bờ: phần phải đọc</h2><p>Chỗ biển <b>lặng bất thường</b> giữa hai vùng sóng trắng không phải chỗ an toàn. Đó thường là <b>dòng chảy xa bờ</b>, nước dồn vào bờ tìm đường thoát ra.</p><ul><li>Đừng bơi ngược dòng. </li><li>Bơi <b>song song với bờ</b>, ra khỏi dòng rồi mới vào. </li><li>Mệt thì nổi, giơ tay gọi. </li></ul></section><section><h2>Bắt sóng và đứng dậy</h2><ol><li>Buổi đầu: đứng chỗ nước ngang bụng, đợi sóng <b>đã vỡ</b> đẩy bọt trắng tới. </li><li>Nằm lên ván, mũi ván quay vào bờ, để sóng đẩy.</li><li>Hai tay chống ngang ngực, bật dậy <b>một nhịp</b>, chân trước chân sau, gối chùng.</li><li>Mắt nhìn vào bờ, đừng nhìn xuống ván.</li></ol></section><section><h2>Ván nào cho người mới</h2><p>Ván <b>dài, dày, mềm</b>. Khoảng 8 – 9 foot (2,4 – 2,7 m), mặt xốp. Ván ngắn mũi nhọn đẹp thật, nhưng người mới đứng không nổi, mà va vào thì rách da.</p><p>Luôn đeo <b>dây buộc cổ chân</b>: ván tuột ra là thành vật bay vào người khác. Thuê ván trước, đừng mua.</p></section><section><h2>Vì sao sóng vỡ</h2><p>Ngoài khơi, sóng chỉ là cái nhấp nhô chạy qua. Vào gần bờ, chân sóng chạm đáy và chậm lại, còn đầu sóng vẫn lao tới. Tới lúc đầu vượt chân thì <b>sóng vỡ</b>.</p><p>Đáy thế nào thì sóng thế ấy:   </p></section><section><h2>Luật một sóng, một người</h2><p>Người <b>gần đỉnh sóng nhất</b> (chỗ vỡ đầu tiên) được đi. Người khác nhường. </p><p>Cất ván ngay trước mặt người ta gọi là <b>chen sóng</b>. Vừa vô duyên vừa nguy hiểm. </p></section><section><h2>Thi đấu chấm điểm thế nào</h2><p>Mỗi lượt đấu chừng 20 – 35 phút. Lướt bao nhiêu sóng cũng được, nhưng chỉ tính <b>hai sóng tốt nhất</b>. Mỗi sóng tối đa 10, nên tổng tối đa 20. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Đỉnh sóng</b>: chỗ sóng vỡ đầu tiên.</li><li><b>Sóng bọt trắng</b>: sóng đã vỡ, dùng để tập.</li><li><b>Dây chân</b>: dây nối ván với cổ chân.</li><li><b>Chen sóng</b>: cướp sóng của người có quyền.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Quê hương là <b>Hawaii và Polynesia</b>. Ngày nay mạnh nhất là Brazil, Úc, Mỹ, rồi Pháp, Nam Phi, Nhật Bản. Gần ta có <b>Indonesia</b> (Bali) và <b>Philippines</b> (Siargao), nơi cả thế giới tới tìm sóng.</p><p>Ở Việt Nam, mùa sóng tốt là khoảng <b>tháng 9 đến tháng 12</b>: Mũi Né sóng 0,5 – 2 m, hợp người mới; Vũng Tàu; Đà Nẵng mạnh hơn và có dòng chảy xa bờ. Từ tháng 5 đến tháng 8 biển gần như phẳng.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>WSL Championship Tour, chặng mở màn Bells Beach</td><td>25/3–4/4/2027</td><td>Úc</td><td>worldsurfleague.com và kênh YouTube “World Surf League”</td></tr><tr><td>ISA World Surfing Games</td><td>22–30/5/2027</td><td>El Salvador</td><td>kênh YouTube “International Surfing Association”</td></tr><tr><td>WSL chặng Tahiti</td><td>26/8–5/9/2027</td><td>Teahupo’o</td><td>kênh YouTube “World Surf League”</td></tr><tr><td>WSL chặng Cloud 9</td><td>30/9–10/10/2027</td><td>Siargao, Philippines (gần Việt Nam nhất)</td><td>xem tại chỗ; kênh YouTube “World Surf League”</td></tr><tr><td>WSL chặng cuối Pipeline</td><td>8–20/12/2027</td><td>Oahu, Hawaii</td><td>kênh YouTube “World Surf League”</td></tr><tr><td>Olympic Los Angeles</td><td>15–18/7/2028</td><td>Trestles, San Clemente</td><td>kênh YouTube “Olympics”; đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trước khi có tấm ảnh</h2><p>Tấm ảnh ở Tahiti dừng thời gian lại. Trước nó là vài giây trong ống sóng, trước nữa là mấy phút ngồi chờ, trước nữa là một cơn bão ở đâu đó rất xa. </p></section><div class="warn"><p><b>Trước khi xuống nước</b></p><ul><li>Không lướt một mình, không lướt khi có dông sét hay cờ đỏ.</li><li>Đập đầu, đau cổ, tê tay chân sau cú ngã: giữ yên cổ, gọi 115.</li><li>Người đuối nước được vớt lên mà không thở: thổi ngạt và ép tim ngay, gọi 115. Đừng dốc ngược.</li><li>Rách da trên san hô: rửa thật sạch, đi khám nếu sưng nóng.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="luot-song-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="nhay-cau-cho-nguoi-moi.html"><b>Nhảy cầu: một giây rưỡi trên không</b><span>Thể thao · dưới nước · cho người mới</span></a><a href="du-luon-cho-nguoi-moi.html"><b>Dù lượn: bay mà không có động cơ</b><span>Thể thao · trên không · cho người mới</span></a><a href="khieu-vu-the-thao-cho-nguoi-moi.html"><b>Khiêu vũ thể thao: mười điệu, một nhịp thở</b><span>Thể thao · khiêu vũ · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-chay-cho-nguoi-moi.html"><b>Bóng chày: thất bại bảy lần trong mười</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="pickleball-cho-nguoi-moi.html"><b>Pickleball: trò chơi của sự kiên nhẫn</b><span>Thể thao · đánh đôi · cho người mới</span></a><a href="bong-chuyen-cho-nguoi-moi.html"><b>Bóng chuyền: ba chạm và một vòng xoay</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="pickleball-lao-cuu-bong-hay-buong-bong.html"><b>Pickleball: lao cứu bóng hay buông bóng?</b><span>Thể thao · an toàn · bài học từ một cú ngã</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a><a href="bong-da-cho-nguoi-moi.html"><b>Bóng đá: môn của khoảng trống</b><span>Thể thao · đồng đội</span></a><a href="golf-cho-nguoi-moi.html"><b>Golf: trò chơi của sự trung thực</b><span>Thể thao · cá nhân</span></a><a href="boi-loi-cho-nguoi-moi.html"><b>Bơi lội: làm bạn với nước</b><span>Thể thao · cá nhân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Con sóng 9,90 và ảnh của Jérôme Brouillet: NPR, Olympics.com · Cách chấm và phạt cản trở: Olympics.com, ISA, Surfertoday · Dòng chảy xa bờ: <a href="https://www.weather.gov/safety/ripcurrent" rel="noopener">US National Weather Service / NOAA</a> · Sóng vỡ: Roger Williams University Pressbooks (Introduction to Oceanography), Marinespecies.org · Chấn thương: Nathanson và cộng sự 2002 · Mùa sóng Việt Nam: vietnamtourism.com, Nhân Dân · Lịch 2027: WSL (theo Carve Magazine), ISA, xem lại trước ngày thi đấu. Hình sóng và điểm số trong minh họa tự dựng.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/luot-song.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-luot-song.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

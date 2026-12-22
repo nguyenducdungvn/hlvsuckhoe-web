@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/tennis.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tennis cho người mới: trận đấu không có đồng hồ | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Tennis cho người chưa biết gì: 15 – 30 – 40, đều và lợi thế, tie-break; sân đơn và sân đôi; giao bóng hai cơ hội; xoáy lên, cắt, lob; cỏ, sân cứng, đất nện; phòng khuỷu tay quần vợt. Tự đánh điểm 70 – 68 của Isner và Mahut. Tennis phổ biến ở đâu, giải nào để xem.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Tennis: trận đấu không có đồng hồ">
+<meta property="og:description" content="Tự giao bóng, tập đọc điểm 15 – 30 – 40, so bóng xoáy với bóng phẳng và ba mặt sân trên sân minh họa.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/tennis-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/tennis-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tennis: trận đấu không có đồng hồ">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/tennis-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/tennis-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nha-thi-dau">← Nhà thi đấu</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Vợt · Cho người mới</span>
+    <h1>Tennis: trận đấu <em>không có đồng hồ</em></h1>
+    <p class="dek">Năm 2010, một trận vòng một Wimbledon kéo dài ba ngày và làm chết cả bảng điểm. Bài này cho bạn tự giao bóng, tự bấm điểm 15 – 30 – 40, xem vì sao bóng xoáy lại rơi vào trong sân, và vì sao cùng một cú đánh mà trên cỏ khác trên đất nện.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="tennis-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Sân tennis · 23,77 × 8,23 m (đơn)</h2><p>Nhìn từ trên cao và nhìn ngang · người và bóng phóng to · đường bay tính theo lực cản và lực xoáy (minh họa)</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Giao bóng</span><button type="button" data-scen="giao" aria-pressed="true" class="hot">▶ Giao một</button><button type="button" data-scen="xoay" aria-pressed="false">▶ Giao hai, xoáy</button><button type="button" data-scen="let" aria-pressed="false" class="hot">▶ Quệt lưới (let)</button><button type="button" data-scen="chan" aria-pressed="false" class="hot">▶ Lỗi chân</button><button type="button" data-scen="kep" aria-pressed="false" class="hot">▶ Giao hỏng</button></div><div class="row"><span class="lab">Cú đánh</span><button type="button" data-scen="top" aria-pressed="false">▶ Xoáy lên</button><button type="button" data-scen="phang" aria-pressed="false" class="hot">▶ Bỏ xoáy</button><button type="button" data-scen="cat" aria-pressed="false">▶ Cắt</button><button type="button" data-scen="lob" aria-pressed="false">▶ Lob</button></div><div class="row"><span class="lab">Trong – ngoài</span><button type="button" data-scen="vach" aria-pressed="false" class="hot">▶ Bóng chạm vạch</button><button type="button" data-scen="hanh" aria-pressed="false" class="hot">▶ Rơi vào hành lang</button><button type="button" data-mode="don" aria-pressed="true">Đánh đơn</button><button type="button" data-mode="doi" aria-pressed="false">Đánh đôi</button></div><div class="row"><span class="lab">Mặt sân</span><button type="button" data-surf="co" aria-pressed="false">Cỏ</button><button type="button" data-surf="cung" aria-pressed="true">Sân cứng</button><button type="button" data-surf="dat" aria-pressed="false">Đất nện</button></div><div class="row"><span class="lab">Đọc điểm</span><button type="button" data-pt="0">Bên A (bạn) thắng điểm</button><button type="button" data-pt="1">Bên B thắng điểm</button><button type="button" data-pt="g0">A thắng cả game</button><button type="button" data-pt="g1">B thắng cả game</button><button type="button" data-pt="new">Trận mới</button></div><div class="row"><span class="lab">Set cuối</span><button type="button" data-pt="66">Vào set cuối 6 – 6</button><button type="button" class="hot" data-pt="im">Isner – Mahut 69 – 68</button><button type="button" data-rule="nay" aria-pressed="true">Luật từ 2022</button><button type="button" data-rule="cu" aria-pressed="false">Luật Wimbledon 2010</button></div><div class="row"><span class="lab">Lớp đo</span><button type="button" data-layer="do" aria-pressed="false">📏 Độ cao và tốc độ</button><button type="button" data-layer="ten" aria-pressed="false">Tên các vạch</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="play" aria-pressed="false" class="hot">▶ Chạy lại</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.25" aria-pressed="false">¼×</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Tennis: sân 23,77 m dài, rộng 8,23 m (đơn) hoặc 10,97 m (đôi); lưới 0,914 m ở giữa. Điểm 15 – 30 – 40, đều thì phải hơn hai điểm; 6 game hơn 2 là một set, 6 – 6 thì đánh tie-break 7 điểm. Giao chéo sân, có hai quả. Bóng chạm vạch là trong. Bật JavaScript để dùng sân minh họa.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: bảng điểm chết trước người chơi</h2><p>Wimbledon, tháng 6 năm 2010, sân 18. John Isner và Nicolas Mahut đánh vòng một, một trận không mấy ai để ý. Họ đánh từ thứ Ba sang thứ Tư. Tới 47 – 47 của set cuối thì <b>bảng điểm điện tử đứng hình</b>, vì không ai nghĩ một set có thể dài đến thế. Thứ Năm họ quay lại, và Isner thắng <b>70 – 68</b>.</p><p>Tổng cộng 11 giờ 5 phút. Tennis không có đồng hồ: chừng nào chưa ai thắng điểm cuối, trận đấu còn tiếp tục. </p></section><section><h2>Vẻ đẹp: một mình giữa sân</h2><p>Trên sân đơn chỉ có bạn. Không ai thay người, không ai chuyền cho, không ai để đổ lỗi. Đang thua 0 – 5 vẫn có thể thắng, vì điểm số không bao giờ hết giờ.</p><p>Và cái tiếng “bộp” khi bóng vào đúng giữa mặt vợt: ai chơi được một lần là nhớ mãi.</p></section><section><h2>Tính điểm: 15, 30, 40</h2><p>Điểm đầu gọi là 15, điểm thứ hai 30, điểm thứ ba 40, thêm điểm nữa là <b>thắng game</b>. Cùng tới 40 thì gọi là <b>đều</b>: từ đó phải hơn hai điểm liền.</p><ul><li><b>6 game</b>, hơn ít nhất 2, là thắng một <b>set</b>.</li><li>6 – 6 thì đánh loạt <b>tie-break</b>: ai tới 7 điểm trước, hơn 2, thắng set.</li><li>Thường thắng 2 set là thắng trận.</li></ul><p> </p></section><section><h2>Sân, lưới và vạch</h2><p>Sân dài <b>23,77 m</b>. Đánh đơn rộng <b>8,23 m</b>; đánh đôi dùng thêm hai hành lang hai bên thành <b>10,97 m</b>. Lưới cao 0,914 m ở giữa, 1,07 m ở cột. </p><p>Bóng chạm vạch là <b>trong</b>, dù chỉ chạm một mép.  </p></section><section><h2>Giao bóng: hai cơ hội</h2><p>Đứng sau vạch cuối, tung bóng, đánh <b>chéo sân</b> vào ô giao đối diện. Quả đầu bên phải, điểm sau bên trái, cứ thế đổi. Được giao <b>hai quả</b>; hỏng cả hai mất điểm.   </p><p>Bóng quệt lưới rồi vẫn vào ô: giao lại, không sao cả. </p></section><section><h2>Đánh đơn, đánh đôi</h2><p>Người mới ở Việt Nam thường bắt đầu bằng <b>đánh đôi</b>: chạy ít hơn, vui hơn, chia tiền sân. Đánh đôi được dùng hành lang hai bên, trừ lúc giao bóng.  </p></section><section><h2>Bốn cú đánh nên biết</h2><ul><li><b>Thuận tay</b> và <b>trái tay</b>: hai cú cơ bản, đánh sau khi bóng nảy.</li><li><b>Xoáy lên</b>: quét vợt từ dưới lên, bóng cắm xuống trong sân. </li><li><b>Cắt</b>: bóng bay là là, nảy thấp. </li><li><b>Lob</b>: đưa bóng qua đầu người đang đứng ở lưới. </li></ul></section><section><h2>Chơi lâu mà không đau khuỷu</h2><p>Chấn thương nổi tiếng nhất mang tên môn này: <b>khuỷu tay quần vợt</b>, đau mặt ngoài khuỷu khi cầm nắm. Cách phòng:</p><ul><li>Tăng số buổi từ từ, đừng từ 0 lên 4 buổi một tuần.</li><li>Đánh trái tay hai tay nếu khuỷu yếu; đừng gồng cổ tay.</li><li>Vợt vừa cán, dây đừng căng quá. Bóng cũ, ướt thì nặng tay.</li><li>Trời nắng: mũ, nước, nghỉ khi đổi sân.</li></ul></section><section><h2>Ba mặt sân, ba môn khác nhau</h2><p>Tennis là môn hiếm hoi đổi cả mặt sân theo mùa:</p><ul><li><b>Đất nện</b> (Roland-Garros): bóng chậm, nảy cao, đánh dài hơi. </li><li><b>Cỏ</b> (Wimbledon): bóng nhanh, nảy thấp. </li><li><b>Sân cứng</b> (Úc, Mỹ): ở giữa. Hầu hết sân ở Việt Nam là loại này. </li></ul></section><section><h2>Thuật ngữ</h2><ul><li><b>Game, set</b>: thắng đủ 4 điểm được game, đủ 6 game được set.</li><li><b>Đều</b> (deuce): 40 – 40.</li><li><b>Ace</b>: giao bóng mà đối thủ không chạm được.</li><li><b>Let</b>: giao lại vì bóng quệt lưới.</li><li><b>Tie-break</b>: loạt điểm quyết định khi 6 – 6.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Khoảng <b>106 triệu người</b> chơi tennis (báo cáo ITF 2024), đông ở Mỹ, Trung Quốc, Ấn Độ và khắp châu Âu, Úc. Môn này mạnh ở nơi có nhiều sân công cộng, câu lạc bộ lâu đời và một giải Grand Slam ngay trong nước.</p><p>Ở Việt Nam, tennis theo người Pháp tới, lâu nay là môn của công chức và doanh nhân vì sân đắt. Vài năm nay nhiều sân chuyển sang pickleball, nhưng năm 2026 các giải quốc tế đã trở lại.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Úc mở rộng</td><td>17–31/1/2027</td><td>Melbourne, sân cứng</td><td>kênh YouTube “Australian Open TV” (tóm tắt); đài có bản quyền tại Việt Nam</td></tr><tr><td>Roland-Garros (Pháp mở rộng)</td><td>23/5–6/6/2027</td><td>Paris, đất nện</td><td>kênh YouTube “Roland-Garros”; đài có bản quyền</td></tr><tr><td>Wimbledon</td><td>28/6–11/7/2027</td><td>London, sân cỏ</td><td>kênh YouTube “Wimbledon” (có nhiều trận kinh điển); đài có bản quyền</td></tr><tr><td>Mỹ mở rộng (US Open)</td><td>khoảng 29/8–12/9/2027</td><td>New York, sân cứng</td><td>kênh YouTube “US Open Tennis Championships”; đài có bản quyền</td></tr><tr><td>Davis Cup (nam), Billie Jean King Cup (nữ)</td><td>nhiều đợt trong năm</td><td>đấu theo quốc gia</td><td>trang của Liên đoàn Quần vợt quốc tế</td></tr><tr><td>ATP Challenger ở Việt Nam</td><td>năm 2026 có 4 giải (tháng 1 và tháng 5)</td><td>Phan Thiết</td><td>xem tại chỗ; trang ATP Tour; lịch 2027 xem ở Liên đoàn Quần vợt Việt Nam</td></tr></table></section><section><h2>Lời kết: điểm cuối cùng</h2><p>Ở sân 18 bây giờ có một tấm biển ghi lại trận 70 – 68. Người thua đánh hay hơn ở nhiều điểm hơn, chỉ không phải ở điểm cuối. Bạn thử đánh điểm ấy xem. </p></section><div class="warn"><p><b>Lưu ý sức khỏe</b></p><ul><li>Đau khuỷu, vai hay cổ tay kéo dài quá hai tuần: nghỉ và đi khám.</li><li>Nghe “bụp” ở bắp chân hay gót rồi không nhón chân được: dừng ngay, nghĩ tới đứt gân gót.</li><li>Chơi trời nắng mà choáng, buồn nôn, ngừng ra mồ hôi: vào bóng râm, làm mát, gọi 115 nếu lơ mơ. Đau ngực thì dừng và gọi 115.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="tennis-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="luot-song-cho-nguoi-moi.html"><b>Lướt sóng: chờ, chèo, đứng dậy</b><span>Thể thao · biển · cho người mới</span></a><a href="nhay-cau-cho-nguoi-moi.html"><b>Nhảy cầu: một giây rưỡi trên không</b><span>Thể thao · dưới nước · cho người mới</span></a><a href="du-luon-cho-nguoi-moi.html"><b>Dù lượn: bay mà không có động cơ</b><span>Thể thao · trên không · cho người mới</span></a><a href="khieu-vu-the-thao-cho-nguoi-moi.html"><b>Khiêu vũ thể thao: mười điệu, một nhịp thở</b><span>Thể thao · khiêu vũ · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-chay-cho-nguoi-moi.html"><b>Bóng chày: thất bại bảy lần trong mười</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="pickleball-cho-nguoi-moi.html"><b>Pickleball: trò chơi của sự kiên nhẫn</b><span>Thể thao · đánh đôi · cho người mới</span></a><a href="bong-chuyen-cho-nguoi-moi.html"><b>Bóng chuyền: ba chạm và một vòng xoay</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="pickleball-lao-cuu-bong-hay-buong-bong.html"><b>Pickleball: lao cứu bóng hay buông bóng?</b><span>Thể thao · an toàn · bài học từ một cú ngã</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a><a href="bong-da-cho-nguoi-moi.html"><b>Bóng đá: môn của khoảng trống</b><span>Thể thao · đồng đội</span></a><a href="golf-cho-nguoi-moi.html"><b>Golf: trò chơi của sự trung thực</b><span>Thể thao · cá nhân</span></a><a href="boi-loi-cho-nguoi-moi.html"><b>Bơi lội: làm bạn với nước</b><span>Thể thao · cá nhân</span></a></div>
+    <div class="src">
+      <p>Nguồn: <a href="https://world.tennis/media/7221/2026-rules-of-tennis-english.pdf" rel="noopener">ITF Rules of Tennis 2026</a> (sân, lưới, bóng, giao bóng, tie-break, thời gian nghỉ) · <a href="https://en.wikipedia.org/wiki/Isner%E2%80%93Mahut_match_at_the_2010_Wimbledon_Championships" rel="noopener">Trận Isner – Mahut 2010 (Wikipedia)</a> · ITF Global Tennis Report 2024 (106 triệu người chơi) · Chấn thương: Pluim và cộng sự, British Journal of Sports Medicine 2006 (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2577485/" rel="noopener">PMC2577485</a>) · Sống lâu: Schnohr và cộng sự, Copenhagen City Heart Study, Mayo Clinic Proceedings 2018 (nghiên cứu quan sát) · Giải ở Phan Thiết 2026: Tuổi Trẻ · Lịch 2027 theo các ban tổ chức, xem lại trước ngày thi đấu. Đường bay, hệ số nảy và lực xoáy trong sân minh họa là mô hình đơn giản hóa.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/tennis.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-tennis.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
