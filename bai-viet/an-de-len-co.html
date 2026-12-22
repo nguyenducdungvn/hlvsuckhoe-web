@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/an-len-co.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ăn để lên cơ: chậm mà được nhiều hơn | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Ăn gì để tăng cơ, giảm mỡ: bao nhiêu gam đạm mỗi ngày, ăn dư bao nhiêu khi xây cơ, giảm cân nhanh hay chậm để giữ cơ, thực đơn món Việt đủ đạm, thực phẩm bổ sung nào đáng tiền. Có tính theo cân nặng.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ăn để lên cơ: chậm mà được nhiều hơn">
+<meta property="og:description" content="Chọn cân nặng, chọn mùa xây hay mùa gọt, xem 12 tuần cơ và mỡ thay đổi, và dựng một ngày ăn món Việt đủ đạm.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/an-de-len-co.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/an-de-len-co.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ăn để lên cơ: chậm mà được nhiều hơn">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/an-de-len-co.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/an-de-len-co.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#phong-tap">← Phòng tập</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể hình · Dinh dưỡng</span>
+    <h1>Ăn để lên cơ: <em>chậm</em> mà được nhiều hơn</h1>
+    <p class="dek">Hai nhóm vận động viên cùng giảm bằng ấy cân. Một nhóm đi chậm, và lên thêm cơ. Bài này cho bạn chọn cân nặng của mình, thử đi nhanh, đi chậm, rồi dựng một ngày ăn đủ đạm bằng món trong bếp nhà.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="an-de-len-co"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Mười hai tuần và một mâm cơm</h2><p>Xanh: khối nạc · vàng: mỡ · ước lượng cho người mới tập, khỏe mạnh</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Cân nặng</span><button type="button" data-can="c50" aria-pressed="false">50 kg</button><button type="button" data-can="c60" aria-pressed="true">60 kg</button><button type="button" data-can="c70" aria-pressed="false">70 kg</button><button type="button" data-can="c80" aria-pressed="false">80 kg</button></div><div class="row"><span class="lab">Mục tiêu</span><button type="button" data-muc="tang" aria-pressed="true">▶ Xây cơ</button><button type="button" data-muc="giu" aria-pressed="false">▶ Giữ cân</button><button type="button" data-muc="giam" aria-pressed="false">▶ Giảm mỡ</button></div><div class="row"><span class="lab">Tốc độ</span><button type="button" data-nhip="cham" aria-pressed="true">Chậm</button><button type="button" data-nhip="nhanh" aria-pressed="false" class="hot">Nhanh</button></div><div class="row"><span class="lab">Xem thêm</span><button type="button" data-act="com" aria-pressed="false">Một ngày ăn món Việt</button><button type="button" data-act="nauy" aria-pressed="false" class="hot">▶ Thí nghiệm Oslo</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Đạm khoảng 1,6 g cho mỗi kg cân nặng mỗi ngày. Xây cơ: ăn dư 5 – 10%. Giảm mỡ: khoảng 0,5 – 0,7% cân nặng mỗi tuần, vẫn tập tạ. Bật JavaScript để tính theo cân nặng.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: hai nhóm vận động viên ở Oslo</h2><p>Trường Thể thao Na Uy từng chia 24 vận động viên làm hai nhóm. Cả hai cùng phải giảm cân, cùng tập tạ bốn buổi một tuần. Một nhóm giảm <b>chậm</b>, một nhóm giảm <b>nhanh gấp đôi</b>.</p><p>Cuối cùng hai nhóm nhẹ đi bằng nhau, khoảng 5,6% cân nặng. Nhưng nhóm chậm mất nhiều mỡ hơn, và còn <b>lên thêm cơ</b>. </p></section><section><h2>Vẻ đẹp: mâm cơm nhà đã gần đủ</h2><p>Người mới tập hay nghĩ phải có hộp bột to, ức gà luộc nhạt và sáu bữa một ngày. Không cần. Mâm cơm Việt có cá kho, trứng rán, đậu phụ, bát canh đã đi được phần lớn quãng đường. </p></section><section><h2>Mùa xây: dư một chút thôi</h2><p>Muốn lên cơ, ăn nhiều hơn bình thường <b>một chút</b>: thêm một bát cơm con, hoặc một cốc sữa và quả chuối mỗi ngày. </p><p>Cân lên khoảng nửa kg tới một kg mỗi tháng là đẹp. Lên nhanh hơn thì phần thêm chủ yếu là mỡ. </p></section><section><h2>Đạm: bao nhiêu là đủ?</h2><p>Lấy số kg của bạn nhân với <b>1,6</b>. Người 60 kg cần khoảng <b>96 g đạm</b> một ngày.  </p><p>Dễ hình dung: một quả trứng khoảng 6 g, một lạng thịt gà hay cá chín khoảng 20 – 30 g, một bìa đậu phụ khoảng 10 g trở lên.</p></section><section><h2>Bốn hiểu lầm hay gặp</h2><ul><li>“Ăn đêm là thành mỡ.” Tổng cả ngày mới quyết định.</li><li>“Phải ăn sáu bữa.” Ba bữa đủ là được.</li><li>“Cơm làm béo.” Cơm cho sức để tập; ăn dư mới béo.</li><li>“Nữ ăn đạm, tập tạ sẽ to như nam.” Không dễ vậy đâu.</li></ul></section><section><h2>Vừa lên cơ vừa giảm mỡ được không?</h2><p>Được, nếu bạn là <b>người mới tập</b>, tập lại sau nghỉ dài, hoặc đang dư mỡ. Ăn vừa đủ, đủ đạm, tập đều. Cân gần như đứng yên mà quần lỏng, áo chật vai. </p></section><section><h2>Thực phẩm bổ sung: danh sách ngắn</h2><p>Danh sách có ích rất ngắn:</p><ul><li><b>Bột đạm</b>: tiện, không bắt buộc.</li><li><b>Creatine</b>: giúp thêm một chút sức, nhiều nghiên cứu.</li><li><b>Cà phê</b> trước buổi tập: tỉnh hơn.</li></ul><p>Phần còn lại của kệ hàng chủ yếu bán hy vọng.</p></section><section><h2>Mùa gọt: giữ cơ, bỏ mỡ</h2><p>Giảm khoảng <b>0,5 tới 0,7%</b> cân nặng mỗi tuần. Người 70 kg là chừng nửa cân. Vẫn tập tạ như cũ, vẫn ăn đủ đạm. </p><p>Bỏ tập tạ để chạy bộ cho nhanh gầy là cách mất cơ nhanh nhất.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Đạm</b> (protein): vật liệu xây cơ.</li><li><b>Kcal</b>: đơn vị năng lượng của thức ăn.</li><li><b>Khối nạc</b>: cân nặng trừ đi mỡ.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mỗi nền thể hình có một kiểu ăn. Mỹ có ức gà và yến mạch, Brazil có cơm và đậu, Ấn Độ có sữa, trứng và nhiều người ăn chay, Iran có cơm và thịt nạc. Việt Nam có cá, trứng, đậu phụ. Nước nào cũng có người vô địch.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch thể hình châu Á (WBPF)</td><td>2027, chưa công bố ngày</td><td>Việt Nam, dự kiến Quảng Ninh</td><td>xem tại chỗ</td></tr><tr><td>Vô địch thế giới WBPF lần 18</td><td>cuối năm 2027</td><td>Thimphu, Bhutan</td><td>trang và kênh của WBPF</td></tr><tr><td>Mr. Olympia</td><td>7–10/10/2027</td><td>Las Vegas, Mỹ</td><td>kênh chính thức của Mr. Olympia; truyền trực tiếp thường phải trả phí</td></tr></table></section><section><h2>Lời kết: ba tuần của nhóm chậm</h2><p>Nhóm chậm ở Oslo mất thêm ba tuần. Đổi lại họ có cơ mà nhóm nhanh không có. Trong đời thường, chẳng ai chấm bạn sau năm tuần cả. Cứ đi chậm. </p></section><div class="warn"><p><b>Lưu ý sức khỏe</b></p><ul><li>Bệnh thận, gan, tiểu đường, gout, đang mang thai hoặc cho con bú, dưới 18 tuổi: hỏi bác sĩ hoặc chuyên gia dinh dưỡng trước khi đổi chế độ ăn.</li><li>Con số trong bài là trung bình cho người khỏe mạnh, không phải đơn kê riêng cho bạn.</li><li>Sợ ăn, ăn bù rồi nôn, mất kinh, choáng ngất: hãy đi khám, đừng cố thêm.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="an-de-len-co"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="the-hinh-cho-nguoi-moi.html"><b>Thể hình: điểm càng thấp càng thắng</b><span>Thể thao · thể hình · cho người mới</span></a><a href="tap-ta-cho-nguoi-moi.html"><b>Tập tạ: năm động tác, tám tuần</b><span>Thể hình · tập luyện · cho người mới</span></a><a href="co-lon-len-the-nao.html"><b>Cơ lớn lên thế nào: mấy cái cuối cùng</b><span>Thể hình · khoa học tập luyện</span></a><a href="the-hinh-sach-va-duong-tat.html"><b>Thể hình sạch và cái giá của đường tắt</b><span>Thể hình · an toàn</span></a><a href="chay-cac-cu-ly-cho-nguoi-moi.html"><b>Chạy các cự ly: năm phần nghìn giây</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="marathon-cac-cu-ly-cho-nguoi-moi.html"><b>Marathon các cự ly: bức tường ở km 30</b><span>Thể thao · đường dài · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a></div>
+    <div class="src">
+      <p>Nguồn (tra qua PubMed): <a href="https://doi.org/10.1123/ijsnem.21.2.97" rel="noopener">Garthe và cộng sự, 2011: giảm nhanh, giảm chậm</a> · <a href="https://doi.org/10.1136/bjsports-2017-097608" rel="noopener">Morton và cộng sự, 2018: đạm</a> · <a href="https://doi.org/10.1186/s40798-023-00651-y" rel="noopener">Helms và cộng sự, 2023: ăn dư</a> · <a href="https://doi.org/10.1186/1550-2783-11-20" rel="noopener">Helms và cộng sự, 2014: chuẩn bị thi đấu tự nhiên</a> · <a href="https://doi.org/10.1097/MD.0000000000008251" rel="noopener">Lee và cộng sự, 2017: ca bệnh sau ngày thi</a> · <a href="https://thethao.sggp.org.vn/viet-nam-dang-cai-giai-the-hinh-chau-a-2027-post878231.html" rel="noopener">SGGP: giải châu Á 2027</a> · <a href="https://www.bbs.bt/244416/" rel="noopener">BBS: giải thế giới 2027 ở Bhutan</a> · <a href="https://fitnessvolt.com/2027-mr-olympia-announces-official-date-and-location/" rel="noopener">Mr. Olympia 2027</a>. Lượng đạm trong món ăn là số làm tròn; đường 12 tuần là ước lượng của người viết. Lịch giải xem lại trước ngày thi đấu.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/an-len-co.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-an-len-co.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

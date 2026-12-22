@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/co-lon-len.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cơ lớn lên thế nào: mấy cái cuối cùng | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Cơ bắp lớn lên thế nào: tập nặng hay nhẹ, dừng trước kiệt sức mấy cái, bao nhiêu hiệp mỗi tuần, nghỉ bao lâu. Từ công thức 3 × 10 của bác sĩ DeLorme tới tổng hợp 67 nghiên cứu, giải thích dễ hiểu có minh họa.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cơ lớn lên thế nào: mấy cái cuối cùng">
+<meta property="og:description" content="Đổi mức tạ, dừng sớm hay tới kiệt sức, xem sợi cơ nào thức dậy, rồi kéo số hiệp mỗi tuần.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/co-lon-len-the-nao.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/co-lon-len-the-nao.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cơ lớn lên thế nào: mấy cái cuối cùng">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/co-lon-len-the-nao.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/co-lon-len-the-nao.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#phong-tap">← Phòng tập</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể hình · Khoa học tập luyện</span>
+    <h1>Cơ lớn lên thế nào: <em>mấy cái cuối cùng</em></h1>
+    <p class="dek">Công thức “3 hiệp 10 lần” ra đời trong bệnh viện quân y, không phải trong phòng tập. Tám mươi năm sau, khoa học giữ lại điều gì của nó? Bài này cho bạn chạy thử một hiệp, dừng sớm, dừng muộn, và xem sợi cơ nào chịu thức dậy.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="co-lon-len-the-nao"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Một hiệp tập, từng lần một</h2><p>Trên: tốc độ thanh tạ · Dưới: sợi cơ được gọi · mô hình đơn giản, không phải số đo</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Mức tạ</span><button type="button" data-ta="t30" aria-pressed="false">Nhẹ 30%</button><button type="button" data-ta="t60" aria-pressed="false">Vừa 60%</button><button type="button" data-ta="t80" aria-pressed="true">Nặng 80%</button></div><div class="row"><span class="lab">Dừng khi</span><button type="button" data-dung="d0" aria-pressed="false" class="hot">Kiệt sức</button><button type="button" data-dung="d2" aria-pressed="true">Chừa 2 cái</button><button type="button" data-dung="d6" aria-pressed="false" class="hot">Chừa 6 cái</button></div><div class="row"><span class="lab">Hiệp mỗi tuần</span><button type="button" data-set="s4" aria-pressed="false">4 hiệp</button><button type="button" data-set="s10" aria-pressed="false">10 hiệp</button><button type="button" data-set="s20" aria-pressed="false">20 hiệp</button></div><div class="row"><span class="lab">Lịch sử</span><button type="button" data-act="delorme" aria-pressed="false">▶ 3 × 10 của DeLorme</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Cơ lớn lên khi các sợi cơ bị kéo căng gần hết sức, lặp lại nhiều tuần, kèm ăn đủ và ngủ đủ. Tạ nặng hay nhẹ đều được nếu tập gần kiệt sức; nhắm khoảng 10 hiệp mỗi nhóm cơ mỗi tuần, chừa một, hai cái. Bật JavaScript để xem minh họa.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: con số 3 × 10 ra đời trong bệnh viện</h2><p>Cuối Thế chiến thứ hai, các quân y viện Mỹ chật kín lính bị thương chân tay. Tập hồi phục kiểu cũ nhẹ nhàng và rất lâu. Năm 1945, một bác sĩ quân y tên Thomas DeLorme làm điều ngược đời: cho họ <b>nâng nặng</b>.</p><p>Họ khỏe lại nhanh hơn hẳn. Tới năm 1948, ông gút lại công thức: ba hiệp, mỗi hiệp mười lần, nặng dần. Đó là “3 × 10” mà phòng tập nào hôm nay cũng treo trên tường. </p></section><section><h2>Vẻ đẹp: cơ thể tin vào điều lặp lại</h2><p>Cơ không lớn lên trong phòng tập. Ở đó nó chỉ nhận một lời nhắn: “việc này còn quay lại”. Nó lớn lên sau đó, khi bạn ăn và ngủ.</p></section><section><h2>Dừng ở đâu?</h2><p>Hãy dừng khi thấy <b>còn làm được thêm một, hai cái nữa</b>. Đủ để cơ nhận lời nhắn, còn sức cho hiệp sau, và ít bị sai tư thế. </p><p>Dấu hiệu dễ thấy: thanh tạ chậm hẳn lại dù bạn đẩy hết sức.</p></section><section><h2>Bao nhiêu hiệp một tuần?</h2><p>Đếm số hiệp cho mỗi nhóm cơ trong <b>một tuần</b>. Khoảng <b>10 hiệp</b> là mốc tốt để nhắm tới. Người mới, 4 tới 6 hiệp đã có kết quả rõ.  </p><p>Chia ra hai buổi hay ba buổi đều được.</p></section><section><h2>Nặng hay nhẹ?</h2><p>Cả hai đều làm cơ to lên, miễn là bạn tập <b>gần tới lúc không nâng nổi nữa</b>.  </p><p>Tạ vừa, khoảng 6 tới 15 lần, là dễ chịu nhất: không quá nặng cho khớp, không quá lâu cho phổi.</p></section><section><h2>Nghỉ, ngủ và giờ tập</h2><ul><li>Giữa hai hiệp: nghỉ <b>một phút rưỡi tới ba phút</b>. Vội quá thì hiệp sau hụt sức.</li><li>Cùng một nhóm cơ: cách khoảng hai ngày.</li><li>Ngủ đủ. Thiếu ngủ là bỏ dở phần xây.</li></ul></section><section><h2>Tín hiệu: lực căng</h2><p>Cơ gồm rất nhiều sợi nhỏ. Tạ nhẹ, cơ thể chỉ gọi vài sợi dậy. Khi mệt hoặc khi tạ nặng, nó phải gọi <b>gần hết</b>. Sợi nào bị kéo căng thì nhận được lời nhắn “lớn lên đi”. </p></section><section><h2>Bao lâu thì thấy?</h2><p>Khoảng <b>một tháng</b> thấy khỏe hơn. <b>Hai tới ba tháng</b> thấy áo chật ở vai. Một năm thì người lâu ngày gặp lại sẽ hỏi.</p><p>Người mới lên nhanh nhất. Đó là giai đoạn đẹp, đừng đổi giáo án mỗi tuần.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Lần, hiệp</b>: một lượt nâng, và một chuỗi lượt liền nhau.</li><li><b>Kiệt sức</b>: cố hết sức mà không nâng nổi thêm lần nào.</li><li><b>Chừa lại</b>: số lần còn làm được khi bạn dừng.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Khoa học về tập tạ phát triển mạnh nhất ở <b>Mỹ, Brazil, Úc, New Zealand và Bắc Âu</b>, nơi các trường thể thao có phòng thí nghiệm riêng. Còn nơi áp dụng thì ở khắp mọi phòng tập, kể cả ở Việt Nam.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>NPC World Natural Championships (có kiểm tra doping)</td><td>14–15/5/2027</td><td>Pittsburgh, Mỹ</td><td>trang npcnewsonline.com; tìm tên giải trên YouTube</td></tr><tr><td>Arnold Sports Festival</td><td>4–7/3/2027</td><td>Columbus, Ohio, Mỹ</td><td>trang arnoldsports.com</td></tr><tr><td>Vô địch thể hình châu Á (WBPF)</td><td>2027, chưa công bố ngày</td><td>Việt Nam, dự kiến Quảng Ninh</td><td>xem tại chỗ</td></tr></table></section><section><h2>Lời kết: trở lại quân y viện</h2><p>DeLorme không biết gì về sợi cơ được gọi hay tổng hợp 67 nghiên cứu. Ông chỉ thấy: nâng gần hết sức, nghỉ, rồi lần sau nặng hơn một chút. Tám mươi năm sau, lời khuyên vẫn vừa một dòng. </p></section><div class="warn"><p><b>Lưu ý sức khỏe</b></p><ul><li>Chỉ tập tới kiệt sức ở động tác an toàn, có thanh chặn hoặc người đỡ.</li><li>Cơ sưng đau dữ dội, yếu hẳn, nước tiểu sẫm màu sau buổi tập: đi cấp cứu ngay.</li><li>Có bệnh tim, huyết áp cao, mới phẫu thuật: hỏi bác sĩ trước khi tăng cường độ.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="co-lon-len-the-nao"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="the-hinh-cho-nguoi-moi.html"><b>Thể hình: điểm càng thấp càng thắng</b><span>Thể thao · thể hình · cho người mới</span></a><a href="tap-ta-cho-nguoi-moi.html"><b>Tập tạ: năm động tác, tám tuần</b><span>Thể hình · tập luyện · cho người mới</span></a><a href="an-de-len-co.html"><b>Ăn để lên cơ: chậm mà được nhiều hơn</b><span>Thể hình · dinh dưỡng</span></a><a href="the-hinh-sach-va-duong-tat.html"><b>Thể hình sạch và cái giá của đường tắt</b><span>Thể hình · an toàn</span></a><a href="chay-cac-cu-ly-cho-nguoi-moi.html"><b>Chạy các cự ly: năm phần nghìn giây</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="marathon-cac-cu-ly-cho-nguoi-moi.html"><b>Marathon các cự ly: bức tường ở km 30</b><span>Thể thao · đường dài · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a></div>
+    <div class="src">
+      <p>Nguồn (tra qua PubMed): <a href="https://doi.org/10.1519/JSC.0b013e31825adcb4" rel="noopener">Todd và cộng sự, 2012: DeLorme</a> · <a href="https://doi.org/10.1519/JSC.0000000000002200" rel="noopener">Schoenfeld và cộng sự, 2017: tạ nặng, tạ nhẹ</a> · <a href="https://doi.org/10.1080/02640414.2016.1210197" rel="noopener">Schoenfeld và cộng sự, 2017: số hiệp</a> · <a href="https://doi.org/10.1007/s40279-025-02344-w" rel="noopener">Pelland và cộng sự, 2025: 67 nghiên cứu</a> · <a href="https://doi.org/10.1007/s40279-022-01784-y" rel="noopener">Refalo và cộng sự, 2023</a> · <a href="https://doi.org/10.1007/s40279-024-02069-2" rel="noopener">Robinson và cộng sự, 2024</a> · <a href="https://doi.org/10.3389/fspor.2024.1429789" rel="noopener">Singer và cộng sự, 2024: nghỉ giữa hiệp</a> · <a href="https://doi.org/10.1080/07420528.2019.1567524" rel="noopener">Grgic và cộng sự, 2019: giờ tập</a> · <a href="https://npcnewsonline.com/2027-npc-world-natural-championships/1071396/" rel="noopener">NPC World Natural 2027</a> · <a href="https://arnoldsports.com/" rel="noopener">Arnold Sports Festival 2027</a> · <a href="https://thethao.sggp.org.vn/viet-nam-dang-cai-giai-the-hinh-chau-a-2027-post878231.html" rel="noopener">SGGP: giải châu Á 2027</a>. Số lần, phần trăm sợi cơ và đường cong trong minh họa là mô hình của người viết. Lịch giải xem lại trước ngày thi đấu.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/co-lon-len.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-co-lon-len.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
