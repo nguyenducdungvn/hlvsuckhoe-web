@@ -68,6 +68,12 @@ LOAT = [
   ('yoga-cho-nguoi-moi', 'Yoga: đưa sàn nhà lên gần tay', 'Thể thao · phòng tập · cho người mới'),
   ('cau-may-cho-nguoi-moi', 'Cầu mây: Nagoya, hiệp ba', 'Thể thao · nhà thi đấu · cho người mới'),
   ('futsal-cho-nguoi-moi', 'Futsal: phút 39 ở Litva', 'Thể thao · nhà thi đấu · cho người mới'),
+  ('karate-cho-nguoi-moi', 'Karate: ba người, một nhịp', 'Thể thao · võ đường · cho người mới'),
+  ('vovinam-cho-nguoi-moi', 'Vovinam: đôi chân biết bay', 'Thể thao · võ đường · cho người mới'),
+  ('muay-thai-cho-nguoi-moi', 'Muay Thái: tám điểm chạm', 'Thể thao · võ đường · cho người mới'),
+  ('jiu-jitsu-cho-nguoi-moi', 'Jiu-jitsu: Denver, 57 giây', 'Thể thao · võ đường · cho người mới'),
+  ('wushu-cho-nguoi-moi', 'Wushu: hai phần trăm điểm', 'Thể thao · võ đường · cho người mới'),
+  ('pencak-silat-cho-nguoi-moi', 'Pencak silat: ngã bốn lần ở Jakarta', 'Thể thao · võ đường · cho người mới'),
 ]
 BU = [('tennis-cho-nguoi-moi', 'Tennis: trận đấu không có đồng hồ', 'Thể thao · vợt · cho người mới'),
       ('cau-long-cho-nguoi-moi', 'Cầu lông: quả cầu biết phanh', 'Thể thao · vợt · cho người mới'),
@@ -78,6 +84,7 @@ def doc_tiep(slug):
     return (LOAT[i+1:] + LOAT[:i])[:6] + BU
 
 SAN, KHOP = ['stage-chung.js'], ['stage-chung.js', 'nguoi-khop.js']
+VO = KHOP + ['san-vo.js']
 def trang(ten, pre=KHOP, back='#vo-duong', backtxt='← Võ đường', date='22/12/2026', **k):
     slug = ten + '-cho-nguoi-moi'
     return dict(slug=slug, date=date, data=ten, stage=f'stage-{ten}.js', pre=pre, three=False, back=back, backtxt=backtxt, more=doc_tiep(slug), **k)
@@ -836,4 +843,79 @@ TRANG = [
        +row('Xem', b('data-act','litva','▶ Nga – Việt Nam 2021',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
   noscript='Futsal: năm người mỗi đội, hai hiệp 20 phút bóng lăn, không việt vị, đặt bóng phải đá trong bốn giây, từ lỗi thứ sáu bị phạt 10 mét không hàng rào. Bật JavaScript để xem.',
   src='Nguồn: Nga – Việt Nam 2021: <a href="http://en.vff.org.vn/lost-2-3-in-the-match-with-the-runner-up-of-the-world-in-round-of-16-vietnam-futsal-team-completes-the-journey-at-fifa-futsal-world-cup-2021/" rel="noopener">VFF</a>, <a href="https://en.wikipedia.org/wiki/2021_FIFA_Futsal_World_Cup" rel="noopener">Wikipedia</a> · Đội tuyển Việt Nam: <a href="https://en.wikipedia.org/wiki/Vietnam_men%27s_national_futsal_team" rel="noopener">Wikipedia</a> · Luật, bóng, lịch sử: <a href="https://en.wikipedia.org/wiki/Futsal" rel="noopener">Wikipedia</a> · Lịch 2027: <a href="https://thethao247.vn/63-lich-thi-dau-futsal-2027-lich-tuyen-viet-nam-hdbank-vdqg-va-vong-loai-chau-a-c1-d451261.html" rel="noopener">Thể thao 247</a>.'),
+ trang('karate', pre=VO, back='#vo-duong', backtxt='← Võ đường',
+  title='Karate cho người mới: ba mức điểm, senshu, kata đồng đội | HLV Sức Khỏe',
+  desc='Karate cho người chưa biết gì: đấm 1 điểm, đá thân 2, đá đầu 3, cú đấm phải dừng cách da bao nhiêu, senshu và 14 giây cuối, kata ba người. Thử từng đòn trên hình. Từ huy chương vàng Asiad 2026.',
+  ogt='Karate: ba người, một nhịp', ogd='Đấm hết sức rồi dừng cách da hai phân. Thử xem bạn dừng ở đâu.',
+  kicker='Thể thao · Võ đường · Cho người mới', h1='Karate: <em>ba người</em>, một nhịp',
+  dek='Một nửa môn này là đánh với không khí mà phải thật như có người. Nửa kia là đánh với người mà phải biết dừng. Bài này cho bạn thử ba mức điểm, ba cách dừng tay, và tìm người lệch nhịp trong một bài quyền.',
+  read='Đọc và thử 6–12 phút', stitle='Thảm 8 × 8 mét, nhìn ngang', ssub='Dưới trái: bảng điểm · Dưới phải: nắm đấm trước cằm, hoặc nhịp của ba người',
+  tools=row('Ra đòn', b('data-don','dam','▶ Đấm · 1')+b('data-don','than','▶ Đá thân · 2')+b('data-don','dau','▶ Đá đầu · 3',cls='hot')+b('data-don','nga','▶ Quét rồi đấm · 3'))
+       +row('Dừng tay', b('data-kc','xa','Quá xa')+b('data-kc','vua','Sát da')+b('data-kc','qua','Quá tay'))
+       +row('Xem', b('data-act','senshu','▶ Còn 14 giây',cls='hot')+b('data-act','kata','▶ Kata ba người',cls='hot')+b('data-act','lechnhip','▶ Lệch một nhịp')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Karate: đấm 1 điểm, đá thân 2, đá đầu hoặc đánh người đã ngã 3; hơn 8 điểm thì thắng luôn; hòa thì ai ghi điểm trước thắng. Bật JavaScript để thử.',
+  src='Nguồn: Kata đồng đội nữ Asiad 2026: <a href="https://nhandan.vn/ba-co-gai-vang-mo-man-asiad-20-post990631.html" rel="noopener">Nhân Dân</a>, <a href="https://vietnamnet.vn/en/vietnam-karate-trio-in-tears-after-winning-asian-games-gold-2557784.html" rel="noopener">VietnamNet</a>, <a href="https://anninhthudo.vn/viet-nam-co-huy-chuong-vang-dau-tien-tai-asiad-2026-post669295.antd" rel="noopener">An ninh Thủ đô</a> · Luật: <a href="https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf" rel="noopener">WKF 2024</a> · Chung kết Tokyo 2020: <a href="https://www.aljazeera.com/sports/2021/8/7/irans-ganjzadeh-wins-karate-olympic-gold-opponent-disqualified" rel="noopener">Al Jazeera</a> · Lịch sử: <a href="https://en.wikipedia.org/wiki/Karate" rel="noopener">Wikipedia</a> · Lịch 2027: <a href="https://karate.news/en/articles/wkf-2027-calendar-every-date-of-the-karate-season" rel="noopener">Karate News</a>, <a href="https://fr.apanews.net/not-to-be-missed/karate-la-wkf-devoile-son-calendrier-2027/" rel="noopener">APA</a>.'),
+ trang('vovinam', pre=VO, back='#vo-duong', backtxt='← Võ đường',
+  title='Vovinam cho người mới: đòn kẹp chân, luật, hệ đai | HLV Sức Khỏe',
+  desc='Vovinam cho người chưa biết gì: vì sao kẹp chân hạ được người đứng, 21 đòn chân tấn công, luật đối kháng, ý nghĩa màu đai. Xem chậm từng đòn. Từ buổi ra mắt ở Nhà hát Lớn Hà Nội năm 1939.',
+  ogt='Vovinam: đôi chân biết bay', ogd='Hai lực ngược chiều, cách nhau một ống chân. Xem chậm sẽ thấy.',
+  kicker='Thể thao · Võ đường · Cho người mới', h1='Vovinam: <em>đôi chân</em> biết bay',
+  dek='Clip kẹp cổ của môn này đi khắp thế giới, và ai cũng hỏi có thật không. Bài này cho bạn xem chậm bốn cách làm đối thủ ngã, thấy hai lực đi ngược chiều nhau, và hiểu cái chào tay đặt lên tim.',
+  read='Đọc và thử 6–12 phút', stitle='Hai môn sinh trên thảm', ssub='Dưới trái: hai lực trên ống chân · Dưới phải: hệ đai',
+  tools=row('Đòn', b('data-don','thap','▶ Kẹp chân',cls='hot')+b('data-don','co','▶ Kẹp cổ',cls='hot')+b('data-don','quetngang','▶ Quét ngã')+b('data-don','bat','▶ Bắt chân'))
+       +row('Lực', b('data-luc','motphia','▶ Chỉ đẩy cổ chân')+b('data-luc','haiphia','▶ Đủ hai lực'))
+       +row('Đai', b('data-dai','dai0','Lam')+b('data-dai','dai1','Vàng')+b('data-dai','dai2','Đỏ')+b('data-dai','dai3','Trắng'))
+       +row('Xem', b('data-act','chao','▶ Nghiêm lễ')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Vovinam: đòn kẹp chân dùng hai lực ngược chiều, một chân đẩy cổ chân, một chân kéo sau gối; có 21 đòn chân tấn công; đai lam, vàng, đỏ, trắng. Đừng tự thử ở nhà. Bật JavaScript để xem.',
+  src='Nguồn: Lịch sử: <a href="https://en.wikipedia.org/wiki/Vovinam" rel="noopener">Wikipedia</a> và tài liệu lịch sử Vovinam của Đại học Duy Tân · Luật: tài liệu luật thi đấu đối kháng Vovinam của Đại học Duy Tân (không ghi năm) · Giải thế giới 2025, 2027: <a href="https://baovanhoa.vn/the-thao/vovinam-viet-nam-bao-ve-thanh-cong-ngoi-dau-giai-the-gioi-2025-179853.html" rel="noopener">Văn Hóa</a> · Giải Paris 2026: <a href="https://www.vietnamplus.vn/vovinam-viet-vo-dao-hoi-tu-tai-paris-danh-dau-30-nam-phat-trien-toan-cau-post1126319.vnp" rel="noopener">VietnamPlus</a> · SEA Games 34: <a href="https://thanhnien.vn/sea-games-34-tai-malaysia-giu-nguyen-43-mon-viet-nam-bi-anh-huong-nang-ne-185261206085459014.htm" rel="noopener">Thanh Niên</a>.'),
+ trang('muay-thai', pre=VO, back='#vo-duong', backtxt='← Võ đường',
+  title='Muay Thái cho người mới: tám vũ khí, vòng ôm, cách chấm điểm | HLV Sức Khỏe',
+  desc='Muay Thái cho người chưa biết gì: đá, đấm, gối, chỏ và tầm của từng đòn, vòng ôm không phải lúc nghỉ, chấm 10–9 hay 10–8, wai kru ba lạy. Thử từng đòn trên hình. Từ ba lần vô địch thế giới của Huỳnh Hà Hữu Hiếu.',
+  ogt='Muay Thái: tám điểm chạm', ogd='Lạy ba lạy, rồi dùng cả tay, chân, gối, chỏ.',
+  kicker='Thể thao · Võ đường · Cho người mới', h1='Muay Thái: <em>tám điểm chạm</em>',
+  dek='Quyền Anh có hai vũ khí, môn này có tám, và một vòng ôm mà người mới xem tưởng là đang nghỉ. Bài này cho bạn thử bốn tầm đánh, xem ai giữ được cổ ai, rồi tự chấm một hiệp.',
+  read='Đọc và thử 6–12 phút', stitle='Võ đài nhìn ngang', ssub='Dưới trái: tầm của từng vũ khí · Dưới phải: số đòn trúng và điểm hiệp',
+  tools=row('Vũ khí', b('data-vk','dam','▶ Đấm')+b('data-vk','da','▶ Đá',cls='hot')+b('data-vk','goi','▶ Gối')+b('data-vk','cho','▶ Chỏ'))
+       +row('Trên đài', b('data-act','om','▶ Vòng ôm',cls='hot')+b('data-act','dodon','▶ Đỡ bằng ống chân')+b('data-act','wai','▶ Wai kru'))
+       +row('Chấm hiệp', b('data-hiep','hon5','Hơn 5 đòn')+b('data-hiep','hon10','Hơn 10')+b('data-hiep','hon17','Hơn 17'))
+       +row('Xem', b('data-act','kualalumpur','▶ Kuala Lumpur 2026',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Muay Thái: đấm, đá, gối, chỏ; nghiệp dư quốc tế ba hiệp ba phút; đòn phải trúng và có lực mới tính; người thắng hiệp được 10 điểm. Bật JavaScript để thử.',
+  src='Nguồn: Huỳnh Hà Hữu Hiếu: <a href="https://english.vov.vn/en/sports/huu-hieu-wins-third-ifma-muay-world-title-with-knockout-victory-post1310345.vov" rel="noopener">VOV 2026</a>, <a href="https://en.vietnamplus.vn/muaythai-fighters-win-four-golds-from-world-championships-post320318.vnp" rel="noopener">VietnamPlus 2025</a> · Luật và cách chấm: <a href="https://muaythai.sport/wp-content/uploads/2020/08/IFMA-Rules-and-Regulations-V2.01.pdf" rel="noopener">IFMA V2.01</a> · Lịch sử, wai kru, Olympic: <a href="https://en.wikipedia.org/wiki/Muay_Thai" rel="noopener">Wikipedia</a> · Đại hội quân sự 2027: <a href="https://www.nationthailand.com/news/sport/40052428" rel="noopener">The Nation</a>, <a href="https://www.charlottesgotalot.com/8th-cism-military-world-summer-games" rel="noopener">Charlotte</a>.'),
+ trang('jiu-jitsu', pre=VO, back='#vo-duong', backtxt='← Võ đường',
+  title='Jiu-jitsu cho người mới: bốn vị trí, cách tính điểm, tap | HLV Sức Khỏe',
+  desc='Jiu-jitsu Brazil cho người chưa biết gì: đánh ngã 2 điểm, vượt chân 3, cưỡi ngực và lấy lưng 4, giữ ba giây, lật từ dưới, vỗ tay xin dừng. Đi từng bậc trên hình. Từ trận 57 giây ở Denver năm 1993.',
+  ogt='Jiu-jitsu: Denver, 57 giây', ogd='Người nhỏ thắng người to bằng cách nào? Leo từng bậc một.',
+  kicker='Thể thao · Võ đường · Cho người mới', h1='Jiu-jitsu: Denver, <em>57 giây</em>',
+  dek='Hai người ôm nhau lăn dưới sàn, trông như lộn xộn. Thật ra họ đang leo một cái thang bốn bậc. Bài này cho bạn đi từng bậc, đếm ba giây cùng trọng tài, và thấy vì sao nằm dưới chưa phải là thua.',
+  read='Đọc và thử 6–12 phút', stitle='Tấm thảm nhìn ngang', ssub='Dưới trái: điểm cộng dồn · Dưới phải: đồng hồ ba giây',
+  tools=row('Leo thang', b('data-vt','danhnga','▶ Đánh ngã · 2',cls='hot')+b('data-vt','vuotchan','▶ Vượt chân · 3')+b('data-vt','cuoinguc','▶ Cưỡi ngực · 4')+b('data-vt','saulung','▶ Lấy lưng · 4'))
+       +row('Tình huống', b('data-act','thieu','▶ Giữ chưa đủ')+b('data-act','latnguoc','▶ Lật từ dưới · 2',cls='hot')+b('data-act','siet','▶ Siết và vỗ tay'))
+       +row('Xem', b('data-act','denver','▶ Denver 1993',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Jiu-jitsu: đánh ngã 2 điểm, vượt chân 3, cưỡi ngực 4, lấy lưng 4, lật 2, phải giữ ba giây; đối thủ vỗ tay là hết trận. Bật JavaScript để xem.',
+  src='Nguồn: UFC 1: <a href="https://www.sherdog.com/events/ufc-1-the-beginning-7" rel="noopener">Sherdog</a>, <a href="https://www.ufc.com/news/revisiting-ufc-1" rel="noopener">UFC</a> · Điểm và luật IBJJF: <a href="https://gymdesk.com/blog/jiu-jitsu-point-system" rel="noopener">Gymdesk</a> · Lịch sử, chấn thương: <a href="https://en.wikipedia.org/wiki/Brazilian_jiu-jitsu" rel="noopener">Wikipedia</a>, <a href="https://en.wikipedia.org/wiki/Mitsuyo_Maeda" rel="noopener">Mitsuyo Maeda</a> · Phùng Thị Huệ: <a href="https://vietnamnews.vn/sports/1785791/phung-thi-hue-targets-asiad-spot-after-double-jujitsu-gold.html" rel="noopener">Việt Nam News</a> · Lịch 2027: <a href="https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027" rel="noopener">IBJJF</a>, <a href="https://www.elitesports.com/blogs/news/ibjjf-worlds-2027-dates-venue-registration" rel="noopener">Elite Sports</a>.'),
+ trang('wushu', pre=VO, back='#vo-duong', backtxt='← Võ đường',
+  title='Wushu cho người mới: taolu, sanda, binh khí và cách chấm | HLV Sức Khỏe',
+  desc='Wushu cho người chưa biết gì: taolu chấm 5 + 3 + 2, kiếm thương đao côn, cú đáp đứng yên, sanda đấm đá và quật ngã 2 điểm, rơi đài. Xem từng cảnh trên hình. Từ tấm vàng hơn 0,02 điểm của Dương Thúy Vi.',
+  ogt='Wushu: hai phần trăm điểm', ogd='19,41 và 19,39. Một bước chân đắt hơn thế nhiều.',
+  kicker='Thể thao · Võ đường · Cho người mới', h1='Wushu: <em>hai phần trăm</em> điểm',
+  dek='Một cái tên, hai môn: múa kiếm một mình, và quật nhau trên đài cao tám mươi phân. Bài này cho bạn chọn binh khí, so hai cú đáp, chấm bốn tình huống sanda, và xem lại buổi chiều ở Incheon.',
+  read='Đọc và thử 6–12 phút', stitle='Thảm taolu và lôi đài sanda', ssub='Dưới trái: mười điểm chia ba · Dưới phải: kết quả Incheon 2014',
+  tools=row('Binh khí', b('data-vk','kiem','▶ Kiếm',True)+b('data-vk','thuong','▶ Thương')+b('data-vk','dao','▶ Đao')+b('data-vk','con','▶ Côn'))
+       +row('Cú đáp', b('data-nhay','dapdung','▶ Đứng yên')+b('data-nhay','dapsai','▶ Lệch một bước'))
+       +row('Sanda', b('data-sd','daday','▶ Đá trúng · 1')+b('data-sd','vatnga','▶ Quật ngã · 2',cls='hot')+b('data-sd','cungnga','▶ Cùng ngã')+b('data-sd','roidai','▶ Rơi đài'))
+       +row('Xem', b('data-act','incheon','▶ Incheon 2014',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Wushu: taolu chấm 10 điểm gồm động tác 5, thể hiện 3, độ khó 2; sanda ba hiệp hai phút, đấm đá trúng 1 điểm, quật ngã 2 điểm. Bật JavaScript để xem.',
+  src='Nguồn: Incheon 2014: <a href="https://en.wikipedia.org/wiki/Wushu_at_the_2014_Asian_Games_%E2%80%93_Women%27s_jianshu_and_qiangshu" rel="noopener">Wikipedia</a> · Asiad 2026: <a href="https://tienphong.vn/duong-thuy-vi-cay-truong-xuan-cua-wushu-viet-nam-post1878899.tpo" rel="noopener">Tiền Phong</a>, <a href="https://vietnamnews.vn/sports/1800524/tam-earns-silver-in-wushu-rowing-esport-teams-claim-bronzes-in-asiad.html" rel="noopener">Việt Nam News</a> · Dakar 2026: <a href="https://vietnamnews.vn/sports/1803566/hoang-wins-wushu-silver-in-youth-olympic-games-2026.html" rel="noopener">Việt Nam News</a> · Luật sanda: <a href="https://wushucanada.com/wp-content/uploads/2023/05/SANDA-RULES-EN-CN-1.pdf" rel="noopener">Wushu Canada</a> · Thang điểm: <a href="https://en.wikipedia.org/wiki/Wushu_(sport)" rel="noopener">Wikipedia</a>, <a href="https://www.fisu.net/app/uploads/2025/06/2026-FISU-Technical-Handbook-Wushu.pdf" rel="noopener">FISU</a> · Giải thế giới 2027: <a href="https://www.iwuf.org/en/news/gjwl/2026/1125/10654.html" rel="noopener">IWUF</a>.'),
+ trang('pencak-silat', pre=VO, back='#vo-duong', backtxt='← Võ đường',
+  title='Pencak silat cho người mới: luật, 1 – 2 – 3 điểm, bắt chân | HLV Sức Khỏe',
+  desc='Pencak silat cho người chưa biết gì: đấm 1, đá 2, đánh ngã 3, gạt được trước thì cộng 1, vì sao cú đá là lời mời, seni là gì. Xem từng đòn trên hình. Từ trận ngã bốn lần rồi vẫn vàng ở Asiad 2018.',
+  ogt='Pencak silat: ngã bốn lần ở Jakarta', ogd='Môn võ cho điểm người biết đỡ rồi mới đánh.',
+  kicker='Thể thao · Võ đường · Cho người mới', h1='Pencak silat: <em>ngã bốn lần</em> ở Jakarta',
+  dek='Cứ tới SEA Games là ta có vàng môn này, mà ít người hiểu luật. Bài này cho bạn xem ba mức điểm, điểm cộng khi gạt được trước, pha bắt chân quật ngã, và trận chung kết mà người thắng đã xuống sàn bốn lần.',
+  read='Đọc và thử 6–12 phút', stitle='Hai võ sĩ trên thảm', ssub='Dưới trái: điểm của từng pha · Dưới phải: năm trọng tài ở Jakarta',
+  tools=row('Đòn', b('data-don','pukulan','▶ Đấm · 1')+b('data-don','tendangan','▶ Đá · 2')+b('data-don','jatuhan','▶ Đánh ngã · 3'))
+       +row('Phản đòn', b('data-don','gatdam','▶ Gạt rồi đấm · 1 + 1')+b('data-don','batchan','▶ Bắt chân quật · 1 + 3',cls='hot'))
+       +row('Xem', b('data-act','jakarta','▶ Jakarta 2018',cls='hot')+b('data-act','seni','▶ Song luyện')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Pencak silat: ba hiệp hai phút, đánh vào thân, cấm đánh mặt; đấm 1 điểm, đá 2, làm ngã 3, gạt được trước rồi phản công cộng 1. Bật JavaScript để xem.',
+  src='Nguồn: Chung kết 2018: <a href="https://doanhnhanplus.vn/bon-lan-bi-quat-nga-nguyen-van-tri-doat-hc-vang-pencak-silat-cho-tuyen-viet-nam-359929.html" rel="noopener">Doanh Nhân Plus</a>, <a href="https://vietnamnews.vn/sports/464803/viet-nam-win-two-golds-in-pencak-silat.html" rel="noopener">Việt Nam News</a> · Điểm: <a href="https://www.activesgcircle.gov.sg/learn/silat/scoring-in-silat" rel="noopener">ActiveSG</a> · Hiệp đấu: <a href="https://www.ums.ac.id/en/porseni-fkptkis/pencak-silat" rel="noopener">UMS</a> · Luật 2022: <a href="https://ppjp.ulm.ac.id/journal/index.php/multilateralpjkr/article/view/15456" rel="noopener">Đại học Lambung Mangkurat</a> · Lịch sử: <a href="https://en.wikipedia.org/wiki/Pencak_silat" rel="noopener">Wikipedia</a> · Giải 2026: <a href="https://baovanhoa.vn/pencak-silat-viet-nam-gianh-7-hcv-xep-hang-ba-giai-the-gioi-2026.html" rel="noopener">Văn Hóa</a>, <a href="https://www.vietnamplus.vn/viet-nam-bao-ve-thanh-cong-ngoi-vo-dich-giai-pencak-silat-chau-a-2026-post1125724.vnp" rel="noopener">VietnamPlus</a>.'),
 ]
