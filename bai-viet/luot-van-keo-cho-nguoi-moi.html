@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/luot-van-keo.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lướt ván kéo (wakeboard) cho người mới: ba giây đầu, hai lỗi hay gặp, vào cua, nhảy | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Lướt ván kéo, wakeboard cho người mới: đứng dậy từ mép sàn, vì sao không được kéo tay, buông khi ngã, nghiêng cạnh ván, hồ cáp hoạt động ra sao, thi đấu chấm thế nào.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Lướt ván kéo: ba giây không cố">
+<meta property="og:description" content="Đừng kéo nó. Để nó kéo mình.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/luot-van-keo-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/luot-van-keo-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lướt ván kéo: ba giây không cố">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/luot-van-keo-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/luot-van-keo-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#ben-thuyen">← Bến thuyền</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Bến thuyền · Cho người mới</span>
+    <h1>Lướt ván kéo: <em>ba giây không cố</em></h1>
+    <p class="dek">Cả đời ta được dạy là có việc thì phải cố. Môn này bắt đầu bằng ba giây ngồi yên. Bài này cho bạn xem làm đúng, làm sai, và vì sao kéo tay một cái là uống nước hồ.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="luot-van-keo-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Sau sợi cáp</h2><p>Dưới trái: ba điều cần nhớ · Dưới phải: lực trên tay</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Đứng dậy</span><button type="button" data-buoc="ngoixom" aria-pressed="false" class="hot">▶ Ba giây đầu</button><button type="button" data-buoc="dungday" aria-pressed="true">▶ Đang đi</button><button type="button" data-buoc="canhvan" aria-pressed="false">▶ Nghiêng cạnh</button></div><div class="row"><span class="lab">Hai lỗi</span><button type="button" data-loi="keotay" aria-pressed="false" class="hot">▶ Kéo tay về</button><button type="button" data-loi="dungsom" aria-pressed="false">▶ Đứng sớm</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="vongho" aria-pressed="false">▶ Một vòng hồ</button><button type="button" data-act="nhaycao" aria-pressed="false" class="hot">▶ Nhảy raley</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Lướt ván kéo: ngồi xổm, tay thẳng, để cáp kéo ba giây rồi mới đứng; mất thăng bằng thì buông tay; cáp chạy chừng 30 km/h. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: ba giây đầu tiên</h2><p>Bạn ngồi xổm trên mép sàn, chân buộc vào ván, hai tay nắm thanh kéo. Trên đầu, sợi cáp chạy rì rì. Người bên cạnh nói: <b>“Đừng kéo nó. Để nó kéo mình.”</b></p><p>Bạn gật đầu. Dây căng. Bạn kéo. </p></section><section><h2>Vẻ đẹp: hết vòng, chưa ai nói câu nào</h2><p>Đi được trọn vòng hồ đầu tiên là một trong những niềm vui vô cớ nhất tôi biết. Bạn chỉ quay về đúng <b>chỗ cũ</b>. </p></section><section><h2>Ván kéo là gì</h2><p>Đứng trên ván, hai chân ngang, được <b>cáp hoặc ca nô kéo</b>. Tiếng Anh là wakeboard.</p></section><section><h2>Đứng dậy</h2><ol><li>Ngồi xổm, gối sát ngực, <b>tay thẳng</b>.</li><li>Dây kéo: cứ ngồi, đếm một, hai, ba. </li><li>Ván trượt rồi mới đứng, từ từ. </li></ol></section><section><h2>Hai lỗi của tất cả mọi người</h2><p><b>Kéo tay về</b>: dây chùng một nháy, rồi giật lại, bạn bay về trước. </p></section><section><h2>Bắt đầu</h2><ul><li>Biết bơi.</li><li>Thuê ván, mũ, <b>áo phao vừa người</b>.</li><li>Học ở <b>cáp hai cột</b>, đi chậm.</li></ul></section><section><h2>Nghiêng ván, vào cua</h2><p>Ván có hai cạnh. Nghiêng về gót hay về mũi chân thì ván <b>cắt</b> sang bên ấy. </p></section><section><h2>Thi thế nào</h2><p>Mỗi người hai lượt, <b>lấy lượt tốt hơn</b>. Trọng tài cho điểm từ 1 tới 100.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Wakeboard</b>: ván kéo, chân buộc vào ván.</li><li><b>Cable park</b>: hồ có cáp kéo.</li><li><b>Handle</b>: thanh cầm.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p><b>Đức</b> có hơn 70 hồ cáp, Ba Lan hơn 40, Mỹ chừng 50. Ở Đông Nam Á, Thái Lan và Philippines mạnh nhất.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>SEA Games</td><td>SEA Games 34: 18–29/9/2027; chưa thấy ván kéo trong tin công bố</td><td>Malaysia</td><td>theo dõi trang của ban tổ chức</td></tr><tr><td>Giải cáp thế giới của IWWF</td><td>lịch 2027 chưa thấy công bố đủ</td><td>nhiều nước</td><td>kênh của Liên đoàn Ván nước Quốc tế</td></tr><tr><td>Giải mở ở hồ cáp địa phương</td><td>mùa khô</td><td>TP.HCM, Hội An</td><td>trang của hồ</td></tr></table></section><section><h2>Lời kết: trở lại mép sàn</h2><p>Dây sắp căng. Tay thẳng, gối gập, mắt nhìn bờ bên kia. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Luôn mặc áo phao và đội mũ. Mất thăng bằng thì buông tay ngay.</li><li>Ngã xong bơi vào bờ gần nhất, tránh đường người sau.</li><li>Không quấn dây quanh tay, không đeo nhẫn.</li><li>Không lên bục nhảy khi chưa đi vững một vòng.</li><li>Từng trật vai hoặc đau lưng: hỏi bác sĩ trước.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="luot-van-keo-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="cau-ca-cho-nguoi-moi.html"><b>Câu cá thể thao: chữ “sắp”</b><span>Thể thao · bến thuyền · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Hồ cáp, lịch sử: <a href="https://en.wikipedia.org/wiki/Cable_skiing" rel="noopener">Wikipedia</a>, <a href="https://en.wikipedia.org/wiki/Wakeboarding" rel="noopener">Wikipedia</a> · Cách học: <a href="https://velocityislandwebsite.pages.dev/blog/cable-wakeboarding-for-beginners" rel="noopener">Velocity Island</a>, <a href="https://www.redbull.com/gb-en/wakeboarding-beginner-tips" rel="noopener">Red Bull</a> · Luật: IWWF Cable Wakeboard Rules 2026 · SEA Games 33: Wikipedia.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/luot-van-keo.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-luot-van-keo.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
