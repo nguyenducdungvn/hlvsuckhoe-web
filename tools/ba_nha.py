@@ -36,7 +36,15 @@ M['an-de-len-co'] = VD + TRUNG
 M['the-hinh-sach-va-duong-tat'] = 'Chuyện tim mạch, nội tiết và tập an toàn: góc <a href="'+G+'#than" rel="noopener">Thân ở Gieo Mầm Sức Khỏe</a>. Lo âu, mất ngủ, luôn thấy mình chưa đủ: góc <a href="'+G+'#tam" rel="noopener">Tâm</a>.'
 # loạt bài các môn Olympic (tools/bai_olympic.py)
 for _s, _x in [('bong-ro', TRUNG), ('bong-ban', THAN), ('quyen-anh', TRUNG), ('taekwondo', THAN), ('judo', TRUNG),
-               ('vat', THAN), ('dau-kiem', TRUNG), ('cu-ta', THAN), ('ban-sung', TRUNG), ('the-duc-dung-cu', THAN)]:
+               ('vat', THAN), ('dau-kiem', TRUNG), ('cu-ta', THAN), ('ban-sung', TRUNG), ('the-duc-dung-cu', THAN),
+               ('leo-nui', THAN), ('truot-van', TRUNG), ('xe-dap-duong-truong', THAN), ('xe-dap-long-chao', TRUNG), ('bong-nuoc', THAN),
+               ('truot-bang-nghe-thuat', TRUNG), ('truot-bang-toc-do', THAN), ('truot-bang-cu-ly-ngan', TRUNG), ('curling', TRUNG), ('biathlon', THAN),
+               ('truot-tuyet-bang-dong', THAN), ('nhay-tuyet', TRUNG), ('xe-truot-long-mang', TRUNG), ('luge-va-skeleton', TRUNG),
+               ('truot-tuyet-tu-do', TRUNG), ('van-truot-tuyet', TRUNG), ('leo-nui-truot-tuyet', THAN),
+               ('the-duc-nhip-dieu', THAN), ('trampoline', THAN), ('boi-nghe-thuat', TRUNG), ('boi-duong-dai', TRUNG), ('canoe-vuot-thac', THAN),
+               ('bong-chuyen-bai-bien', THAN), ('rugby-7', THAN), ('squash', THAN), ('xe-dap-dia-hinh', TRUNG), ('bmx', THAN),
+               ('bong-mem', THAN), ('cricket', THAN), ('lacrosse', THAN), ('flag-football', THAN),
+               ('ba-mon', THAN), ('nam-mon', THAN), ('vuot-rao', THAN), ('di-bo', THAN), ('muoi-mon', THAN)]:
     M[_s + '-cho-nguoi-moi'] = VD + _x
 M['co-tuong-cho-nguoi-moi'] = M['co-vua-cho-nguoi-moi'] = None  # đã có trong HTML
 

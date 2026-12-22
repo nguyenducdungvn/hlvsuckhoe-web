@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/van-truot-tuyet.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ván trượt tuyết (snowboard) cho người mới: lòng máng, tên cú nhảy, hai cạnh ván | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Ván trượt tuyết cho người chưa biết gì: lòng máng cao bao nhiêu, đọc tên cú nhảy, nhún thế nào để bay cao, vì sao người mới hay vấp cạnh. Từ lượt thứ ba của Choi Gaon, 17 tuổi, ở Milano Cortina 2026.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ván trượt tuyết: lượt thứ ba">
+<meta property="og:description" content="Ngã hai lần, còn một lượt. Bay cao 5 mét thì được bao nhiêu giây trên không?">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/van-truot-tuyet-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/van-truot-tuyet-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ván trượt tuyết: lượt thứ ba">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/van-truot-tuyet-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/van-truot-tuyet-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#bang-tuyet">← Băng và tuyết</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Băng và tuyết · Cho người mới</span>
+    <h1>Ván trượt tuyết: <em>lượt</em> thứ ba</h1>
+    <p class="dek">Ngã hai lần, vẫn thắng. Bài này cho bạn chọn độ cao để xem có bao lâu trên không, thử nhún và không nhún, nghiêng ván xem vệt cong ra sao, và đọc được tên một cú nhảy dài dằng dặc.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="van-truot-tuyet-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Lòng máng · nhìn cắt ngang</h2><p>Vách 6,7 mét đúng tỉ lệ, độ cao nhảy là giả định · Dưới: bảng điểm thật và cạnh ván</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Xem</span><button type="button" data-act="choi" aria-pressed="false" class="hot">▶ Ba lượt, Livigno 2026</button></div><div class="row"><span class="lab">Bay cao</span><button type="button" data-cao="c2" aria-pressed="false">2 m</button><button type="button" data-cao="c3" aria-pressed="false">3 m</button><button type="button" data-cao="c5" aria-pressed="false">5 m</button></div><div class="row"><span class="lab">Năm cú liền</span><button type="button" data-bom="nhun" aria-pressed="false">▶ Nhún</button><button type="button" data-bom="khong" aria-pressed="false">▶ Đứng yên</button></div><div class="row"><span class="lab">Cạnh ván</span><button type="button" data-canh="nam" aria-pressed="false">Phẳng</button><button type="button" data-canh="vua" aria-pressed="true">30°</button><button type="button" data-canh="sau" aria-pressed="false">60°</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Lòng máng: ba lượt, lấy lượt cao điểm nhất; giám khảo nhìn độ cao, độ khó, sự đa dạng và độ sạch. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: còn đúng một lượt</h2><p>Livigno, nước Ý, 12/2/2026, tuyết rơi. Chung kết lòng máng nữ. Lượt một, Choi Gaon của Hàn Quốc ngã đau tới mức <b>bác sĩ phải chạy ra</b>. Lượt hai, em ngã ngay cú đầu tiên. </p></section><section><h2>Vẻ đẹp: khoảnh khắc không nặng</h2><p>Người ấy lao lên vách tuyết, ra khỏi miệng máng, và có một khoảnh khắc <b>dừng lại trên không</b>. Không lên nữa, chưa xuống. </p></section><section><h2>Lòng máng: cao để có thời gian</h2><p>Vách cao <b>6,7 mét</b>, bằng nhà hai tầng. Bay càng cao thì càng có lâu để xoay.  </p></section><section><h2>Chấm điểm</h2><p>Chung kết 12 người, mỗi người <b>ba lượt</b>, lấy lượt cao nhất. Thang 100. </p></section><section><h2>Đọc tên một cú nhảy</h2><p>Con số là <b>độ xoay</b>. 360 là một vòng, 720 là hai, 1080 là ba. </p></section><section><h2>Hai cạnh: cả môn nằm ở đây</h2><p>Hai chân khóa cứng vào một tấm ván. Chỉ có hai chỗ để đứng: <b>cạnh mũi chân</b> và <b>cạnh gót</b>.  </p></section><section><h2>Mấy môn trên một tấm ván</h2><ul><li><b>Lòng máng</b> (halfpipe): bay qua lại giữa hai vách. </li><li><b>Dốc nghệ thuật</b> (slopestyle): thanh trượt, rồi bệ nhảy.</li><li><b>Nhảy lớn</b> (big air): một bệ, một cú.</li></ul></section><section><h2>Bắt đầu thế nào</h2><p>Ngày đầu bạn sẽ <b>ngã rất nhiều</b>. Mặc quần có đệm mông, đeo nẹp cổ tay, đội mũ. Có thầy thì đỡ một nửa.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Goofy</b>: chân phải trước. <b>Regular</b>: chân trái trước.</li><li><b>Grab</b>: nắm mép ván.</li><li><b>Edge</b>: cạnh ván. </li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p><b>Mỹ, Nhật Bản, Canada, Áo, Thụy Sĩ</b>, và giờ là <b>Hàn Quốc, Trung Quốc</b>.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch thế giới</td><td>6–21/3/2027</td><td>Montafon, Áo</td><td>kênh của FIS, tùy bản quyền từng nước</td></tr><tr><td>Cúp thế giới</td><td>tháng 12 tới tháng 3</td><td>châu Âu, Bắc Mỹ, châu Á</td><td>kênh của FIS</td></tr><tr><td>Olympic mùa đông 2030</td><td>1–17/2/2030</td><td>Dãy Alps, Pháp</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại miệng máng</h2><p>Hãy đứng lại với Choi trên đỉnh, trước lượt thứ ba. Tay chân còn đau. Phía dưới là cái máng vừa quật em hai lần. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Luôn đội <b>mũ bảo hiểm</b> và đeo <b>nẹp cổ tay</b>: gãy cổ tay là chấn thương hay gặp ở người mới tập ván. Ngã thì nắm tay lại, ngã bằng cẳng tay hoặc mông.</li><li>Đập đầu mà nhức đầu, buồn nôn, chóng mặt, lơ mơ: nghỉ hẳn hôm đó và đi khám. Đừng trượt thêm “một lượt cuối”.</li><li>Không vào lòng máng, bệ nhảy khi chưa nối được hai cạnh. Không ra ngoài vùng có biển báo: có thể gặp tuyết lở.</li><li>Trượt cát: đi sáng sớm hoặc chiều, kiểm chân dốc có đá, có người không.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="van-truot-tuyet-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="leo-nui-truot-tuyet-cho-nguoi-moi.html"><b>Leo núi trượt tuyết: ba lần thay đồ</b><span>Thể thao · băng và tuyết · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: lòng máng nữ 12/2/2026: <a href="https://www.fis-ski.com/snowboard-park-and-pipe/news/2025-26/Choi-Gaon-comes-back-from-heavy-crash-to-stun-Chloe-Kim-in-Milano-Cortina-2026-Womens-Snowboard-Halfpipe-final" rel="noopener">FIS</a>, <a href="https://www.npr.org/2026/02/12/nx-s1-5712749/chloe-kim-snowboard-medal-gaon-choi-olympics" rel="noopener">NPR</a>, tranh luận về điểm <a href="https://www.nbcchicago.com/olympics/2026-milan-cortina/chloe-kim-got-silver-despite-landing-snowboardings-hardest-trick-was-it-the-right-call/3892575/" rel="noopener">NBC Chicago</a> · Luật: <a href="https://www.nbcolympics.com/news/snowboarding-101-what-know-about-olympic-halfpipe" rel="noopener">NBC</a>, <a href="https://www.nbcolympics.com/news/snowboarding-101-rules?chrcontext=WMAQ" rel="noopener">NBC</a> · Nẹp cổ tay: <a href="https://www.pubmed.gov/17414485/" rel="noopener">PubMed</a> · Việt Nam: <a href="https://e.vnexpress.net/news/sports/sandman-the-vietnamese-snowboarder-training-on-dunes-3930658.html" rel="noopener">VnExpress</a> · Vô địch thế giới 2027: <a href="https://www.montafon.at/fis-ski-snowboard-wm-2027/en" rel="noopener">Montafon</a> · Nội dung mới năm 2030: <a href="https://olympics.com/ioc/news/alpes-2030-to-be-first-gender-equal-olympic-winter-games-freeride-ski-and-snowboard-and-synchro9-figure-skating-athletes-to-debut" rel="noopener">IOC</a> · Olympic 2030: <a href="https://www.si.com/olympics/winter-olympics-2030-locations-dates-broadcast-info" rel="noopener">SI</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/van-truot-tuyet.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-van-truot-tuyet.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

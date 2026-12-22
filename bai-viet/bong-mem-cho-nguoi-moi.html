@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/bong-mem.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bóng mềm (softball) cho người mới: ném từ hông, ba kiểu bóng, khác bóng chày chỗ nào | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Bóng mềm cho người chưa biết gì: vì sao quả bóng không hề mềm, vì sao ném gần mà vẫn khó đánh như bóng chày, đoán nhanh hay đoán chậm. Thử ba kiểu bóng. Từ pha loại đôi ở chung kết Tokyo 2020 giữa Nhật và Mỹ.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bóng mềm: quả bóng bật khỏi cổ tay">
+<meta property="og:description" content="Đoán nhanh hay đoán chậm? Bóng tới gậy chưa đầy nửa giây.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/bong-mem-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/bong-mem-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bóng mềm: quả bóng bật khỏi cổ tay">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/bong-mem-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/bong-mem-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-bong">← Sân vận động</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Sân vận động · Cho người mới</span>
+    <h1>Bóng mềm: quả bóng <em>bật khỏi cổ tay</em></h1>
+    <p class="dek">Tên là mềm mà không mềm, ném gần mà vẫn không kịp nhìn. Bài này cho bạn đứng vào chỗ người đánh, đoán ba kiểu bóng, đặt cạnh bóng chày, và xem lại pha loại hai người đã giữ tấm vàng cho Nhật.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="bong-mem-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Từ tay ném tới gậy · nhìn ngang</h2><p>Tốc độ từng kiểu bóng là giả định · Dưới: pha loại đôi nhìn từ trên và bảng so với bóng chày</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Người đánh đoán</span><button type="button" data-doan="dnhanh" aria-pressed="true">Bóng nhanh</button><button type="button" data-doan="dcham" aria-pressed="false">Bóng chậm</button></div><div class="row"><span class="lab">Ném</span><button type="button" data-bong="vut" aria-pressed="false">▶ Vút lên</button><button type="button" data-bong="chui" aria-pressed="false">▶ Chúi xuống</button><button type="button" data-bong="cham" aria-pressed="false">▶ Chậm</button></div><div class="row"><span class="lab">Đặt cạnh nhau</span><button type="button" data-so="mem" aria-pressed="true">Bóng mềm</button><button type="button" data-so="bchay" aria-pressed="false">Bóng chày</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="tokyo" aria-pressed="false" class="hot">▶ Loại đôi, Tokyo 2020</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Bóng mềm: chỗ ném cách gậy 13,11 mét, ném từ dưới lên, ba người bị loại thì đổi bên, bảy lượt mỗi trận. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: hai người bị loại trong một nhịp</h2><p>Yokohama, 27/7/2021, chung kết bóng mềm Olympic. Khán đài trống vì dịch. Nhật dẫn Mỹ 2-0, còn hai lượt nữa.</p></section><section><h2>Vẻ đẹp: vòng tay cối xay gió</h2><p>Người ném đứng yên. Rồi cánh tay quay trọn một vòng, thả bóng ở ngang hông. </p></section><section><h2>Đoán hay chờ</h2><p>Thử đứng ở chỗ người cầm gậy: đoán nhanh, đoán chậm.  </p></section><section><h2>Xem thi đấu, nhìn vào đâu</h2><p>Nhìn <b>gậy vung sớm hay muộn</b>, đừng nhìn quả bóng. </p></section><section><h2>Luật trong một phút</h2><p>Một bên ném và giữ sân, một bên đánh rồi chạy qua <b>bốn gôn</b>. Về lại gôn nhà là một điểm.</p></section><section><h2>Ba quả bóng, một vòng tay</h2><p>Vút lên, chúi xuống, và chậm.   </p></section><section><h2>Khác bóng chày chỗ nào</h2><p>Quả bóng to hơn, và <b>không hề mềm</b>.  </p></section><section><h2>Bắt đầu thế nào</h2><p>Hai người, một quả bóng tập <b>loại mềm thật</b>, hai cái găng. Ném qua lại cách nhau bảy, tám mét.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Pitcher</b>: người ném.</li><li><b>Strike</b>: quả hợp lệ hoặc đánh trượt.</li><li><b>Out</b>: bị loại.</li><li><b>Home run</b>: đánh bóng bay ra ngoài sân.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p><b>Mỹ, Nhật, Canada, Úc, Đài Loan, Mexico</b> và nhiều nước Mỹ Latinh. Ở Mỹ, bóng mềm nữ đại học là một ngày hội lớn mỗi đầu hè.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Cúp thế giới nữ, vòng chung kết</td><td>5–11/4/2027</td><td>Redcliffe, gần Brisbane, Úc</td><td>tám đội; suất đầu tiên đi Olympic</td></tr><tr><td>Women's College World Series</td><td>khoảng cuối tháng 5, đầu tháng 6 hằng năm</td><td>Oklahoma City, Mỹ</td><td>giải đại học Mỹ, xem lại trên mạng</td></tr><tr><td>Olympic 2028</td><td>23–29/7/2028</td><td>Oklahoma City, Mỹ</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại cái cổ tay</h2><p>Xem lại pha ấy lần cuối, và để ý người số 5. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Bóng thi đấu <b>cứng và nặng</b>. Người mới dùng bóng tập loại mềm.</li><li>Người đánh và người chạy phải đội mũ bảo hộ. Người bắt bóng sau gậy mặc đủ giáp và mặt nạ.</li><li>Trước khi vung gậy, nhìn quanh. Không ai được đứng trong tầm gậy.</li><li>Bị bóng đập vào đầu hay ngực mà choáng, khó thở: nghỉ ngay, đi khám. Bất tỉnh thì gọi 115.</li><li>Người ném cũng cần ngày nghỉ. Đau vai, đau khuỷu kéo dài thì dừng ném.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="bong-mem-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="cricket-cho-nguoi-moi.html"><b>Cricket: sáu bóng cuối và sợi dây biên</b><span>Thể thao · sân bóng · cho người mới</span></a><a href="lacrosse-cho-nguoi-moi.html"><b>Lacrosse: cây vợt có lưới và bàn thắng vàng</b><span>Thể thao · sân bóng · cho người mới</span></a><a href="flag-football-cho-nguoi-moi.html"><b>Flag football: ba giây trước vạch</b><span>Thể thao · sân bóng · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: chung kết 27/7/2021: <a href="https://www.ksl.com/article/sports/olympics/japan-beats-us-2-0-turns-incredible-dp-to-win-softball-gold/50212426" rel="noopener">AP / KSL</a> · So với bóng chày: <a href="https://olympic.ca/2019/08/23/what-are-the-differences-between-baseball-and-softball/" rel="noopener">Olympic Canada</a> · Tốc độ và khoảng cách: <a href="https://www.mlb.com/news/ausl-players-execs-explain-softball-pitching-vs-baseball-pitching" rel="noopener">MLB</a> · Việt Nam: <a href="https://vbsfvietnam.com/en/home-2/" rel="noopener">VBSF</a> · Cúp thế giới 2027: <a href="https://www.softball.org.au/events-/wbsc-womens-softball-world-cup-finals-redcliffe-2027" rel="noopener">Softball Australia</a> · Lịch Olympic 2028: <a href="https://www.nbcsports.com/olympics/news/2028-olympic-schedule-la28-los-angeles" rel="noopener">NBC Sports</a>, địa điểm: <a href="https://www.cbsnews.com/losangeles/news/la28-summer-olympics-games-venue-plans" rel="noopener">CBS</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/bong-mem.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-bong-mem.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/boi-nghe-thuat.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bơi nghệ thuật cho người mới: đạp xoáy, cú nâng, thẻ khai độ khó, điểm nền | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Bơi nghệ thuật cho người chưa biết gì: vì sao không được chạm đáy, đôi chân đạp xoáy làm gì dưới nước, thẻ huấn luyện viên và điểm nền 0,5. Thử khai dễ, khai khó và hụt một phần. Từ tấm vàng đầu tiên của Trung Quốc ở Paris 2024.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bơi nghệ thuật: phần không ai thấy">
+<meta property="og:description" content="Không ai được chạm đáy. Vậy họ đẩy người lên trời bằng gì?">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/boi-nghe-thuat-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/boi-nghe-thuat-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bơi nghệ thuật: phần không ai thấy">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/boi-nghe-thuat-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/boi-nghe-thuat-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#be-boi">← Bể bơi</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Bể bơi · Cho người mới</span>
+    <h1>Bơi nghệ thuật: phần <em>không ai thấy</em></h1>
+    <p class="dek">Trên mặt nước là nụ cười, dưới mặt nước là đôi chân không lúc nào nghỉ. Bài này cho bạn nhìn cả hai tầng, so đều với lệch, và thử nộp một tấm thẻ khai độ khó.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="boi-nghe-thuat-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Bể bơi · cắt ngang</h2><p>Động tác vẽ giản lược · Dưới: cách giữ người trong nước và tấm thẻ, độ khó là giả định</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Xem</span><button type="button" data-act="nang" aria-pressed="false" class="hot">▶ Cú nâng</button></div><div class="row"><span class="lab">Năm đôi chân</span><button type="button" data-doi="deu" aria-pressed="true">▶ Đều</button><button type="button" data-doi="lechnhip" aria-pressed="false">▶ Lệch nhịp</button></div><div class="row"><span class="lab">Giữ người</span><button type="button" data-giu="dap" aria-pressed="true">Đạp xoáy</button><button type="button" data-giu="quat" aria-pressed="false">Quạt tay</button></div><div class="row"><span class="lab">Thẻ khai</span><button type="button" data-the="an" aria-pressed="true">Dễ</button><button type="button" data-the="kho" aria-pressed="false">Khó</button><button type="button" data-the="truot" aria-pressed="false">Khó, hụt một</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Bơi nghệ thuật: khai độ khó trước, làm đúng thì được đủ điểm, thiếu thì cả phần đó về điểm nền; không được chạm đáy bể. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: ba lần về nhì</h2><p>Bốn kỳ Olympic. Ba lần liền, đội Trung Quốc về <b>nhì</b> ở nội dung đồng đội. Paris, tối 7/8/2024, tám người lại đứng bên thành bể. </p></section><section><h2>Vẻ đẹp: tám người thành một</h2><p>Mười sáu cái chân cùng nhô lên khỏi mặt nước, cùng một góc, cùng một lúc. Bạn không thấy tám người nữa. Bạn thấy <b>một hình</b>. </p></section><section><h2>Tấm thẻ: khai trước, làm sau</h2><p>Trước khi thi, huấn luyện viên nộp <b>thẻ</b> ghi từng động tác và độ khó. Làm đủ thì ăn đủ.  </p></section><section><h2>Cú nâng: đạp vào nước</h2><p>Cả đội chồng thành tháp dưới nước, rồi cùng đạp. Người trên cùng <b>bay lên</b>. </p></section><section><h2>Xem thi đấu, nhìn vào đâu</h2><p>Lần đầu: nhìn <b>đầu ngón chân</b>. Chúng có lên cùng một độ cao không? </p></section><section><h2>Luật trong một phút</h2><p>Olympic có hai nội dung: <b>đôi</b> và <b>đồng đội</b> tám người. Luật quan trọng nhất: <b>không được chạm đáy bể</b>. </p></section><section><h2>Dưới nước: máy đánh trứng</h2><p>Muốn nửa người nhô lên khỏi nước, hai tay múa, thì chân phải <b>đạp xoáy</b>. </p></section><section><h2>Bắt đầu thế nào</h2><p>Bơi vững, nổi ngửa được 5 phút không cố gắng. Rồi học <b>đạp xoáy</b> và <b>quạt tay</b>. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Eggbeater</b>: đạp xoáy. </li><li><b>Sculling</b>: quạt tay. </li><li><b>Lift</b>: cú nâng.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p><b>Trung Quốc, Tây Ban Nha, Mỹ, Nhật Bản, Hy Lạp, Ý, Canada, Mexico</b>.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch thế giới</td><td>10–17/7/2027</td><td>Budapest, Hungary</td><td>kênh của World Aquatics, tùy bản quyền</td></tr><tr><td>Olympic 2028</td><td>14–30/7/2028</td><td>Los Angeles, Mỹ</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại thành bể ở Paris</h2><p>Xem lại cú nâng, lần này nhìn những người <b>không bay</b>. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li><b>Không thở gấp nhiều hơi trước khi lặn</b> và không thi nín thở. Có thể ngất dưới nước mà không hề thấy báo trước.</li><li>Tập lặn, tập nín thở luôn phải có người biết cứu đứng ngay bên cạnh, mắt nhìn vào mình.</li><li>Không tự tập cú nâng, cú tung: dễ va đầu, gãy cổ ở chỗ nước nông.</li><li>Người bị ngất dưới nước: đưa lên, gọi 115, nếu không thở thì thổi ngạt và ép tim ngay. Tỉnh lại vẫn phải đi viện.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="boi-nghe-thuat-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="boi-duong-dai-cho-nguoi-moi.html"><b>Bơi đường dài: vòng ra sau trụ cầu</b><span>Thể thao · bể bơi · cho người mới</span></a><a href="canoe-vuot-thac-cho-nguoi-moi.html"><b>Canoe vượt thác: chạm một cột vẫn vàng</b><span>Thể thao · bến thuyền · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: đồng đội, Paris 2024: <a href="https://www.worldaquatics.com/news/4078184/the-peoples-republic-of-China-win-first-ever-olympic-gold-in-artistic-swimming" rel="noopener">World Aquatics</a> · Cách chấm: <a href="https://olympics.com/en/news/paris-2024-olympic-games-new-artistic-swimming-judging-system" rel="noopener">Olympics.com</a> · Nam thi đấu: <a href="https://www.nbcolympics.com/news/artistic-swimming-101-rules-and-scoring?chrcontext=NSBA" rel="noopener">NBC</a> · Lịch 2027: <a href="https://en.wikipedia.org/wiki/2027_World_Aquatics_Championships" rel="noopener">Wikipedia</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/boi-nghe-thuat.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-boi-nghe-thuat.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

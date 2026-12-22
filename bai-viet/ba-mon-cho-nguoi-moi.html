@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/ba-mon.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ba môn phối hợp (triathlon) cho người mới: cự ly, chuyển môn, nấp gió, bắt đầu từ đâu | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Ba môn phối hợp cho người chưa biết gì: bơi bao xa, đạp bao xa, chạy bao xa, vì sao thay giày cũng tính giờ, nấp gió lợi bao nhiêu. Thử hai cách chuyển môn. Từ cú đuổi 15 giây của Alex Yee ở Paris 2024.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ba môn phối hợp: mười lăm giây ở cây số cuối">
+<meta property="og:description" content="Bơi, đạp, chạy, và môn thứ tư là thay giày.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/ba-mon-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/ba-mon-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ba môn phối hợp: mười lăm giây ở cây số cuối">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/ba-mon-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/ba-mon-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#truong-dua">← Trường đua</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Trường đua · Cho người mới</span>
+    <h1>Ba môn phối hợp: <em>mười lăm giây</em> ở cây số cuối</h1>
+    <p class="dek">Làm ba việc liền nhau, đồng hồ không dừng, và người thắng là người biết để dành. Bài này cho bạn thử nấp gió, thử hai cách đổi giày, so quãng đường với thời gian, và xem lại cây số cuối ở Paris.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="ba-mon-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Cây số cuối, khu chuyển môn và ba chặng</h2><p>Sức tốn và giờ thay đồ là ước lượng · Dưới: khu chuyển môn và biểu đồ ba chặng</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Xem</span><button type="button" data-act="yee" aria-pressed="false" class="hot">▶ Cây số cuối, Paris 2024</button></div><div class="row"><span class="lab">Đạp xe</span><button type="button" data-gio="sau" aria-pressed="true">Nấp sau nhóm</button><button type="button" data-gio="mot" aria-pressed="false">Một mình</button></div><div class="row"><span class="lab">Xuống nước, lên xe</span><button type="button" data-giay="san" aria-pressed="false">▶ Giày gắn sẵn</button><button type="button" data-giay="mang" aria-pressed="false">▶ Ngồi xỏ giày</button></div><div class="row"><span class="lab">Ba chặng</span><button type="button" data-chia="dai" aria-pressed="true">Theo quãng đường</button><button type="button" data-chia="lau" aria-pressed="false">Theo thời gian</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Ba môn phối hợp cự ly Olympic: bơi 1,5 km, đạp xe 40 km, chạy 10 km, đồng hồ không dừng khi chuyển môn. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: kém mười lăm giây</h2><p>Paris, 31/7/2024. Bơi sông Seine xong, đạp xe xong, giờ là cây số cuối của phần chạy. Hayden Wilde dẫn một mình. Alex Yee chạy sau, <b>kém mười lăm giây</b>.</p></section><section><h2>Vẻ đẹp: đổi thân thể ba lần</h2><p>Từ nằm ngang trong nước, sang gập người trên yên, rồi đứng thẳng mà chạy. </p></section><section><h2>Môn thứ tư</h2><p>Lúc đổi từ bơi sang xe, từ xe sang chạy.  </p></section><section><h2>Luật trong một phút</h2><p>Bơi, đạp, chạy, một mạch. <b>Đồng hồ không dừng</b>, kể cả khi thay giày. Ai qua đích trước thì thắng.</p></section><section><h2>Bơi: chỉ 3% quãng đường</h2><p>Chặng ngắn nhất, và là chặng làm người mới <b>sợ nhất</b>. </p></section><section><h2>Đạp: nấp gió hay một mình</h2><p>Ở Olympic được đạp sát sau lưng nhau.  </p></section><section><h2>Chạy bằng chân đã mỏi</h2><p>Mười cây số, sau gần một tiếng rưỡi. Ai còn chân thì thắng. </p></section><section><h2>Bắt đầu thế nào</h2><p>Cự ly ngắn nhất cho người mới: bơi 750 mét, đạp 20 km, chạy 5 km, gọi là <b>sprint</b>. Có nơi còn có bản ngắn hơn nữa.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Triathlon</b>: ba môn phối hợp.</li><li><b>Duathlon</b>: chạy, đạp, chạy.</li><li><b>Sprint</b>: cự ly ngắn, bằng nửa Olympic.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p><b>Anh, Pháp, Đức, New Zealand, Úc, Na Uy, Tây Ban Nha</b> mạnh nhất. Môn này sinh ra ở California những năm 1970, và vào Olympic từ Sydney 2000.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Giải thế giới T50, chặng Yokohama</td><td>15/5/2027</td><td>Yokohama, Nhật Bản</td><td>kênh của World Triathlon</td></tr><tr><td>Giải thế giới T50, chặng Los Angeles</td><td>16–18/7/2027</td><td>Los Angeles, Mỹ</td><td>kênh của World Triathlon; chạy thử trước Olympic</td></tr><tr><td>Chung kết mùa giải T50</td><td>8–12/9/2027</td><td>Hamburg, Đức</td><td>kênh của World Triathlon</td></tr><tr><td>Olympic 2028</td><td>15, 16 và 20/7/2028</td><td>bãi biển Venice, Los Angeles, Mỹ</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại đại lộ Saint-Germain</h2><p>Xem lại cây số cuối ấy lần nữa, lần này nhìn khoảng cách, đừng nhìn người. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li><b>Không bao giờ bơi một mình</b> ở sông, hồ, biển. Cần có người trông, phao kéo màu sáng, và biết dòng chảy.</li><li>Đang bơi mà tức ngực, khó thở bất thường: lật ngửa, giơ tay gọi cứu hộ. Đừng cố cho xong.</li><li>Đội mũ bảo hiểm mỗi lần lên xe. Nấp gió chỉ tập với người quen, trên đường vắng.</li><li>Trời nóng: tập sáng sớm, uống nước đều. Lú lẫn, da nóng ran là say nắng nặng, gọi 115 và làm mát ngay.</li><li>Trên 40 tuổi, hoặc có bệnh tim, huyết áp: đi khám trước khi ghi tên thi.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="ba-mon-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="nam-mon-cho-nguoi-moi.html"><b>Năm môn phối hợp hiện đại: con ngựa cuối cùng</b><span>Thể thao · bãi cỏ · cho người mới</span></a><a href="vuot-rao-cho-nguoi-moi.html"><b>Vượt rào và chướng ngại: từ thứ mười một</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="di-bo-cho-nguoi-moi.html"><b>Đi bộ thể thao: hai phút đứng yên</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="muoi-mon-cho-nguoi-moi.html"><b>Mười môn phối hợp: 20 điểm sau hai ngày</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Paris 2024: <a href="https://triathlon.org/news/alex-yee-summons-enormous-comeback-to-win-remarkable-paris-2024-olympic-gold" rel="noopener">World Triathlon</a> · Luật: <a href="https://www.nbcolympics.com/news/triathlon-101-rules" rel="noopener">NBC Olympics</a> · Lịch 2027: <a href="https://triathlon.org/news/world-triathlon-congress-welcomes-new-members-and-presents-the-2027-racing-calendar" rel="noopener">World Triathlon</a> · Việt Nam: <a href="https://en.vietnamplus.vn/33rd-sea-games-duathlon-gold-sets-the-tone-for-vietnam-on-december-18-post334539.vnp" rel="noopener">VietnamPlus</a> · Lịch Olympic 2028: <a href="https://www.nbcsports.com/olympics/news/2028-olympic-schedule-la28-los-angeles" rel="noopener">NBC Sports</a>, địa điểm: <a href="https://www.cbsnews.com/losangeles/news/la28-summer-olympics-games-venue-plans" rel="noopener">CBS</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/ba-mon.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/xe-dap-khop.js"></script>
+<script src="../js/guides/stage-ba-mon.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

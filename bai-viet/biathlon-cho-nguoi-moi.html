@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/biathlon.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Biathlon cho người mới: trượt tuyết, bắn súng và vòng phạt | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Biathlon (hai môn phối hợp trượt tuyết và bắn súng) cho người chưa biết gì: bắn nằm, bắn đứng, vòng phạt 150 mét, các nội dung. Bắn thử năm viên, vội hay có nhịp. Từ lần bắn cuối ở Anterselva 2026.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Biathlon: thở gấp, tay yên">
+<meta property="og:description" content="Bắn năm viên khi tim đang đập mạnh. Vội thì nhanh hơn, rồi chạy vòng phạt.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/biathlon-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/biathlon-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Biathlon: thở gấp, tay yên">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/biathlon-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/biathlon-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#bang-tuyet">← Băng và tuyết</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Băng và tuyết · Cho người mới</span>
+    <h1>Biathlon: thở gấp, <em>tay yên</em></h1>
+    <p class="dek">Dẫn trước 24 giây, rồi trượt hai viên đạn. Bài này đưa bạn vào bệ bắn, với năm tấm bia vẽ đúng cỡ và một câu hỏi: bắn nhanh hay bắn chắc?</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="biathlon-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Vòng trượt, trường bắn, vòng phạt</h2><p>Đường trượt giản lược · Dưới: năm bia đúng cỡ, độ tản khi bắn là giả định</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Tư thế</span><button type="button" data-tuthe="nam" aria-pressed="true">Nằm, bia 45 mm</button><button type="button" data-tuthe="dung" aria-pressed="false">Đứng, bia 115 mm</button></div><div class="row"><span class="lab">Nhịp bắn</span><button type="button" data-nhip="cham" aria-pressed="true">Có nhịp</button><button type="button" data-nhip="voi" aria-pressed="false">Bắn vội</button><button type="button" data-act="ban" aria-pressed="false" class="hot">▶ Bắn năm viên</button></div><div class="row"><span class="lab">Nội dung</span><button type="button" data-the="nuocrut" aria-pressed="false">Nước rút</button><button type="button" data-the="truyduoi" aria-pressed="false">Truy đuổi</button><button type="button" data-the="canhan" aria-pressed="false">Cá nhân</button><button type="button" data-the="tiepsuc" aria-pressed="false">Tiếp sức</button></div><div class="row"><span class="lab">Trận thật</span><button type="button" data-act="anterselva" aria-pressed="false" class="hot">▶ Lần bắn cuối, Anterselva 2026</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Biathlon: trượt tuyết băng đồng và bắn súng. Mỗi lần bắn năm viên vào năm bia cách 50 mét, bia nằm rộng 45 mm, bia đứng 115 mm. Trượt một viên thì đi thêm vòng phạt 150 mét. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: hai viên đạn</h2><p>Anterselva, nước Ý, 15/2/2026, cuộc truy đuổi nam. Émilien Jacquelin của Pháp dẫn trước 24 giây khi trượt vào trường bắn lần cuối. Năm viên đạn nữa, một vòng nữa. </p></section><section><h2>Vẻ đẹp: vài giây im lặng</h2><p>Hàng vạn người reo. Rồi người dẫn đầu dừng lại, đặt gậy xuống, nâng súng. Cả khán đài <b>nín thở theo</b>.</p></section><section><h2>Trượt, bắn, trả giá</h2><ul><li>Trượt tuyết băng đồng, súng đeo sau lưng.</li><li>Dừng lại bắn <b>năm viên</b> vào năm bia, cách 50 mét.</li><li>Trượt một viên: đi thêm một <b>vòng phạt 150 mét</b>. </li></ul></section><section><h2>Xem thi đấu, nhìn vào đâu</h2><p>Nhìn <b>năm chấm đen</b> trên màn hình. Thành trắng là trúng. Đếm xem còn mấy chấm đen là biết mấy vòng phạt. </p></section><section><h2>Bắn khi tim đang đập mạnh</h2><p>Bắn nằm: bia chỉ <b>45 mm</b>.  Bắn đứng: bia <b>115 mm</b>, to hơn nhiều, nhưng không có gì để tì. </p></section><section><h2>Các nội dung</h2><ul><li><b>Nước rút</b>: bắn hai lần. </li><li><b>Truy đuổi</b>: ai về trước là thắng. </li><li><b>Tiếp sức</b>: bốn người. </li></ul></section><section><h2>Bắn nhanh hay bắn chắc</h2><p>Nhanh hơn mười giây mà trượt thêm một viên thì <b>lỗ</b>. </p></section><section><h2>Tập được gì ở Việt Nam</h2><p>Không có tuyết, không sao. Phần cốt lõi là <b>đang mệt mà phải khéo tay</b>, và cái đó tập ở đâu cũng được.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Prone</b>: bắn nằm. </li><li><b>Standing</b>: bắn đứng.</li><li><b>Penalty loop</b>: vòng phạt.</li><li><b>Clean</b>: sạch bia.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất: <b>Na Uy, Pháp, Thụy Điển, Đức, Ý</b>. Ở Đức và Na Uy, đây là một trong những môn mùa đông được xem nhiều nhất.</p><p><b>Việt Nam</b> chưa có người thi môn này.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Cúp thế giới</td><td>từ nay tới tháng 3/2027</td><td>nhiều chặng ở châu Âu</td><td>kênh của liên đoàn biathlon quốc tế, tùy vùng</td></tr><tr><td>Vô địch thế giới</td><td>10–21/2/2027</td><td>Otepää, Estonia</td><td>kênh của liên đoàn, đài có bản quyền tại Việt Nam</td></tr><tr><td>Olympic mùa đông 2030</td><td>1–17/2/2030</td><td>vùng Alps, Pháp</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại bệ bắn</h2><p>Xem lại lần bắn cuối ấy. Bây giờ bạn sẽ nhìn vòng phạt trước, rồi mới nhìn người dẫn đầu. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Súng thật: chỉ ở trường bắn được cấp phép, có người hướng dẫn. Nòng luôn hướng về phía bia.</li><li>Chạy nặng rồi dừng đột ngột dễ choáng: đi bộ thêm vài phút.</li><li>Đau ngực, khó thở bất thường, tim đập loạn khi gắng sức: dừng ngay, gọi 115.</li><li>Ném bóng vào xô: để đường chạy và đường ném không cắt nhau.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="biathlon-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="vat-cho-nguoi-moi.html"><b>Vật: giữ lưng khỏi thảm</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: truy đuổi nam 15/2/2026: <a href="https://www.biathlonworld.com/news/martin-ponsiluoma-wins-2026-milan-cortina-mens-pursuit/S6xwqQtuMnuvSVNECbTNa" rel="noopener">Biathlonworld</a>, <a href="https://www.thestar.com.my/sport/others/2026/02/15/olympics-biathlon-ponsiluoma-peaks-on-final-shoot-for-sweet-swedish-biathlon-gold" rel="noopener">The Star</a> · Vittozzi: <a href="https://www.biathlonworld.com/news/lisa-vittozzi-wins-2026-milan-cortina-womens-pursuit/6gCuWhUQoMTPFupdC4rPP9" rel="noopener">Biathlonworld</a> · Thể thức, súng, bia: <a href="https://en.wikipedia.org/wiki/Biathlon" rel="noopener">Wikipedia</a> · Nhịp tim, thời gian bắn, tốc độ trượt: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6234024" rel="noopener">tổng quan 2018</a> · Lịch sử: <a href="https://www.biathlonworld.com/discover-biathlon/history/military-origins" rel="noopener">Biathlonworld</a> · Ski bánh xe ở Thái Lan: <a href="https://www.proxcskiing.com/traditional-skiing/250-athletes-compete-at-roller-ski-nationals-in-thailand/" rel="noopener">ProXCskiing</a> · Lịch mùa 2026 – 27: <a href="https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup" rel="noopener">Wikipedia</a> · Olympic 2030: <a href="https://www.thestar.com.my/sport/others/2026/06/23/olympics-speed-skating-moves-to-netherlands-lyon-to-host-ice-sports-in-2030-winter-games" rel="noopener">The Star</a>, <a href="https://www.si.com/olympics/winter-olympics-2030-locations-dates-broadcast-info" rel="noopener">SI</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/biathlon.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-biathlon.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

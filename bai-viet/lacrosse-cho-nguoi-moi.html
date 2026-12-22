@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/lacrosse.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lacrosse cho người mới: vợt có lưới, luật bản sáu người ở Olympic 2028 | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Lacrosse cho người chưa biết gì: vì sao bóng không rơi khỏi lưới, đồng hồ 30 giây, chuyền hay tự chạy, vì sao gôn nằm trong sân. Thử hai cách đưa bóng lên và hai cách ném. Từ bàn thắng vàng của đội Úc năm 2025.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Lacrosse: cây vợt có lưới và bàn thắng vàng">
+<meta property="og:description" content="Bóng chạy hay người chạy? So từng giây.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/lacrosse-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/lacrosse-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lacrosse: cây vợt có lưới và bàn thắng vàng">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/lacrosse-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/lacrosse-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-bong">← Sân vận động</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Sân vận động · Cho người mới</span>
+    <h1>Lacrosse: cây vợt có lưới và <em>bàn thắng vàng</em></h1>
+    <p class="dek">Một trò chơi gần chín trăm năm tuổi của người bản địa Bắc Mỹ, trở lại Olympic sau 120 năm. Bài này cho bạn so chuyền với chạy, dùng hết hay không hết 30 giây, và lắc cây vợt cho bóng khỏi rơi.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="lacrosse-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Sân 70 × 36 mét · nhìn từ trên</h2><p>Tốc độ người và bóng là giả định · Dưới: lắc vợt giữ bóng và hai cách ném</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Đưa bóng lên</span><button type="button" data-len="chuyen" aria-pressed="false">▶ Chuyền</button><button type="button" data-len="chay" aria-pressed="false">▶ Tự chạy</button></div><div class="row"><span class="lab">Ba mươi giây</span><button type="button" data-luc="som" aria-pressed="false">▶ Sút sớm</button><button type="button" data-luc="kien" aria-pressed="false">▶ Chờ</button><button type="button" data-luc="het" aria-pressed="false">▶ Hết giờ</button></div><div class="row"><span class="lab">Cổ tay</span><button type="button" data-vot="lac" aria-pressed="true">Lắc</button><button type="button" data-vot="im" aria-pressed="false">Để im</button></div><div class="row"><span class="lab">Ném</span><button type="button" data-nem="vot" aria-pressed="true">Bằng vợt</button><button type="button" data-nem="tay" aria-pressed="false">Bằng tay</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="vang" aria-pressed="false" class="hot">▶ Bàn thắng vàng 2025</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Lacrosse sáu người: sân 70 × 36 mét, bốn hiệp tám phút, mỗi lần cầm bóng 30 giây, chỉ thủ môn được chạm tay vào bóng. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: kém ba bàn</h2><p>Thành Đô, tháng 8/2025, đại hội World Games. Úc và Nhật tranh huy chương đồng nữ. Sang nửa sau trận, Úc vẫn đang <b>kém ba bàn</b>.</p></section><section><h2>Vẻ đẹp: quả bóng không chịu nằm yên</h2><p>Người chạy hết sức, vợt đưa qua đưa lại như ru em, và bóng <b>không rơi</b>. </p></section><section><h2>Luật trong một phút</h2><p>Sáu đấu sáu, kể cả thủ môn. Đưa bóng vào gôn vuông 1,83 mét là một bàn.</p></section><section><h2>Bắt đầu thế nào</h2><p>Một cây vợt, một quả bóng cao su, và <b>một bức tường</b>. Người chơi giỏi nào cũng từng ném bóng vào tường hàng nghìn lần.</p></section><section><h2>Cây vợt</h2><p>Cán dài chừng một mét, đầu có lưới. Nó là <b>bàn tay thứ ba</b>.  </p></section><section><h2>Bóng chạy hay người chạy</h2><p>Thủ môn vừa bắt được bóng. Làm gì tiếp?  </p></section><section><h2>Ba mươi giây</h2><p>Đồng hồ đếm ngược cho mỗi lần cầm bóng.   </p></section><section><h2>Xem thi đấu, nhìn vào đâu</h2><p>Bóng nhỏ và nhanh, đừng cố nhìn theo. Nhìn <b>đầu vợt</b>: nó cuộn là đang có bóng. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Stick</b>: cây vợt có lưới.</li><li><b>Goalie</b>: thủ môn.</li><li><b>Sixes</b>: bản sáu người, dùng ở Olympic.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p><b>Mỹ, Canada</b>, rồi tới Úc, Anh, Nhật. Đội Haudenosaunee của người bản địa Bắc Mỹ là một thế lực lâu đời.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Giải vô địch thế giới nam</td><td>18–27/6/2027</td><td>Tokyo, Nhật Bản</td><td>mười sáu đội, bản mười người; gần Việt Nam nhất</td></tr><tr><td>Giải vô địch thế giới bản sáu người</td><td>tháng 10/2027</td><td>Colorado Springs, Mỹ</td><td>bốn suất Olympic cho nam, bốn cho nữ</td></tr><tr><td>Olympic 2028</td><td>24–29/7/2028</td><td>vùng Los Angeles, Mỹ</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại Thành Đô</h2><p>Xem lại bàn thắng ấy lần cuối. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Quả bóng cao su nặng gần 150 gam và rất cứng. Người mới tập bằng <b>bóng mềm hoặc bóng xốp</b>.</li><li>Nam thi đấu phải đội mũ có lưới che mặt. Nữ thường đeo kính bảo vệ mắt. Ai cũng cần bảo vệ răng.</li><li>Bản sáu người <b>cấm húc người</b>. Không vung vợt ngang đầu ai.</li><li>Thủ môn phải có đủ giáp ngực, giáp cổ, mũ. Không ai được đứng gôn thử cho vui.</li><li>Bị bóng đập vào ngực rồi gục xuống: gọi 115, ép tim ngay nếu không thở, nhờ người tìm máy sốc tim.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="lacrosse-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="flag-football-cho-nguoi-moi.html"><b>Flag football: ba giây trước vạch</b><span>Thể thao · sân bóng · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: <a href="https://worldlacrosse.sport/the-world-games-2025-concludes-after-five-days-in-chengdu/" rel="noopener">World Lacrosse, World Games 2025</a>, <a href="https://www.usalacrosse.com/news-media-blog/back-top-usa-doubles-canada-win-world-games" rel="noopener">USA Lacrosse</a> · Luật: <a href="https://worldlacrosse.sport/wp-content/uploads/2026/05/26-28-Sixes-Rule-Book_v2_0526.pdf" rel="noopener">sách luật 2026–2028</a>, <a href="https://www.olympics.com/ioc/news/lacrosse-rules-players-origins-things-to-know" rel="noopener">Olympics.com</a> · Đội Haudenosaunee: <a href="https://cp24.com/news/sports/2026/11/02/haudenosaunee-nationals-optimistic-about-playing-lacrosse-at-la-olympics" rel="noopener">CP24</a>, <a href="https://onondaganation.org/culture/sports/lacrosse" rel="noopener">Onondaga Nation</a> · Giải 2027: <a href="https://worldlacrosse.sport/tokyo-announced-as-host-city-for-2027-world-lacrosse-mens-championship/" rel="noopener">Tokyo</a>, <a href="https://www.nbcsports.com/olympics/news/world-lacrosse-sixes-championships-2027-colorado-springs" rel="noopener">Colorado Springs</a> · Brisbane 2032: <a href="https://www.tsn.ca/lacrosse/article/lacrosse-excluded-from-initial-2032-brisbane-olympics-program-after-returning-for-2028/" rel="noopener">TSN</a> · Lịch Olympic 2028: <a href="https://www.nbcsports.com/olympics/news/2028-olympic-schedule-la28-los-angeles" rel="noopener">NBC Sports</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/lacrosse.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-lacrosse.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

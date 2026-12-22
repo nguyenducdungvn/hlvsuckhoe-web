@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/canoe-vuot-thac.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Canoe vượt thác (slalom) cho người mới: cổng xanh đỏ, phạt 2 giây và 50 giây | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Canoe vượt thác (slalom) cho người chưa biết gì: cổng xanh đi xuôi, cổng đỏ đi ngược, chạm cột phạt 2 giây, bỏ cổng phạt 50 giây, K1 khác C1 thế nào. Thử ba lượt chạy, xem lại tấm vàng có lỗi của Jessica Fox ở Paris 2024.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Canoe vượt thác: chạm một cột vẫn vàng">
+<meta property="og:description" content="Sạch tinh về nhì, chạm một cột về nhất. Thử ba lượt chạy.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/canoe-vuot-thac-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/canoe-vuot-thac-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Canoe vượt thác: chạm một cột vẫn vàng">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/canoe-vuot-thac-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/canoe-vuot-thac-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#ben-thuyen">← Bến thuyền</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Bến thuyền · Cho người mới</span>
+    <h1>Canoe vượt thác: chạm một cột <em>vẫn vàng</em></h1>
+    <p class="dek">Người chạy sạch tinh về nhì, người chạm một cột về nhất. Bài này cho bạn thử chạy sạch, chạm cột, bỏ cổng, xem thế nào là qua cổng, và phân biệt kayak với canoe.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="canoe-vuot-thac-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Đường nước xiết · nhìn từ trên</h2><p>Tám cổng thay cho hơn hai mươi, lượt thử là giả định · Dưới: lúc qua cổng và hai kiểu thuyền</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Lượt chạy</span><button type="button" data-loi="sach" aria-pressed="false">▶ Sạch</button><button type="button" data-loi="cham" aria-pressed="false">▶ Chạm một cột</button><button type="button" data-loi="bo" aria-pressed="false">▶ Bỏ một cổng</button></div><div class="row"><span class="lab">Chung kết</span><button type="button" data-act="fox" aria-pressed="false" class="hot">▶ Fox và Lilik, 2024</button></div><div class="row"><span class="lab">Qua cổng</span><button type="button" data-cot="qua" aria-pressed="true">Sạch</button><button type="button" data-cot="camcot" aria-pressed="false">Chạm cột</button></div><div class="row"><span class="lab">Thuyền</span><button type="button" data-thuyen="k1" aria-pressed="true">K1</button><button type="button" data-thuyen="c1" aria-pressed="false">C1</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Canoe vượt thác: qua 18 tới 25 cổng đúng thứ tự, chạm cột cộng 2 giây, bỏ cổng cộng 50 giây, ít giờ nhất thì thắng. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: hai giây phạt</h2><p>Paris, 31/7/2024. Elena Lilik của Đức vừa chạy một lượt <b>sạch tinh</b>: không chạm cột nào, 103,52 giây.</p></section><section><h2>Vẻ đẹp: chỗ yên trong dòng dữ</h2><p>Nước đổ ầm ầm. Chiếc thuyền lách ra sau một tảng đá, và bỗng <b>đứng yên</b>, quay mũi, như có ai giữ. </p></section><section><h2>Luật trong một phút</h2><p>Chạy một mình xuống đường nước xiết, qua hết các <b>cổng</b> đúng thứ tự. Giờ chạy cộng giờ phạt, ít nhất thì thắng.</p></section><section><h2>Qua cổng thế nào là đúng</h2><p><b>Cái đầu</b> phải đi giữa hai cột, cùng một phần thuyền.  </p></section><section><h2>Xem thi đấu, nhìn vào đâu</h2><p>Nhìn <b>cổng đỏ</b>. Đồng hồ chảy mà thuyền thì đứng. Ai quay gọn hơn ở đó là người thắng. </p></section><section><h2>Đọc nước</h2><p>Nước trắng là chỗ có đá hoặc có hố. Nước đen, mượt là chỗ chảy nhanh và sâu. Sau tảng đá là <b>nước quẩn</b>. </p></section><section><h2>K1, C1 và kayak cross</h2><ul><li><b>K1</b>: ngồi, chèo hai đầu. </li><li><b>C1</b>: quỳ, chèo một đầu. </li><li><b>Kayak cross</b>: bốn người cùng lao xuống, ai về trước thắng.</li></ul></section><section><h2>Bắt đầu thế nào</h2><p>Học trong <b>nước lặng</b> trước, và học lật dậy trong bể bơi có người đỡ.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Gate</b>: cổng. </li><li><b>Upstream</b>: ngược dòng. <b>Downstream</b>: xuôi dòng.</li><li><b>Paddle</b>: mái chèo.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p><b>Pháp, Đức, Anh, Slovakia, Cộng hòa Séc, Slovenia, Tây Ban Nha, Úc</b>: những nơi có núi, hoặc chịu bỏ tiền xây sông nhân tạo.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Cúp thế giới</td><td>tháng 5 tới tháng 10 hằng năm</td><td>chủ yếu châu Âu</td><td>kênh của ICF</td></tr><tr><td>Olympic 2028</td><td>14–30/7/2028</td><td>Oklahoma City, Mỹ</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại cây cột đang đung đưa</h2><p>Xem lại hai lượt chạy lần cuối. Thuyền vàng có lỗi. Thuyền đỏ không. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Luôn mặc <b>áo phao cài chặt</b> và đội mũ cứng. Không uống rượu bia trước khi xuống nước.</li><li>Không bao giờ đi một mình, không đi sau mưa lớn: nước suối lên rất nhanh.</li><li>Bị rơi xuống nước xiết: nằm <b>ngửa, chân hướng xuôi dòng</b>, đầu gối hơi co, trôi tới chỗ nước chậm. <b>Đừng đứng dậy</b> khi nước còn chảy mạnh, chân có thể kẹt vào đá.</li><li>Tránh xa cành cây, rễ cây chắn ngang dòng và chân đập tràn: nước qua được, người thì không.</li><li>Đau, tuột khớp vai khi chèo: dừng, đỡ tay, đi viện. Không tự nắn.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="canoe-vuot-thac-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="vat-cho-nguoi-moi.html"><b>Vật: giữ lưng khỏi thảm</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: C1 nữ 31/7/2024: <a href="https://www.nbcolympics.com/news/jessica-fox-wins-historic-gold-medal-c-1-usas-leibfarth-shocks-bronze?chrcontext=ktvz" rel="noopener">NBC</a> · Hai chị em Fox: <a href="https://nbcolympics.com/post/296536" rel="noopener">NBC</a> · Luật: <a href="https://www.nbcolympics.com/news/canoeing-101-olympic-rules-and-scoring" rel="noopener">NBC</a>, <a href="https://en.wikipedia.org/wiki/Canoe_slalom" rel="noopener">Wikipedia</a> · Kayak cross: <a href="https://canoeicf.com/node/90348" rel="noopener">ICF</a> · Oklahoma City: <a href="https://canoeicf.com/node/98251" rel="noopener">ICF</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/canoe-vuot-thac.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-canoe-vuot-thac.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

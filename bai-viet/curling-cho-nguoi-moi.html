@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/curling.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Curling cho người mới: luật, vì sao phải quét, cách đếm điểm | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Curling (bi đá trên băng) cho người chưa biết gì: quét để làm gì, đếm điểm thế nào, ném viên cuối lợi ra sao, luật năm viên. Ném thử cùng một viên đá, có quét và không quét. Từ viên đá cuối ở Cortina 2026.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Curling: sau khi đã buông tay">
+<meta property="og:description" content="Ném một viên đá hai lần: để yên và có quét. Khác nhau gần ba mét.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/curling-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/curling-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Curling: sau khi đã buông tay">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/curling-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/curling-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#bang-tuyet">← Băng và tuyết</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Băng và tuyết · Cho người mới</span>
+    <h1>Curling: sau khi đã <em>buông tay</em></h1>
+    <p class="dek">Bốn người, một viên đá nặng gần hai mươi cân và hai cái chổi. Bài này giải thích vì sao họ quét, vì sao họ hét, và vì sao viên đá cuối cùng ở Cortina đi quá thẳng.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="curling-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Khu nhà · nhìn từ trên</h2><p>Sân đúng tỉ lệ, đường đá là mô phỏng · Dưới: cả đường băng 45,7 mét</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Cùng một cú ném</span><button type="button" data-act="nhe" aria-pressed="false">▶ Để yên</button><button type="button" data-act="quet" aria-pressed="false" class="hot">▶ Có quét</button><button type="button" data-xoay="phai" aria-pressed="true">Xoay thuận</button><button type="button" data-xoay="trai" aria-pressed="false">Xoay ngược</button></div><div class="row"><span class="lab">Các cú khác</span><button type="button" data-act="dap" aria-pressed="false">▶ Đập</button><button type="button" data-act="gac" aria-pressed="false">▶ Luật năm viên</button><button type="button" data-act="dem" aria-pressed="false">Đếm điểm</button></div><div class="row"><span class="lab">Trận thật</span><button type="button" data-act="cortina" aria-pressed="false" class="hot">▶ Viên cuối, Cortina 2026</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Curling: hai đội ném xen kẽ tám viên đá mỗi hiệp, đá của đội nào gần tâm vòng tròn nhất thì đội đó ghi điểm. Quét băng trước viên đá làm nó đi xa hơn và thẳng hơn. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: viên đá đi quá thẳng</h2><p>Cortina, 21/2/2026, chung kết nam. Hiệp cuối, viên đá cuối. Bruce Mouat của đội Anh đang thua 6 – 8. Trong nhà có hai viên đá của Canada. Anh phải đánh bật <b>cả hai</b>. </p></section><section><h2>Vẻ đẹp: tiếng đá gầm và phép lịch sự</h2><p>Đá lăn trên băng thì phải êm chứ? Không. Nó <b>gầm</b>, một tiếng trầm, rung cả sàn. Dân Scotland gọi môn này là trò chơi biết gầm.</p></section><section><h2>Chơi thế nào</h2><ul><li>Hai đội, mỗi đội <b>bốn người, tám viên đá</b> một hiệp.</li><li>Ném xen kẽ về phía vòng tròn, gọi là <b>nhà</b>.</li><li>Đá của ai gần tâm nhất thì đội đó có điểm. </li></ul></section><section><h2>Quét để làm gì</h2><p>Chổi không chạm đá. Nó chà mặt băng <b>phía trước</b> cho ấm lên một chút, đá chậm lại ít hơn.  </p></section><section><h2>Ba kiểu ném</h2><ul><li><b>Đặt</b>: dừng trong nhà. </li><li><b>Gác</b>: dừng trước nhà để che. </li><li><b>Đập</b>: bật đá đối phương ra. </li></ul></section><section><h2>Viên cuối là vàng</h2><p>Đội được ném viên cuối gọi là <b>cầm búa</b>. Ai vừa ghi điểm thì hiệp sau phải ném trước, tức là mất búa.</p></section><section><h2>Vì sao đá cong</h2><p>Lúc buông tay, người ném <b>xoay nhẹ</b> tay cầm. Đá xoay chậm và đi cong theo chiều xoay.  </p></section><section><h2>Xem ở đâu, thử thế nào</h2><p>Tôi chưa tìm thấy sân curling nào ở Việt Nam mở cho người mới. Gần nhất là Hàn Quốc và Nhật Bản, nhiều nơi có buổi học thử cho khách.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>End</b>: hiệp.</li><li><b>House</b>: nhà, vòng tròn đích.</li><li><b>Hammer</b>: búa, viên cuối.</li><li><b>Sweep</b>: quét. </li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Quê gốc là <b>Scotland</b>. Mạnh nhất hiện nay: <b>Canada, Thụy Điển, Thụy Sĩ, Anh</b>. Châu Á có <b>Hàn Quốc, Nhật Bản, Trung Quốc</b>.</p><p><b>Việt Nam</b> gần như chưa có người chơi.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch thế giới đôi nam nữ</td><td>4–10/1/2027</td><td>Lohja, Phần Lan</td><td>kênh YouTube của World Curling, tùy vùng</td></tr><tr><td>Vô địch thế giới nữ</td><td>13–21/3/2027</td><td>chưa công bố nơi đăng cai lúc viết bài</td><td>kênh YouTube của World Curling, tùy vùng</td></tr><tr><td>Vô địch thế giới nam</td><td>26/3–4/4/2027</td><td>Saint John, Canada</td><td>kênh YouTube của World Curling, tùy vùng</td></tr><tr><td>Olympic mùa đông 2030</td><td>1–17/2/2030</td><td>Lyon, Pháp (môn trên băng)</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại viên cuối</h2><p>Xem lại viên đá ấy. Bây giờ bạn biết: đi quá thẳng nghĩa là nó <b>cong ít hơn</b> người ta tính. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Trên băng, ngã ngửa đập đầu là chấn thương đáng ngại nhất. Buổi đầu nên đội mũ.</li><li>Không bao giờ lùi mà không nhìn: đá đang chạy nặng gần 20 kg.</li><li>Đừng nhấc đá lên khỏi mặt băng. Đẩy nó đi, giữ lưng.</li><li>Khởi động háng, gối, lưng trước khi trượt. Đau gối khi ngồi sâu thì dùng gậy đẩy, đứng mà ném.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="curling-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="biathlon-cho-nguoi-moi.html"><b>Biathlon: thở gấp, tay yên</b><span>Thể thao · băng và tuyết · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: chung kết nam 21/2/2026: <a href="https://worldcurling.org/2026/02/mico2026-mens-gold/" rel="noopener">World Curling</a>, <a href="https://www.thegrandslamofcurling.com/news/canada-great-britain-mens-curling-gold-medal-game-recap" rel="noopener">Grand Slam of Curling</a>, <a href="https://www.nbcolympics.com/news/2026-olympic-curling-review-history-records-and-little-controversy" rel="noopener">NBC</a> · Chuyện chạm hai lần: <a href="https://www.pbs.org/newshour/world/inside-the-olympic-curling-controversy-and-allegations-of-cheating" rel="noopener">PBS</a> · Luật 2026: <a href="https://worldcurling.org/wp-content/uploads/2026/08/Rules2026.pdf" rel="noopener">World Curling</a> · Vì sao đá cong: <a href="https://www.uu.se/en/news/2013/2013-05-14-the-mechanism-that-puts-the-curl-in-curling-revealed" rel="noopener">Đại học Uppsala</a>, <a href="https://www.unsw.edu.au/newsroom/news/2022/02/the-slippery-science-of-olympic-curling--we-still-dont-know-how-" rel="noopener">UNSW</a> · Quét: <a href="https://www.mcgill.ca/oss/article/technology-you-asked/why-do-curlers-sweep" rel="noopener">McGill</a>, <a href="https://link.springer.com/article/10.1007/s12283-024-00473-5" rel="noopener">Sports Engineering 2024</a> · Đá granit: <a href="https://worldcurling.org/2026/02/olympic-curling-stone-feature/" rel="noopener">World Curling</a> · Mouat: <a href="https://en.wikipedia.org/wiki/Bruce_Mouat" rel="noopener">Wikipedia</a> · Lịch 2027: <a href="https://worldcurling.org/2026/09/2026-2027-calendar/" rel="noopener">World Curling</a>, <a href="https://results.worldcurling.org/Championship/Year/2026" rel="noopener">kết quả World Curling</a> · Olympic 2030: <a href="https://www.thestar.com.my/sport/others/2026/06/23/olympics-speed-skating-moves-to-netherlands-lyon-to-host-ice-sports-in-2030-winter-games" rel="noopener">The Star</a>, <a href="https://www.si.com/olympics/winter-olympics-2030-locations-dates-broadcast-info" rel="noopener">SI</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/curling.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-curling.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

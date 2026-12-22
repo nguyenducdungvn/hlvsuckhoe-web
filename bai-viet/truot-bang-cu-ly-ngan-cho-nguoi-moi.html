@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/truot-bang-cu-ly-ngan.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trượt băng cự ly ngắn cho người mới: luật, vượt trong, vượt ngoài | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Trượt băng cự ly ngắn (short track) cho người chưa biết gì: vì sao nghiêng tới chạm tay xuống băng, vượt trong hay vượt ngoài, ai bị loại, đẩy hông thay gậy tiếp sức. Từ tấm vàng của Steven Bradbury năm 2002.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Trượt băng cự ly ngắn: người còn đứng">
+<meta property="og:description" content="Vượt trong, vượt ngoài, tiếp sức, và khúc cua cuối ở Salt Lake City 2002.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/truot-bang-cu-ly-ngan-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/truot-bang-cu-ly-ngan-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Trượt băng cự ly ngắn: người còn đứng">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/truot-bang-cu-ly-ngan-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/truot-bang-cu-ly-ngan-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#bang-tuyet">← Băng và tuyết</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Băng và tuyết · Cho người mới</span>
+    <h1>Trượt băng cự ly ngắn: người <em>còn đứng</em></h1>
+    <p class="dek">Năm người, một khúc cua gắt, không ai có làn riêng. Bài này bắt đầu từ người về nhất vì đã chọn đi sau cùng, rồi giải thích vì sao đó không hẳn là ăn may.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="truot-bang-cu-ly-ngan-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Đường 111,12 m · nhìn từ trên</h2><p>Sân đúng tỉ lệ, diễn biến giản lược · Dưới: góc nghiêng cần có theo tốc độ</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Tình huống</span><button type="button" data-act="ngoai" aria-pressed="false">▶ Vượt ngoài</button><button type="button" data-act="trong" aria-pressed="false">▶ Vượt trong</button><button type="button" data-act="tiep" aria-pressed="false">▶ Tiếp sức</button></div><div class="row"><span class="lab">Trận thật</span><button type="button" data-act="utah" aria-pressed="false" class="hot">▶ Salt Lake City 2002</button></div><div class="row"><span class="lab">Khúc cua</span><button type="button" data-v="k20" aria-pressed="false">20 km/giờ</button><button type="button" data-v="k35" aria-pressed="false">35 km/giờ</button><button type="button" data-v="k45" aria-pressed="true">45 km/giờ</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Trượt băng cự ly ngắn: đường 111,12 mét, bốn tới bảy người cùng xuất phát, không chia làn, ai về trước thì thắng. Người vượt phải tự lo tránh va chạm. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: người cuối cùng còn đứng</h2><p>Salt Lake City, tháng 2/2002, chung kết 1000 mét nam. Năm người vào khúc cua cuối. Bốn người phía trước dính vào nhau. Steven Bradbury, người Úc, trượt một mình phía sau, cách chừng mười lăm mét. </p></section><section><h2>Vẻ đẹp: nằm ra mà đi</h2><p>Ở khúc cua, họ nghiêng tới mức ngón tay trái <b>quét trên băng</b>. Người như sắp nằm xuống, mà lại đang tăng tốc. </p></section><section><h2>Luật chơi trong một phút</h2><ul><li>Đường <b>111,12 mét</b>, vẽ trên sân khúc côn cầu.</li><li>Bốn tới bảy người cùng xuất phát, <b>không chia làn</b>.</li><li>Về trước là thắng. Giờ giấc không quan trọng.</li></ul></section><section><h2>Vượt: trong hay ngoài</h2><p><b>Vượt ngoài</b>: đường dài hơn, tốn sức, ít va chạm.  <b>Vượt trong</b>: đường ngắn, phải có khe. </p></section><section><h2>Bị loại, được vớt, thẻ vàng</h2><p>Cản, đẩy, đổi hướng gây ngã: <b>bị loại</b> khỏi cuộc đua đó. Người bị hại có thể được trọng tài cho đi tiếp.</p></section><section><h2>Khúc cua: vì sao phải nghiêng</h2><p>Cua rất gắt, bán kính chừng 8 mét. Muốn không văng ra thì phải ngả vào trong.  </p></section><section><h2>Tiếp sức: đẩy hông thay gậy</h2><p>Mỗi đội bốn người. Không có gậy: người đang đua <b>đẩy vào hông</b> người kế tiếp. </p></section><section><h2>Bắt đầu ở Việt Nam</h2><p>Đây là môn trượt tốc độ mà Việt Nam <b>tập được</b>: sân băng ở Hà Nội và TP.HCM đủ để vẽ đường đua nhỏ. Có câu lạc bộ, có giải trẻ quốc gia.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Heat</b>: lượt đấu loại.</li><li><b>Final A, B</b>: chung kết và tranh hạng.</li><li><b>Block</b>: cục mốc đen.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất: <b>Hàn Quốc, Hà Lan, Canada, Trung Quốc, Ý</b>. Đông Nam Á có <b>Thái Lan</b>, <b>Philippines</b>, <b>Indonesia</b>, Singapore.</p><p><b>Việt Nam</b> đã dự SEA Games và Đại hội mùa đông châu Á ở môn này.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch châu Âu</td><td>15–17/1/2027</td><td>Dresden, Đức</td><td>kênh của ISU, tùy bản quyền từng nước</td></tr><tr><td>Vô địch thế giới</td><td>12–14/3/2027</td><td>Seoul, Hàn Quốc (sân Mokdong)</td><td>đài có bản quyền tại Việt Nam, kênh của ISU</td></tr><tr><td>Olympic mùa đông 2030</td><td>1–17/2/2030</td><td>Lyon, Pháp (môn trên băng)</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại khúc cua cuối</h2><p>Xem lại, lần này nhìn chấm vàng suốt từ đầu. Nó không tăng tốc. Nó chỉ không ngã. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Lưỡi giày cự ly ngắn rất sắc: găng chống cắt, bảo vệ cổ, ống đồng là <b>bắt buộc</b>.</li><li>Vết cắt sâu, máu phun: ép mạnh, liên tục, gọi 115, đừng tháo giày người bị nạn nếu nghi gãy chân.</li><li>Ngã đập lưng, cổ vào thành sân mà đau cổ, tê tay chân: để nằm yên, chờ cấp cứu.</li><li>Sân công cộng: không tập vượt, không bám sát người khác.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="truot-bang-cu-ly-ngan-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="curling-cho-nguoi-moi.html"><b>Curling: sau khi đã buông tay</b><span>Thể thao · băng và tuyết · cho người mới</span></a><a href="biathlon-cho-nguoi-moi.html"><b>Biathlon: thở gấp, tay yên</b><span>Thể thao · băng và tuyết · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: chung kết 2002: <a href="https://www.olympedia.org/results/739" rel="noopener">Olympedia</a>, <a href="https://www.espn.co.uk/olympics/winter02/speed/story?id=1335251" rel="noopener">ESPN</a>, <a href="https://en.wikipedia.org/wiki/Steven_Bradbury" rel="noopener">Wikipedia</a>, <a href="https://olympics.com/en/news/steven-bradbury-australia-s-last-man-standing" rel="noopener">Olympics.com</a> · Luật: <a href="https://www.isu-skating.com/short-track/news/short-track-rules-regulations-and-disqualifications/" rel="noopener">ISU</a>, <a href="https://www.nbcolympics.com/news/short-track-101-rules?chrcontext=WNBC" rel="noopener">NBC</a> · Kỷ lục ở Milano: <a href="https://en.wikipedia.org/wiki/World_and_Olympic_records_set_at_the_2026_Winter_Olympics" rel="noopener">Wikipedia</a> · Dương Trường Lập: <a href="https://nhandan.vn/the-thao-viet-nam-tich-luy-nhieu-kinh-nghiem-tai-dai-hoi-the-thao-mua-dong-chau-a-2025-post859210.html" rel="noopener">Nhân Dân</a> · SEA Games 33: <a href="https://en.wikipedia.org/wiki/Short-track_speed_skating_at_the_2025_SEA_Games" rel="noopener">Wikipedia</a>, <a href="https://thethaovietnamplus.vn/truot-bang-toc-do-viet-nam-buoc-vao-tranh-tai-tai-sea-games-33-a48903.html" rel="noopener">Thể thao VietnamPlus</a> · Lịch 2027: <a href="https://en.wikipedia.org/wiki/2027_World_Short_Track_Speed_Skating_Championships" rel="noopener">Wikipedia</a>, <a href="https://isu-skating.com/news/isu-short-track-event-calendar-202627/" rel="noopener">ISU</a> · Olympic 2030: <a href="https://www.thestar.com.my/sport/others/2026/06/23/olympics-speed-skating-moves-to-netherlands-lyon-to-host-ice-sports-in-2030-winter-games" rel="noopener">The Star</a>, <a href="https://www.si.com/olympics/winter-olympics-2030-locations-dates-broadcast-info" rel="noopener">SI</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/truot-bang-cu-ly-ngan.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-truot-bang-cu-ly-ngan.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/cricket.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cricket cho người mới: luật T20, 4 điểm và 6 điểm, cách bị loại, xếp người giữ sân | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Cricket cho người chưa biết gì: khi nào được 1, 4, 6 điểm, bốn cách bị loại, vì sao bóng phải nảy đất, xếp người ở đâu. Thử ba cú đánh với hai cách xếp người. Từ cú bắt trên dây biên của Suryakumar Yadav năm 2024.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cricket: sáu bóng cuối và sợi dây biên">
+<meta property="og:description" content="Đẩy nhẹ, quất sát đất hay đánh bổng? Tùy họ đứng ở đâu.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/cricket-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/cricket-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cricket: sáu bóng cuối và sợi dây biên">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/cricket-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/cricket-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-bong">← Sân vận động</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Sân vận động · Cho người mới</span>
+    <h1>Cricket: sáu bóng cuối và <em>sợi dây biên</em></h1>
+    <p class="dek">Hàng trăm triệu người mê mà phần đông người Việt chưa từng xem hết một trận. Bài này cho bạn cầm gậy thử ba cú đánh, xếp người giữ sân, đổi chỗ bóng nảy, và hiểu cú bắt bóng nổi tiếng nhất của Ấn Độ.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="cricket-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Sân bầu dục · nhìn từ trên</h2><p>Vị trí người và đường bóng là giả định · Dưới: chỗ bóng nảy và cú bắt trên dây biên</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Bên xanh đứng</span><button type="button" data-xep="trongvong" aria-pressed="true">Dồn trong vòng</button><button type="button" data-xep="rabien" aria-pressed="false">Lùi ra biên</button></div><div class="row"><span class="lab">Bên vàng đánh</span><button type="button" data-cu="nhe" aria-pressed="false">▶ Đẩy nhẹ</button><button type="button" data-cu="satdat" aria-pressed="false">▶ Sát đất</button><button type="button" data-cu="bong" aria-pressed="false">▶ Đánh bổng</button></div><div class="row"><span class="lab">Bóng nảy</span><button type="button" data-nay="ngan" aria-pressed="false">Ngắn</button><button type="button" data-nay="vua" aria-pressed="true">Vừa</button><button type="button" data-nay="yorker" aria-pressed="false">Sát chân</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="surya" aria-pressed="false" class="hot">▶ Chung kết 2024</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Cricket T20: mỗi bên đánh 120 bóng, bóng lăn tới biên 4 điểm, bay qua biên 6 điểm, mất mười người là hết lượt. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: buông ra để giữ được</h2><p>Barbados, tháng 6/2024. Chung kết cricket thế giới. Nam Phi cần <b>16 điểm trong sáu bóng cuối</b> để thắng Ấn Độ.</p></section><section><h2>Vẻ đẹp: sự kiên nhẫn có tiếng nổ</h2><p>Một môn mà phần lớn thời gian là <b>chờ</b>. Rồi một tiếng gậy, và cả sân chạy. </p></section><section><h2>Luật trong một phút</h2><p>Một bên ném, một bên đánh. Bên đánh gom điểm, rồi <b>đổi vai</b>. Ai nhiều điểm hơn thì thắng.</p></section><section><h2>Xem thi đấu, nhìn vào đâu</h2><p>Nhìn hai con số ở góc màn hình: <b>cần bao nhiêu điểm, còn bao nhiêu bóng</b>. Cả trận nằm ở đó.</p></section><section><h2>Bốn cách mất mạng</h2><p>Người đánh bảo vệ ba cái cọc sau lưng. Cọc đổ là <b>bị loại</b>. </p></section><section><h2>Quả bóng nảy đất</h2><p>Khác bóng chày, bóng ở đây <b>nảy xuống đất trước</b>.   </p></section><section><h2>Xếp người giữ sân</h2><p>Mười một người không thể che hết. Phải <b>chọn chỗ để hở</b>.  </p></section><section><h2>Bắt đầu thế nào</h2><p>Trẻ con Ấn Độ chơi trong ngõ bằng <b>quả bóng tennis quấn băng keo</b>, một cái gậy, và một chồng gạch làm cọc. Thế là đủ.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Batter</b>: người đánh.</li><li><b>Bowler</b>: người ném.</li><li><b>Wicket</b>: bộ ba cọc, và cũng là một lần bị loại.</li><li><b>Over</b>: một lượt sáu bóng.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p><b>Ấn Độ, Pakistan, Bangladesh, Sri Lanka, Úc, Anh, Nam Phi, New Zealand</b> và các đảo vùng Caribe. Tính số người xem, đây là một trong những môn lớn nhất thế giới.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>IPL, giải các câu lạc bộ Ấn Độ</td><td>mỗi năm, khoảng tháng 3 tới tháng 5</td><td>các thành phố Ấn Độ</td><td>dịch vụ có bản quyền; nhiều đoạn hay trên mạng</td></tr><tr><td>Cúp thế giới nam, bản 50 lượt</td><td>4/10 – 21/11/2027</td><td>Nam Phi, Zimbabwe, Namibia</td><td>kênh của ICC</td></tr><tr><td>Olympic 2028, nữ</td><td>12–20/7/2028</td><td>Pomona, vùng Los Angeles, Mỹ</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Olympic 2028, nam</td><td>22–29/7/2028</td><td>Pomona, vùng Los Angeles, Mỹ</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại sợi dây biên</h2><p>Xem lại cú bắt ấy lần cuối. Để ý lúc hai tay anh <b>trống không</b>. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Bóng da thi đấu rất cứng. Người mới chơi bóng tennis hoặc bóng nhựa mềm.</li><li>Đánh bóng da phải có <b>mũ có lưới che mặt, giáp ống chân, găng, và đồ che hạ bộ</b>.</li><li>Không đứng quá gần trước mặt người đánh khi không đội mũ.</li><li>Chơi ngoài nắng lâu: uống nước đều, đội mũ, nghỉ trong bóng râm. Chóng mặt, hết mồ hôi, lú lẫn là dấu hiệu say nắng nặng, gọi 115.</li><li>Bóng bay ra đường thì <b>dừng lại nhìn xe</b> trước đã.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="cricket-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="lacrosse-cho-nguoi-moi.html"><b>Lacrosse: cây vợt có lưới và bàn thắng vàng</b><span>Thể thao · sân bóng · cho người mới</span></a><a href="flag-football-cho-nguoi-moi.html"><b>Flag football: ba giây trước vạch</b><span>Thể thao · sân bóng · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: chung kết 2024: <a href="https://www.skysports.com/cricket/news/12123/13160873/india-win-t20-world-cup-after-astounding-suryakumar-catch" rel="noopener">Sky Sports</a> · Chung kết 2026: <a href="https://www.icc-cricket.com/news/live-india-new-zealand-chase-world-cup-glory/" rel="noopener">ICC</a> · Luật: <a href="https://olympics.com/en/news/cricket-sport-rules-players-origins-things-to-know" rel="noopener">Olympics.com</a>, <a href="https://aljazeera.com/sports/2026/2/4/a-simple-guide-to-playing-cricket" rel="noopener">Al Jazeera</a> · Việt Nam: <a href="https://en.wikipedia.org/wiki/Cricket_in_Vietnam" rel="noopener">Wikipedia</a> · Cúp thế giới 2027: <a href="https://africa.espn.com/cricket/story/_/id/49028056/mens-odi-world-cup-2027-dates-set-run-october-4-november-21" rel="noopener">ESPN</a> · Lịch Olympic 2028: <a href="https://www.nbcsports.com/olympics/news/2028-olympic-schedule-la28-los-angeles" rel="noopener">NBC Sports</a>, địa điểm: <a href="https://www.cbsnews.com/losangeles/news/la28-summer-olympics-games-venue-plans" rel="noopener">CBS</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/cricket.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-cricket.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

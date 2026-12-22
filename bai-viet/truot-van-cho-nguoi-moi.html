@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/truot-van.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trượt ván cho người mới: ollie, cách chấm điểm, ba tháng đầu | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Trượt ván cho người chưa biết gì: vì sao ván bay theo chân, street và park, cách chấm điểm Olympic, bắt đầu sao cho đỡ đau. Từ cú cuối 97,08 điểm của Horigome ở Paris 2024.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Trượt ván: cú cuối cùng">
+<meta property="og:description" content="Tách cú ollie thành năm pha, rồi chọn: an toàn hay liều?">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/truot-van-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/truot-van-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Trượt ván: cú cuối cùng">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/truot-van-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/truot-van-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nui-bien">← Núi và biển</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Đường phố · Cho người mới</span>
+    <h1>Trượt ván: cú <em>cuối cùng</em></h1>
+    <p class="dek">Tấm ván không buộc vào chân, vậy mà nó bay theo người. Đó là câu hỏi đầu tiên. Câu thứ hai khó hơn: còn đúng một lượt, đang đứng thứ bảy, bạn chọn cú chắc ăn hay cú gần như không thể?</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="truot-van-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Mặt phẳng · nhìn ngang</h2><p>Thước vàng: độ cao thật · Dưới: bảng điểm chung kết · tư thế đã giản lược</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Ollie</span><button type="button" data-cao="thap" aria-pressed="true">▶ Gờ 20 cm</button><button type="button" data-cao="vua" aria-pressed="false">▶ Rào 50 cm</button><button type="button" data-cao="kyluc" aria-pressed="false" class="hot">▶ Kỷ lục 114 cm</button></div><div class="row"><span class="lab">Từng pha</span><button type="button" data-pha="nen" aria-pressed="false">1. Nén</button><button type="button" data-pha="dap" aria-pressed="false">2. Đập đuôi</button><button type="button" data-pha="keo" aria-pressed="false">3. Kéo</button><button type="button" data-pha="cao" aria-pressed="false">4. San phẳng</button><button type="button" data-pha="dapxuong" aria-pressed="false">5. Tiếp đất</button></div><div class="row"><span class="lab">Cú cuối</span><button type="button" data-act="antoan" aria-pressed="false" class="hot">▶ An toàn, 90 điểm</button><button type="button" data-act="paris" aria-pressed="false" class="hot">▶ Liều, như Horigome</button><button type="button" data-act="nghin" aria-pressed="false">1.000 lần</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Trượt ván: cú ollie gồm nén, đập đuôi, kéo, san phẳng, tiếp đất. Street ở Paris 2024 tính lượt chạy tốt nhất cộng hai cú đơn tốt nhất, mỗi phần tối đa 100 điểm. Horigome thắng 281,14 so với 281,04. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: còn một cú</h2><p>Quảng trường Concorde, Paris, 29/7/2024. Yuto Horigome vừa ngã ba cú liền. Anh đang đứng <b>thứ bảy</b>, còn đúng một cú. Hai người Mỹ dẫn đầu.</p><p>Anh lăn tới tay vịn mười bậc thang. </p></section><section><h2>Vẻ đẹp: thành phố nhìn bằng mắt khác</h2><p>Người thường thấy một cái tay vịn. Dân ván thấy một đường trượt. Bậc thềm, bồn hoa, vỉa hè: với họ cả thành phố là sân chơi chưa ai mở cửa.</p></section><section><h2>Chấm điểm street</h2><p>Ở Paris: hai lượt chạy 45 giây, năm cú riêng lẻ. Lấy <b>lượt tốt nhất</b> cộng <b>hai cú tốt nhất</b>. Mỗi phần tối đa 100.</p></section><section><h2>Bài toán cú cuối</h2><p>Trước cú cuối, Horigome có 184,06 điểm. Muốn thắng cần thêm hơn 96,98. An toàn hay liều?  </p></section><section><h2>Xem thi đấu, nhìn vào đâu</h2><p>Nhìn <b>hai bàn chân lúc đáp</b>. Đặt trên hai trục bánh, lăn đi êm là cú sạch.  Tay chạm đất là mất điểm.</p></section><section><h2>Street và park</h2><ul><li><b>Street</b>: bậc thang, tay vịn, gờ, dốc, như ngoài phố.</li><li><b>Park</b>: lòng chảo bê tông sâu, lấy đà bay lên khỏi miệng.</li></ul><p>Cả hai đều có mặt ở Olympic từ Tokyo 2020, nam và nữ.</p></section><section><h2>Ollie: vì sao ván dính vào chân</h2><p>Không có dây, không có keo. Năm pha:     </p><p>Rồi xem cả cú .</p></section><section><h2>Ba tháng đầu</h2><ul><li>Mua ván ở tiệm chuyên, đừng mua ván đồ chơi siêu thị.</li><li><b>Mũ, bảo vệ cổ tay</b>, bảo vệ gối và khuỷu.</li><li>Giày đế phẳng.</li><li>Tuần đầu: đứng trên cỏ, rồi đẩy, rẽ, và học dừng lại.</li></ul></section><section><h2>Thuật ngữ</h2><ul><li><b>Deck, truck, wheel</b>: mặt ván, trục, bánh.</li><li><b>Nose, tail</b>: mũi, đuôi.</li><li><b>Goofy, regular</b>: chân phải trước, chân trái trước.</li><li><b>Pop</b>: cú đập đuôi. </li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Sinh ra ở <b>California</b>. Hôm nay mạnh nhất là <b>Nhật Bản, Mỹ, Brazil</b>, thêm Úc, Tây Ban Nha.</p><p>Ở <b>Việt Nam</b>, môn này thuộc hệ thống Roller Sports. Giải các nhóm tuổi quốc gia tháng 6/2026 ở Đồng Tháp có 4 nội dung trượt ván.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>World Skateboarding Tour</td><td>nhiều chặng trong năm 2027</td><td>tính điểm xếp hạng Olympic tới 31/3/2028</td><td>kênh YouTube của World Skate</td></tr><tr><td>Olympic Los Angeles, street</td><td>18–20/7/2028 (dự kiến)</td><td>Sepulveda Basin</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Olympic Los Angeles, park</td><td>25–27/7/2028 (dự kiến)</td><td>Sepulveda Basin</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại tay vịn mười bậc</h2><p>Giờ bạn đã biết anh cần bao nhiêu điểm. Xem lại cú ấy, lần này nhìn thanh màu vàng. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Không trượt trên đường có xe chạy, không bám xe máy.</li><li>Trẻ dưới 6 tuổi chưa nên chơi; 6 – 10 tuổi cần người lớn ở sát bên.</li><li>Kiểm tra mặt đường: một viên sỏi đủ chặn bánh xe.</li><li>Đập đầu, dù có mũ: dừng buổi tập. Nhức đầu tăng dần, nôn, lơ mơ thì đi cấp cứu. Cổ tay sưng đau sau khi chống tay: đi chụp phim.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="truot-van-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="xe-dap-duong-truong-cho-nguoi-moi.html"><b>Xe đạp đường trường: trốn gió</b><span>Thể thao · tốc độ · cho người mới</span></a><a href="xe-dap-long-chao-cho-nguoi-moi.html"><b>Xe đạp lòng chảo: đi chậm mới khó</b><span>Thể thao · tốc độ · cho người mới</span></a><a href="bong-nuoc-cho-nguoi-moi.html"><b>Bóng nước: không ai chạm đáy</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: chung kết 29/7/2024: <a href="https://en.wikipedia.org/wiki/Skateboarding_at_the_2024_Summer_Olympics_%E2%80%93_Men%27s_street" rel="noopener">Wikipedia</a>, <a href="https://olympics.com/en/news/paris-2024-horigome-wins-skateboarding-mens-street-final" rel="noopener">olympics.com</a>, <a href="https://www.si.com/olympics/yuto-horigome-defends-olympic-skateboarding-title-with-jaw-dropping-trick" rel="noopener">Sports Illustrated</a> · Ollie: <a href="https://en.wikipedia.org/wiki/Ollie_(skateboarding)" rel="noopener">Wikipedia</a>, <a href="https://en.wikipedia.org/wiki/Alan_Gelfand" rel="noopener">Alan Gelfand</a> · Bảo vệ cổ tay: <a href="https://pubmed.ncbi.nlm.nih.gov/9174522/" rel="noopener">PubMed</a> · An toàn: <a href="https://www.orthoinfo.org/staying-healthy/home--recreational-safety/skateboarding-safety" rel="noopener">OrthoInfo</a> · World Skate Games 2026: <a href="https://en.wikipedia.org/wiki/2026_World_Skate_Games" rel="noopener">Wikipedia</a> · Vòng loại LA 2028: <a href="https://www.skateboarding.worldskate.org/news/1819-la28-qualification-schedule-release.html" rel="noopener">World Skate</a> · Việt Nam: <a href="https://nhandan.vn/roller-sports-viet-nam-huong-toi-tai-dai-hoi-the-thao-toan-quoc-2026-post968989.html" rel="noopener">Nhân Dân</a> · SEA Games 34: <a href="https://znews.vn/sea-games-2027-gay-tranh-cai-vi-loai-7-mon-olympic-post1705111.html" rel="noopener">Znews</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/truot-van.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-truot-van.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

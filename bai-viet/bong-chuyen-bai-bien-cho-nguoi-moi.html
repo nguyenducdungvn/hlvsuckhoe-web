@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/bong-chuyen-bai-bien.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bóng chuyền bãi biển cho người mới: chặn, cứu, ra dấu sau lưng, luật chạm tay, gió | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Bóng chuyền bãi biển cho người chưa biết gì: hai người giữ 64 mét vuông cát thế nào, vì sao không được xòe tay bỏ nhỏ, vì sao cứ đổi sân. Thử hai kiểu chặn với bốn cú đánh. Từ trận chung kết có bài Imagine ở Paris 2024.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bóng chuyền bãi biển: hai người và một bài hát">
+<meta property="og:description" content="Chặn dọc hay chặn chéo? Thử bốn cú đánh xem cú nào ăn điểm.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/bong-chuyen-bai-bien-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/bong-chuyen-bai-bien-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bóng chuyền bãi biển: hai người và một bài hát">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/bong-chuyen-bai-bien-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/bong-chuyen-bai-bien-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nui-bien">← Núi và biển</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Núi và biển · Cho người mới</span>
+    <h1>Bóng chuyền bãi biển: hai người và <em>một bài hát</em></h1>
+    <p class="dek">Mỗi bên hai người, không ai để thay, không chỗ nào để trốn. Bài này cho bạn chọn kiểu chặn, chọn cú đánh, xem bàn tay nào là lỗi, và hiểu vì sao họ cứ đổi sân mãi.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="bong-chuyen-bai-bien-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Sân cát · nhìn từ trên</h2><p>Tốc độ chạy và giờ bóng bay là giả định · Dưới: bàn tay lúc bỏ nhỏ và đường bóng trong gió</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Bên xanh chặn</span><button type="button" data-chan="doc" aria-pressed="true">Dọc biên</button><button type="button" data-chan="cheo" aria-pressed="false">Chéo</button></div><div class="row"><span class="lab">Bên vàng đánh</span><button type="button" data-danh="dapdoc" aria-pressed="false">▶ Đập dọc</button><button type="button" data-danh="dapcheo" aria-pressed="false">▶ Đập chéo</button><button type="button" data-danh="long" aria-pressed="false">▶ Lốp</button><button type="button" data-danh="cat" aria-pressed="false">▶ Cắt sát lưới</button></div><div class="row"><span class="lab">Bỏ nhỏ</span><button type="button" data-tay="got" aria-pressed="true">Đốt ngón</button><button type="button" data-tay="mo" aria-pressed="false">Đầu ngón</button></div><div class="row"><span class="lab">Gió</span><button type="button" data-gio="nguoc" aria-pressed="true">Ngược</button><button type="button" data-gio="lang" aria-pressed="false">Lặng</button><button type="button" data-gio="xuoi" aria-pressed="false">Xuôi</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="imagine" aria-pressed="false" class="hot">▶ Chung kết, Paris 2024</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Bóng chuyền bãi biển: hai đấu hai trên sân 16 × 8 mét, thắng hai trong ba ván, 21, 21 và 15 điểm. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: bài hát ở ván thứ ba</h2><p>Paris, 9/8/2024, tối muộn. Sân cát nằm ngay dưới chân tháp Eiffel. Chung kết nữ, ván quyết định, Brazil dẫn Canada <b>12-7</b>.</p></section><section><h2>Vẻ đẹp: nói chuyện sau lưng</h2><p>Trước mỗi pha giao bóng, một người đứng sát lưới, quay lưng lại bạn mình, giấu tay sau lưng và <b>ra dấu bằng ngón tay</b>. </p></section><section><h2>Chặn một nửa, cứu một nửa</h2><p>Một người nhảy chặn ở lưới. Người kia lo <b>tất cả phần sân còn lại</b>.  </p></section><section><h2>Gió, nắng và chuyện đổi sân</h2><p>Cứ mỗi <b>7 điểm</b> hai đội lại đổi bên, ván ba thì mỗi 5 điểm. Để không ai hưởng gió hay chịu nắng cả trận.  </p></section><section><h2>Luật trong một phút</h2><p>Hai đấu hai, sân <b>16 × 8 mét</b> trên cát. Mỗi bên tối đa ba chạm rồi phải trả bóng qua lưới.</p></section><section><h2>Mạnh hay khéo</h2><p>Đập mạnh thì bóng đi nhanh. Đánh khéo thì bóng đi <b>đúng chỗ trống</b>.  </p></section><section><h2>Bàn tay khó tính</h2><p>Trong nhà được xòe tay bỏ nhỏ. Trên cát thì <b>không</b>. Phải gõ bằng đốt ngón hoặc cạnh bàn tay.  </p></section><section><h2>Xem thi đấu, nhìn vào đâu</h2><p>Nhìn <b>ngón tay sau lưng</b>, rồi xem có đúng như họ hứa không. </p></section><section><h2>Bắt đầu thế nào</h2><p>Một quả bóng, một khoảng cát, bốn người. Kẻ sân nhỏ thôi, <b>6 × 6 mét</b> mỗi bên, căng một sợi dây thay lưới.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Block</b>: chặn. </li><li><b>Dig</b>: cứu bóng.</li><li><b>Side out</b>: đỡ giao bóng và ghi điểm ngay.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p><b>Brazil và Mỹ</b> là hai cái nôi. Vài năm nay châu Âu lên mạnh: Na Uy, Thụy Điển, Đức, Hà Lan, Thụy Sĩ.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Giải vô địch thế giới 2027</td><td>mùa hè 2027</td><td>Hà Lan: The Hague, Rotterdam, Apeldoorn</td><td>kênh của Volleyball World</td></tr><tr><td>Olympic 2028</td><td>15–29/7/2028</td><td>bãi Alamitos, Long Beach, Mỹ</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại dưới chân tháp</h2><p>Xem lại ba ván lần cuối. Ván một Brazil gỡ từ 5-11. Ván hai thua đậm. Ván ba 15-10. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Nắng biển phản chiếu từ cát: đội mũ, bôi kem chống nắng, tránh chơi từ 10 giờ tới 15 giờ. Uống nước trước khi khát.</li><li>Cát trưa có thể làm <b>bỏng bàn chân</b>. Thử bằng mu bàn tay, nóng quá thì mang tất cát.</li><li>Đi một vòng nhặt vỏ sò, mảnh chai, que nhọn trước khi chơi.</li><li>Lần đầu trên cát, bắp chân và gân gót chịu tải lạ: chơi 30 phút rồi nghỉ, đừng chơi cả buổi.</li><li>Chóng mặt, buồn nôn, ngừng đổ mồ hôi giữa trời nắng: vào bóng mát, làm mát cơ thể ngay, và <b>gọi 115</b> nếu lơ mơ.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="bong-chuyen-bai-bien-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="rugby-7-cho-nguoi-moi.html"><b>Rugby 7: tám mươi lăm mét sau tiếng còi</b><span>Thể thao · sân bóng · cho người mới</span></a><a href="squash-cho-nguoi-moi.html"><b>Squash: hai người trong một căn phòng</b><span>Thể thao · nhà thi đấu · cho người mới</span></a><a href="xe-dap-dia-hinh-cho-nguoi-moi.html"><b>Xe đạp địa hình: 36 giây sau chiếc lốp xì</b><span>Thể thao · trường đua · cho người mới</span></a><a href="bmx-cho-nguoi-moi.html"><b>BMX: chiếc xe nhỏ và khúc cua đầu tiên</b><span>Thể thao · trường đua · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: chung kết nữ 9/8/2024: <a href="https://abcnews.go.com/Sports/wireStory/brazil-beats-canada-tense-set-womens-beach-volleyball-112727812" rel="noopener">AP / ABC News</a>, <a href="https://www.nbcolympics.com/news/brazils-ana-patricia-duda-win-beach-volleyball-gold-over-canada-three-set-classic?chrcontext=kyma" rel="noopener">NBC</a> · Luật: <a href="https://www.nbcolympics.com/news/beach-volleyball-101-rules" rel="noopener">NBC</a>, <a href="https://olympics.com/en/news/beach-volleyball-indoor-difference-rules-history-olympics" rel="noopener">Olympics.com</a> · Giải thế giới 2027: <a href="https://thehagueonline.com/the-beach-volleyball-world-cup-comes-to-the-hague-in-summer-2027/" rel="noopener">The Hague Online</a> · Lịch Olympic 2028: <a href="https://www.nbcsports.com/olympics/news/2028-olympic-schedule-la28-los-angeles" rel="noopener">NBC Sports</a>, địa điểm: <a href="https://www.cbsnews.com/losangeles/news/la28-summer-olympics-games-venue-plans" rel="noopener">CBS</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/bong-chuyen-bai-bien.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-bong-chuyen-bai-bien.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

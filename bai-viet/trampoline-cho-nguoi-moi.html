@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/trampoline.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trampoline cho người mới: giờ bay, độ khó, tư thế, rơi đúng chỗ | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Trampoline ở Olympic cho người chưa biết gì: mười cú liền, vì sao mỗi giây trên không là một điểm, vì sao phải rơi đúng tâm lưới. Thử độ cao, thử trôi lệch, xem lại tấm vàng của Bryony Page ở Paris 2024. Kèm lời khuyên cho trẻ nhỏ.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Trampoline: mỗi giây trên không là một điểm">
+<meta property="og:description" content="Bật cao 8 mét thì bay được bao lâu? Rơi lệch thì mất gì?">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/trampoline-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/trampoline-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Trampoline: mỗi giây trên không là một điểm">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/trampoline-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/trampoline-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#phong-tap">← Phòng tập</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Phòng tập · Cho người mới</span>
+    <h1>Trampoline: mỗi <em>giây</em> trên không là một điểm</h1>
+    <p class="dek">Mười cú, khoảng hai mươi giây, hầu như không chạm vào thứ gì. Bài này cho bạn chọn độ cao, thử rơi đúng tâm và trôi dần sang bên, và nói rõ khi nào trẻ con nên và không nên nhún.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="trampoline-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Tấm lưới · nhìn ngang</h2><p>Giờ bay tính theo công thức rơi, độ cao là giả định · Dưới: chỗ chạm lưới và điểm chung kết</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Bật cao</span><button type="button" data-cao="h4" aria-pressed="false">4 m</button><button type="button" data-cao="h6" aria-pressed="false">6 m</button><button type="button" data-cao="h8" aria-pressed="false">8 m</button></div><div class="row"><span class="lab">Năm cú liền</span><button type="button" data-lech="giua" aria-pressed="false">▶ Giữ tâm</button><button type="button" data-lech="lech" aria-pressed="false">▶ Trôi dần</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="page" aria-pressed="false" class="hot">▶ Chung kết nữ, Paris 2024</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Trampoline: mười cú liền, điểm gồm giờ bay, độ khó, tư thế và độ lệch ngang. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: còn thiếu một màu</h2><p>Paris, 2/8/2024. Bryony Page của nước Anh đứng trên tấm lưới, 33 tuổi. Ở nhà chị đã có một tấm <b>bạc</b> năm 2016 và một tấm <b>đồng</b> ở kỳ sau. Cổ chân đang đau. Hôm qua, lúc tập, chị vừa trẹo cổ. </p></section><section><h2>Vẻ đẹp: chỗ cao nhất thì yên nhất</h2><p>Người ta tưởng trampoline là nhún. Thật ra nó là <b>bay</b>, có xen vài cái nhún rất ngắn. </p></section><section><h2>Bốn loại điểm cộng lại</h2><ul><li><b>Giờ bay</b>: mỗi giây một điểm.  </li><li><b>Độ khó</b></li><li><b>Tư thế</b></li><li><b>Đúng chỗ</b>: càng gần giữa lưới càng tốt. </li></ul></section><section><h2>Bay cao: đạp vào lưới lúc nào</h2><p>Lưới không tự đẩy bạn lên cao. Bạn phải <b>đứng cứng</b> đúng lúc nó bật lại. </p></section><section><h2>Xem thi đấu, nhìn vào đâu</h2><p>Nhìn <b>chân</b> lúc chạm lưới: có ở gần dấu cộng không. Nhìn <b>mũi chân</b> trên không: có duỗi và khép không. </p></section><section><h2>Luật trong một phút</h2><p><b>Mười cú</b> liền nhau, mỗi cú một kiểu lộn. Không được nghỉ, không được nhún trung gian.</p></section><section><h2>Ở yên một chỗ khi đang bay</h2><p>Mỗi lần rơi lệch một chút, cú sau lệch thêm.  </p></section><section><h2>Bắt đầu thế nào</h2><p>Học ở <b>câu lạc bộ có thầy</b>. Bài đầu tiên không phải nhún cao, mà là <b>dừng lại</b>: chạm lưới, gập gối, đứng im.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Bed</b>: mặt lưới.</li><li><b>Tuck</b>: ôm gối. <b>Pike</b>: gập người, chân thẳng. <b>Straight</b>: thẳng người.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p><b>Trung Quốc, Belarus, Anh, Canada, Nhật Bản, Úc</b>.</p><p>Có ở Olympic từ năm 2000, chỉ hai nội dung: đơn nam và đơn nữ.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch thế giới</td><td>10–13/11/2027</td><td>Sofia, Bulgaria</td><td>kênh của Liên đoàn Thể dục Thế giới</td></tr><tr><td>Olympic 2028</td><td>14–30/7/2028</td><td>Los Angeles, Mỹ</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại tấm lưới ở Paris</h2><p>Xem lại một lần. Bốn cú trên hình, mười cú ngoài đời. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Hội Nhi khoa Mỹ khuyên <b>không cho trẻ chơi trampoline ở nhà</b>; chỉ nên tập nơi có người dạy và thiết bị đúng. Trẻ dưới 6 tuổi không nhún.</li><li>Nếu vẫn chơi: mỗi lần một người, có người lớn nhìn, <b>không lộn</b>, có lưới chắn và đệm che lò xo.</li><li>Ngã đập cổ, tê tay chân, không cử động được: <b>không kéo dậy</b>, giữ yên đầu cổ, gọi 115.</li><li>Cổ chân, gối sưng sau khi nhún: nghỉ, chườm lạnh, đi khám nếu không chống chân được.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="trampoline-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="boi-nghe-thuat-cho-nguoi-moi.html"><b>Bơi nghệ thuật: phần không ai thấy</b><span>Thể thao · bể bơi · cho người mới</span></a><a href="boi-duong-dai-cho-nguoi-moi.html"><b>Bơi đường dài: vòng ra sau trụ cầu</b><span>Thể thao · bể bơi · cho người mới</span></a><a href="canoe-vuot-thac-cho-nguoi-moi.html"><b>Canoe vượt thác: chạm một cột vẫn vàng</b><span>Thể thao · bến thuyền · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: chung kết nữ 2/8/2024: <a href="https://www.nbcolympics.com/news/great-britains-bryony-page-completes-olympic-medal-set-trampoline-gold-paris?chrcontext=kyma" rel="noopener">NBC</a> · Luật: <a href="https://www.nbcchicago.com/paris-2024-summer-olympics/trampoline-gymnastics-takes-place-for-one-day-at-the-olympics-heres-what-it-is-and-how-it-works/3509705" rel="noopener">NBC Chicago</a> · Litvinovich: <a href="https://www.europeangymnastics.com/news/ivan-litvinovich-becomes-first-male-double-olympic-champion-trampoline" rel="noopener">European Gymnastics</a> · An toàn cho trẻ: <a href="https://www.healthychildren.org/English/safety-prevention/at-play/pages/Trampolines-What-You-Need-to-Know.aspx" rel="noopener">Hội Nhi khoa Mỹ</a> · Sofia 2027: <a href="https://allsportdb.com/Events/2027-Trampoline-World-Championships-20417" rel="noopener">AllSportDB</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/trampoline.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-trampoline.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

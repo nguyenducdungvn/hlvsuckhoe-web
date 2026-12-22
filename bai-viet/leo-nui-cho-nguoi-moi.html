@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/leo-nui.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leo núi thể thao cho người mới: tốc độ, boulder, leo dẫn | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Leo núi thể thao cho người chưa biết gì: tốc độ, boulder và leo dẫn khác nhau ra sao, tính điểm thế nào, vì sao hông phải sát tường. Đua thử 15 mét. Từ chung kết hơn nhau 0,02 giây ở Paris 2024.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Leo núi thể thao: hông vào tường">
+<meta property="og:description" content="Đổi độ nghiêng của tường, đổi chỗ cái hông, xem tay phải gánh bao nhiêu.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/leo-nui-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/leo-nui-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Leo núi thể thao: hông vào tường">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/leo-nui-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/leo-nui-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nui-bien">← Núi và biển</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Leo trèo · Cho người mới</span>
+    <h1>Leo núi thể thao: <em>hông</em> vào tường</h1>
+    <p class="dek">Có người leo mười lăm mét trong thời gian bạn đọc xong câu này. Có người mất bốn phút cho bốn mét. Cả hai đều là leo núi thể thao. Bài này bắt đầu từ thứ mà cả hai cùng phải làm đúng: chỗ của cái hông.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="leo-nui-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Tường leo · nhìn ngang và nhìn thẳng</h2><p>Chấm vàng: trọng tâm · lực tay là mức tối thiểu khi đứng yên · nhịp leo giữa đường đua là giả định</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Tường</span><button type="button" data-goc="thoai" aria-pressed="false">▶ Thoải</button><button type="button" data-goc="dung" aria-pressed="true">▶ Đứng</button><button type="button" data-goc="nghieng" aria-pressed="false">▶ Ngả 30°</button></div><div class="row"><span class="lab">Hông</span><button type="button" data-hong="xa" aria-pressed="true">▶ Xa tường</button><button type="button" data-hong="sat" aria-pressed="false">▶ Sát tường</button></div><div class="row"><span class="lab">Tốc độ</span><button type="button" data-dua="paris" aria-pressed="false" class="hot">▶ Paris 2024</button><button type="button" data-dua="kyluc" aria-pressed="false" class="hot">▶ Hai kỷ lục 2026</button><button type="button" data-dua="nguoimoi" aria-pressed="false" class="hot">▶ Kỷ lục và người mới</button></div><div class="row"><span class="lab">Boulder</span><button type="button" data-bou="vung5" aria-pressed="false">▶ Tới vùng 1</button><button type="button" data-bou="vung10" aria-pressed="false">▶ Tới vùng 2</button><button type="button" data-bou="top1" aria-pressed="false">▶ Đỉnh, lần đầu</button><button type="button" data-bou="top3" aria-pressed="false">▶ Đỉnh, lần ba</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Leo núi thể thao có ba nội dung: tốc độ (đua 15 mét), boulder (tường thấp, không dây, tối đa 25 điểm mỗi bài) và leo dẫn (có dây, lên càng cao càng nhiều điểm). Hông sát tường thì tay đỡ mỏi. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: hai phần trăm giây</h2><p>Le Bourget, Paris 2024, chung kết leo tốc độ nam. Hai người đứng dưới bức tường <b>15 mét</b>, cao bằng tòa nhà năm tầng. Còi. Chưa kịp đọc xong câu này thì họ đã ở trên đỉnh.</p><p>Veddriq Leonardo của Indonesia: 4,75 giây. Wu Peng của Trung Quốc: 4,77. </p></section><section><h2>Vẻ đẹp: bài toán viết trên tường</h2><p>Người leo gọi một đường leo là <b>bài toán</b>. Có người viết đề, có nhiều lời giải, và lời giải đẹp nhất thường là lời giải ít tốn sức nhất.</p></section><section><h2>Leo tốc độ: thuộc lòng một bức tường</h2><p>Kỷ lục nam <b>4,58</b> giây, nữ <b>5,99</b> giây, đều lập trong năm 2026.  So với người mới? </p></section><section><h2>Ba nội dung, ba tính cách</h2><ul><li><b>Tốc độ</b> (speed): 15 m, hai người đua. </li><li><b>Boulder</b>: tường thấp, không dây, bài ngắn mà khó. </li><li><b>Leo dẫn</b> (lead): tường cao, có dây, ai lên cao hơn thì hơn.</li></ul></section><section><h2>Tính điểm thế nào</h2><p>Boulder: chạm và giữ được vùng 1 là <b>5</b> điểm, vùng 2 là <b>10</b>, lên đỉnh là <b>25</b>.   </p><p>Leo dẫn: càng lên cao, mỗi mấu càng nhiều điểm.</p></section><section><h2>Xem thi đấu, nhìn vào đâu</h2><p>Boulder: nhìn <b>chân</b>. Người sắp ngã thì chân trượt trước tay.</p><p>Tốc độ: nhìn cả hai làn, đừng nhìn một người. </p></section><section><h2>Cái hông quyết định cánh tay</h2><p>Người mới leo bằng tay, nên năm phút là hết tay. Bí quyết đầu tiên: <b>đưa hông lại gần tường</b>.   </p></section><section><h2>Buổi đầu ở phòng leo</h2><p>Các thành phố lớn ở Việt Nam đã có phòng leo trong nhà. Buổi đầu chỉ cần quần áo co giãn, <b>thuê giày</b>, và cắt móng tay.</p><ul><li>Bắt đầu với boulder dễ nhất.</li><li>Học <b>cách rơi</b> trước: hai chân chạm đệm, gối gập, lăn ra sau, tay ôm ngực.</li><li>Leo xuống nửa đường rồi hẵng nhảy.</li></ul></section><section><h2>Thuật ngữ</h2><ul><li><b>Hold</b>: mấu.</li><li><b>Top</b>: lên đỉnh. </li><li><b>Beta</b>: lời giải của một đường leo.</li><li><b>Crash pad</b>: đệm.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất: <b>Nhật Bản, Mỹ, Pháp, Slovenia, Áo</b> ở boulder và leo dẫn; <b>Trung Quốc, Indonesia, Mỹ, Ba Lan</b> ở tốc độ.</p><p><b>Việt Nam</b> lần đầu dự môn này ở SEA Games 33 (2025) với năm vận động viên, thi boulder và leo dẫn. Trước đó, Phan Thanh Nhiên có huy chương bạc leo tường tốc độ ở SEA Games 2011.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>World Climbing Series</td><td>tháng 4 tới tháng 9/2027</td><td>13 chặng: Tokyo, Thượng Hải, Bern, Chamonix…</td><td>kênh YouTube của World Climbing</td></tr><tr><td>Vô địch thế giới</td><td>13–21/8/2027</td><td>Brno, Cộng hòa Séc · có suất Olympic</td><td>kênh YouTube của World Climbing</td></tr><tr><td>SEA Games 34</td><td>18–29/9/2027</td><td>Malaysia · 4 nội dung leo núi</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Olympic Los Angeles</td><td>24–29/7/2028 (dự kiến)</td><td>Long Beach · boulder, leo dẫn, tốc độ</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại chân tường</h2><p>Xem lại chung kết. Lần này để ý hông của họ: gần như dán vào tường suốt 15 mét. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Không đi, không ngồi dưới người đang leo boulder.</li><li>Leo có dây: hai người <b>kiểm tra chéo</b> nút và khóa trước mỗi lần rời đất. Đừng học buộc dây từ video.</li><li>Nghe “bụp” ở ngón tay, sưng, đau khi bấu: nghỉ leo và đi khám. Thiếu niên đau khớp giữa ngón tay kéo dài thì cần chụp phim, vì có thể là tổn thương sụn tăng trưởng.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="leo-nui-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="truot-van-cho-nguoi-moi.html"><b>Trượt ván: cú cuối cùng</b><span>Thể thao · đường phố · cho người mới</span></a><a href="xe-dap-duong-truong-cho-nguoi-moi.html"><b>Xe đạp đường trường: trốn gió</b><span>Thể thao · tốc độ · cho người mới</span></a><a href="xe-dap-long-chao-cho-nguoi-moi.html"><b>Xe đạp lòng chảo: đi chậm mới khó</b><span>Thể thao · tốc độ · cho người mới</span></a><a href="bong-nuoc-cho-nguoi-moi.html"><b>Bóng nước: không ai chạm đáy</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Paris 2024 <a href="https://olympics.com/en/news/paris-2024-sport-climbing-indonesia-veddriq-leonardo-wins-speed-gold-sam-watson-breaks-world-record-for-bronze" rel="noopener">olympics.com</a> · Kỷ lục nam 2026: <a href="https://www.lacrux.com/en/klettern/zhao-yicheng-pulverisiert-speed-weltrekord-4-58-sekunden/" rel="noopener">LACRUX</a>, nữ: <a href="https://www.worldclimbing.com/events/world-climbing-series-krakow-2026/news/hunt-makes-history-watson-and-kusuma-dewi-take-speed-golds-in-krakow" rel="noopener">World Climbing</a> · Tường tốc độ: <a href="https://en.wikipedia.org/wiki/Speed_climbing_wall" rel="noopener">Wikipedia</a> · Cách tính điểm: <a href="https://www.climbing.com/competition/olympics/olympic-sport-climbing-scoring/" rel="noopener">Climbing</a> · Ngón tay thiếu niên: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6446347" rel="noopener">khảo sát 2019</a> · Lịch 2027: <a href="https://www.lacrux.com/en/klettern/World-Cups--World-Championships--Olympic-qualification:-World-Climbing-presents-its-2027-season-calendar./" rel="noopener">LACRUX</a> · Việt Nam: <a href="https://vietnamnews.vn/sports/1729271/vietnamese-climbers-gear-up-for-dynamic-sea-games-debut.html" rel="noopener">Việt Nam News</a> · SEA Games 34: <a href="https://olympics.com.my/seagf-revised-list-34th-sea-games/" rel="noopener">OCM</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/leo-nui.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-leo-nui.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

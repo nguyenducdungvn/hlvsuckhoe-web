@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/muoi-mon.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mười môn phối hợp nam và bảy môn phối hợp nữ cho người mới: tính điểm, thứ tự môn, cách xem | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Mười môn phối hợp và bảy môn phối hợp cho người chưa biết gì: gồm những môn nào, điểm tính ra sao, vì sao môn cuối lại hay nhất. Thử đổi thành tích ra điểm. Từ cú ném lao của Leo Neugebauer ở Tokyo 2025.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mười môn phối hợp: 20 điểm sau hai ngày">
+<meta property="og:description" content="Không giỏi nhất ở đâu cả, và vì thế vô địch.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/muoi-mon-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/muoi-mon-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mười môn phối hợp: 20 điểm sau hai ngày">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/muoi-mon-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/muoi-mon-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-dien-kinh">← Sân điền kinh</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Sân điền kinh · Cho người mới</span>
+    <h1>Mười môn phối hợp: <em>20 điểm</em> sau hai ngày</h1>
+    <p class="dek">Hai ngày, mười môn, một con số. Bài này cho bạn theo từng môn cuộc đuổi điểm giữa Đức và Mỹ, thử xem tập thêm môn nào thì lời, và đứng ở vòng chạy cuối cùng khi chân ai cũng đã cạn.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="muoi-mon-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Khoảng cách điểm qua từng môn</h2><p>Thành tích và điểm là số thật · Dưới: đổi thành tích ra điểm và đường chạy 1.500 mét</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Mười môn</span><button type="button" data-xem="duoi" aria-pressed="false">▶ Cuộc đuổi</button><button type="button" data-xem="diem" aria-pressed="false">Bảng điểm</button></div><div class="row"><span class="lab">Nhỉnh hơn chút</span><button type="button" data-doi="xa" aria-pressed="true">Nhảy xa</button><button type="button" data-doi="nhanh" aria-pressed="false">100 m</button><button type="button" data-doi="lao" aria-pressed="false">Ném lao</button><button type="button" data-doi="ben" aria-pressed="false">1.500 m</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="cuoi" aria-pressed="false" class="hot">▶ 1.500 mét cuối, Tokyo 2025</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Mười môn phối hợp nam: 100 m, nhảy xa, đẩy tạ, nhảy cao, 400 m, 110 m rào, ném đĩa, nhảy sào, ném lao, 1.500 m, trong hai ngày; thành tích đổi ra điểm rồi cộng lại. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: cú ném của đời mình</h2><p>Tokyo, 21/9/2025, chiều ngày thứ hai của mười môn phối hợp. Leo Neugebauer của Đức đã đi qua tám môn. Suốt cả tám, anh <b>ở phía sau</b> Kyle Garland của Mỹ. </p></section><section><h2>Vẻ đẹp: cả sân ôm nhau</h2><p>Xong môn cuối cùng, tất cả nằm lăn ra đường chạy. Rồi họ đứng dậy, nắm tay nhau, <b>đi một vòng quanh sân</b>. Người nhất và người bét, cùng hàng.</p></section><section><h2>Điểm tính thế nào</h2><p>Nhỉnh hơn một chút, được thêm bao nhiêu?    </p></section><section><h2>Luật trong một phút</h2><p>Nam <b>mười môn</b>, nữ <b>bảy môn</b>, hai ngày liền. Thành tích mỗi môn đổi ra điểm, cộng lại, ai nhiều hơn thì thắng. </p></section><section><h2>Xem thi đấu, nhìn vào đâu</h2><p>Đừng hỏi ai nhất môn này. Hỏi: <b>so với chính họ</b>, hôm nay hơn hay kém? </p></section><section><h2>Hai ngày, mười lần khởi động</h2><p>Ngày đầu là ngày của <b>tốc độ</b>. Ngày sau là ngày của <b>kỹ thuật và lì đòn</b>. </p></section><section><h2>Môn cuối cùng</h2><p>1.500 mét. Không ai trong số họ thích nó. </p></section><section><h2>Bắt đầu thế nào</h2><p>Thử <b>ba môn</b> trong một buổi chiều: chạy 60 mét, nhảy xa tại chỗ, ném bóng. Ghi lại. Tháng sau làm lại.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Decathlon</b>: mười môn, nam.</li><li><b>Heptathlon</b>: bảy môn, nữ.</li><li><b>PB</b>: kỷ lục cá nhân.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p><b>Đức, Mỹ, Pháp, Na Uy, Estonia, Canada, Anh, Bỉ, Hà Lan</b>. Nước Estonia nhỏ bé mà có nhà vô địch Olympic 2000 và vô địch châu Âu 2024.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Hypo Meeting</td><td>mỗi năm, khoảng cuối tháng 5</td><td>Götzis, Áo</td><td>kênh của ban tổ chức trên mạng</td></tr><tr><td>Giải vô địch thế giới điền kinh</td><td>11–19/9/2027</td><td>Bắc Kinh, Trung Quốc</td><td>đài có bản quyền; giờ gần Việt Nam</td></tr><tr><td>Olympic 2028, mười môn nam</td><td>16–17/7/2028</td><td>Los Angeles, Mỹ</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Olympic 2028, bảy môn nữ</td><td>21–22/7/2028</td><td>Los Angeles, Mỹ</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại vòng chạy cuối</h2><p>Xem lại 1.500 mét ấy. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Đổi môn thì phải <b>khởi động lại</b>, kể cả khi vừa mới xong môn trước.</li><li>Ném lao, đẩy tạ, ném đĩa: không ai được đứng trong sân ném. Chỉ nhặt khi mọi người đã dừng.</li><li>Nhảy sào, nhảy cao kiểu lưng: chỉ tập khi có đệm đúng chuẩn và có thầy.</li><li>Trẻ em chưa cần đủ mười môn. Ba, bốn môn nhẹ, dụng cụ nhẹ là vừa.</li><li>Nghỉ ít nhất vài ngày sau một buổi tập nặng nhiều môn. Đau nhói khớp là dấu hiệu dừng.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="muoi-mon-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="vat-cho-nguoi-moi.html"><b>Vật: giữ lưng khỏi thảm</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Tokyo 2025: <a href="https://worldathletics.org/competitions/world-athletics-championships/tokyo25/news/report/world-championships-tokyo-25-report-mens-decathlon" rel="noopener">World Athletics</a> · Bảy môn nữ: <a href="https://usatf.org/news/2025/hall-golden-in-heptathlon-for-team-usatf-on-day-8-" rel="noopener">USATF</a> · Công thức điểm: <a href="https://en.wikipedia.org/wiki/Decathlon" rel="noopener">Wikipedia</a> · Nguyễn Linh Na: <a href="https://en.vietnamplus.vn/sea-games-31-linh-na-grabs-gold-for-vietnam-in-women-s-heptathlon/228744.vnp" rel="noopener">SEA Games 31</a>, <a href="https://en.vietnamplus.vn/sea-games-32-gold-medal-rain-for-vietnam-on-may-11-afternoon-post252911.vnp" rel="noopener">SEA Games 32</a> · Giải thế giới 2027: <a href="https://en.wikipedia.org/wiki/2027_World_Athletics_Championships" rel="noopener">Wikipedia</a> · Lịch Olympic 2028: <a href="https://www.nbcsports.com/olympics/news/2028-olympic-schedule-la28-los-angeles" rel="noopener">NBC Sports</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/muoi-mon.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-muoi-mon.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

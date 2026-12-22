@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/nhay-tuyet.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nhảy tuyết cho người mới: vạch K, ván chữ V, bù gió, phối hợp Bắc Âu | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Nhảy tuyết cho người chưa biết gì: cách tính điểm, vì sao ván xòe chữ V, vì sao gió ngược giúp bay xa, tiếp đất telemark, và phối hợp Bắc Âu. Thử nhảy trên đồi lớn, xem lại hai cú cuối của Prevc và Nikaido ở Predazzo 2026.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Nhảy tuyết: nằm trên không khí">
+<meta property="og:description" content="Đổi ván, đổi gió, đổi kiểu tiếp đất rồi nhảy thử. Hai cú cuối ở Predazzo 2026.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/nhay-tuyet-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/nhay-tuyet-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nhảy tuyết: nằm trên không khí">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/nhay-tuyet-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/nhay-tuyet-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#bang-tuyet">← Băng và tuyết</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Băng và tuyết · Cho người mới</span>
+    <h1>Nhảy tuyết: nằm trên <em>không khí</em></h1>
+    <p class="dek">Người ta trượt xuống một con dốc, bật lên, rồi nằm yên trong năm giây. Bài này cho bạn đổi ván, đổi gió, đổi cách chạm tuyết, và xem vì sao hơn nhau năm mét mà không ai chỉ ra được nó đến từ đâu.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="nhay-tuyet-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Đồi lớn · vạch K 128 m</h2><p>Đường bay là mô phỏng, chiều dài và điểm ở Predazzo là số thật · Dưới: kiểu ván và lúc chạm tuyết</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Xem</span><button type="button" data-act="nhay" aria-pressed="false" class="hot">▶ Nhảy</button><button type="button" data-act="prevc" aria-pressed="false" class="hot">▶ Predazzo 2026</button><button type="button" data-act="gund" aria-pressed="false">▶ Phối hợp Bắc Âu</button></div><div class="row"><span class="lab">Ván</span><button type="button" data-van="chuv" aria-pressed="true">Chữ V</button><button type="button" data-van="ss" aria-pressed="false">Song song</button></div><div class="row"><span class="lab">Gió</span><button type="button" data-gio="lang" aria-pressed="true">Lặng</button><button type="button" data-gio="nguoc" aria-pressed="false">Ngược 1 m/giây</button><button type="button" data-gio="xuoi" aria-pressed="false">Xuôi 1 m/giây</button></div><div class="row"><span class="lab">Chạm tuyết</span><button type="button" data-dat="telemark" aria-pressed="true">Telemark</button><button type="button" data-dat="hai" aria-pressed="false">Hai chân</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Nhảy tuyết: bay tới vạch K được 60 điểm, xa hơn thì cộng, cộng điểm dáng và điểm bù gió, hai lần nhảy cộng lại. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: kém bảy điểm</h2><p>Predazzo, nước Ý, 14/2/2026, vòng cuối trên đồi lớn. Ren Nikaido của Nhật Bản đang dẫn. Domen Prevc của Slovenia kém <b>bảy điểm</b>, và phải nhảy trước. </p></section><section><h2>Vẻ đẹp: rơi mà như đứng yên</h2><p>Người nhảy nằm rạp về trước, mặt gần chạm mũi ván, rồi <b>không làm gì nữa</b>. Trong ba bốn giây, không khí đỡ lấy họ. </p></section><section><h2>Cách tính điểm</h2><ul><li>Bay tới <b>vạch K</b> được 60 điểm. Xa hơn thì cộng, gần hơn thì trừ.</li><li>Năm trọng tài chấm <b>dáng</b>, mỗi người tối đa 20. Bỏ điểm cao nhất và thấp nhất.</li><li>Hai lần nhảy, cộng lại.</li></ul> </section><section><h2>Xem thi đấu, nhìn vào đâu</h2><p>Nhìn <b>lúc rời bệ</b>. Bật quá sớm hay quá muộn một chút là hỏng cả cú, dù phải hai giây sau mới thấy. </p></section><section><h2>Vì sao ván xòe chữ V</h2><p>Xòe ra thì hai ván <b>hứng gió</b> riêng, không bị thân người che.  </p></section><section><h2>Gió ngược là bạn</h2><p>Nghe ngược đời: gió thổi vào mặt giúp bay <b>xa hơn</b>, vì nó đỡ đôi ván lên.  </p></section><section><h2>Chạm tuyết: chân trước, chân sau</h2><p>Tiếp đất đúng kiểu là <b>telemark</b>: một chân trước, một chân sau, hai tay dang ngang.  </p></section><section><h2>Phối hợp Bắc Âu: nhảy rồi trượt</h2><p>Buổi sáng nhảy tuyết, buổi chiều trượt băng đồng 10 km. Người nhảy tốt nhất <b>xuất phát trước</b>. Ai qua đích trước là thắng. </p></section><section><h2>Người thường tập được gì</h2><p>Ở Việt Nam không có đồi nhảy, và đây không phải môn để thử cho biết. Nhưng <b>phần bật</b> thì tập được trên sàn nhà.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>K-point</b>: vạch 60 điểm. </li><li><b>Telemark</b>: chạm tuyết chân trước chân sau. </li><li><b>V-style</b>: ván chữ V. </li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất là <b>Slovenia, Áo, Na Uy, Đức, Ba Lan</b> và <b>Nhật Bản</b>. Ở Ba Lan, người ta xem nhảy tuyết như xem bóng đá.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Bốn ngọn đồi</td><td>nữ 28/12/2026–5/1/2027, nam 29/12/2026–6/1/2027</td><td>Đức và Áo</td><td>kênh của FIS, tùy bản quyền từng nước</td></tr><tr><td>Cúp thế giới Sapporo</td><td>22–24/1/2027</td><td>Sapporo, Nhật Bản</td><td>tại chỗ, kênh của FIS</td></tr><tr><td>Vô địch thế giới các môn Bắc Âu</td><td>24/2–7/3/2027</td><td>Falun, Thụy Điển</td><td>đài có bản quyền tại Việt Nam, kênh của FIS</td></tr><tr><td>Bay tuyết Planica</td><td>18–21/3/2027</td><td>Planica, Slovenia</td><td>kênh của FIS, tùy bản quyền từng nước</td></tr></table></section><section><h2>Lời kết: trở lại thanh ngang</h2><p>Xem lại hai cú nhảy. Lần này hãy nghĩ tới người ngồi trên cao, nghe tiếng reo bên dưới. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Không tự nhảy từ ụ tuyết, mái dốc hay bờ cao để thử. Môn này chỉ tập trên đồi có người trông và dạy từng cỡ một.</li><li>Tập bật trên sàn: khởi động gối và cổ chân, có người đỡ, tiếp đất êm bằng cả bàn chân. Đau gối thì dừng.</li><li>Không ép cân, nhất là với trẻ em. Sút cân nhanh, mất kinh, hay chóng mặt là lý do để đi khám.</li><li>Đi xem ngoài trời: mặc ấm, đứng sau hàng rào, không đi lên khu vực dừng.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="nhay-tuyet-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="xe-truot-long-mang-cho-nguoi-moi.html"><b>Xe trượt lòng máng: bốn phần trăm giây</b><span>Thể thao · băng và tuyết · cho người mới</span></a><a href="luge-va-skeleton-cho-nguoi-moi.html"><b>Luge và skeleton: nằm yên mà lái</b><span>Thể thao · băng và tuyết · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: đồi lớn nam 14/2/2026: <a href="https://www.olympedia.org/results/15001055" rel="noopener">Olympedia</a>, <a href="https://www.fis-ski.com/ski-jumping/news/2025-26/domen-s-double-delight-prevc-wins-second-olympic-gold" rel="noopener">FIS</a> · Cách tính điểm: <a href="https://www.teamgb.com/article/explained-ski-jumping/2EE9QZ5Xa1FDgErOtq9kBA" rel="noopener">Team GB</a>, <a href="https://nbcolympics.com/news/nordic-combined-101-rules" rel="noopener">NBC</a> · Ván chữ V: <a href="https://slate.com/business/2014/02/why-ski-jumpers-fly-in-a-v-shape.html" rel="noopener">Slate</a> · Chiều dài ván theo cân nặng: <a href="https://www.sbs.com.au/news/article/olympics-rule-change-ends-weighty-dilemma-for-athletes/pce3mjvxk" rel="noopener">SBS</a> · Đồng đội nam dừng vì tuyết: <a href="https://www.thestar.com.my/sport/others/2026/02/17/olympics-ski-jumping-controversy-scandal-and-new-competitions-shake-up-milano-cortina-games" rel="noopener">The Star</a> · Phối hợp Bắc Âu: <a href="https://www.thestar.com.my/sport/others/2026/02/17/olympics-nordic-combined-norway039s-oftebro-wins-gold-in-men039s-large-hill" rel="noopener">The Star</a>, <a href="https://fis-ski.com/nordic-combined/news/2026-27/nordic-combined-cut-from-olympic-winter-games" rel="noopener">FIS</a>, cách đổi điểm: <a href="https://en.wikipedia.org/wiki/Gundersen_method" rel="noopener">Wikipedia</a> · Lịch 2026 – 27: <a href="https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup" rel="noopener">Wikipedia</a>, <a href="https://www.visitdalarna.se/en/events/world-ski-championships-2027" rel="noopener">Visit Dalarna</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/nhay-tuyet.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-nhay-tuyet.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
