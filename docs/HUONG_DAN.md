@@ -264,7 +264,7 @@ SELECT k, n FROM totals WHERE k LIKE 'view:%' OR k LIKE 'like:%' ORDER BY k;
 | Xưởng kính thiên văn | https://thienvan.hlvsuckhoe.com/ | xuong-kinh-thien-van |
 | Tôi & Gia Đình | https://giadinh.hlvsuckhoe.com/ | giadinh (riêng tư, chạy trên Netlify) |
 | Phù thủy Phân kim | https://phankim.hlvsuckhoe.com/ | phu-thuy-phan-kim |
-| The Invisible Flaw | https://hvflaw.hlvsuckhoe.com/ | the_invisible_flaw |
+| The Invisible Flaw | https://ndtvn.com/tro-choi/invisible-flaw/ | ndtvn-web |
 | Kiểm Đếm Ca Đêm | https://kiemdem.hlvsuckhoe.com/ | kiem-dem-ca-dem |
 | Kiểm Đếm Ca Đêm · Mùa 2 | https://kiemdem2.hlvsuckhoe.com/ | kiem-dem-mua-2 |
 
