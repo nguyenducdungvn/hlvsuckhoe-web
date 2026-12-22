@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/hyrox.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HYROX cho người mới: tám trạm, mức tạ, cách giữ sức, HYROX Hà Nội 2027 | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="HYROX cho người mới: chạy 1 km rồi làm một trạm, tám lần. Tám trạm, mức tạ nam nữ, vì sao đây là môn chạy, tập tám tuần, khác CrossFit chỗ nào, giải Hà Nội tháng 3/2027.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="HYROX: chạy một cây số, làm một việc, tám lần">
+<meta property="og:description" content="Nhìn tưởng môn tạ. Đo ra là môn chạy.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/hyrox-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/hyrox-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="HYROX: chạy một cây số, làm một việc, tám lần">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/hyrox-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/hyrox-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#phong-tap">← Phòng tập</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Phòng tập · Cho người mới</span>
+    <h1>HYROX: chạy một cây số, làm một việc, <em>tám lần</em></h1>
+    <p class="dek">Tháng 3/2027 giải này lần đầu tới Hà Nội. Bài này cho bạn thử từng trạm, xem đồng hồ thật của một người bình thường chạy hết một tiếng rưỡi, và kể lại một trăm lần ném bóng quyết định ngôi vô địch thế giới.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="hyrox-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Tám trạm</h2><p>Dưới trái: bản đồ tám và tám · Dưới phải: mức tạ hoặc đồng hồ</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Trạm 1–4</span><button type="button" data-tram="ski" aria-pressed="false">▶ Trượt tuyết</button><button type="button" data-tram="dayxe" aria-pressed="false" class="hot">▶ Đẩy xe</button><button type="button" data-tram="keoxe" aria-pressed="false">▶ Kéo xe</button><button type="button" data-tram="burpee" aria-pressed="false">▶ Chống đẩy bật xa</button></div><div class="row"><span class="lab">Trạm 5–8</span><button type="button" data-tram="cheo" aria-pressed="false">▶ Chèo</button><button type="button" data-tram="xach" aria-pressed="false">▶ Xách tạ</button><button type="button" data-tram="vacbao" aria-pressed="false">▶ Vác bao</button><button type="button" data-tram="nembong" aria-pressed="false" class="hot">▶ Ném bóng</button></div><div class="row"><span class="lab">Mức tạ</span><button type="button" data-hang="munu" aria-pressed="false">Nữ</button><button type="button" data-hang="munam" aria-pressed="false">Nam</button><button type="button" data-hang="mupro" aria-pressed="false">Nam Pro</button></div><div class="row"><span class="lab">Cả bài</span><button type="button" data-act="cadoan" aria-pressed="false" class="hot">▶ Đi hết một lượt</button><button type="button" data-act="stockholm" aria-pressed="false" class="hot">▶ Stockholm 2026</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>HYROX: tám lần chạy 1 km, mỗi lần kèm một trạm: máy trượt tuyết, đẩy xe, kéo xe, chống đẩy bật xa, chèo, xách tạ, vác bao, ném bóng tường 100 lần. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: năm quả bóng cuối ở Stockholm</h2><p>Stockholm, tháng 6/2026, chung kết thế giới HYROX. Sau tám cây số chạy và bảy trạm, còn đúng một việc: ném quả bóng nặng lên tường <b>một trăm lần</b>.</p><p>Tim Wenisch dẫn đầu. Tới quả sáu mươi, anh phải đặt bóng xuống thở. </p></section><section><h2>Vẻ đẹp: ai cũng làm cùng một việc</h2><p>Nhà vô địch và cô kế toán chạy <b>cùng một đường</b>, đẩy cùng một chiếc xe trượt, trong cùng một ngày. Chỉ khác mức tạ và cái đồng hồ.</p></section><section><h2>Tám và tám</h2><p>Chạy <b>1 km</b>, làm một trạm. Lặp lại <b>tám lần</b>. Hết. </p></section><section><h2>Bốn trạm đầu</h2><ol><li><b>Máy trượt tuyết</b>, 1.000 m: kéo hai tay từ trên xuống. </li><li><b>Đẩy xe trượt</b>, 50 m. </li><li><b>Kéo xe trượt</b>, 50 m. </li><li><b>Chống đẩy bật xa</b>, 80 m. </li></ol></section><section><h2>Bốn trạm sau</h2><ol start="5"><li><b>Máy chèo</b>, 1.000 m. </li><li><b>Xách tạ đi</b>, 200 m. </li><li><b>Vác bao bước dài</b>, 100 m. </li><li><b>Ném bóng tường</b>, 100 lần. </li></ol></section><section><h2>Mức tạ</h2><p>Cự ly giống nhau cho mọi người. Chỉ khác cân nặng.  </p></section><section><h2>Giữ sức: đây là môn chạy</h2><p>Nhìn thì tưởng môn tạ. Đo ra thì <b>hơn sáu mươi phần trăm thời gian là chạy</b>. </p></section><section><h2>Bắt đầu: tám tuần</h2><ul><li>Chạy được <b>5 km</b> không dừng rồi hãy tính.</li><li>Ba buổi một tuần: một chạy dài, một chạy ngắt quãng, một ghép trạm.</li><li>Giày chạy, đế bám. Găng tay tùy bạn.</li></ul></section><section><h2>Thuật ngữ</h2><ul><li><b>Sled</b>: xe trượt.</li><li><b>Wall ball</b>: bóng ném tường. </li><li><b>Lunge</b>: bước dài hạ gối.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Giải đầu tiên ở <b>Hamburg, Đức</b>, tháng 4/2018, có 650 người. Mùa 2025/26: chừng 1,5 triệu lượt người ở gần trăm thành phố.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>AIA HYROX Hà Nội</td><td>6–7/3/2027</td><td>Trung tâm Triển lãm Việt Nam, Đông Anh</td><td>mua vé xem, hoặc mạng xã hội của HYROX</td></tr><tr><td>Vô địch thế giới</td><td>10–13/6/2027</td><td>AsiaWorld-Expo, Hồng Kông</td><td>kênh YouTube của HYROX</td></tr><tr><td>Các chặng châu Á</td><td>rải trong năm</td><td>Bangkok, Singapore, Hồng Kông và nơi khác</td><td>lịch trên hyrox.com</td></tr></table></section><section><h2>Lời kết: trở lại bức tường</h2><p>Quả bóng rời tay, chạm vạch, rơi xuống. Chín mươi chín. Một trăm. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Bài này gần như toàn bộ ở mức rất nặng. Trên 40 tuổi hoặc có bệnh tim, huyết áp: đi khám trước.</li><li>Đau ngực, choáng, lú lẫn, ngừng đổ mồ hôi giữa trời nóng: dừng ngay, gọi nhân viên y tế.</li><li>Nước tiểu sẫm màu như nước trà sau buổi quá sức: đi viện.</li><li>Đau nhói ở lưng khi kéo xe: bỏ trạm đó, giảm tạ.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="hyrox-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="calisthenics-cho-nguoi-moi.html"><b>Calisthenics: phòng tập không có tường</b><span>Thể thao · phòng tập · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Chung kết 2026: <a href="https://www.boxrox.com/dylan-scott-wins-2026-elite-15-singles-men-hyrox-world-championships/" rel="noopener">BOXROX</a>, <a href="https://roxfit.app/blog/hyrox-2026-world-championships-elite-15-results/" rel="noopener">ROXFIT</a> · Mức tạ: <a href="https://eu.puma.com/lt/en/articles/hyrox-weights-repetitions-distance-division" rel="noopener">PUMA</a> · Thời gian, nhịp tim: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11994925/" rel="noopener">Frontiers in Physiology, 2025</a> · Hà Nội 2027: <a href="https://hyrox.com/event/hyrox-hanoi/" rel="noopener">HYROX</a>, <a href="https://cafebiz.vn/hyrox-chinh-thuc-den-viet-nam-ve-tu-37-trieu-thi-dau-2-ngay-tai-ha-noi-thang-3-nam-sau-moi-khoi-tranh-nhung-sap-chay-ve-176261023101750466.chn" rel="noopener">CafeBiz</a> · Vô địch thế giới 2027: <a href="https://www.aap.com.au/aapreleases/cision20260619ae87837/" rel="noopener">AAP</a> · Lịch sử: <a href="https://en.wikipedia.org/wiki/Hyrox" rel="noopener">Wikipedia</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/hyrox.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-hyrox.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
