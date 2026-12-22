@@ -2,6 +2,10 @@
 <!-- HLV Sức Khỏe – sơ đồ trang cho Google. Thêm bài mới: chép một khối <url> và đổi đường link, ngày. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://hlvsuckhoe.com/</loc><lastmod>2026-11-25</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/o-an-quan-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/bong-da-uc-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/bong-ne-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/roundnet-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
   <url><loc>https://hlvsuckhoe.com/bai-viet/lich-12-tuan-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
   <url><loc>https://hlvsuckhoe.com/bai-viet/nghi-12-tuan-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
   <url><loc>https://hlvsuckhoe.com/bai-viet/an-12-tuan-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>

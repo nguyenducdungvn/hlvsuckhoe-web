@@ -60,7 +60,8 @@ for _s, _x in [('bong-ro', TRUNG), ('bong-ban', THAN), ('quyen-anh', TRUNG), ('t
                ('van-dieu-van-buom', TRUNG), ('luot-van-keo', TRUNG), ('cau-ca', TRUNG),
                ('co-caro', TRUNG), ('the-thao-dien-tu', TRUNG), ('boccia-goalball', TRUNG), ('disc-golf', TRUNG),
                ('bong-chuyen-hoi', TRUNG), ('korfball', TRUNG), ('mo-to-nuoc', TRUNG), ('co-vu', TRUNG),
-               ('powerlifting', TRUNG), ('bong-go', TRUNG), ('di-bo-duong-rung', TRUNG), ('sambo-kurash', TRUNG)]:
+               ('powerlifting', TRUNG), ('bong-go', TRUNG), ('di-bo-duong-rung', TRUNG), ('sambo-kurash', TRUNG),
+               ('o-an-quan', TRUNG), ('bong-da-uc', TRUNG), ('bong-ne', TRUNG), ('roundnet', TRUNG)]:
     M[_s + '-cho-nguoi-moi'] = VD + _x
 M['co-tuong-cho-nguoi-moi'] = M['co-vua-cho-nguoi-moi'] = None  # đã có trong HTML
 # loạt tập thể hình: nhóm cơ và kế hoạch 12 tuần (tools/bai_the_hinh.py)

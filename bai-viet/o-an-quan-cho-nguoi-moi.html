@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/o-an-quan.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ô ăn quan: luật chơi, quan non, mẹo ăn quan, chơi với máy ngay trên trang | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Ô ăn quan cho người mới: cách vẽ bàn, rải quân, ăn, ăn liền, mất lượt, quan non, hết dân thì vay, tính điểm; có sáu bài học bằng hình và ván chơi với máy.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ô ăn quan: hết quan, tàn dân">
+<meta property="og:description" content="Chơi được với máy, ngay trên trang.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/o-an-quan-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/o-an-quan-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ô ăn quan: hết quan, tàn dân">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/o-an-quan-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/o-an-quan-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#khu-tro-choi">← Khu trò chơi</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Khu trò chơi · Cho người mới</span>
+    <h1>Ô ăn quan: <em>hết quan, tàn dân</em></h1>
+    <p class="dek">Một viên phấn, năm mươi viên sỏi, một buổi trưa. Bài này nhắc lại luật cho người đã quên, dạy cho người chưa biết, và có sẵn một cái máy để bạn chơi vài ván.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="o-an-quan-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Bàn ô ăn quan</h2><p>Bấm một ô hàng dưới, rồi bấm mũi tên</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Học</span><button type="button" data-bai="raiquan" aria-pressed="true">▶ Rải quân</button><button type="button" data-bai="anquan" aria-pressed="false">▶ Ăn</button><button type="button" data-bai="anlien" aria-pressed="false" class="hot">▶ Ăn liền</button><button type="button" data-bai="matluot" aria-pressed="false">▶ Mất lượt</button><button type="button" data-bai="quannon" aria-pressed="false">▶ Quan non</button><button type="button" data-bai="hetdan" aria-pressed="false">▶ Hết dân</button></div><div class="row"><span class="lab">Chơi</span><button type="button" data-act="quande" aria-pressed="false" class="hot">▶ Máy dễ</button><button type="button" data-act="quankho" aria-pressed="false">▶ Máy khó</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Ô ăn quan: 10 ô dân, 2 ô quan; bốc một ô rải từng quân; gặp một ô trống rồi tới ô có quân thì ăn; quan 10, dân 1. Bật JavaScript để chơi.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: hết quan, tàn dân</h2><p>Một viên phấn, hoặc một mẩu gạch non. Vẽ một hình chữ nhật trên sân, chia mười ô, thêm hai nửa vòng tròn ở hai đầu. Năm mươi viên sỏi. Hai đứa trẻ ngồi xổm. <b>Thế là đủ cho cả buổi trưa.</b> </p></section><section><h2>Vẻ đẹp: tiếng sỏi</h2><p>Từng viên rơi xuống từng ô, đều như người ta gieo mạ. Có người bảo trò này sinh ra từ <b>ruộng lúa</b>. Nhìn tay người rải thì tôi tin.</p></section><section><h2>Luật trong một phút</h2><ol><li>Bốc hết một ô bên mình, <b>rải từng quân</b> sang các ô kế. </li><li>Hết quân trên tay: bốc ô kế tiếp, rải nữa.</li><li>Gặp <b>một ô trống, rồi tới ô có quân</b>: ăn ô ấy. </li></ol></section><section><h2>Chơi ngay</h2><p>Chơi với máy ở hình trên: bấm một ô hàng dưới, rồi bấm mũi tên. </p></section><section><h2>Đếm trước khi bốc</h2><p>Ô có bốn quân thì đi bốn ô. Nhìn <b>ô ngay sau đó</b>: có quân thì đi tiếp, trống thì xem ô kế nữa.</p></section><section><h2>Ăn quan</h2><p>Quan bằng mười dân. Muốn ăn, ô <b>ngay trước</b> ô quan phải trống đúng lúc bạn vừa rải hết. </p></section><section><h2>Vẽ bàn</h2><p>Chữ nhật 2 hàng × 5 ô. Hai đầu hai nửa vòng tròn là <b>ô quan</b>. Mỗi ô dân 5 viên nhỏ, mỗi ô quan 1 viên to.</p></section><section><h2>Ba mẹo của người chơi lâu</h2><ul><li>Giữ <b>ô trống</b> bên mình: nó vừa là bẫy, vừa là lối ăn.</li><li>Đừng để ô bên mình quá đầy.</li></ul></section><section><h2>Thuật ngữ</h2><ul><li><b>Quan</b>: viên to, 10 điểm.</li><li><b>Dân</b>: viên nhỏ, 1 điểm.</li><li><b>Rải</b>: thả từng quân vào từng ô.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Khắp Việt Nam, nhất là <b>sân trường, sân đình, ngày hội</b>. Bảo tàng Dân tộc học ở Hà Nội có giới thiệu trò này.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Hội xuân, trò chơi dân gian</td><td>dịp Tết, mùng 1 là 6/2/2027</td><td>đình làng, trường học, phố đi bộ</td><td>đến chơi trực tiếp</td></tr><tr><td>Góc trò chơi ở Bảo tàng Dân tộc học</td><td>cuối tuần, dịp lễ; xem lịch trước</td><td>Hà Nội</td><td>trang của bảo tàng</td></tr><tr><td>Mancala ở Mind Sports Olympiad</td><td>thường vào tháng 8</td><td>London và trực tuyến</td><td>trang của giải</td></tr></table></section><section><h2>Lời kết: trở lại cái sân</h2><p>Mưa xuống thì bàn mất. Mai lại vẽ. Tôi không nhớ mình từng giữ một cái bàn ô ăn quan nào, vậy mà lúc nào cũng có một cái. </p></section><div class="warn"><p><b>Lưu ý</b></p><ul><li>Quân nhỏ dễ nuốt: không để trẻ dưới ba tuổi chơi một mình.</li><li>Ngồi xổm lâu thì đứng dậy duỗi chân sau mỗi ván; người đau gối nên bày trên bàn.</li><li>Chơi ngoài sân: rửa tay trước khi ăn, tránh lòng đường và nắng trưa.</li><li>Thống nhất luật trước ván đầu.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="o-an-quan-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="bong-da-uc-cho-nguoi-moi.html"><b>Bóng đá Úc: sút lệch vẫn có điểm</b><span>Thể thao · sân vận động · cho người mới</span></a><a href="bong-ne-cho-nguoi-moi.html"><b>Bóng né: một giây đổi phe</b><span>Thể thao · nhà thi đấu · cho người mới</span></a><a href="roundnet-cho-nguoi-moi.html"><b>Roundnet: cái lưới nằm dưới chân</b><span>Thể thao · bãi cỏ · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Luật, nguồn gốc: <a href="https://en.wikipedia.org/wiki/%C3%94_%C4%83n_quan" rel="noopener">Wikipedia</a>, <a href="https://luatminhkhue.vn/nguon-goc-cua-tro-o-an-quan.aspx" rel="noopener">Luật Minh Khuê</a>. Luật mỗi nơi mỗi khác; máy trên trang do chúng tôi viết.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/o-an-quan.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-o-an-quan.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

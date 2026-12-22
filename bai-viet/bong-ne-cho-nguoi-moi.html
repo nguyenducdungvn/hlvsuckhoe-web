@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/bong-ne.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bóng né (dodgeball) cho người mới: luật, né, bắt, tranh bóng, chơi an toàn | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Bóng né (dodgeball) cho người mới: sáu người mỗi đội, trúng là ra, bắt được thì cứu bạn, mười giây phải ném, cách né, chơi an toàn cho trẻ em và công ty.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bóng né: một giây đổi phe">
+<meta property="og:description" content="Bắt được một quả: một ra, một vào.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/bong-ne-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/bong-ne-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bóng né: một giây đổi phe">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/bong-ne-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/bong-ne-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nha-thi-dau">← Nhà thi đấu</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Nhà thi đấu · Cho người mới</span>
+    <h1>Bóng né: <em>một giây đổi phe</em></h1>
+    <p class="dek">Ai cũng từng chơi ở giờ ra chơi. Tháng 12/2026, Malaysia vô địch thế giới môn này và gần như không ai hay. Bài này nói luật thật, cách né thật, và cách bày cho lũ trẻ mà không đứa nào buồn.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="bong-ne-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Trên sân</h2><p>Dưới trái: còn mấy người · Dưới phải: con số</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Một quả</span><button type="button" data-nem="batbong" aria-pressed="true">▶ Bắt</button><button type="button" data-nem="nemtrung" aria-pressed="false">▶ Trúng</button><button type="button" data-nem="nemhut" aria-pressed="false" class="hot">▶ Né</button><button type="button" data-nem="chanbong" aria-pressed="false">▶ Đỡ bằng bóng</button></div><div class="row"><span class="lab">Luật</span><button type="button" data-luat="tranhbong" aria-pressed="false">▶ Tranh bóng</button><button type="button" data-luat="muoigiay" aria-pressed="false">▶ Mười giây</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="motvan" aria-pressed="false" class="hot">▶ Một ván</button><button type="button" data-act="bangkok" aria-pressed="false">▶ Bangkok 2026</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Bóng né: sáu người mỗi đội; bị ném trúng là ra; bắt được bóng thì người ném ra và một đồng đội được vào lại; hết người là thua ván. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: vô địch thế giới mà ít ai hay</h2><p>Bangkok, tối 12/12/2026. Malaysia thắng Canada <b>8 – 3</b>, lần đầu vô địch thế giới bóng né, nội dung nam nữ chung đội. Trong đội có cả học sinh đang đi học. </p></section><section><h2>Vẻ đẹp: một giây đổi phe</h2><p>Ba người còn lại đấu một người. Tưởng xong. Người ấy <b>bắt</b> được một quả. Một ra, một vào. Hai đấu hai. </p></section><section><h2>Luật trong một phút</h2><ol><li>Mỗi đội <b>6 người</b>, có 6 quả bóng.</li><li>Bị ném trúng: <b>ra</b>. </li><li>Bắt được bóng họ ném: <b>họ ra, bạn mình vào</b>. </li><li>Hết người trước là thua ván. </li></ol></section><section><h2>Né</h2><p>Gối chùng, nhìn <b>tay người ném</b>. Tay vung ra thì mới né. </p></section><section><h2>Ném</h2><p>Nhắm vào <b>ngực tới gối</b>. Đầu thì xa, chân thì nhỏ.</p></section><section><h2>Bắt</h2><p>Hai tay ngửa, ôm bóng vào <b>bụng</b>, cúi người trùm lên. </p></section><section><h2>Bắt đầu</h2><ul><li>Sân cầu lông hoặc sân bóng chuyền.</li><li>Sáu quả <b>bóng xốp mềm</b>. Đừng dùng bóng rổ.</li><li>Mười hai người, hoặc tám cũng vui.</li></ul></section><section><h2>Ba giây đầu</h2><p>Bóng nằm trên vạch giữa. Có hiệu thì chạy lên, lấy <b>ba quả bên phải</b> mình. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Out</b>: bị loại khỏi ván.</li><li><b>Catch</b>: bắt gọn. </li><li><b>Block</b>: lấy bóng đỡ bóng.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh ở <b>Canada, Mỹ, Áo, Anh, Malaysia, Úc</b>. Trường học ở Mỹ thì gần như ai cũng từng chơi.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch thế giới WDBF</td><td>kỳ tới chưa thấy công bố; các kỳ gần đây là 2022, 2024, 2026</td><td>kỳ 2026 ở Bangkok</td><td>YouTube của liên đoàn</td></tr><tr><td>Vô địch châu Âu</td><td>thường mùa hè</td><td>châu Âu</td><td>YouTube của liên đoàn châu Âu</td></tr><tr><td>Giải phong trào</td><td>tùy nhóm</td><td>TP.HCM, Hà Nội</td><td>mạng xã hội của các nhóm chơi</td></tr></table></section><section><h2>Lời kết: trở lại Bangkok</h2><p>Tám – ba. Họ ôm nhau trong một nhà thi đấu ở Bangkok, và ở nhà thì tối thứ Bảy vẫn bình thường. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Chỉ dùng bóng xốp hoặc bóng vải mềm.</li><li>Không cố ý ném đầu; người đang ngồi, đang ngã thì không ném.</li><li>Bỏ kính, trang sức. Cần kính thì đeo kính thể thao.</li><li>Khởi động vai và khuỷu trước, ném nhẹ mười quả đầu.</li><li>Va đầu mà choáng: nghỉ hẳn buổi đó và đi khám.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="bong-ne-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="roundnet-cho-nguoi-moi.html"><b>Roundnet: cái lưới nằm dưới chân</b><span>Thể thao · bãi cỏ · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Luật: <a href="https://worlddodgeballfederation.com/wdbf-content/uploads/2026/07/WDBF-Foam-Rules-2026.pdf" rel="noopener">WDBF, bóng xốp 2026</a> · Bangkok 2026: <a href="https://www.bernama.com/en/sports/news.php?id=2647376" rel="noopener">Bernama</a>, <a href="https://www.therakyatpost.com/news/malaysia/2026/12/17/malaysia-won-world-dodgeball-gold-and-almost-nobody-noticed/" rel="noopener">The Rakyat Post</a> · Các kỳ trước: <a href="https://en.wikipedia.org/wiki/Dodgeball_World_Championship" rel="noopener">Wikipedia</a> · Sài Gòn 2012: <a href="https://tuoitre.vn/choi-bong-ne-o-sai-gon-523151.htm" rel="noopener">Tuổi Trẻ</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/bong-ne.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-bong-ne.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
