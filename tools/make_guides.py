@@ -882,6 +882,9 @@ dict(slug='sang-tac-bai-hat-cho-nguoi-moi', data='sang-tac', stage='stage-sang-t
 # Loạt bài các môn Olympic (từ 22/12/2026) để ở tệp riêng cho gọn
 from bai_olympic import TRANG as TRANG_OLYMPIC
 PAGES += TRANG_OLYMPIC
+# Loạt tập thể hình: bảy nhóm cơ, ba bài kế hoạch 12 tuần
+from bai_the_hinh import GYM
+PAGES += GYM
 
 def page(p):
     from ba_nha import html as ba_nha_html

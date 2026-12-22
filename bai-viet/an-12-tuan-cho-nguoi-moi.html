@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/an-12-tuan.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thực đơn tăng cơ 12 tuần món Việt: theo cân nặng, ngày tập, ngày nghỉ, giỏ đi chợ | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Thực đơn tăng cơ, giảm mỡ 12 tuần bằng món Việt: bảy ngày đổi theo cân nặng 50, 60, 70, 80 kg, ngày tập và ngày nghỉ, bao nhiêu đạm mỗi bữa, giỏ đi chợ cho cả tuần, cân đứng yên thì chỉnh gì.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Thực đơn 12 tuần">
+<meta property="og:description" content="Phở, cá kho, đậu sốt cà. Đủ đạm, không tra tấn.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/an-12-tuan-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/an-12-tuan-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Thực đơn 12 tuần">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/an-12-tuan-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/an-12-tuan-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#phong-tap">← Phòng tập</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể hình · Kế hoạch 12 tuần · Phòng tập</span>
+    <h1>Thực đơn 12 tuần: bạn <em>không phải</em> nhà vô địch</h1>
+    <p class="dek">Nhà vô địch ăn bảy bữa, một ki-lô bò, không muối. Bạn thì không cần. Chọn cân nặng, chọn chặng, lật từng ngày: phở, cá kho, đậu sốt cà vẫn ở đó, chỉ có lượng là đổi.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="an-12-tuan-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Mâm cơm của bạn hôm nay</h2><p>Thanh cam: gam đạm mỗi bữa · năng lượng là ước lượng, có thể lệch 10 – 15%</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Cân nặng</span><button type="button" data-can="k50" aria-pressed="false">50 kg</button><button type="button" data-can="k60" aria-pressed="true">60 kg</button><button type="button" data-can="k70" aria-pressed="false">70 kg</button><button type="button" data-can="k80" aria-pressed="false">80 kg</button><button type="button" data-tap="ngaytap" aria-pressed="true">Ngày tập</button><button type="button" data-tap="ngaynghi" aria-pressed="false">Ngày nghỉ</button></div><div class="row"><span class="lab">Chặng</span><button type="button" data-ch="ghi" aria-pressed="true">Tuần 1 – 2</button><button type="button" data-ch="xay" aria-pressed="false">Xây cơ</button><button type="button" data-ch="got" aria-pressed="false">Giảm mỡ</button><button type="button" data-ch="giu" aria-pressed="false">Tuần nhẹ</button></div><div class="row"><span class="lab">Ngày</span><button type="button" data-ngay="t2" aria-pressed="true">T2</button><button type="button" data-ngay="t3" aria-pressed="false">T3</button><button type="button" data-ngay="t4" aria-pressed="false">T4</button><button type="button" data-ngay="t5" aria-pressed="false">T5</button><button type="button" data-ngay="t6" aria-pressed="false">T6</button><button type="button" data-ngay="t7" aria-pressed="false">T7</button><button type="button" data-ngay="cn" aria-pressed="false">CN</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="dicho" aria-pressed="false" class="hot">Giỏ đi chợ</button><button type="button" data-act="anhmach" aria-pressed="false">▶ Nhà vô địch ăn gì</button><button type="button" data-act="tramgam" aria-pressed="false">▶ Dồn một bữa</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Thực đơn 12 tuần: đạm 1,6 g cho mỗi ki-lô cân nặng; tuần 1–2 ghi lại, tuần 3–11 dư hoặc bớt một chút, tuần 6 và 12 ăn vừa đủ. Ngày nghỉ bớt một bát cơm, đạm giữ nguyên. Bật JavaScript để xem hình.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: bảy bữa của nhà vô địch</h2><p>Lúc chuẩn bị thi, một ngày của Phạm Văn Mách có <b>bảy bữa</b>: một ki-lô thịt bò, nửa ki-lô ức gà, mười lòng trắng trứng, rau, quả, mấy lít sữa. Gần như không muối. Anh gọi việc ăn nhạt ấy là <b>tra tấn</b>. </p><p>Bạn không phải anh Mách. Tin vui là bạn cũng không cần ăn như anh.</p></section><section><h2>Vẻ đẹp: mâm cơm vẫn là mâm cơm</h2><p>Thực đơn này không có hộp nhựa ức gà luộc. Nó có <b>cá kho, canh chua, đậu sốt cà, thịt rim</b>, ăn chung với cả nhà. Chỉ có phần đạm của bạn nhiều hơn một chút. </p></section><section><h2>Một tuần ăn thật</h2><p>Lật từng ngày:       </p><p>Chọn cân nặng trước. Gam thịt cá trong bảng tính lúc <b>đã chín</b>.</p></section><section><h2>Đi chợ một lần cho cả tuần</h2><p>Bấm để ra giỏ hàng theo cân nặng của bạn. </p><p>Thịt cá mua về <b>chia túi từng bữa</b>, để ngăn đá, tối hôm trước bỏ xuống ngăn mát.</p></section><section><h2>Đạm: con số duy nhất phải nhớ</h2><p>Lấy cân nặng nhân <b>1,6</b>. Người 50 kg cần 80 g, 60 kg cần 96 g, 70 kg cần 112 g, 80 kg cần 128 g mỗi ngày.    </p></section><section><h2>Ngày tập và ngày nghỉ khác gì nhau?</h2><p>Khác nhau <b>một bát cơm</b>. Đạm giữ nguyên.  </p></section><section><h2>Mười hai tuần, ba việc</h2><ul><li><b>Tuần 1 – 2: ghi lại.</b> Ăn như thường, viết ra hết. </li><li><b>Tuần 3 – 11: xây cơ hoặc giảm mỡ.</b> Chọn một.  </li><li><b>Tuần 6 và 12: ăn vừa đủ</b>, cùng lúc với tuần tập nhẹ. </li></ul></section><section><h2>Mấy bữa một ngày?</h2><p>Ba bữa chính và một bữa phụ. Không cần sáu bữa, không cần hộp cơm trong cốp xe.</p><p>Lỡ bữa trưa thì tối <b>ăn bù</b> được. </p></section><section><h2>Cân không nhúc nhích thì sao?</h2><p>Đừng sửa gì trong <b>hai tuần đầu</b>. Sau đó nhìn cân trung bình của cả tuần. Muốn tăng mà đứng yên: thêm một bát cơm. Muốn giảm mà đứng yên: bớt một bát cơm.  </p></section><section><h2>Bột đạm, creatine, rượu bia</h2><p>Ăn đủ thì <b>không cần mua gì</b>. Bột đạm là thức ăn tiện, dùng khi lỡ bữa. Creatine là thứ có bằng chứng tốt nhất, và cũng không bắt buộc.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Đạm</b>: chất xây cơ, có trong thịt, cá, trứng, đậu, sữa.</li><li><b>Kcal</b>: đơn vị năng lượng trong thức ăn, hay gọi là “calo”.</li><li><b>Ăn vừa đủ</b>: ăn bằng mức cơ thể đốt, cân đứng yên.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Muốn biết thức ăn làm được gì, xem một giải <b>thể hình</b>: mọi đường nét trên sân khấu đều đi qua cái bếp trước.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Arnold Sports Festival (thể hình, strongman, nhiều môn tạ)</td><td>4–7/3/2027</td><td>Columbus, Ohio, Mỹ</td><td>trang arnoldsports.com; tìm tên giải trên YouTube</td></tr><tr><td>Thể hình ở SEA Games 34</td><td>trong khoảng 18–29/9/2027</td><td>Malaysia</td><td>truyền hình và kênh thể thao trong nước; lịch từng nội dung công bố sau</td></tr><tr><td>Mr. Olympia</td><td>7–10/10/2027</td><td>Las Vegas, Mỹ</td><td>kênh chính thức của Mr. Olympia; truyền trực tiếp thường phải trả phí</td></tr><tr><td>Vô địch thể hình châu Á (WBPF)</td><td>2027, chưa công bố ngày</td><td>Việt Nam, dự kiến Quảng Ninh</td><td>xem tại chỗ</td></tr><tr><td>Vô địch thể hình thế giới (WBPF) lần 18</td><td>cuối 2027</td><td>Thimphu, Bhutan</td><td>trang của WBPF và báo thể thao trong nước</td></tr></table></section><section><h2>Lời kết: không bị tra tấn</h2><p>Anh Mách chịu ăn nhạt vì trước mặt anh là sân khấu thế giới. Trước mặt bạn là bữa cơm tối. Cứ kho cá cho ngon, và xúc thêm một miếng. </p></section><div class="warn"><p><b>Lưu ý sức khỏe</b></p><ul><li>Bệnh thận, gan, tiểu đường, gút, đang mang thai, cho con bú, dưới 18 tuổi: hỏi bác sĩ hoặc chuyên gia dinh dưỡng trước, đừng theo bảng này.</li><li>Từng hoặc đang có rối loạn ăn uống: bỏ qua phần cân đong, tìm người chuyên môn đi cùng.</li><li>Dị ứng hải sản, sữa, lạc: thay món, đừng thử.</li><li>Giảm cân mà choáng, rụng tóc, mất kinh, mất ngủ: bạn ăn quá ít. Về mức vừa đủ và đi khám.</li><li>Số liệu là ước lượng cho người trưởng thành khỏe mạnh, không thay cho tư vấn riêng.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="an-12-tuan-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="tap-nguc-cho-nguoi-moi.html"><b>Tập ngực: nằm xuống, rồi đẩy</b><span>Thể hình · nhóm cơ</span></a><a href="tap-lung-cho-nguoi-moi.html"><b>Tập lưng: cùng chỗ, cùng đèn</b><span>Thể hình · nhóm cơ</span></a><a href="tap-vai-cho-nguoi-moi.html"><b>Tập vai: cú đẩy bị khai tử</b><span>Thể hình · nhóm cơ</span></a><a href="tap-tay-cho-nguoi-moi.html"><b>Tập tay: thứ đổi được</b><span>Thể hình · nhóm cơ</span></a><a href="tap-dui-cho-nguoi-moi.html"><b>Tập đùi và bắp chân: thêm một lần nữa</b><span>Thể hình · nhóm cơ</span></a><a href="tap-mong-cho-nguoi-moi.html"><b>Tập mông và đùi sau: động cơ phía sau</b><span>Thể hình · nhóm cơ</span></a><a href="tap-bung-cho-nguoi-moi.html"><b>Tập bụng: bốn mươi giây là đủ</b><span>Thể hình · nhóm cơ</span></a><a href="lich-12-tuan-cho-nguoi-moi.html"><b>Lịch tập 12 tuần: viết cho người ở tuần thứ chín</b><span>Thể hình · kế hoạch 12 tuần</span></a><a href="nghi-12-tuan-cho-nguoi-moi.html"><b>Nghỉ ngơi 12 tuần: cơ lớn lên lúc bạn không làm gì</b><span>Thể hình · kế hoạch 12 tuần</span></a><a href="tap-ta-cho-nguoi-moi.html"><b>Tập tạ: năm động tác, tám tuần</b><span>Thể hình · chưa tập bao giờ thì đọc trước</span></a><a href="co-lon-len-the-nao.html"><b>Cơ lớn lên thế nào</b><span>Thể hình · hiểu cơ thể</span></a><a href="an-de-len-co.html"><b>Ăn để lên cơ</b><span>Thể hình · dinh dưỡng</span></a></div>
+    <div class="src">
+      <p>Nguồn: Khẩu phần Phạm Văn Mách, Lý Đức: <a href="https://e.vnexpress.net/news/sports/20-eggs-a-day-the-extreme-unapologetic-diet-of-vietnamese-sports-legends-4868298.html" rel="noopener">VnExpress</a> · Nghiên cứu tra qua PubMed: đạm <a href="https://doi.org/10.1136/bjsports-2017-097608" rel="noopener">Morton 2018</a>, một bữa nhiều đạm <a href="https://doi.org/10.1016/j.xcrm.2023.101324" rel="noopener">Trommelen 2023</a>, giảm cân chậm <a href="https://doi.org/10.1123/ijsnem.21.2.97" rel="noopener">Garthe 2011</a>, ăn dư <a href="https://doi.org/10.1186/s40798-023-00651-y" rel="noopener">Helms 2023</a> · Năng lượng và đạm từng món là giá trị làm tròn do người viết tổng hợp.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/an-12-tuan.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-an-12-tuan.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

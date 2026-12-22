@@ -141,7 +141,7 @@ SAN, KHOP = ['stage-chung.js'], ['stage-chung.js', 'nguoi-khop.js']
 VO = KHOP + ['san-vo.js']
 def trang(ten, pre=KHOP, back='#vo-duong', backtxt='← Võ đường', date='22/12/2026', **k):
     slug = ten + '-cho-nguoi-moi'
-    return dict(slug=slug, date=date, data=ten, stage=f'stage-{ten}.js', pre=pre, three=False, back=back, backtxt=backtxt, more=doc_tiep(slug), **k)
+    return dict(slug=slug, date=date, data=ten, stage=f'stage-{ten}.js', pre=pre, three=False, back=back, backtxt=backtxt, more=k.pop('more', None) or doc_tiep(slug), **k)
 
 TRANG = [
  trang('bong-ro', back='#nha-thi-dau', backtxt='← Nhà thi đấu',

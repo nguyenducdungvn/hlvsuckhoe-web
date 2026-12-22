@@ -33,7 +33,7 @@ window.GUIDE = {
     ] },
     tuan: { title: 'Tám tuần đầu tiên', t: [
       '<p>Ba buổi một tuần, cách ngày. Mỗi buổi ba động tác, mỗi động tác <b>3 hiệp, 8 tới 10 lần</b>, nghỉ hai phút giữa các hiệp. Khoảng 45 phút.</p><ul><li><b>Buổi A:</b> squat, đẩy ngực, chèo tạ.</li><li><b>Buổi B:</b> deadlift, đẩy vai, squat nhẹ.</li></ul><p>Cứ A, B, A rồi B, A, B.' + C('tamtuan', 'Xem tám tuần') + '</p>',
-      '<p>Cách tăng: làm đủ 3 × 10 mà vẫn thấy còn làm thêm được hai, ba cái nữa thì buổi sau thêm <b>2,5 kg</b>. Không đủ thì giữ nguyên. Tuần 1 và 2 chỉ dùng thanh đòn 20 kg, hoặc nhẹ hơn, để học đường đi. Tuần 5 giảm nhẹ một nhịp cho khớp nghỉ.' + C('tamtuan', 'Đường tăng tạ') + '</p>',
+      '<p>Cách tăng: làm đủ 3 × 10 mà vẫn thấy còn làm thêm được hai, ba cái nữa thì buổi sau thêm <b>2,5 kg</b>. Không đủ thì giữ nguyên. Tuần 1 và 2 chỉ dùng thanh đòn 20 kg, hoặc nhẹ hơn, để học đường đi. Tuần 5 giảm nhẹ một nhịp cho khớp nghỉ.' + C('tamtuan', 'Đường tăng tạ') + ' Xong tám tuần thì sang <a href="lich-12-tuan-cho-nguoi-moi.html">lịch 12 tuần</a>.</p>',
       '<p>Tám tuần đầu bạn khỏe lên nhanh hơn cơ to lên, vì hệ thần kinh học cách gọi cơ dậy và phối hợp chúng. Đó là lý do đừng bỏ cuộc khi gương chưa thay đổi: con số trong sổ báo tin trước cái gương vài tuần.</p>'
     ] },
     antoan: { title: 'Tập nặng có nguy hiểm không?', t: [
