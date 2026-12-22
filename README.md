@@ -49,7 +49,7 @@ Trang chủ dạng **"Căn phòng mỗi ngày"** (từ 2.0.0): một căn phòng
 - Ứng dụng Xưởng kính thiên văn: **https://thienvan.hlvsuckhoe.com/** (repo `xuong-kinh-thien-van`)
 - Ứng dụng Tôi & Gia Đình: https://giadinh.hlvsuckhoe.com/ (repo `giadinh`)
 - Phù thủy Phân kim: https://phankim.hlvsuckhoe.com/ (repo `phu-thuy-phan-kim`)
-- The Invisible Flaw: https://hvflaw.hlvsuckhoe.com/ (repo `the_invisible_flaw`)
+- The Invisible Flaw: https://ndtvn.com/tro-choi/invisible-flaw/ (repo `ndtvn-web`; địa chỉ cũ hvflaw.hlvsuckhoe.com chuyển hướng sang đây)
 - Kiểm Đếm Ca Đêm: https://kiemdem.hlvsuckhoe.com/ (repo `kiem-dem-ca-dem`)
 - Kiểm Đếm Ca Đêm · Mùa 2: https://kiemdem2.hlvsuckhoe.com/ (repo `kiem-dem-mua-2`)
 - Liên hệ: nddzungx@gmail.com
