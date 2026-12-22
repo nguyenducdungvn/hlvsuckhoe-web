@@ -11,7 +11,7 @@ window.SanVo = function (K, o) {
   V.nen = el('g', {}, svg); V.sau = el('g', {}, svg);
   V.B = NguoiKhop(K, svg, mau(o.b)); V.A = NguoiKhop(K, svg, mau(o.a)); V.truoc = el('g', {}, svg);
   var no = el('path', { d: 'M0 -40L9 -13L36 -20L16 0L36 20L9 13L0 40L-9 13L-36 20L-16 0L-36 -20L-9 -13z', fill: '#fde68a', stroke: '#b45309', 'stroke-width': 3 }, svg); no.style.display = 'none';
-  V.T0 = K.txt(svg, { class: 'sk-t', x: 30, y: 0 }, ''); V.T1 = K.txt(svg, { class: 'sk-t sk-y', x: 30, y: 42 }, '');
+  V.T0 = K.txt(svg, { class: 'sk-t', x: 30, y: 42 }, ''); V.T1 = K.txt(svg, { class: 'sk-t sk-y', x: 30, y: 86 }, '');
   el('rect', { y: 550, width: 1060, height: 350, fill: '#0f1a2c' }, svg); V.duoi = el('g', {}, svg);
   V.tieu = function (a, b) { V.T0.textContent = a || ''; V.T1.textContent = b || ''; };
   var S = V.S = { x: 400, y: 0, l: 4, t1: [36, 24], t2: [50, 10], c1: [-42, 148], c2: [36, 148], kt: 1 }, R = V.R = T(S, { x: 660, g: -1 });

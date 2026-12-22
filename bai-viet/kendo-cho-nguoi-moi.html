@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/kendo.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kendo cho người mới: bốn chỗ được đánh, một điểm, zanshin | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Kendo cho người mới: men, kote, do, tsuki, năm điều kiện của một điểm, vì sao ăn mừng thì mất điểm, shinai và bộ giáp, bắt đầu ở đâu. Từ giải vô địch quốc gia đầu tiên ở Tam Chúc.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Kendo: đánh trúng chưa phải là xong">
+<meta property="og:description" content="Ba trọng tài phất cờ. Bạn giơ tay ăn mừng. Mất điểm.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/kendo-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/kendo-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kendo: đánh trúng chưa phải là xong">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/kendo-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/kendo-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#vo-duong">← Võ đường</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Võ đường · Cho người mới</span>
+    <h1>Kendo: đánh trúng <em>chưa phải là xong</em></h1>
+    <p class="dek">Từ một lớp cho trẻ em Nhật ở Hà Nội thành 23 câu lạc bộ. Bài này cho bạn đánh bốn đòn, đếm đủ năm điều kiện của một điểm, và thấy điểm bay mất vì hai giây cuối.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="kendo-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Hai kiếm sĩ, ba lá cờ</h2><p>Dưới trái: năm điều kiện · Dưới phải: trọng tài</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Đánh</span><button type="button" data-don="men" aria-pressed="false" class="hot">▶ Men</button><button type="button" data-don="kote" aria-pressed="false">▶ Kote</button><button type="button" data-don="do" aria-pressed="false">▶ Do</button><button type="button" data-don="tsuki" aria-pressed="false">▶ Tsuki</button></div><div class="row"><span class="lab">Sau khi trúng</span><button type="button" data-tam="dudu" aria-pressed="false">▶ Đủ</button><button type="button" data-tam="thieutam" aria-pressed="false">▶ Quay lưng đi</button><button type="button" data-tam="anmung" aria-pressed="false" class="hot">▶ Ăn mừng</button></div><div class="row"><span class="lab">Nhịp</span><button type="button" data-act="debana" aria-pressed="false">▶ Đánh chặn đầu</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Kendo: đánh vào đầu, cổ tay, thân bên hoặc đâm cổ bằng kiếm tre; hai điểm là thắng; sau cú đánh phải còn giữ thế. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: cái lớp dành cho trẻ con người khác</h2><p>Hà Nội, 1999. Có một lớp kendo mở cho con em người Nhật sống ở thành phố. Thầy Nhật, trò Nhật. Vài năm sau, mấy người Việt tới xin tập cùng.</p><p>Tháng 11/2025, ở Tam Chúc, Ninh Bình: gần <b>250</b> người của 23 câu lạc bộ ba miền dự giải vô địch quốc gia đầu tiên do Liên đoàn Kendo Việt Nam tổ chức. </p></section><section><h2>Vẻ đẹp: chỗ trống trước tiếng hét</h2><p>Hai người mặc giáp xanh chàm, đầu kiếm tre chạm nhẹ vào nhau. Không ai động đậy. Rồi một tiếng hét, một tiếng dậm chân, một tiếng “chát”. Cả ba là <b>một</b> tiếng. </p></section><section><h2>Bắt đầu: chân trước, kiếm sau</h2><p>Tháng đầu chỉ có <b>chân</b>: chân phải trước, gót trái nhấc, trượt trên sàn mà đầu không nhấp nhô. Rồi vung kiếm, đếm to, hàng trăm lần. </p></section><section><h2>Bộ giáp và thanh tre</h2><p>Kiếm tập gọi là <b>shinai</b>: bốn thanh tre bó lại, dài tối đa 120 cm cho người lớn, chừng nửa ký. Nó mềm và biết cong, nên đánh vào giáp thì đau ít, kêu nhiều.</p></section><section><h2>Bốn chỗ được đánh</h2><ul><li><b>Men</b>: đầu. </li><li><b>Kote</b>: cổ tay. </li><li><b>Do</b>: thân bên. </li><li><b>Tsuki</b>: đâm cổ, chỉ người lớn có đẳng cấp mới dùng. </li></ul></section><section><h2>Luật: hai điểm là thắng</h2><ul><li>Trận người lớn <b>5 phút</b>.</li><li>Ai được <b>hai điểm</b> trước thì thắng. Hết giờ mà ai có một điểm thì người ấy thắng.</li><li>Sân vuông hoặc chữ nhật, mỗi cạnh 9 – 11 mét, sàn gỗ, chân trần.</li><li>Ba trọng tài, mỗi người một cờ đỏ một cờ trắng. Hai cờ là có điểm.</li></ul></section><section><h2>Một điểm cần năm thứ</h2><p>Trúng thôi chưa đủ. Trọng tài đòi: tinh thần dồn đủ, tư thế đúng, trúng đúng chỗ, bằng đúng phần kiếm đúng góc lưỡi, và <b>zanshin</b>.  </p></section><section><h2>Nhịp: đánh lúc họ định đánh</h2><p>Người mới đánh khi mình sẵn sàng. Người giỏi đánh khi <b>đối thủ</b> vừa khởi động. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Shinai</b>: kiếm tre.</li><li><b>Bogu</b>: bộ giáp.</li><li><b>Hajime</b>, <b>yame</b>: bắt đầu, dừng.</li><li><b>Rei</b>: chào.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Đông nhất là <b>Nhật Bản</b>, rồi <b>Hàn Quốc</b> (gọi là kumdo). Mạnh dần ở Mỹ, Pháp, Brazil, Đài Bắc Trung Hoa.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch thế giới lần thứ 20</td><td>27 – 30/5/2027</td><td>Nippon Budokan, Tokyo</td><td>kênh của ban tổ chức và FIK</td></tr><tr><td>Vô địch toàn Nhật Bản</td><td>3/11 hằng năm</td><td>Tokyo</td><td>NHK; trích đoạn trên YouTube</td></tr><tr><td>Vô địch quốc gia Việt Nam</td><td>năm 2025 vào tháng 11; lịch 2027 chưa thấy công bố</td><td>theo năm</td><td>trang của Liên đoàn Kendo Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại sàn gỗ</h2><p>Từ một lớp cho trẻ con người khác, thành 250 người và 23 câu lạc bộ. Không ai trong số họ được trả tiền để làm việc đó. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Kiểm tra shinai trước mỗi buổi. Nứt, tưa, có dằm thì bỏ.</li><li>Chưa mặc giáp thì không ai được đánh vào bạn.</li><li>Khởi động gân gót và bắp chân kỹ. Đứt gân gót là chấn thương nặng hay gặp ở người lớn tập kendo.</li><li>Nóng, mũ kín, tập nặng: uống nước đều, choáng thì tháo mũ ngồi xuống ngay.</li><li>Trúng đầu mà choáng, buồn nôn thì nghỉ và đi khám.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="kendo-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="aikido-cho-nguoi-moi.html"><b>Aikido: đổi hướng thay vì chặn</b><span>Thể thao · võ đường · cho người mới</span></a><a href="kabaddi-cho-nguoi-moi.html"><b>Kabaddi: một hơi, đi rồi về</b><span>Thể thao · võ đường · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Luật: <a href="https://www.kendo-fik.org/" rel="noopener">Liên đoàn Kendo Quốc tế</a>, <a href="https://kenshi247.net/site/edinburghkendo/print/shiai.html" rel="noopener">Edinburgh Kendo</a> · Việt Nam: <a href="https://vtv.vn/the-thao/lan-dau-tien-to-chuc-giai-kendo-vo-dich-quoc-gia-101251115031513037.htm" rel="noopener">VTV</a>, <a href="https://vothuat.vn/vo-thuat-cuoc-song/vai-net-ve-phong-trao-kendo-tai-viet-nam.html" rel="noopener">vothuat.vn</a> · Giải thế giới: <a href="https://en.wikipedia.org/wiki/World_Kendo_Championship" rel="noopener">Wikipedia</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/kendo.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/san-vo.js"></script>
+<script src="../js/guides/stage-kendo.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

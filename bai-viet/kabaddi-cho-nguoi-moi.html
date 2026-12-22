@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/kabaddi.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kabaddi cho người mới: luật, vạch bonus, super tackle, all out | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Kabaddi cho người mới: chạm rồi về, một hơi 30 giây, vạch baulk và bonus, super tackle, all out, chơi thử an toàn ở bãi cỏ. Từ chung kết Asiad 2026 Ấn Độ – Iran.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Kabaddi: một hơi, đi rồi về">
+<meta property="og:description" content="Bảy người chờ một người.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/kabaddi-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/kabaddi-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kabaddi: một hơi, đi rồi về">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/kabaddi-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/kabaddi-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#vo-duong">← Võ đường</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Võ đường · Cho người mới</span>
+    <h1>Kabaddi: <em>một hơi</em>, đi rồi về</h1>
+    <p class="dek">Một mình bước sang sân bảy người, miệng không ngừng hô, và phải về được. Bài này cho bạn theo từng lượt: chạm, lấy điểm thưởng, hết hơi, bị bắt, và lúc chung kết Asiad đứng ở 20 – 20.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="kabaddi-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Sân 13 × 10 mét</h2><p>Dưới trái: hơi thở và đồng hồ · Dưới phải: điểm</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Người đi</span><button type="button" data-raid="cham" aria-pressed="false" class="hot">▶ Chạm rồi về</button><button type="button" data-raid="bonus" aria-pressed="false">▶ Điểm thưởng</button><button type="button" data-raid="hethoi" aria-pressed="false">▶ Hết hơi</button><button type="button" data-raid="allout" aria-pressed="false">▶ All out</button></div><div class="row"><span class="lab">Người chờ</span><button type="button" data-thu="batduoc" aria-pressed="false" class="hot">▶ Khép chuỗi</button><button type="button" data-thu="supertackle" aria-pressed="false">▶ Super tackle</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="aichi" aria-pressed="false">▶ Asiad 2026</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Kabaddi: một người sang sân đối phương trong một hơi, chạm người rồi về vạch giữa để ghi điểm; bảy người bên kia tìm cách giữ lại. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: hai mươi đều</h2><p>Tokai, Nhật Bản, 26/9/2026. Chung kết kabaddi nam Asiad, Ấn Độ gặp Iran. Có lúc bảng điểm đứng ở <b>20 – 20</b>.</p><p>Một người đàn ông bước qua vạch giữa sân, một mình, sang phía bảy người đang nắm tay nhau chờ anh. Miệng anh lẩm nhẩm không ngừng: “kabaddi, kabaddi, kabaddi…” </p></section><section><h2>Vẻ đẹp: một người đi vào nhà bảy người</h2><p>Hãy tưởng tượng trò đuổi bắt hồi nhỏ, chỉ khác là bảy người đuổi một. Và người ấy <b>tự</b> bước vào. </p></section><section><h2>Luật: chạm rồi về</h2><ul><li>Mỗi đội <b>7 người</b> trên sân.</li><li>Hai bên thay nhau cử một người sang đất đối phương. Người ấy gọi là <b>raider</b>.</li><li>Chạm được ai rồi <b>về tới vạch giữa</b>: mỗi người bị chạm là 1 điểm. </li><li>Bị giữ lại không về được: đối phương 1 điểm. </li></ul></section><section><h2>Sân: ba vạch cần nhớ</h2><p>Sân nam dài 13 mét, rộng 10 mét; nữ 12 × 8. Vạch giữa chia đôi. Bên trong mỗi nửa có hai vạch ngang nữa. </p></section><section><h2>Người đi: raider</h2><p>Raider có ba thứ: <b>tay</b> để chạm, <b>chân</b> để đá nhẹ và dứ, và <b>đường về</b>. Người mới nhớ hai thứ đầu, quên thứ ba. </p></section><section><h2>Người chờ: bảy cái chân đợi một cái cổ chân</h2><p>Bảy người thủ nắm tay nhau thành chuỗi, dàn vòng cung. Họ không đuổi. Họ <b>đợi</b> anh đi sâu thêm nửa bước. </p></section><section><h2>Vì sao phải hô “kabaddi”</h2><p>Câu hô chứng minh bạn <b>không hít vào</b>. Một hơi là một mạng. </p></section><section><h2>Chơi thử ở bãi cỏ</h2><ul><li>Mười người, một bãi cỏ hoặc cát mềm, vạch vôi. Chân trần hoặc giày mềm.</li><li>Buổi đầu chơi kiểu <b>chạm nhẹ</b>: người thủ chỉ được vỗ hai tay vào raider là tính bắt được.</li><li>Tháo đồng hồ, nhẫn, cắt móng tay.</li></ul></section><section><h2>Thuật ngữ</h2><ul><li><b>Raid</b>: một lượt đi sang sân đối phương.</li><li><b>Raider</b>: người đi.</li><li><b>Anti</b>: người thủ.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Là tình yêu của <b>Ấn Độ</b>, <b>Iran</b>, Bangladesh, Pakistan, Nepal. Hàn Quốc, Thái Lan, Đài Bắc Trung Hoa đang lên.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Pro Kabaddi League mùa 13</td><td>dự kiến tháng 6 – 7/2027, chưa chốt</td><td>Ấn Độ</td><td>kênh YouTube của giải có trận xem lại</td></tr><tr><td>Xem lại chung kết Asiad 2026</td><td>bất cứ lúc nào</td><td>Tokai, Aichi</td><td>tìm “India Iran kabaddi final 2026”</td></tr><tr><td>Các giải làng ở Punjab, Tamil Nadu</td><td>mùa đông</td><td>Ấn Độ</td><td>nếu bạn đi du lịch đúng dịp</td></tr></table></section><section><h2>Lời kết: trở lại vạch giữa sân</h2><p>Jakarta 2018, đồng. Hàng Châu 2023, vàng. Tokai 2026, vàng, sau một lúc 20 – 20. </p></section><div class="warn"><p><b>Chơi cho vui thì chơi cho lành</b></p><ul><li>Sân mềm, không sỏi, không gần tường.</li><li>Đừng cố nín thở tới hoa mắt. Choáng là hít vào, thua một lượt không sao cả.</li><li>Cấm nắm tóc, nắm áo, kẹp cổ, bịt miệng. Cấm đè cả đống người lên một người.</li><li>Hen, bệnh tim, đang mang thai, chấn thương gối: chọn vai trọng tài.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="kabaddi-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="vat-cho-nguoi-moi.html"><b>Vật: giữ lưng khỏi thảm</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Asiad 2026: <a href="https://www.outlookindia.com/sports/others/india-vs-iran-asian-games-2026-mens-kabaddi-final-indian-team-gold-medal-match-report" rel="noopener">Outlook India</a>, <a href="https://en.wikipedia.org/wiki/Kabaddi_at_the_2026_Asian_Games" rel="noopener">Wikipedia</a> · Luật: <a href="https://en.wikipedia.org/wiki/Kabaddi" rel="noopener">Wikipedia</a> · SEA Games 33: <a href="https://bongdaplus.vn/sea-games/gioi-thieu-mon-kabaddi-sea-games-33-4854882511.html" rel="noopener">Bongdaplus</a> · Pro Kabaddi 13: <a href="https://khelnow.com/kabaddi/pkl-13-not-in-2026-likely-june-july-2027" rel="noopener">Khel Now</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/kabaddi.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-kabaddi.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -85,6 +85,10 @@ LOAT = [
   ('day-gay-cho-nguoi-moi', 'Đẩy gậy: hai người, một cây tre', 'Thể thao · bãi cỏ · cho người mới'),
   ('ban-no-cho-nguoi-moi', 'Bắn nỏ: cái cuống lá ở hai mươi mét', 'Thể thao · bãi cỏ · cho người mới'),
   ('dua-thuyen-rong-cho-nguoi-moi', 'Đua thuyền rồng: chín mươi phân', 'Thể thao · bến thuyền · cho người mới'),
+  ('sumo-cho-nguoi-moi', 'Sumo: người hạng bảy', 'Thể thao · võ đường · cho người mới'),
+  ('kendo-cho-nguoi-moi', 'Kendo: đánh trúng chưa phải là xong', 'Thể thao · võ đường · cho người mới'),
+  ('aikido-cho-nguoi-moi', 'Aikido: đổi hướng thay vì chặn', 'Thể thao · võ đường · cho người mới'),
+  ('kabaddi-cho-nguoi-moi', 'Kabaddi: một hơi, đi rồi về', 'Thể thao · võ đường · cho người mới'),
 ]
 BU = [('tennis-cho-nguoi-moi', 'Tennis: trận đấu không có đồng hồ', 'Thể thao · vợt · cho người mới'),
       ('cau-long-cho-nguoi-moi', 'Cầu lông: quả cầu biết phanh', 'Thể thao · vợt · cho người mới'),
@@ -1065,4 +1069,52 @@ TRANG = [
        +row('Xem', b('data-act','tama','▶ Tam Á 2026',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
   noscript='Đua thuyền rồng: hai mươi người chèo nhìn hàng đầu mà theo, chôn mái chèo trước rồi mới kéo; đầu rồng chạm vạch là về đích. Bật JavaScript để xem.',
   src='Nguồn: Tam Á 2026: <a href="https://oca.asia/news/7194-china-unfazed-by-false-start-to-take-womens-100m-dragon-boat-gold.html" rel="noopener">Hội đồng Olympic châu Á</a> · SEA Games 32: <a href="https://www.vietnamplus.vn/sea-games-32-dua-thuyen-truyen-thong-gay-bat-ngo-lon-sau-20-nam-post862463.vnp" rel="noopener">VietnamPlus</a> · Luật: <a href="https://cdn.paddleworldwide.com/media/2025_icf_competition_rules_dragon_boats_final.pdf" rel="noopener">ICF 2025</a> · Hồ Tây 2026: <a href="https://dantri.com.vn/the-thao/tranh-tai-kich-tinh-giai-dua-thuyen-rong-tren-ho-tay-20261004203416216.htm" rel="noopener">Dân trí</a> · Phục hồi sau ung thư vú: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC134200" rel="noopener">PMC</a> · Lịch 2027: <a href="https://www.dragonboat.sport/news/bulletin-1-18th-idbf-world-dragon-boat-racing-championships-hong-kong-china/" rel="noopener">IDBF</a>, <a href="https://paddleworldwide.com/competitions/2027-dragon-boat-club-crew-world-championships" rel="noopener">ICF</a>.'),
+ trang('sumo', pre=KHOP, back='#vo-duong', backtxt='← Võ đường',
+  title='Sumo cho người mới: luật, võ đài, bốn cách thắng, thang bậc | HLV Sức Khỏe',
+  desc='Sumo cho người mới: hai cách thua, vì sao ném muối, oshidashi, yorikiri, hatakikomi, uwatenage, cân nặng có quyết định không, lịch sáu giải 2027. Từ trận đấu thêm ở Fukuoka 2026.',
+  ogt='Sumo: người hạng bảy', ogd='Bốn phút nhìn nhau, bốn giây đánh.',
+  kicker='Thể thao · Võ đường · Cho người mới', h1='Sumo: <em>người hạng bảy</em>',
+  dek='Mười lăm ngày, cùng 13 trận thắng, và một trận đấu thêm với người ở bậc cao nhất. Bài này cho bạn xem bốn cách thắng hay gặp, tính xem nhẹ cân thì phải nhanh hơn bao nhiêu, và hiểu vì sao người thắng không giơ tay.',
+  read='Đọc và thử 6–12 phút', stitle='Võ đài 4,55 mét', ssub='Dưới trái: nhìn từ trên · Dưới phải: cân nặng × tốc độ',
+  tools=row('Bốn đòn', b('data-don','oshi','▶ Oshidashi')+b('data-don','yori','▶ Yorikiri')+b('data-don','hataki','▶ Hatakikomi')+b('data-don','uwate','▶ Uwatenage',cls='hot'))
+       +row('Cân nặng', b('data-can','nang','▶ Nặng gặp vừa')+b('data-can','nhe','▶ Nhẹ gặp vừa')+b('data-can','nhanh','▶ Nhẹ mà nhanh',cls='hot'))
+       +row('Xem', b('data-act','tachiai','▶ Cú lao',cls='hot')+b('data-act','fukuoka','▶ Fukuoka 2026')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Sumo: thua khi chỗ nào ngoài bàn chân chạm đất hoặc khi ra khỏi vòng tròn 4,55 mét; không có hạng cân ở giải nhà nghề. Bật JavaScript để xem.',
+  src='Nguồn: Kyushu 2026: <a href="https://combatpress.com/2026/11/grand-sumo-2026-kyushu-basho-results-onosato-reigns-supreme/" rel="noopener">Combat Press</a>, <a href="https://sumotours.net/onosato-claims-november-2026-kyushu-basho-title-after-wakamotoharu-playoff/" rel="noopener">Sumo Tours</a> · Luật, võ đài: <a href="https://en.wikipedia.org/wiki/Sumo" rel="noopener">Wikipedia</a> · Lịch 2027: <a href="https://en.japantravel.com/article/2027-grand-sumo-tournaments/70721" rel="noopener">Japan Travel</a>.'),
+ trang('kendo', pre=VO, back='#vo-duong', backtxt='← Võ đường',
+  title='Kendo cho người mới: bốn chỗ được đánh, một điểm, zanshin | HLV Sức Khỏe',
+  desc='Kendo cho người mới: men, kote, do, tsuki, năm điều kiện của một điểm, vì sao ăn mừng thì mất điểm, shinai và bộ giáp, bắt đầu ở đâu. Từ giải vô địch quốc gia đầu tiên ở Tam Chúc.',
+  ogt='Kendo: đánh trúng chưa phải là xong', ogd='Ba trọng tài phất cờ. Bạn giơ tay ăn mừng. Mất điểm.',
+  kicker='Thể thao · Võ đường · Cho người mới', h1='Kendo: đánh trúng <em>chưa phải là xong</em>',
+  dek='Từ một lớp cho trẻ em Nhật ở Hà Nội thành 23 câu lạc bộ. Bài này cho bạn đánh bốn đòn, đếm đủ năm điều kiện của một điểm, và thấy điểm bay mất vì hai giây cuối.',
+  read='Đọc và thử 6–12 phút', stitle='Hai kiếm sĩ, ba lá cờ', ssub='Dưới trái: năm điều kiện · Dưới phải: trọng tài',
+  tools=row('Đánh', b('data-don','men','▶ Men',cls='hot')+b('data-don','kote','▶ Kote')+b('data-don','do','▶ Do')+b('data-don','tsuki','▶ Tsuki'))
+       +row('Sau khi trúng', b('data-tam','dudu','▶ Đủ')+b('data-tam','thieutam','▶ Quay lưng đi')+b('data-tam','anmung','▶ Ăn mừng',cls='hot'))
+       +row('Nhịp', b('data-act','debana','▶ Đánh chặn đầu')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Kendo: đánh vào đầu, cổ tay, thân bên hoặc đâm cổ bằng kiếm tre; hai điểm là thắng; sau cú đánh phải còn giữ thế. Bật JavaScript để xem.',
+  src='Nguồn: Luật: <a href="https://www.kendo-fik.org/" rel="noopener">Liên đoàn Kendo Quốc tế</a>, <a href="https://kenshi247.net/site/edinburghkendo/print/shiai.html" rel="noopener">Edinburgh Kendo</a> · Việt Nam: <a href="https://vtv.vn/the-thao/lan-dau-tien-to-chuc-giai-kendo-vo-dich-quoc-gia-101251115031513037.htm" rel="noopener">VTV</a>, <a href="https://vothuat.vn/vo-thuat-cuoc-song/vai-net-ve-phong-trao-kendo-tai-viet-nam.html" rel="noopener">vothuat.vn</a> · Giải thế giới: <a href="https://en.wikipedia.org/wiki/World_Kendo_Championship" rel="noopener">Wikipedia</a>.'),
+ trang('aikido', pre=VO, back='#vo-duong', backtxt='← Võ đường',
+  title='Aikido cho người mới: irimi, tenkan, cách ngã, có thực chiến không | HLV Sức Khỏe',
+  desc='Aikido cho người mới: vì sao đổi hướng rẻ hơn chặn, irimi, tenkan, ikkyo, kotegaeshi, học ngã, có dùng để tự vệ được không, tìm võ đường ở Việt Nam. Từ chuyện ông Ueshiba.',
+  ogt='Aikido: đổi hướng thay vì chặn', ogd='Lệch 20 độ chỉ tốn một phần ba sức.',
+  kicker='Thể thao · Võ đường · Cho người mới', h1='Aikido: <em>đổi hướng</em> thay vì chặn',
+  dek='Người lập ra môn này từng trượt khám tuyển quân vì thấp hơn một phân. Bài này cho bạn chặn thẳng rồi bước vào, so hai cột sức, xem cách ngã cho êm, và trả lời thật câu hỏi có đánh nhau được không.',
+  read='Đọc và thử 6–12 phút', stitle='Hai người, không ai thua', ssub='Dưới trái: nhìn từ trên · Dưới phải: sức phải bỏ ra',
+  tools=row('Khi họ lao tới', b('data-buoc','chan','▶ Chặn thẳng')+b('data-buoc','irimi','▶ Bước vào',cls='hot')+b('data-buoc','tenkan','▶ Xoay',cls='hot'))
+       +row('Hai đòn', b('data-don','ikkyo','▶ Ikkyo')+b('data-don','kotegaeshi','▶ Kotegaeshi'))
+       +row('Ngã', b('data-nga','ngatruoc','▶ Lăn tròn')+b('data-nga','ngacung','▶ Ngã cứng')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Aikido: không thi đấu; bước chéo vào hoặc xoay theo người tấn công thay vì chặn lại; học ngã trước khi học ném. Bật JavaScript để xem.',
+  src='Nguồn: Ueshiba: <a href="https://www.aikikai.or.jp/eng/aikido/history/" rel="noopener">Aikikai</a>, <a href="https://en.wikipedia.org/wiki/Morihei_Ueshiba" rel="noopener">Wikipedia</a> · Việt Nam: <a href="https://www.aikidotenshinkaivietnam.com/2022/10/tuong-nho-giao-su-ang-thong-tri-vi-sang.html" rel="noopener">Aikido Tenshinkai Việt Nam</a>, <a href="https://tuoitre.vn/dai-hoi-lien-doan-aikido-tp-hcm-tien-toi-thanh-lap-lien-doan-aikido-viet-nam-2025113009233011.htm" rel="noopener">Tuổi Trẻ</a>.'),
+ trang('kabaddi', pre=SAN, back='#vo-duong', backtxt='← Võ đường',
+  title='Kabaddi cho người mới: luật, vạch bonus, super tackle, all out | HLV Sức Khỏe',
+  desc='Kabaddi cho người mới: chạm rồi về, một hơi 30 giây, vạch baulk và bonus, super tackle, all out, chơi thử an toàn ở bãi cỏ. Từ chung kết Asiad 2026 Ấn Độ – Iran.',
+  ogt='Kabaddi: một hơi, đi rồi về', ogd='Bảy người chờ một người.',
+  kicker='Thể thao · Võ đường · Cho người mới', h1='Kabaddi: <em>một hơi</em>, đi rồi về',
+  dek='Một mình bước sang sân bảy người, miệng không ngừng hô, và phải về được. Bài này cho bạn theo từng lượt: chạm, lấy điểm thưởng, hết hơi, bị bắt, và lúc chung kết Asiad đứng ở 20 – 20.',
+  read='Đọc và thử 6–12 phút', stitle='Sân 13 × 10 mét', ssub='Dưới trái: hơi thở và đồng hồ · Dưới phải: điểm',
+  tools=row('Người đi', b('data-raid','cham','▶ Chạm rồi về',cls='hot')+b('data-raid','bonus','▶ Điểm thưởng')+b('data-raid','hethoi','▶ Hết hơi')+b('data-raid','allout','▶ All out'))
+       +row('Người chờ', b('data-thu','batduoc','▶ Khép chuỗi',cls='hot')+b('data-thu','supertackle','▶ Super tackle'))
+       +row('Xem', b('data-act','aichi','▶ Asiad 2026')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Kabaddi: một người sang sân đối phương trong một hơi, chạm người rồi về vạch giữa để ghi điểm; bảy người bên kia tìm cách giữ lại. Bật JavaScript để xem.',
+  src='Nguồn: Asiad 2026: <a href="https://www.outlookindia.com/sports/others/india-vs-iran-asian-games-2026-mens-kabaddi-final-indian-team-gold-medal-match-report" rel="noopener">Outlook India</a>, <a href="https://en.wikipedia.org/wiki/Kabaddi_at_the_2026_Asian_Games" rel="noopener">Wikipedia</a> · Luật: <a href="https://en.wikipedia.org/wiki/Kabaddi" rel="noopener">Wikipedia</a> · SEA Games 33: <a href="https://bongdaplus.vn/sea-games/gioi-thieu-mon-kabaddi-sea-games-33-4854882511.html" rel="noopener">Bongdaplus</a> · Pro Kabaddi 13: <a href="https://khelnow.com/kabaddi/pkl-13-not-in-2026-likely-june-july-2027" rel="noopener">Khel Now</a>.'),
 ]
