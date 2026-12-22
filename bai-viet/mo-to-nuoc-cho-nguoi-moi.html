@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/mo-to-nuoc.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mô tô nước cho người mới: buông ga là hết lái, dây tắt máy, khoảng cách, luật Việt Nam | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Mô tô nước (jet ski) cho người mới: vì sao buông ga thì không rẽ được, dây tắt máy, giữ khoảng cách, hai loại xe, đua thế nào, và quy định ở Việt Nam.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mô tô nước: buông ga là hết lái">
+<meta property="og:description" content="Một phản xạ phải học lại.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/mo-to-nuoc-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/mo-to-nuoc-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mô tô nước: buông ga là hết lái">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/mo-to-nuoc-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/mo-to-nuoc-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#ben-thuyen">← Bến thuyền</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Bến thuyền · Cho người mới</span>
+    <h1>Mô tô nước: <em>buông ga là hết lái</em></h1>
+    <p class="dek">Hơn hai mươi chiếc mô tô nước chạy vào một thành phố ngập để đón người. Trước khi mơ tới đó, có một điều mà nơi cho thuê hay quên nói với bạn. Nó nằm ngay trong cái tên bài.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="mo-to-nuoc-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Trên mặt nước</h2><p>Dưới trái: vòi phụt, việc nên làm · Dưới phải: con số</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Lái</span><button type="button" data-lai="buongga" aria-pressed="false" class="hot">▶ Buông ga</button><button type="button" data-lai="rega" aria-pressed="false" class="hot">▶ Giữ ga mà bẻ</button></div><div class="row"><span class="lab">Loại xe</span><button type="button" data-xe="ngoilai" aria-pressed="false">▶ Ngồi lái</button><button type="button" data-xe="dunglai" aria-pressed="false">▶ Đứng lái</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="daytat" aria-pressed="false" class="hot">▶ Dây tắt máy</button><button type="button" data-act="khoangcach" aria-pressed="false">▶ Một giây đi bao xa</button><button type="button" data-act="vongdua" aria-pressed="false">▶ Vòng đua</button><button type="button" data-act="cuuho" aria-pressed="false" class="hot">▶ Hat Yai 2025</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Mô tô nước rẽ bằng tia nước phụt: buông ga thì xe trôi thẳng, muốn tránh phải giữ ga mà bẻ lái; luôn đeo dây tắt máy và áo phao. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: “cứ gửi tọa độ”</h2><p>Cuối tháng 11/2025, thành phố Hat Yai, Thái Lan, nước ngập có chỗ quá hai mét. Hiệp hội mô tô nước Thái Lan đăng một câu: “<b>Cứ gửi tọa độ, đội chúng tôi sẽ tới</b>”. Hơn hai mươi chiếc chạy vào phố. </p></section><section><h2>Vẻ đẹp: vẽ trên nước</h2><p>Đường đua ở đây xóa ngay sau khi vẽ. Mỗi chiếc xe để lại một vệt trắng, và chiếc sau phải chạy trên <b>sóng của chiếc trước</b>. </p></section><section><h2>Điều quan trọng nhất: buông ga là hết lái</h2><p>Mô tô nước rẽ bằng <b>tia nước phụt ra sau</b>. Không phụt thì không rẽ. </p></section><section><h2>Dây tắt máy, áo phao</h2><p>Dây xoắn màu đỏ, một đầu ở xe, một đầu đeo <b>cổ tay hoặc áo phao</b>. Ngã là dây tuột, máy tắt. </p></section><section><h2>Khoảng cách</h2><p>50 cây số một giờ là <b>14 mét mỗi giây</b>. Chưa kịp giật mình đã đi hết một chiếc xe buýt. </p></section><section><h2>Bắt đầu ở Việt Nam</h2><p>Lần đầu: thuê ở bãi có phao phân vùng, có người hướng dẫn, <b>đi kèm người lái</b>. Đừng nhận chìa khóa rồi tự mò.</p></section><section><h2>Hai loại xe</h2><ul><li><b>Ngồi lái</b>: to, vững, chở được người. </li><li><b>Đứng lái</b>: nhỏ, một người, rất khó. </li></ul></section><section><h2>Đua thế nào</h2><p>Chạy vòng quanh các phao. Phao một màu rẽ trái, màu kia rẽ phải. Về trước thì thắng. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Jet ski</b>: vốn là tên một hãng, nay ai cũng gọi thế.</li><li><b>Dây tắt máy</b>: ngã là máy tắt. </li><li><b>Phao</b>: mốc rẽ trên đường đua.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Đông Nam Á có <b>Thái Lan</b> dẫn đầu: ở SEA Games 33, họ lấy năm trong sáu huy chương vàng. Tấm còn lại của Indonesia.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Giải vô địch thế giới UIM-ABP Aquabike</td><td>nhiều chặng mỗi năm; lịch 2027 xem trang ban tổ chức</td><td>châu Âu, châu Á</td><td>kênh YouTube Aquabike</td></tr><tr><td>Giải WGP#1 ở Pattaya</td><td>thường vào tháng 12</td><td>Pattaya, Thái Lan</td><td>trực tuyến</td></tr><tr><td>Các chặng trong nước</td><td>chưa thấy công bố lịch 2027</td><td>Quy Nhơn và nơi khác</td><td>trang của liên đoàn</td></tr></table></section><section><h2>Lời kết: trở lại con phố ngập</h2><p>Xe chạy chậm giữa hai hàng mái nhà, một bà mẹ ngồi sau, ôm một cái bọc nhỏ. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Không lái khi đã uống rượu bia. Không lái lúc chạng vạng hoặc ban đêm.</li><li>Áo phao cài kín và dây tắt máy, cả lúc “chạy một vòng thôi”.</li><li>Không chạy vào vùng tắm, vùng có người lặn.</li><li>Ngã xuống nước: bơi tới xe từ phía sau, khi máy đã tắt, bám bậc mà lên.</li><li>Đi cứu người trong lũ là việc của người đã tập. Bạn hãy gọi 112.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="mo-to-nuoc-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="co-vu-cho-nguoi-moi.html"><b>Cổ vũ thể thao: ai đang đỡ mình</b><span>Thể thao · phòng tập · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Hat Yai: <a href="https://thestandard.co/jetski-help-hatyai-flood/" rel="noopener">The Standard</a> · Đội Việt Nam: <a href="https://en.baogialai.com.vn/sea-games-33-vietnam-sees-jet-ski-debut-as-gateway-to-regional-integration-post1053.html" rel="noopener">Báo Gia Lai</a> · Kết quả SEA Games 33: <a href="https://en.thairath.co.th/sport/others/2901894" rel="noopener">Thairath</a> · Lái, an toàn: <a href="https://boattest.com/article/personal-watercraft-pwc-safety-guide" rel="noopener">BoatTEST</a> · Quy định: <a href="https://luatvietnam.vn/van-hoa/nghi-dinh-48-2019-nd-cp-quan-ly-phuong-tien-vui-choi-giai-tri-duoi-nuoc-173443-d1.html" rel="noopener">Nghị định 48/2019/NĐ-CP</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/mo-to-nuoc.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-mo-to-nuoc.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
