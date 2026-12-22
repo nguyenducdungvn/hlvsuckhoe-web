@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/sumo.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sumo cho người mới: luật, võ đài, bốn cách thắng, thang bậc | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Sumo cho người mới: hai cách thua, vì sao ném muối, oshidashi, yorikiri, hatakikomi, uwatenage, cân nặng có quyết định không, lịch sáu giải 2027. Từ trận đấu thêm ở Fukuoka 2026.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Sumo: người hạng bảy">
+<meta property="og:description" content="Bốn phút nhìn nhau, bốn giây đánh.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/sumo-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/sumo-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sumo: người hạng bảy">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/sumo-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/sumo-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#vo-duong">← Võ đường</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Võ đường · Cho người mới</span>
+    <h1>Sumo: <em>người hạng bảy</em></h1>
+    <p class="dek">Mười lăm ngày, cùng 13 trận thắng, và một trận đấu thêm với người ở bậc cao nhất. Bài này cho bạn xem bốn cách thắng hay gặp, tính xem nhẹ cân thì phải nhanh hơn bao nhiêu, và hiểu vì sao người thắng không giơ tay.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="sumo-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Võ đài 4,55 mét</h2><p>Dưới trái: nhìn từ trên · Dưới phải: cân nặng × tốc độ</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Bốn đòn</span><button type="button" data-don="oshi" aria-pressed="false">▶ Oshidashi</button><button type="button" data-don="yori" aria-pressed="false">▶ Yorikiri</button><button type="button" data-don="hataki" aria-pressed="false">▶ Hatakikomi</button><button type="button" data-don="uwate" aria-pressed="false" class="hot">▶ Uwatenage</button></div><div class="row"><span class="lab">Cân nặng</span><button type="button" data-can="nang" aria-pressed="false">▶ Nặng gặp vừa</button><button type="button" data-can="nhe" aria-pressed="false">▶ Nhẹ gặp vừa</button><button type="button" data-can="nhanh" aria-pressed="false" class="hot">▶ Nhẹ mà nhanh</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="tachiai" aria-pressed="false" class="hot">▶ Cú lao</button><button type="button" data-act="fukuoka" aria-pressed="false">▶ Fukuoka 2026</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Sumo: thua khi chỗ nào ngoài bàn chân chạm đất hoặc khi ra khỏi vòng tròn 4,55 mét; không có hạng cân ở giải nhà nghề. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: người hạng bảy</h2><p>Fukuoka, 22/11/2026, ngày cuối của giải Kyushu. <b>Wakamotoharu</b>, đô vật hạng bảy, vừa thắng trận thứ mười ba. Cả nhà thi đấu nhìn sang phòng chờ: chỉ còn <b>Onosato</b>, một yokozuna, tức là bậc cao nhất của môn này.</p><p>Onosato cũng thắng. Hai người cùng 13 – 2. Phải đấu thêm một trận. </p></section><section><h2>Vẻ đẹp: bốn phút cho bốn giây</h2><p>Hai người ngồi xổm, nhìn nhau. Đứng dậy. Ném một nắm <b>muối</b>. Ngồi xuống, lại nhìn. Lại đứng dậy. Người mới xem sốt ruột: sao chưa đánh?</p></section><section><h2>Luật: hai cách thua</h2><p>Dễ nhất trong các môn võ. Bạn thua khi:</p><ul><li>Bất cứ chỗ nào ngoài <b>lòng bàn chân</b> chạm đất. </li><li>Bạn ra <b>khỏi vòng</b>, kể cả một ngón chân. </li></ul></section><section><h2>Bốn cách thắng bạn sẽ gặp mỗi ngày</h2><ul><li><b>Oshidashi</b>: đẩy thẳng ra ngoài. </li><li><b>Yorikiri</b>: ôm đai, ép ngực, đưa ra. </li><li><b>Hatakikomi</b>: né rồi vỗ xuống. </li><li><b>Uwatenage</b>: nắm đai ngoài, quăng. </li></ul></section><section><h2>Võ đài: đất sét, rơm và muối</h2><p>Võ đài gọi là <b>dohyo</b>: nền đất sét đắp cao, vòng tròn đường kính <b>4,55 mét</b>, viền bằng bó rơm. Trên đầu treo một mái đền.</p></section><section><h2>Thang bậc: mười lăm ngày một lần xếp lại</h2><p>Mỗi năm có <b>sáu</b> giải lớn, mỗi giải 15 ngày. Thắng 8 trận trở lên thì lên hạng, thua 8 trận thì xuống. Không ai có hợp đồng giữ chỗ.</p></section><section><h2>Cân nặng: to hơn thì thắng?</h2><p>Sumo nhà nghề <b>không có hạng cân</b>. Người 110 cân có thể gặp người 180 cân. Nặng là lợi thế thật, nhưng chưa đủ.  </p></section><section><h2>Tập thử: phần nào cho người thường</h2><p>Bạn không cần nặng, và <b>đừng</b> tăng cân để tập. Sumo nghiệp dư có hạng cân, có cả nữ. Bài tập nền của họ hợp với mọi người.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Rikishi</b>: đô vật.</li><li><b>Dohyo</b>: võ đài.</li><li><b>Mawashi</b>: chiếc đai.</li><li><b>Basho</b>: giải đấu 15 ngày.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Trung tâm là <b>Nhật Bản</b>. Nhiều nhà vô địch lớn tới từ <b>Mông Cổ</b>, và gần đây có cả người Ukraina như Aonishiki.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Giải tháng Một</td><td>10 – 24/1/2027</td><td>Kokugikan, Tokyo</td><td>NHK World có bản tóm tắt mỗi ngày</td></tr><tr><td>Giải tháng Ba</td><td>tháng 3/2027</td><td>EDION Arena, Osaka</td><td>như trên</td></tr><tr><td>Giải tháng Năm và tháng Chín</td><td>tháng 5 và 9/2027</td><td>Kokugikan, Tokyo</td><td>như trên</td></tr><tr><td>Giải tháng Bảy</td><td>tháng 7/2027</td><td>IG Arena, Nagoya</td><td>như trên</td></tr><tr><td>Giải Kyushu</td><td>tháng 11/2027</td><td>Fukuoka</td><td>nơi của câu chuyện mở đầu</td></tr></table></section><section><h2>Lời kết: trở lại Fukuoka</h2><p>Hạng bảy, mười ba trận thắng, và một trận thua ở đúng chỗ đau nhất. </p></section><div class="warn"><p><b>Đừng bắt chước mấy chuyện này</b></p><ul><li>Không ăn dồn để tăng cân. Cơ thể người nhà nghề được bác sĩ và cả một lò theo dõi, mà vẫn phải trả giá.</li><li>Không lao đầu vào nhau. Va đầu, gập cổ là tai nạn nặng nhất của môn này.</li><li>Tập trên thảm hoặc cát, không tập trên nền cứng.</li><li>Đau gối thì shiko thấp vừa thôi. Đầu gối đi cùng hướng mũi chân.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="sumo-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="kendo-cho-nguoi-moi.html"><b>Kendo: đánh trúng chưa phải là xong</b><span>Thể thao · võ đường · cho người mới</span></a><a href="aikido-cho-nguoi-moi.html"><b>Aikido: đổi hướng thay vì chặn</b><span>Thể thao · võ đường · cho người mới</span></a><a href="kabaddi-cho-nguoi-moi.html"><b>Kabaddi: một hơi, đi rồi về</b><span>Thể thao · võ đường · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Kyushu 2026: <a href="https://combatpress.com/2026/11/grand-sumo-2026-kyushu-basho-results-onosato-reigns-supreme/" rel="noopener">Combat Press</a>, <a href="https://sumotours.net/onosato-claims-november-2026-kyushu-basho-title-after-wakamotoharu-playoff/" rel="noopener">Sumo Tours</a> · Luật, võ đài: <a href="https://en.wikipedia.org/wiki/Sumo" rel="noopener">Wikipedia</a> · Lịch 2027: <a href="https://en.japantravel.com/article/2027-grand-sumo-tournaments/70721" rel="noopener">Japan Travel</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/sumo.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-sumo.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
