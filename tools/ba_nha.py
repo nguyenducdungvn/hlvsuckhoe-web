@@ -25,6 +25,12 @@ M['luot-song-cho-nguoi-moi'] = VD + TRUNG
 # 13 bài bản 3.4.0
 for _s, _x in [('bong-nem', TRUNG), ('bong-bau-duc-my', TRUNG), ('khuc-con-cau', THAN), ('bi-sat', THAN), ('ban-cung', THAN), ('cuoi-ngua', THAN), ('truot-tuyet', THAN), ('chay-cac-cu-ly', TRUNG), ('marathon-cac-cu-ly', TRUNG), ('dua-mo-to', THAN), ('dua-o-to', THAN), ('dua-thuyen-buom', TRUNG), ('dua-thuyen', TRUNG)]:
     M[_s + '-cho-nguoi-moi'] = VD + _x
+# loạt thể hình bản 3.5.0
+M['the-hinh-cho-nguoi-moi'] = VD + THAN
+M['tap-ta-cho-nguoi-moi'] = VD + THAN
+M['co-lon-len-the-nao'] = VD + TRUNG
+M['an-de-len-co'] = VD + TRUNG
+M['the-hinh-sach-va-duong-tat'] = 'Chuyện tim mạch, nội tiết và tập an toàn: góc <a href="'+G+'#than" rel="noopener">Thân ở Gieo Mầm Sức Khỏe</a>. Lo âu, mất ngủ, luôn thấy mình chưa đủ: góc <a href="'+G+'#tam" rel="noopener">Tâm</a>.'
 M['co-tuong-cho-nguoi-moi'] = M['co-vua-cho-nguoi-moi'] = None  # đã có trong HTML
 
 def html(slug):

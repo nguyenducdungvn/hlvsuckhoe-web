@@ -2,6 +2,7 @@
    var K = SanKhau({label, hint}) → hình vẽ trong khung 1060 × 900 (K.svg); bảng chữ HTML (K.board) nằm bên phải khi màn hình rộng,
    tự chuyển xuống dưới hình khi hẹp. K.loop(fn(dt, now)) chạy theo thời gian thực; K.cue(fn) nhận nút ▶ trong bài.
    Từ bản 3.4.0: K.actor (chấm người chơi có chữ), K.arrow (mũi tên), K.movie (phim ngắn theo mốc thời gian, tốc độ K.speed)
+   (Từ bản 3.5.0: o.chuaCho = true → nhãn kết luận nằm ở chân bảng chữ khi màn hình rộng, và có dải trống riêng phía trên hình khi hẹp, không che tiêu đề.)
    và K.cueButtons() – nút ▶ trong bài có data-cue="x" sẽ bấm hộ nút công cụ có thuộc tính data-…="x". */
 window.SanKhau = function (o) {
   'use strict';
@@ -17,13 +18,14 @@ window.SanKhau = function (o) {
     '.view>svg.hep .sk-t{font-size:30px}.view>svg.hep .sk-s{font-size:26px}.view>svg.hep .sk-d{font-size:20px}' +
     '.sk-bang{position:absolute;right:1.6%;top:4%;bottom:7%;width:31%;overflow:auto;background:#16233a;border:1px solid #2a3b5c;border-radius:14px;padding:14px 16px;font-size:.9rem;line-height:1.5;color:#dbe6f5;touch-action:pan-y}' +
     '.sk-bang.duoi{position:static;width:auto;margin:10px 12px 0;overflow:visible}.sk-bang h3{margin:0 0 6px;font-size:1rem;color:#fff}.sk-bang p{margin:.35em 0}.sk-bang .to{font:700 1.9rem/1.2 "Be Vietnam Pro",sans-serif;color:#fde68a;margin:.1em 0}' +
-    '.sk-duoi{margin:8px 14px 0;font-size:.75rem;color:#9fb2cf}@media(max-width:560px){.view .verdict{font-size:.78rem;padding:5px 11px;top:6px}}.sk-bang table{width:100%;border-collapse:collapse;margin:.4em 0}.sk-bang td,.sk-bang th{padding:3px 5px;text-align:center;border-bottom:1px solid #2a3b5c;font-weight:500}.sk-bang th{color:#9fb2cf;font-size:.8rem}.sk-bang td:first-child,.sk-bang th:first-child{text-align:left}.sk-bang s{opacity:.45}.sk-bang .nh{color:#9fb2cf;font-size:.84rem}.sk-bang .ok{color:#6ee7a8}.sk-bang .xau{color:#fca5a5}';
+    '.sk-duoi{margin:8px 14px 0;font-size:.75rem;color:#9fb2cf}@media(max-width:560px){.view .verdict{font-size:.78rem;padding:5px 11px;top:6px}}.sk-bang table{width:100%;border-collapse:collapse;margin:.4em 0}.sk-bang td,.sk-bang th{padding:3px 5px;text-align:center;border-bottom:1px solid #2a3b5c;font-weight:500}.sk-bang th{color:#9fb2cf;font-size:.8rem}.sk-bang td:first-child,.sk-bang th:first-child{text-align:left}.sk-bang s{opacity:.45}.sk-bang .nh{color:#9fb2cf;font-size:.84rem}.sk-bang .ok{color:#6ee7a8}.sk-bang .xau{color:#fca5a5}' +
+    (o.chuaCho ? '.view .verdict{left:82.9%;top:auto;bottom:10%}.view .verdict.hep{left:50%;bottom:auto;top:3px;width:max-content;max-width:94%}' : '');
   document.head.appendChild(st);
   K.svg = K.el('svg', { viewBox: '0 0 1600 900', role: 'img', 'aria-label': o.label }, view);
-  K.el('rect', { width: 1600, height: 900, fill: '#0f1a2c' }, K.svg);
+  K.el('rect', { y: -90, width: 1600, height: 990, fill: '#0f1a2c' }, K.svg);
   K.board = document.createElement('div'); K.board.className = 'sk-bang'; view.appendChild(K.board);
   var vd = document.createElement('div'), vt; vd.className = 'verdict'; view.appendChild(vd);
-  K.verdict = function (t, c) { vd.textContent = t; vd.className = 'verdict on ' + (c || ''); clearTimeout(vt); vt = setTimeout(function () { vd.className = 'verdict'; }, 4200); };
+  K.verdict = function (t, c) { vd.textContent = t; vd.className = 'verdict on ' + (K.narrow ? 'hep ' : '') + (c || ''); clearTimeout(vt); vt = setTimeout(function () { vd.className = 'verdict'; }, 4200); };
   K.quiet = function () { clearTimeout(vt); vd.className = 'verdict'; };
   var hint = document.createElement('div'); hint.className = 'hint'; hint.textContent = o.hint; view.appendChild(hint);
   K.say = function (h) { out.innerHTML = h; };
@@ -55,7 +57,7 @@ window.SanKhau = function (o) {
   K.cueButtons = function () { K.cue(function (c) { var L = tools.querySelectorAll('button'); for (var i = 0; i < L.length; i++) for (var j = 0; j < L[i].attributes.length; j++) { var a = L[i].attributes[j]; if (a.name.indexOf('data-') === 0 && a.value === c) { if (/^data-(layer|gel|bu)$/.test(a.name) && L[i].getAttribute('aria-pressed') === 'true') return; L[i].click(); return; } } }); };
   function layout() {
     K.narrow = view.clientWidth < 820; K.svg.classList.toggle('hep', K.narrow); K.board.classList.toggle('duoi', K.narrow);
-    K.svg.setAttribute('viewBox', K.narrow ? '0 0 1060 900' : '0 0 1600 900'); view.style.aspectRatio = K.narrow ? '1060/900' : '';
+    K.svg.setAttribute('viewBox', !K.narrow ? '0 0 1600 900' : o.chuaCho ? '0 -90 1060 990' : '0 0 1060 900'); view.style.aspectRatio = !K.narrow ? '' : o.chuaCho ? '1060/990' : '1060/900';
     hint.classList.toggle('sk-duoi', K.narrow); if (K.narrow) { view.parentNode.insertBefore(K.board, view.nextSibling); view.parentNode.insertBefore(hint, K.board); } else { view.insertBefore(K.board, vd); view.appendChild(hint); }
   }
   window.addEventListener('resize', layout); layout();

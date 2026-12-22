@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/tap-ta.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tập tạ cho người mới: năm động tác, tám tuần | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Tập tạ cho người mới vào phòng gym: squat, deadlift, đẩy ngực, chèo tạ, đẩy vai. Xem cánh tay đòn tới hông và gối, ba lỗi hay gặp, lịch tập tám tuần, khi nào tăng tạ, tập nặng có nguy hiểm không.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Tập tạ: năm động tác, tám tuần">
+<meta property="og:description" content="Xem người nâng tạ nhìn ngang, đổi mức tạ, để tạ trôi ra trước mười xăng-ti-mét và xem lưng trả giá.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/tap-ta-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/tap-ta-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tập tạ: năm động tác, tám tuần">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/tap-ta-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/tap-ta-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#phong-tap">← Phòng tập</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể hình · Tập luyện · Cho người mới</span>
+    <h1>Tập tạ: <em>năm động tác</em>, tám tuần</h1>
+    <p class="dek">Phòng tập có cả trăm máy, người mới chỉ cần năm động tác. Bài này cho bạn nhìn chúng như một kỹ sư: thanh tạ đi đường nào, cách khớp bao xa, và vì sao mười xăng-ti-mét có thể bằng hai mươi tư ký.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="tap-ta-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Người nâng tạ, nhìn ngang</h2><p>Vạch đỏ: khoảng cách tới hông hoặc vai · vạch xanh: tới gối · số do tạ tạo ra</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Động tác</span><button type="button" data-bai="squat" aria-pressed="true">▶ Squat</button><button type="button" data-bai="dead" aria-pressed="false">▶ Deadlift</button><button type="button" data-bai="bench" aria-pressed="false">▶ Đẩy ngực</button><button type="button" data-bai="row" aria-pressed="false">▶ Chèo tạ</button><button type="button" data-bai="ohp" aria-pressed="false">▶ Đẩy vai</button></div><div class="row"><span class="lab">Kỹ thuật</span><button type="button" data-loi="dung" aria-pressed="true">Đúng</button><button type="button" data-loi="lech" aria-pressed="false" class="hot">Tạ trôi ra trước</button><button type="button" data-loi="cong" aria-pressed="false" class="hot">Lưng cong</button></div><div class="row"><span class="lab">Mức tạ</span><button type="button" data-ta="ta20" aria-pressed="false">20 kg</button><button type="button" data-ta="ta60" aria-pressed="true">60 kg</button><button type="button" data-ta="ta100" aria-pressed="false">100 kg</button></div><div class="row"><span class="lab">Lịch tập</span><button type="button" data-act="tamtuan" aria-pressed="false">▶ Tám tuần đầu</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Năm động tác gốc: squat, deadlift, đẩy ngực, chèo tạ, đẩy vai. Ba buổi một tuần, 3 hiệp 8 – 10 lần, giữ tạ trên giữa bàn chân, thêm 2,5 kg khi còn chừa được hai, ba cái. Bật JavaScript để xem minh họa.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: hai mươi lăm năm, cùng một thanh tạ</h2><p>Năm 2001, ở Yangon, một chàng trai An Giang 25 tuổi, cao khoảng 1,58 m, vô địch thể hình thế giới. Ngày 6/12/2026, ở Vientiane, vẫn anh ấy, <b>50 tuổi</b>, vô địch lần thứ tám.</p><p>Phạm Văn Mách không có bí quyết trong cái máy đời mới. Thứ anh dùng suốt hai mươi lăm năm, phòng tập nào cũng có: thanh đòn, bánh tạ, và cách nâng không làm mình hỏng. </p></section><section><h2>Vẻ đẹp: một đường thẳng đứng</h2><p>Nhìn người mới nâng tạ, bạn thấy thanh đòn vẽ hình chữ S. Nhìn người giỏi, nó đi <b>thẳng lên, thẳng xuống</b>, như treo trên một sợi dây vô hình. Cả người gập ra gập vào chỉ để giữ cho đường ấy thẳng. </p></section><section><h2>Năm động tác gốc</h2><p>Phòng tập có cả trăm máy. Người mới chỉ cần năm động tác:</p><ul><li><b>Squat</b>: ngồi xuống, đứng lên. </li><li><b>Deadlift</b>: nhấc tạ từ sàn. </li><li><b>Đẩy ngực</b>: nằm, đẩy tạ lên. </li><li><b>Chèo tạ</b>: gập người, kéo tạ về bụng. </li><li><b>Đẩy vai</b>: đứng, đẩy tạ qua đầu. </li></ul></section><section><h2>Tám tuần đầu tiên</h2><p>Ba buổi một tuần, cách ngày. Mỗi buổi ba động tác, mỗi động tác <b>3 hiệp, 8 tới 10 lần</b>, nghỉ hai phút giữa các hiệp. Khoảng 45 phút.</p><ul><li><b>Buổi A:</b> squat, đẩy ngực, chèo tạ.</li><li><b>Buổi B:</b> deadlift, đẩy vai, squat nhẹ.</li></ul><p>Cứ A, B, A rồi B, A, B. </p></section><section><h2>Phép lịch sự trong phòng tập</h2><ul><li>Dùng xong cất tạ về giá.</li><li>Trải khăn lên ghế, lau mồ hôi.</li><li>Người ta đang giữa hiệp thì đợi, đừng hỏi.</li><li>Muốn dùng chung máy, hỏi: “Cho em tập xen được không?”</li></ul></section><section><h2>Ba lỗi làm người ta bỏ tập</h2><ol><li><b>Tạ trôi ra trước.</b> </li><li><b>Lưng cong tròn</b> khi nhấc từ sàn. </li><li><b>Tăng cân quá nhanh.</b> Tuần này được thì tuần sau thêm một chút thôi.</li></ol><p>Sửa lỗi dễ nhất: giảm tạ. Không ai trong phòng tập nhớ hôm qua bạn nâng bao nhiêu.</p></section><section><h2>Bí mật là cái đòn bẩy</h2><p>Cầm một chai nước sát người: nhẹ. Duỗi thẳng tay ra trước: nặng. Chai nước không đổi, chỉ <b>khoảng cách</b> đổi.</p><p>Tạ cũng vậy. Để nó trôi ra xa người mười xăng-ti-mét, lưng bạn phải trả thêm rất nhiều.  </p></section><section><h2>Tập nặng có nguy hiểm không?</h2><p>Ít hơn người ta tưởng. Thể hình là môn tạ có tỉ lệ chấn thương <b>thấp nhất</b>: khoảng một ca trong mỗi 1.000 giờ tập, hoặc ít hơn.</p><p>Ba điều bắt buộc: đẩy ngực với thanh đòn thì có người đỡ hoặc thanh chặn an toàn; khóa bánh tạ; đau nhói thì dừng. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Lần</b> (rep): một lượt nâng lên hạ xuống.</li><li><b>Hiệp</b> (set): một chuỗi lần liền nhau.</li><li><b>Thanh đòn</b>: thanh sắt dài, loại chuẩn nặng 20 kg.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Phòng tập giờ có ở khắp nơi, nhưng nâng tạ thành văn hóa rõ nhất ở <b>Mỹ, Anh, Úc và Bắc Âu</b>. Ở Việt Nam, thành phố nào cũng có phòng từ bình dân tới cao cấp, và rất nhiều nhà vô địch xuất thân từ phòng tập nhỏ ở tỉnh.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Arnold Sports Festival (thể hình, strongman, nhiều môn tạ)</td><td>4–7/3/2027</td><td>Columbus, Ohio, Mỹ</td><td>trang arnoldsports.com; tìm tên giải trên YouTube</td></tr><tr><td>Mr. Olympia</td><td>7–10/10/2027</td><td>Las Vegas, Mỹ</td><td>kênh chính thức của Mr. Olympia; truyền trực tiếp thường phải trả phí</td></tr><tr><td>Vô địch thể hình châu Á (WBPF)</td><td>2027, chưa công bố ngày</td><td>Việt Nam, dự kiến Quảng Ninh</td><td>xem tại chỗ</td></tr><tr><td>Cử tạ, thể hình quốc gia</td><td>hằng năm</td><td>Việt Nam, nơi tổ chức đổi theo năm</td><td>xem tại chỗ; Liên đoàn Cử tạ – Thể hình Việt Nam</td></tr></table></section><section><h2>Lời kết: nâng lại được vào tuần sau</h2><p>Từ Yangon tới Vientiane là hai mươi lăm năm, tức cả nghìn buổi tập không có khán giả. Bạn chỉ cần buổi đầu tiên. Xem lại một lần squat cho thẳng rồi đi thôi. </p></section><div class="warn"><p><b>Lưu ý sức khỏe</b></p><ul><li>Bệnh tim, huyết áp cao chưa ổn định, thoát vị, loãng xương nặng, đang mang thai, mới phẫu thuật: hỏi bác sĩ trước khi tập tạ.</li><li>Đau ngực, khó thở, choáng khi tập: dừng ngay, gọi 115.</li><li>Sau buổi quá nặng mà cơ sưng đau dữ dội, nước tiểu sẫm như nước trà: đi cấp cứu, có thể là tiêu cơ vân.</li><li>Không bao giờ đẩy ngực nặng một mình khi không có thanh chặn.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="tap-ta-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="the-hinh-cho-nguoi-moi.html"><b>Thể hình: điểm càng thấp càng thắng</b><span>Thể thao · thể hình · cho người mới</span></a><a href="co-lon-len-the-nao.html"><b>Cơ lớn lên thế nào: mấy cái cuối cùng</b><span>Thể hình · khoa học tập luyện</span></a><a href="an-de-len-co.html"><b>Ăn để lên cơ: chậm mà được nhiều hơn</b><span>Thể hình · dinh dưỡng</span></a><a href="the-hinh-sach-va-duong-tat.html"><b>Thể hình sạch và cái giá của đường tắt</b><span>Thể hình · an toàn</span></a><a href="chay-cac-cu-ly-cho-nguoi-moi.html"><b>Chạy các cự ly: năm phần nghìn giây</b><span>Thể thao · điền kinh · cho người mới</span></a><a href="marathon-cac-cu-ly-cho-nguoi-moi.html"><b>Marathon các cự ly: bức tường ở km 30</b><span>Thể thao · đường dài · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a></div>
+    <div class="src">
+      <p>Nguồn: <a href="https://vnexpress.net/pham-van-mach-vo-dich-the-gioi-o-tuoi-50-5152972.html" rel="noopener">VnExpress</a> và <a href="https://vtv.vn/the-thao/o-tuoi-50-pham-van-mach-co-lan-thu-8-vo-dich-the-gioi-100261207150019361.htm" rel="noopener">VTV: Phạm Văn Mách, 6/12/2026</a> · Nghiên cứu tra qua PubMed: <a href="https://doi.org/10.1007/s40279-016-0575-0" rel="noopener">Keogh và Winwood, 2017: chấn thương</a> · <a href="https://doi.org/10.1136/bjsports-2021-105061" rel="noopener">Momma và cộng sự, 2022: tập sức mạnh và tử vong</a> · <a href="https://doi.org/10.1080/02640414.2018.1555906" rel="noopener">Schoenfeld và cộng sự, 2019: số buổi mỗi tuần</a> · <a href="https://fitnessvolt.com/2027-mr-olympia-announces-official-date-and-location/" rel="noopener">Mr. Olympia 2027</a> · <a href="https://arnoldsports.com/" rel="noopener">Arnold Sports Festival 2027</a> · <a href="https://thethao.sggp.org.vn/viet-nam-dang-cai-giai-the-hinh-chau-a-2027-post878231.html" rel="noopener">SGGP: giải châu Á 2027</a>. Lịch tám tuần là gợi ý của người viết theo nguyên tắc tăng dần, không phải giáo án của một nghiên cứu. Lịch giải xem lại trước ngày thi đấu.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/tap-ta.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-tap-ta.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

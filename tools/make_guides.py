@@ -47,6 +47,17 @@ def doc_tiep(slug):
     i = [m[0] for m in MOI_340].index(slug)
     return (MOI_340[i+1:] + MOI_340[:i])[:6] + SPORT_MORE[i % 6:i % 6 + 3]
 
+# Loạt thể hình bản 3.5.0 (22/12/2026), khu "Phòng tập". doc_tiep_gym(slug): bốn bài còn lại trong loạt + ba bài thể thao khác.
+GYM_350 = [
+  ('the-hinh-cho-nguoi-moi', 'Thể hình: điểm càng thấp càng thắng', 'Thể thao · thể hình · cho người mới'),
+  ('tap-ta-cho-nguoi-moi', 'Tập tạ: năm động tác, tám tuần', 'Thể hình · tập luyện · cho người mới'),
+  ('co-lon-len-the-nao', 'Cơ lớn lên thế nào: mấy cái cuối cùng', 'Thể hình · khoa học tập luyện'),
+  ('an-de-len-co', 'Ăn để lên cơ: chậm mà được nhiều hơn', 'Thể hình · dinh dưỡng'),
+  ('the-hinh-sach-va-duong-tat', 'Thể hình sạch và cái giá của đường tắt', 'Thể hình · an toàn'),
+]
+def doc_tiep_gym(slug):
+    return [m for m in GYM_350 if m[0] != slug] + [MOI_340[7], MOI_340[8], SPORT_MORE[0]]
+
 ART_MORE = [('nhac-co-dien-cho-nguoi-moi', 'Nhạc cổ điển: nghệ thuật của thời gian', 'Nghệ thuật · âm nhạc'),
             ('hoi-hoa-cho-nguoi-moi', 'Hội họa: học cách nhìn ánh sáng', 'Nghệ thuật · hội họa'),
             ('sang-tac-bai-hat-cho-nguoi-moi', 'Sáng tác bài hát: tám chữ đầu tiên', 'Nghệ thuật · âm nhạc'),
@@ -68,6 +79,74 @@ DRIVE_MORE = [('no-khi-gas-va-no-binh-gas', 'Nổ khí gas hay nổ bình gas?',
               ('vong-xoan-ulam-so-nguyen-to', 'Vòng xoắn Ulam: khi con mắt gặp số nguyên tố', 'Khoa học · toán học')]
 
 PAGES = [
+ dict(slug='the-hinh-cho-nguoi-moi', date='22/12/2026', data='the-hinh', stage='stage-the-hinh.js', pre='stage-chung.js', three=False, back='#phong-tap', backtxt='← Phòng tập',
+  title='Thể hình cho người mới: điểm càng thấp càng thắng | HLV Sức Khỏe',
+  desc='Thể hình (bodybuilding) cho người chưa biết gì: bảy thế bắt buộc, giám khảo nhìn gì, cách tính điểm theo thứ hạng, các nội dung thi. Vì sao Samson Dauda thắng đêm chung kết Mr. Olympia 2026 mà vẫn về nhì. Thể hình Việt Nam và giải nào để xem.',
+  ogt='Thể hình: điểm càng thấp càng thắng', ogd='Tự xem bảy thế bắt buộc, đổi ba kiểu thân hình, và cộng lại bảng điểm Mr. Olympia 2026.',
+  kicker='Thể thao · Thể hình · Cho người mới', h1='Thể hình: điểm <em>càng thấp</em> càng thắng',
+  dek='Trên sân khấu không ai nâng tạ. Người ta đứng, gồng, và được xếp hạng. Bài này cho bạn xem bảy thế bắt buộc, học cách nhìn như giám khảo, rồi tự cộng bảng điểm của một đêm mà người thắng chung kết lại về nhì.',
+  read='Đọc và thử 6–12 phút', stitle='Sân khấu và bàn giám khảo', ssub='Hình nhân tượng trưng làm bảy thế · bảng điểm Olympia 2026 là số thật',
+  tools=row('Bảy thế', b('data-pose','haitay','1 Gập tay trước',True)+b('data-pose','xotruoc','2 Xòe xô trước')+b('data-pose','nguc','3 Ngực ngang')+b('data-pose','lung2','4 Gập tay sau')+b('data-pose','xosau','5 Xòe xô sau')+b('data-pose','taysau','6 Tay sau')+b('data-pose','bung','7 Bụng và đùi'))
+       +row('Thân hình', b('data-dang','candoi','Cân đối',True)+b('data-dang','chanque','Bỏ quên chân',cls='hot')+b('data-dang','bungto','Bụng phình',cls='hot'))
+       +row('Chấm điểm', b('data-diem','walker','▶ Olympia 2026',cls='hot')+b('data-diem','doiluat','▶ Đổi luật')+b('data-diem','bophieu','Bỏ phiếu lệch')+b('data-diem','thienvi','Một người thiên vị')),
+  noscript='Thể hình chấm bằng thứ hạng: mỗi giám khảo xếp từ 1 trở đi, cộng lại, ai ít điểm nhất thắng. Nam thi bảy thế bắt buộc; giám khảo nhìn khối lượng cơ, cân đối và độ nét. Bật JavaScript để xem minh họa.',
+  src='Nguồn: <a href="https://fitnessvolt.com/2026-mr-olympia-scorecard-explained/" rel="noopener">Fitness Volt: bảng điểm Mr. Olympia 2026</a> · <a href="https://ifbb.com/wp-content/uploads/2025/07/Mens-Bodybuilding-Rules-2026-1.pdf" rel="noopener">IFBB: luật thể hình nam 2026</a> · <a href="https://barbend.com/news/first-bodybuilding-show-eugen-sandow/" rel="noopener">BarBend: cuộc thi của Sandow, 1901</a> · <a href="https://en.wikipedia.org/wiki/Mr._Olympia" rel="noopener">Wikipedia: Mr. Olympia</a> · <a href="https://doi.org/10.2478/hukin-2021-0082" rel="noopener">Chappell và cộng sự, 2021</a> (PubMed) · <a href="https://vnexpress.net/pham-van-mach-vo-dich-the-gioi-o-tuoi-50-5152972.html" rel="noopener">VnExpress</a> và <a href="https://vtv.vn/the-thao/o-tuoi-50-pham-van-mach-co-lan-thu-8-vo-dich-the-gioi-100261207150019361.htm" rel="noopener">VTV: Phạm Văn Mách, 6/12/2026</a> · <a href="https://baodongnai.com.vn/the-thao/202411/viet-nam-lan-dau-tien-nhat-toan-doan-giai-vo-dich-the-hinh-va-fitness-the-gioi-c086dde/" rel="noopener">Báo Đồng Nai: nhất toàn đoàn 2024</a> · <a href="https://fitnessvolt.com/2027-mr-olympia-announces-official-date-and-location/" rel="noopener">Mr. Olympia 2027</a> · <a href="https://arnoldsports.com/" rel="noopener">Arnold Sports Festival 2027</a> · <a href="https://thethao.sggp.org.vn/viet-nam-dang-cai-giai-the-hinh-chau-a-2027-post878231.html" rel="noopener">SGGP: giải châu Á 2027</a> · <a href="https://www.bbs.bt/244416/" rel="noopener">BBS: giải thế giới 2027 ở Bhutan</a>. Lịch giải xem lại trước ngày thi đấu.',
+  more=doc_tiep_gym('the-hinh-cho-nguoi-moi')),
+ dict(slug='tap-ta-cho-nguoi-moi', date='22/12/2026', data='tap-ta', stage='stage-tap-ta.js', pre='stage-chung.js', three=False, back='#phong-tap', backtxt='← Phòng tập',
+  title='Tập tạ cho người mới: năm động tác, tám tuần | HLV Sức Khỏe',
+  desc='Tập tạ cho người mới vào phòng gym: squat, deadlift, đẩy ngực, chèo tạ, đẩy vai. Xem cánh tay đòn tới hông và gối, ba lỗi hay gặp, lịch tập tám tuần, khi nào tăng tạ, tập nặng có nguy hiểm không.',
+  ogt='Tập tạ: năm động tác, tám tuần', ogd='Xem người nâng tạ nhìn ngang, đổi mức tạ, để tạ trôi ra trước mười xăng-ti-mét và xem lưng trả giá.',
+  kicker='Thể hình · Tập luyện · Cho người mới', h1='Tập tạ: <em>năm động tác</em>, tám tuần',
+  dek='Phòng tập có cả trăm máy, người mới chỉ cần năm động tác. Bài này cho bạn nhìn chúng như một kỹ sư: thanh tạ đi đường nào, cách khớp bao xa, và vì sao mười xăng-ti-mét có thể bằng hai mươi tư ký.',
+  read='Đọc và thử 6–12 phút', stitle='Người nâng tạ, nhìn ngang', ssub='Vạch đỏ: khoảng cách tới hông hoặc vai · vạch xanh: tới gối · số do tạ tạo ra',
+  tools=row('Động tác', b('data-bai','squat','▶ Squat',True)+b('data-bai','dead','▶ Deadlift')+b('data-bai','bench','▶ Đẩy ngực')+b('data-bai','row','▶ Chèo tạ')+b('data-bai','ohp','▶ Đẩy vai'))
+       +row('Kỹ thuật', b('data-loi','dung','Đúng',True)+b('data-loi','lech','Tạ trôi ra trước',cls='hot')+b('data-loi','cong','Lưng cong',cls='hot'))
+       +row('Mức tạ', b('data-ta','ta20','20 kg')+b('data-ta','ta60','60 kg',True)+b('data-ta','ta100','100 kg'))
+       +row('Lịch tập', b('data-act','tamtuan','▶ Tám tuần đầu')),
+  noscript='Năm động tác gốc: squat, deadlift, đẩy ngực, chèo tạ, đẩy vai. Ba buổi một tuần, 3 hiệp 8 – 10 lần, giữ tạ trên giữa bàn chân, thêm 2,5 kg khi còn chừa được hai, ba cái. Bật JavaScript để xem minh họa.',
+  src='Nguồn: <a href="https://vnexpress.net/pham-van-mach-vo-dich-the-gioi-o-tuoi-50-5152972.html" rel="noopener">VnExpress</a> và <a href="https://vtv.vn/the-thao/o-tuoi-50-pham-van-mach-co-lan-thu-8-vo-dich-the-gioi-100261207150019361.htm" rel="noopener">VTV: Phạm Văn Mách, 6/12/2026</a> · Nghiên cứu tra qua PubMed: <a href="https://doi.org/10.1007/s40279-016-0575-0" rel="noopener">Keogh và Winwood, 2017: chấn thương</a> · <a href="https://doi.org/10.1136/bjsports-2021-105061" rel="noopener">Momma và cộng sự, 2022: tập sức mạnh và tử vong</a> · <a href="https://doi.org/10.1080/02640414.2018.1555906" rel="noopener">Schoenfeld và cộng sự, 2019: số buổi mỗi tuần</a> · <a href="https://fitnessvolt.com/2027-mr-olympia-announces-official-date-and-location/" rel="noopener">Mr. Olympia 2027</a> · <a href="https://arnoldsports.com/" rel="noopener">Arnold Sports Festival 2027</a> · <a href="https://thethao.sggp.org.vn/viet-nam-dang-cai-giai-the-hinh-chau-a-2027-post878231.html" rel="noopener">SGGP: giải châu Á 2027</a>. Lịch tám tuần là gợi ý của người viết theo nguyên tắc tăng dần, không phải giáo án của một nghiên cứu. Lịch giải xem lại trước ngày thi đấu.',
+  more=doc_tiep_gym('tap-ta-cho-nguoi-moi')),
+ dict(slug='co-lon-len-the-nao', date='22/12/2026', data='co-lon-len', stage='stage-co-lon-len.js', pre='stage-chung.js', three=False, back='#phong-tap', backtxt='← Phòng tập',
+  title='Cơ lớn lên thế nào: mấy cái cuối cùng | HLV Sức Khỏe',
+  desc='Cơ bắp lớn lên thế nào: tập nặng hay nhẹ, dừng trước kiệt sức mấy cái, bao nhiêu hiệp mỗi tuần, nghỉ bao lâu. Từ công thức 3 × 10 của bác sĩ DeLorme tới tổng hợp 67 nghiên cứu, giải thích dễ hiểu có minh họa.',
+  ogt='Cơ lớn lên thế nào: mấy cái cuối cùng', ogd='Đổi mức tạ, dừng sớm hay tới kiệt sức, xem sợi cơ nào thức dậy, rồi kéo số hiệp mỗi tuần.',
+  kicker='Thể hình · Khoa học tập luyện', h1='Cơ lớn lên thế nào: <em>mấy cái cuối cùng</em>',
+  dek='Công thức “3 hiệp 10 lần” ra đời trong bệnh viện quân y, không phải trong phòng tập. Tám mươi năm sau, khoa học giữ lại điều gì của nó? Bài này cho bạn chạy thử một hiệp, dừng sớm, dừng muộn, và xem sợi cơ nào chịu thức dậy.',
+  read='Đọc và thử 6–12 phút', stitle='Một hiệp tập, từng lần một', ssub='Trên: tốc độ thanh tạ · Dưới: sợi cơ được gọi · mô hình đơn giản, không phải số đo',
+  tools=row('Mức tạ', b('data-ta','t30','Nhẹ 30%')+b('data-ta','t60','Vừa 60%')+b('data-ta','t80','Nặng 80%',True))
+       +row('Dừng khi', b('data-dung','d0','Kiệt sức',cls='hot')+b('data-dung','d2','Chừa 2 cái',True)+b('data-dung','d6','Chừa 6 cái',cls='hot'))
+       +row('Hiệp mỗi tuần', b('data-set','s4','4 hiệp')+b('data-set','s10','10 hiệp')+b('data-set','s20','20 hiệp'))
+       +row('Lịch sử', b('data-act','delorme','▶ 3 × 10 của DeLorme')),
+  noscript='Cơ lớn lên khi các sợi cơ bị kéo căng gần hết sức, lặp lại nhiều tuần, kèm ăn đủ và ngủ đủ. Tạ nặng hay nhẹ đều được nếu tập gần kiệt sức; nhắm khoảng 10 hiệp mỗi nhóm cơ mỗi tuần, chừa một, hai cái. Bật JavaScript để xem minh họa.',
+  src='Nguồn (tra qua PubMed): <a href="https://doi.org/10.1519/JSC.0b013e31825adcb4" rel="noopener">Todd và cộng sự, 2012: DeLorme</a> · <a href="https://doi.org/10.1519/JSC.0000000000002200" rel="noopener">Schoenfeld và cộng sự, 2017: tạ nặng, tạ nhẹ</a> · <a href="https://doi.org/10.1080/02640414.2016.1210197" rel="noopener">Schoenfeld và cộng sự, 2017: số hiệp</a> · <a href="https://doi.org/10.1007/s40279-025-02344-w" rel="noopener">Pelland và cộng sự, 2025: 67 nghiên cứu</a> · <a href="https://doi.org/10.1007/s40279-022-01784-y" rel="noopener">Refalo và cộng sự, 2023</a> · <a href="https://doi.org/10.1007/s40279-024-02069-2" rel="noopener">Robinson và cộng sự, 2024</a> · <a href="https://doi.org/10.3389/fspor.2024.1429789" rel="noopener">Singer và cộng sự, 2024: nghỉ giữa hiệp</a> · <a href="https://doi.org/10.1080/07420528.2019.1567524" rel="noopener">Grgic và cộng sự, 2019: giờ tập</a> · <a href="https://npcnewsonline.com/2027-npc-world-natural-championships/1071396/" rel="noopener">NPC World Natural 2027</a> · <a href="https://arnoldsports.com/" rel="noopener">Arnold Sports Festival 2027</a> · <a href="https://thethao.sggp.org.vn/viet-nam-dang-cai-giai-the-hinh-chau-a-2027-post878231.html" rel="noopener">SGGP: giải châu Á 2027</a>. Số lần, phần trăm sợi cơ và đường cong trong minh họa là mô hình của người viết. Lịch giải xem lại trước ngày thi đấu.',
+  more=doc_tiep_gym('co-lon-len-the-nao')),
+ dict(slug='an-de-len-co', date='22/12/2026', data='an-len-co', stage='stage-an-len-co.js', pre='stage-chung.js', three=False, back='#phong-tap', backtxt='← Phòng tập',
+  title='Ăn để lên cơ: chậm mà được nhiều hơn | HLV Sức Khỏe',
+  desc='Ăn gì để tăng cơ, giảm mỡ: bao nhiêu gam đạm mỗi ngày, ăn dư bao nhiêu khi xây cơ, giảm cân nhanh hay chậm để giữ cơ, thực đơn món Việt đủ đạm, thực phẩm bổ sung nào đáng tiền. Có tính theo cân nặng.',
+  ogt='Ăn để lên cơ: chậm mà được nhiều hơn', ogd='Chọn cân nặng, chọn mùa xây hay mùa gọt, xem 12 tuần cơ và mỡ thay đổi, và dựng một ngày ăn món Việt đủ đạm.',
+  kicker='Thể hình · Dinh dưỡng', h1='Ăn để lên cơ: <em>chậm</em> mà được nhiều hơn',
+  dek='Hai nhóm vận động viên cùng giảm bằng ấy cân. Một nhóm đi chậm, và lên thêm cơ. Bài này cho bạn chọn cân nặng của mình, thử đi nhanh, đi chậm, rồi dựng một ngày ăn đủ đạm bằng món trong bếp nhà.',
+  read='Đọc và thử 6–12 phút', stitle='Mười hai tuần và một mâm cơm', ssub='Xanh: khối nạc · vàng: mỡ · ước lượng cho người mới tập, khỏe mạnh',
+  tools=row('Cân nặng', b('data-can','c50','50 kg')+b('data-can','c60','60 kg',True)+b('data-can','c70','70 kg')+b('data-can','c80','80 kg'))
+       +row('Mục tiêu', b('data-muc','tang','▶ Xây cơ',True)+b('data-muc','giu','▶ Giữ cân')+b('data-muc','giam','▶ Giảm mỡ'))
+       +row('Tốc độ', b('data-nhip','cham','Chậm',True)+b('data-nhip','nhanh','Nhanh',cls='hot'))
+       +row('Xem thêm', b('data-act','com','Một ngày ăn món Việt')+b('data-act','nauy','▶ Thí nghiệm Oslo',cls='hot')),
+  noscript='Đạm khoảng 1,6 g cho mỗi kg cân nặng mỗi ngày. Xây cơ: ăn dư 5 – 10%. Giảm mỡ: khoảng 0,5 – 0,7% cân nặng mỗi tuần, vẫn tập tạ. Bật JavaScript để tính theo cân nặng.',
+  src='Nguồn (tra qua PubMed): <a href="https://doi.org/10.1123/ijsnem.21.2.97" rel="noopener">Garthe và cộng sự, 2011: giảm nhanh, giảm chậm</a> · <a href="https://doi.org/10.1136/bjsports-2017-097608" rel="noopener">Morton và cộng sự, 2018: đạm</a> · <a href="https://doi.org/10.1186/s40798-023-00651-y" rel="noopener">Helms và cộng sự, 2023: ăn dư</a> · <a href="https://doi.org/10.1186/1550-2783-11-20" rel="noopener">Helms và cộng sự, 2014: chuẩn bị thi đấu tự nhiên</a> · <a href="https://doi.org/10.1097/MD.0000000000008251" rel="noopener">Lee và cộng sự, 2017: ca bệnh sau ngày thi</a> · <a href="https://thethao.sggp.org.vn/viet-nam-dang-cai-giai-the-hinh-chau-a-2027-post878231.html" rel="noopener">SGGP: giải châu Á 2027</a> · <a href="https://www.bbs.bt/244416/" rel="noopener">BBS: giải thế giới 2027 ở Bhutan</a> · <a href="https://fitnessvolt.com/2027-mr-olympia-announces-official-date-and-location/" rel="noopener">Mr. Olympia 2027</a>. Lượng đạm trong món ăn là số làm tròn; đường 12 tuần là ước lượng của người viết. Lịch giải xem lại trước ngày thi đấu.',
+  more=doc_tiep_gym('an-de-len-co')),
+ dict(slug='the-hinh-sach-va-duong-tat', date='22/12/2026', data='duong-tat', stage='stage-duong-tat.js', pre='stage-chung.js', three=False, back='#phong-tap', backtxt='← Phòng tập',
+  title='Thể hình sạch và cái giá của đường tắt | HLV Sức Khỏe',
+  desc='Steroid tăng cơ có tác dụng thật không, và cái giá là gì: tim, khả năng làm bố, nguy cơ đột tử. Siết nước trước giờ thi nguy hiểm thế nào. Số liệu từ NEJM, JAMA, Circulation, kể dễ hiểu cho người trẻ và cha mẹ.',
+  ogt='Thể hình sạch và cái giá của đường tắt', ogd='Xem năm nghiên cứu bằng hình: cơ đùi sau 10 tuần, trái tim sau nhiều năm, và mỗi chấm là một người.',
+  kicker='Thể hình · An toàn', h1='Thể hình sạch và <em>cái giá</em> của đường tắt',
+  dek='Nói “thuốc tăng cơ vô ích” là nói dối, và người trẻ biết ngay. Bài này nói thật cả hai phần: thuốc cho được gì trong mười tuần, và lấy đi gì trong mười năm. Không dọa, không dạy cách dùng, chỉ có số liệu và người thật đằng sau số liệu.',
+  read='Đọc và xem 6–12 phút', stitle='Năm nghiên cứu, vẽ lại thành hình', ssub='Số liệu đã công bố, ghi nguồn trên từng hình · riêng siết nước là mô hình',
+  tools=row('Phần được', b('data-nc','nejm','▶ Cơ sau 10 tuần',True))
+       +row('Phần mất', b('data-nc','tim','▶ Trái tim',cls='hot')+b('data-nc','tinh','▶ Tinh trùng',cls='hot')+b('data-nc','thapnien','1.000 người Đan Mạch',cls='hot')+b('data-nc','chuyen','Chuyên nghiệp, nghiệp dư'))
+       +row('Tuần thi', b('data-nc','nuoc','Siết nước (bấm nhiều lần)',cls='hot')),
+  noscript='Steroid đồng hóa làm cơ to lên thật, nhưng dùng lâu gắn với tim bơm yếu, mảng vữa mạch vành, giảm tinh trùng và tỉ lệ tử vong cao gần gấp ba. Siết nước và thuốc lợi tiểu trước giờ thi có thể gây chết người. Bật JavaScript để xem hình.',
+  src='Nguồn (tra qua PubMed): <a href="https://doi.org/10.1056/NEJM199607043350101" rel="noopener">Bhasin và cộng sự, NEJM 1996</a> · <a href="https://doi.org/10.1161/CIRCULATIONAHA.116.026945" rel="noopener">Baggish và cộng sự, Circulation 2017</a> · <a href="https://doi.org/10.1093/humrep/deaa366" rel="noopener">Smit và cộng sự, Human Reproduction 2021</a> · <a href="https://doi.org/10.1001/jama.2024.3180" rel="noopener">Windfeld-Mathiasen và cộng sự, JAMA 2024</a> · <a href="https://doi.org/10.1093/eurheartj/ehaf285" rel="noopener">Vecchiato và cộng sự, European Heart Journal 2025</a> · <a href="https://doi.org/10.1186/1550-2783-11-20" rel="noopener">Helms và cộng sự, 2014: siết nước</a> · <a href="https://npcnewsonline.com/2027-npc-world-natural-championships/1071396/" rel="noopener">NPC World Natural 2027</a> · <a href="https://www.naturalbodybuilding.com/events-schedule/" rel="noopener">INBA/PNBA</a> · <a href="https://worldnaturalbb.com/international-events/" rel="noopener">WNBF</a>. Bài không thay lời khuyên của bác sĩ.',
+  more=doc_tiep_gym('the-hinh-sach-va-duong-tat')),
  dict(slug='bong-nem-cho-nguoi-moi', date='22/12/2026', data='bong-nem', stage='stage-bong-nem.js', pre='stage-chung.js', three=False, back='#nha-thi-dau', backtxt='← Nhà thi đấu',
   title='Bóng ném cho người mới: bay qua vạch 6 mét | HLV Sức Khỏe',
   desc='Bóng ném cho người chưa biết gì: vòng 6 m, ba bước ba giây, ném 7 m, phạt 2 phút, chơi tiêu cực, phòng ngự 6–0 và 5–1. Xem lại sáu giây cuối trận Đức – Pháp ở Olympic Paris. Bóng ném ở Việt Nam và giải nào để xem.',
