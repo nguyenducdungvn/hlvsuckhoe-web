@@ -58,7 +58,8 @@ for _s, _x in [('bong-ro', TRUNG), ('bong-ban', THAN), ('quyen-anh', TRUNG), ('t
                ('pilates', THAN), ('aerobic', THAN), ('hyrox', THAN), ('calisthenics', THAN),
                ('lan-su-rong', TRUNG), ('ca-kheo', TRUNG), ('danh-quay', TRUNG), ('tha-dieu', TRUNG),
                ('van-dieu-van-buom', TRUNG), ('luot-van-keo', TRUNG), ('cau-ca', TRUNG),
-               ('co-caro', TRUNG), ('the-thao-dien-tu', TRUNG), ('boccia-goalball', TRUNG), ('disc-golf', TRUNG)]:
+               ('co-caro', TRUNG), ('the-thao-dien-tu', TRUNG), ('boccia-goalball', TRUNG), ('disc-golf', TRUNG),
+               ('bong-chuyen-hoi', TRUNG), ('korfball', TRUNG), ('mo-to-nuoc', TRUNG), ('co-vu', TRUNG)]:
     M[_s + '-cho-nguoi-moi'] = VD + _x
 M['co-tuong-cho-nguoi-moi'] = M['co-vua-cho-nguoi-moi'] = None  # đã có trong HTML
 
