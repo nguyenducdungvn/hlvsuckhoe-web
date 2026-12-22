@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/bowling.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bowling cho người mới: cách ném, tính điểm, cái túi, vét ky | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Bowling cho người mới: vì sao đừng ném vào giữa, góc vào 4 – 6 độ, tính strike và spare, hệ 3-6-9. Tự ném trên mô phỏng va chạm mười ky. Từ huy chương vàng SEA Games của Trần Hoàng Khôi, 16 tuổi.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bowling: mười ky dựng lại">
+<meta property="og:description" content="Đừng nhắm chính giữa. Tự ném thử sẽ thấy.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/bowling-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/bowling-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bowling: mười ky dựng lại">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/bowling-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/bowling-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nha-thi-dau">← Nhà thi đấu</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Nhà thi đấu · Cho người mới</span>
+    <h1>Bowling: mười ky <em>dựng lại</em></h1>
+    <p class="dek">Hạ 9 ky mỗi lượt được 90 điểm, vét thêm một ky được 190. Bài này cho bạn ném vào túi, ném vào giữa, dịch từng phân, và gặp cậu bé bị bắt đánh lại từ đầu.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="bowling-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Đường băng 18 mét nhìn từ trên</h2><p>Chiều ngang phóng to 4 lần · Dưới: mười ky va chạm thật và bảng điểm</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Ném</span><button type="button" data-kieu="moc" aria-pressed="false" class="hot">▶ Móc vào túi</button><button type="button" data-kieu="thang" aria-pressed="false">▶ Thẳng vào túi</button><button type="button" data-kieu="giua" aria-pressed="false">▶ Trúng giữa</button></div><div class="row"><span class="lab">Tự ném</span><button type="button" data-act="trai" aria-pressed="false">← Lệch trái</button><button type="button" data-act="phai" aria-pressed="false">Lệch phải →</button><button type="button" data-act="nem" aria-pressed="false" class="hot">▶ Ném</button></div><div class="row"><span class="lab">Bảng điểm</span><button type="button" data-bang="chin" aria-pressed="false">Luôn sót một</button><button type="button" data-bang="spare" aria-pressed="true">Luôn vét được</button><button type="button" data-bang="strike" aria-pressed="false">Toàn strike</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="bangkok" aria-pressed="false" class="hot">▶ Bangkok 2025</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Bowling: mười lượt, mỗi lượt hai quả; strike được 10 cộng hai quả kế tiếp, spare được 10 cộng một quả. Bật JavaScript để ném.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: đang thắng thì bị bắt đánh lại</h2><p>Bangkok, tháng 12/2025. Trần Hoàng Khôi, 16 tuổi, đang dẫn trong trận bán kết SEA Games. Sắp thắng thì ban tổ chức cho dừng: họ đã xếp nhầm đối thủ. Em phải đánh lại từ đầu, với người khác. </p></section><section><h2>Vẻ đẹp: hai giây im lặng</h2><p>Bóng rời tay rồi, bạn không làm gì được nữa. Hai giây nó lăn, bạn đứng nghiêng người theo nó. </p></section><section><h2>Cú ném: cái đung đưa</h2><ol><li>Hai tay ôm bóng trước ngực.</li><li>Đẩy bóng ra trước, để nó <b>tự rơi</b> ra sau như quả lắc.</li><li>Bước tới, chân cuối trượt nhẹ.</li><li>Bóng xuống tới mắt cá thì thả.</li></ol><p>Đừng ném. Đặt bóng xuống như đặt một đứa trẻ.</p></section><section><h2>Bắt đầu: quả bóng vừa tay</h2><ul><li>Trọng lượng: chọn quả cầm một tay đung đưa được mà vai không nhô lên. Phần lớn người mới hợp 8 tới 12 pound (3,6 – 5,4 kg).</li><li>Ngón cái vào hết và rút ra <b>trơn</b>. Kẹt là đau, lỏng quá là phải bóp.</li><li>Thuê giày của sân. Đừng đi giày ngoài đường vào.</li></ul></section><section><h2>Đường băng: 18 mét và lớp dầu vô hình</h2><ul><li>Từ vạch ném tới ky đầu tiên: 18,29 mét.</li><li>Ngang chừng 1 mét, ghép từ 39 thanh gỗ hẹp.</li><li>Mười cái ky xếp thành tam giác, đỉnh quay về phía bạn.</li><li>Trên sàn có mấy mũi tên. Hãy nhìn <b>mũi tên</b>, đừng nhìn ky.</li></ul></section><section><h2>Tính điểm: vì sao 9 cái mà thua xa 10 cái</h2><p>Mười lượt. Mỗi lượt được ném hai quả để hạ mười ky.</p><ul><li>Hạ hết ở quả đầu: <b>strike</b>, ghi chữ X.</li><li>Hạ hết sau hai quả: <b>spare</b>, ghi dấu /.</li><li>Còn sót: đếm bao nhiêu ky thì bấy nhiêu điểm.</li></ul></section><section><h2>Cái túi: đừng ném vào giữa</h2><p>Lạ mà thật: ném trúng chính giữa thường <b>tệ</b>. Bóng xuyên qua giữa, hai bên còn lại hai nhóm ky cách xa nhau. </p><p>Hãy nhắm hơi lệch, vào khe giữa ky đầu và ky bên cạnh. Khe ấy gọi là <b>túi</b>. </p></section><section><h2>Vét ky: phép cộng 3 – 6 – 9</h2><p>Còn một ky lẻ loi thì đừng nhắm nó từ chỗ cũ. <b>Đổi chỗ đứng</b>, giữ nguyên mũi tên để nhìn.</p><p>Ky còn bên trái thì đứng dịch sang phải. Ky còn bên phải thì đứng dịch sang trái. Ném chéo qua đường băng, bạn có nhiều chỗ hơn.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Ky</b> (pin): cái chai gỗ.</li><li><b>Strike</b>: hạ hết ở quả đầu.</li><li><b>Spare</b>: hạ hết sau hai quả.</li><li><b>Máng</b> (gutter): rãnh hai bên, bóng rơi vào là 0.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mỹ là quê của bowling mười ky. Ở châu Á, <b>Hàn Quốc</b>, <b>Malaysia</b>, <b>Singapore</b>, <b>Nhật Bản</b> rất mạnh.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Giải thanh thiếu niên châu Á</td><td>11 – 18/7/2027</td><td>Hồng Kông, Trung Quốc</td><td>trang của Liên đoàn Bowling châu Á (ABF)</td></tr><tr><td>SEA Games 34, môn bowling</td><td>18 – 27/9/2027</td><td>Kuching, Malaysia</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Vô địch thế giới IBF</td><td>5 – 21/11/2027</td><td>Seoul, Hàn Quốc</td><td>kênh trực tuyến của IBF</td></tr></table></section><section><h2>Lời kết: trở lại Bangkok</h2><p>Khôi bước lại vạch. Bảng điểm trắng trơn. Em ném. </p></section><div class="warn"><p><b>Giữ mình trên đường băng</b></p><ul><li>Không bước qua vạch: sàn có dầu, trượt rất nhanh.</li><li>Lấy bóng ở máy trả bằng hai tay, ôm hai bên hông bóng. Đừng để ngón tay kẹt giữa hai quả.</li><li>Lưng đau thì chọn bóng nhẹ, khuỵu gối khi thả, đừng cúi gập từ thắt lưng.</li><li>Chờ làn bên ném xong rồi mới bước lên. Uống rượu bia thì đừng ném, và nhớ đừng lái xe về.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="bowling-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="breaking-cho-nguoi-moi.html"><b>Breaking: đứng hình ở nhịp tám</b><span>Thể thao · phòng tập · cho người mới</span></a><a href="parkour-cho-nguoi-moi.html"><b>Parkour: con đường từ Đà Lạt</b><span>Thể thao · núi và biển · cho người mới</span></a><a href="patin-cho-nguoi-moi.html"><b>Patin: thua một cái bánh xe</b><span>Thể thao · trường đua · cho người mới</span></a><a href="chay-dia-hinh-cho-nguoi-moi.html"><b>Chạy địa hình: dốc thì đi bộ</b><span>Thể thao · núi và biển · cho người mới</span></a><a href="lan-cho-nguoi-moi.html"><b>Lặn: lên khi vẫn còn dư</b><span>Thể thao · núi và biển · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: SEA Games 33: <a href="https://e.vnexpress.net/news/sports/other-sports/thailand-apologizes-to-vietnam-after-sea-games-bowling-replay-controversy-4994580.html" rel="noopener">VnExpress</a> · Giải trẻ châu Á 2026: <a href="https://tdtt.gov.vn/news/id/96304/vietnam-wins-gold-at-the-2026-asian-youth-bowling-championships" rel="noopener">Cục Thể dục thể thao</a> · Đường băng, luật điểm: <a href="https://en.wikipedia.org/wiki/Ten-pin_bowling" rel="noopener">Wikipedia</a> · Góc vào: <a href="https://www.bowlingball.com/BowlVersity/bowling-ball-angle-of-entry" rel="noopener">BowlVersity</a> · Hệ 3-6-9: <a href="https://bowlingball.com/BowlVersity/bowling-3-6-9-spare-system" rel="noopener">BowlVersity</a> · Lịch 2027: <a href="https://abf-online.org/asp/calendar27.asp" rel="noopener">ABF</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/bowling.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-bowling.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

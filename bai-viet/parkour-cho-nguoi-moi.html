@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/parkour.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parkour cho người mới: đáp đất, nhảy chính xác, vượt tường | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Parkour cho người mới: đáp êm, lăn vai, nhảy chính xác, bước an toàn qua tường, ba tháng đầu trên mặt đất. So lực của ba kiểu đáp ngay trên hình. Từ Raymond Belle và ngôi trường ở Đà Lạt.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Parkour: con đường từ Đà Lạt">
+<meta property="og:description" content="Nhảy giỏi là đáp xuống không nghe tiếng.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/parkour-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/parkour-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Parkour: con đường từ Đà Lạt">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/parkour-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/parkour-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nui-bien">← Núi và biển</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Núi và biển · Cho người mới</span>
+    <h1>Parkour: con đường từ <em>Đà Lạt</em></h1>
+    <p class="dek">Môn của những cú nhảy trên mạng có một nhánh rễ ở Việt Nam. Bài này cho bạn so ba kiểu đáp đất, nhảy vào một gờ hẹp, vượt một bức tường, và biết vì sao người giỏi tập ở chỗ thấp.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="parkour-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Một góc công viên nhìn ngang</h2><p>Bục cao 1 m · Dưới: lực trung bình và bàn chân</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Đáp đất</span><button type="button" data-bai="cung" aria-pressed="false">▶ Đáp cứng</button><button type="button" data-bai="gap" aria-pressed="false" class="hot">▶ Gập gối</button><button type="button" data-bai="lan" aria-pressed="false" class="hot">▶ Lăn vai</button></div><div class="row"><span class="lab">Đi qua</span><button type="button" data-bai="nhay" aria-pressed="false">▶ Nhảy chính xác</button><button type="button" data-bai="vuot" aria-pressed="false">▶ Bước an toàn</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Parkour: chạm đất bằng nửa trước bàn chân, gập gối, tập ở chỗ thấp, không tập trên mái nhà. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: gốc rễ ở Đà Lạt</h2><p>Có một cậu bé tên Raymond Belle, sinh ở Việt Nam, mất cha, được đưa vào trường của quân đội Pháp ở Đà Lạt. Ở đó cậu học vượt chướng ngại vật thật nhanh. Cậu gọi cách di chuyển của mình là “le parcours”: con đường đi qua. </p></section><section><h2>Vẻ đẹp: thành phố đổi nghĩa</h2><p>Bức tường thấp ở công viên, bạn đi ngang mỗi ngày. Sau một tháng tập, bạn không thấy bức tường nữa. Bạn thấy một câu hỏi. </p></section><section><h2>Đáp đất: bài đầu tiên và cũng là bài cuối cùng</h2><ul><li>Chạm bằng <b>nửa trước</b> bàn chân.</li><li>Đầu gối gập theo hướng mũi chân, không chụm vào nhau.</li><li>Tay chạm nhẹ đất nếu cần.</li><li>Nghe thấy tiếng “bịch” là chưa đạt.</li></ul><p>  </p></section><section><h2>Bắt đầu: ba tháng trên mặt đất</h2><ul><li>Giày chạy đế mềm, bám tốt. Không cần giày riêng.</li><li>Chỗ tập: công viên, bồn cây thấp, vạch sân.</li><li>Tháng đầu: chỉ đáp đất, nhảy vạch, bò bốn chân giữ thăng bằng.</li><li>Đi với bạn hoặc lớp có thầy.</li></ul></section><section><h2>Nhảy chính xác: đứng yên được mới tính</h2><p>Nhảy từ vạch này sang vạch kia và <b>dừng lại</b>. Không bước thêm, không chới với. Vẽ phấn xuống sân là có chỗ tập. </p></section><section><h2>Vượt vật cản: tay đặt, người qua</h2><p>Bức tường ngang hông: đặt một tay, đưa chân bên kia qua, bước tiếp. Cú ấy tên là <b>bước an toàn</b> (safety vault). Nghe tên là biết nên học trước. </p></section><section><h2>Leo: đôi tay và sự kiên nhẫn</h2><p>Đạp tường để lên cao, hai tay bám mép, rồi kéo người lên. Bước đầu chỉ cần treo người được 20 giây và kéo xà được vài cái.</p></section><section><h2>Thi đấu, và cuộc cãi nhau về thi đấu</h2><p>Có ba kiểu thi: <b>speed</b>, chạy qua chướng ngại nhanh nhất; <b>skill</b>, vượt từng thử thách khó; <b>style</b>, biểu diễn trong thời gian giới hạn, giám khảo chấm.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Traceur</b>: người tập parkour, tiếng Pháp nghĩa là người vạch đường.</li><li><b>Precision</b>: nhảy chính xác. </li><li><b>Roll</b>: lăn vai. </li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Quê ở <b>Pháp</b>. Mạnh ở Anh, Mỹ, Hà Lan, Séc, Nhật Bản.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Cúp thế giới Parkour của FIG</td><td>lịch 2027 chưa thấy công bố</td><td>năm 2026 có chặng Montpellier, Istanbul</td><td>kênh YouTube của FIG</td></tr><tr><td>Vô địch thế giới Parkour Earth</td><td>chưa có lịch kỳ sau</td><td>kỳ 2026 ở Brno, Séc</td><td>xem lại trên trang parkourearth.org</td></tr><tr><td>Sport Parkour League</td><td>thường vào tháng 8</td><td>Vancouver, Canada</td><td>kênh YouTube của giải</td></tr></table></section><section><h2>Lời kết: trở lại con đường</h2><p>Raymond Belle học cách đi qua vì ông không có lựa chọn khác. Con trai ông đi qua vì ông muốn. </p></section><div class="warn"><p><b>Ba điều không thương lượng</b></p><ul><li>Không tập trên mái nhà, lan can cao, công trường. Độ cao không dạy bạn điều gì mà mặt đất không dạy được.</li><li>Tập một mình thì chỉ tập trên mặt đất.</li><li>Kiểm tra bề mặt trước khi nhảy: ướt, rêu, lỏng thì bỏ.</li><li>Đau nhói ở gối, gót, cổ tay thì nghỉ. Trẻ em đang lớn đau dưới xương bánh chè kéo dài thì nên đi khám.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="parkour-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="patin-cho-nguoi-moi.html"><b>Patin: thua một cái bánh xe</b><span>Thể thao · trường đua · cho người mới</span></a><a href="chay-dia-hinh-cho-nguoi-moi.html"><b>Chạy địa hình: dốc thì đi bộ</b><span>Thể thao · núi và biển · cho người mới</span></a><a href="lan-cho-nguoi-moi.html"><b>Lặn: lên khi vẫn còn dư</b><span>Thể thao · núi và biển · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Raymond Belle và Việt Nam: <a href="https://vietnamnews.vn/sports/749187/parkour-a-global-sport-deeply-rooted-in-viet-nam.html" rel="noopener">Việt Nam News</a> · Lịch sử, kỹ thuật: <a href="https://en.wikipedia.org/wiki/Parkour" rel="noopener">Wikipedia</a>, <a href="https://en.wikipedia.org/wiki/David_Belle" rel="noopener">David Belle</a> · Vô địch thế giới: <a href="https://en.wikipedia.org/wiki/Parkour_World_Championships" rel="noopener">Wikipedia</a>, <a href="https://parkourearth.org/wc-2026-results" rel="noopener">Parkour Earth 2026</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/parkour.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-parkour.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

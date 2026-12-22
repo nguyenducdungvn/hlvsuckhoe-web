@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/chay-dia-hinh.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chạy địa hình cho người mới: lên dốc, xuống dốc, tám tuần tập | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Chạy địa hình (trail) cho người mới: dốc thì đi bộ, xuống dốc bước ngắn, km quy đổi, mang gì, tám tuần tới giải 10 – 15 km. Xem dáng và năng lượng theo độ dốc. Từ chuyện chị Hà Thị Hậu ở Sa Pa.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Chạy địa hình: dốc thì đi bộ">
+<meta property="og:description" content="Người giỏi cũng đi bộ. Họ chỉ đi giỏi hơn.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/chay-dia-hinh-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/chay-dia-hinh-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chạy địa hình: dốc thì đi bộ">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/chay-dia-hinh-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/chay-dia-hinh-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nui-bien">← Núi và biển</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Núi và biển · Cho người mới</span>
+    <h1>Chạy địa hình: dốc thì <em>đi bộ</em></h1>
+    <p class="dek">Thiếu hai phân để vào trường thể dục, rồi về nhất trước mọi người ba mươi phút. Bài này cho bạn đổi độ dốc để xem dáng chạy, đọc đường cong năng lượng, và quy một giải núi ra đường bằng.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="chay-dia-hinh-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Đường mòn trên núi</h2><p>Dưới trái: năng lượng theo độ dốc · Dưới phải: km quy đổi</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Độ dốc</span><button type="button" data-doc="doclen" aria-pressed="true">Lên dốc</button><button type="button" data-doc="docbang" aria-pressed="false">Đường bằng</button><button type="button" data-doc="docxuong" aria-pressed="false">Xuống dốc</button></div><div class="row"><span class="lab">Quy đổi</span><button type="button" data-giai="g21" aria-pressed="false">21 km Sa Pa</button><button type="button" data-giai="g100" aria-pressed="true">100 km Ninh Hải</button><button type="button" data-giai="gutmb" aria-pressed="false">UTMB</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="sapa" aria-pressed="false" class="hot">▶ Một đường núi</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Chạy địa hình: lên dốc đi bộ, xuống dốc bước ngắn và nhanh, cứ leo 100 mét tính như thêm 1 km. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: thiếu hai phân, thừa ba mươi phút</h2><p>Hà Thị Hậu, người Lào Cai, từng muốn làm cô giáo thể dục. Trường yêu cầu cao 1 mét 55. Chị thiếu <b>hai phân</b>. Chị lên Sa Pa dẫn khách đi bộ. </p></section><section><h2>Vẻ đẹp: con đường không lặp lại</h2><p>Trên đường nhựa, bạn nhìn đồng hồ. Trên đường mòn, bạn nhìn chỗ đặt chân. Đầu óc không còn chỗ cho chuyện cơ quan. </p></section><section><h2>Khác gì chạy đường nhựa</h2><ul><li>Đo bằng <b>giờ</b>, không đo bằng tốc độ.</li><li>Dốc lên thì đi bộ. Không ai cười.</li><li>Bước ngắn, nhấc chân cao hơn một chút.</li><li>Mắt nhìn trước 3 tới 5 mét, không nhìn mũi giày.</li></ul></section><section><h2>Lên dốc: hãy đi bộ cho giỏi</h2><p>Đi bước ngắn, gót hạ hẳn xuống, người hơi chồm tới. Dốc gắt thì chống hai tay lên đùi mà đẩy. </p><p>Vẫn nói được từng câu ngắn là đúng sức.</p></section><section><h2>Xuống dốc: nơi đùi khóc</h2><p>Đừng ngả ra sau, đừng ghì gót. Bước thật ngắn, thật nhanh, gối luôn gập nhẹ, hai tay dang ra giữ thăng bằng. </p></section><section><h2>Mang gì: nước, đèn, và cái còi</h2><ul><li>Giày đế gai, dài hơn chân nửa đốt ngón tay.</li><li>Nước: tối thiểu nửa lít cho mỗi giờ trời nóng.</li><li>Áo gió mỏng, điện thoại đầy pin, cái còi.</li><li>Đèn đội đầu nếu có khả năng về sau 5 giờ chiều.</li></ul></section><section><h2>Tám tuần tới giải 10 – 15 km</h2><p>Điều kiện: đang chạy được 30 phút liền trên đường bằng. Mỗi tuần ba buổi: một buổi nhẹ, một buổi dốc, một buổi dài đường mòn.</p></section><section><h2>Phép tắc trên núi</h2><ul><li>Báo cho một người biết bạn đi đường nào, về lúc mấy giờ.</li><li>Người lên dốc được ưu tiên.</li><li>Rác mang về hết, kể cả vỏ chuối.</li><li>Thấy người gặp nạn thì dừng.</li></ul></section><section><h2>Thuật ngữ</h2><ul><li><b>Trail</b>: đường mòn, chạy địa hình.</li><li><b>Độ leo tích lũy</b> (D+): cộng tất cả những đoạn lên.</li><li><b>CP</b>: trạm tiếp nước, có giờ đóng.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Cái nôi là vùng <b>Alps</b>: Pháp, Ý, Thụy Sĩ. Ở châu Á, <b>Trung Quốc</b>, <b>Thái Lan</b>, <b>Nhật Bản</b> và <b>Việt Nam</b> rất sôi động.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vietnam Highlands Trail by UTMB</td><td>8 – 10/1/2027</td><td>Đà Lạt, Lâm Đồng</td><td>5, 10, 20, 50 và 100 km; tới cổ vũ ở vạch đích</td></tr><tr><td>Vietnam Trail Marathon</td><td>16/1/2027</td><td>Mộc Châu</td><td>mùa hoa mận, có cự ly cho người mới</td></tr><tr><td>UTMB Mont-Blanc</td><td>22 – 28/8/2027 (dự kiến)</td><td>Chamonix, Pháp</td><td>phát trực tiếp miễn phí nhiều giờ trên kênh UTMB</td></tr><tr><td>Vietnam Mountain Marathon</td><td>23 – 26/9/2027</td><td>Sa Pa, Lào Cai</td><td>mùa lúa chín, giải của câu chuyện mở đầu</td></tr></table></section><section><h2>Lời kết: trở lại Sa Pa</h2><p>Hai phân thiếu kia không ai trả lại cho chị Hậu. Chị cũng không cần nữa. </p></section><div class="warn"><p><b>Trước khi vào rừng</b></p><ul><li>Đừng chạy đường lạ một mình khi mưa, khi tối, hoặc khi điện thoại sắp hết pin.</li><li>Lú lẫn, nôn, ngừng ra mồ hôi khi trời nóng: đó là cấp cứu. Dừng, làm mát, gọi 115.</li><li>Trẹo cổ chân mà không đứng nổi bốn bước thì nghỉ và đi chụp phim.</li><li>Có bệnh tim, huyết áp, hoặc lâu không tập thì hỏi bác sĩ trước khi tập dốc.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="chay-dia-hinh-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="lan-cho-nguoi-moi.html"><b>Lặn: lên khi vẫn còn dư</b><span>Thể thao · núi và biển · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Hà Thị Hậu: <a href="https://baolaocai.vn/ha-thi-hau-va-giac-mo-top-1-the-gioi-post384573.html" rel="noopener">Báo Lào Cai</a>, <a href="https://english.vov.vn/en/sports/ha-thi-hau-finishes-third-at-ultra-trail-ninghai-2026-post1350555.vov" rel="noopener">VOV</a> · Năng lượng theo độ dốc: <a href="https://air.unimi.it/handle/2434/14705" rel="noopener">Minetti và cộng sự 2002</a> · Đà Lạt 2027: <a href="https://vietnamnet.vn/en/vietnam-to-host-first-ever-utmb-world-series-race-in-da-lat-2521137.html" rel="noopener">VietNamNet</a> · Sa Pa, Mộc Châu 2027: <a href="https://vietnamtrailseries.com/" rel="noopener">Vietnam Trail Series</a> · UTMB 2027: <a href="https://www.finishers.com/articles/quelles-sont-les-dates-de-l-utmb-2027" rel="noopener">Finishers</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/chay-dia-hinh.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-chay-dia-hinh.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
