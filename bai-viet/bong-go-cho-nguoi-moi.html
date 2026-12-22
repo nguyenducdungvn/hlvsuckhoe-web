@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/bong-go.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bóng gỗ (woodball) cho người mới: luật, cú vung, ra biên, qua cổng, chơi ở đâu | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Bóng gỗ (woodball) cho người mới: bóng gỗ 350 g, vồ hình chai, cổng hai chai một ly; 12 đường bóng, ra biên cộng một gậy, cách vung, cách tập ở nhà.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bóng gỗ: quả cầu ở đầu tay vịn">
+<meta property="og:description" content="Tiếng gỗ gõ vào gỗ.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/bong-go-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/bong-go-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bóng gỗ: quả cầu ở đầu tay vịn">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/bong-go-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/bong-go-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-co">← Bãi cỏ</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Bãi cỏ · Cho người mới</span>
+    <h1>Bóng gỗ: <em>quả cầu ở đầu tay vịn</em></h1>
+    <p class="dek">Một người muốn chơi golf mà không tốn tiền như golf, nhìn cái cầu thang và một chai bia. Bài này kể môn ông làm ra, môn mà Việt Nam từng có huy chương vàng cúp thế giới.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="bong-go-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Trên cỏ</h2><p>Dưới trái: cổng nhìn thẳng · Dưới phải: số gậy</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Cú đánh</span><button type="button" data-cu="vungvo" aria-pressed="true">▶ Cú vung</button><button type="button" data-cu="nhecong" aria-pressed="false">▶ Qua cổng</button><button type="button" data-cu="dungchai" aria-pressed="false" class="hot">▶ Trúng chai</button></div><div class="row"><span class="lab">Đường bóng</span><button type="button" data-duong="motduong" aria-pressed="false">▶ Một đường</button><button type="button" data-duong="rabien" aria-pressed="false" class="hot">▶ Ra biên</button><button type="button" data-duong="khucquanh" aria-pressed="false">▶ Đường cong</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="taycauthang" aria-pressed="false" class="hot">▶ Năm 1990</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Bóng gỗ: đánh bóng gỗ bằng vồ, lăn trên đường bóng tới cổng hai chai; chiếc ly lật là xong; ra biên cộng một gậy. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: quả cầu ở đầu tay vịn</h2><p>Đài Loan, 1990. Ông Weng Ming-hui muốn chơi golf mà không tốn tiền như golf. Ông nhìn <b>quả cầu gỗ ở đầu tay vịn cầu thang</b>. Rồi ông nhìn một chai bia. </p></section><section><h2>Vẻ đẹp: tiếng lách cách</h2><p>Gỗ gõ vào gỗ, rồi một lúc sau là tiếng chiếc ly lật: <b>lách cách</b>. Môn này nghe hay hơn nhìn. </p></section><section><h2>Luật trong một phút</h2><ol><li>Đánh bóng từ vạch xuất phát.</li><li>Đi theo, đánh tiếp.</li><li>Bóng qua <b>cổng</b>, chiếc ly lật lên: xong đường.</li></ol><p>Ai ít gậy hơn thì thắng. </p></section><section><h2>Ba món, đều bằng gỗ</h2><ul><li><b>Bóng</b>: 9,5 phân, 350 gam.</li><li><b>Vồ</b>: dài chừng 90 phân, đầu hình cái chai.</li><li><b>Cổng</b>: hai cái chai gỗ, giữa treo một chiếc ly.</li></ul></section><section><h2>Cú vung</h2><p>Đứng rộng bằng vai, hai tay cầm vồ, đưa ra sau rồi thả xuống như <b>quả lắc</b>. </p></section><section><h2>Qua cổng</h2><p>Vồ đưa ngắn, bóng lăn chậm, chiếc ly lật. </p></section><section><h2>Nghĩ đường đi</h2><p>Đừng cố một cú tới nơi. Đặt bóng ở chỗ <b>cú sau dễ đánh</b>. </p></section><section><h2>Bắt đầu</h2><ul><li>Bãi cỏ phẳng, công viên, bãi biển đều được.</li><li>Giày thấp, mũ, nước.</li><li>Một bộ gồm bóng, vồ và cổng dùng chung cho cả nhóm.</li></ul></section><section><h2>Thuật ngữ</h2><ul><li><b>Vồ</b> (mallet): cây gậy đánh.</li><li><b>Cổng</b> (gate): hai chai và chiếc ly.</li><li><b>Đường bóng</b> (fairway): từ vạch xuất phát tới cổng.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Đông ở <b>Đài Loan, Thái Lan, Malaysia, Indonesia</b>. Khoảng 45 nước có người chơi.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Cúp thế giới</td><td>tháng 7 (2026); lịch lần tới chưa thấy công bố</td><td>2026 ở Malaysia</td><td>trang và YouTube của các liên đoàn</td></tr><tr><td>Đại hội thể thao bãi biển châu Á</td><td>tùy kỳ</td><td>châu Á</td><td>truyền hình nước chủ nhà</td></tr><tr><td>Giải trong nước</td><td>tùy năm</td><td>nhiều tỉnh</td><td>báo và trang thể thao địa phương</td></tr></table></section><section><h2>Lời kết: trở lại cái cầu thang</h2><p>Hàng triệu người đã đi qua quả cầu gỗ ở đầu tay vịn. Có một người dừng lại. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Vồ bằng gỗ, vung mạnh: không ai đứng trong vòng ba mét quanh người đánh.</li><li>Bóng 350 gam lăn nhanh đập vào mắt cá là đau thật. Đừng đứng trên đường bóng.</li><li>Nắng: chơi sáng sớm hoặc chiều muộn, mang nước.</li><li>Đau lưng thì đưa vồ ngắn, gối hơi chùng.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="bong-go-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="di-bo-duong-rung-cho-nguoi-moi.html"><b>Đi bộ đường rừng: giờ quay đầu</b><span>Thể thao · núi và biển · cho người mới</span></a><a href="sambo-kurash-cho-nguoi-moi.html"><b>Sambo và kurash: nắm áo nhau tử tế</b><span>Thể thao · võ đường · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Nguồn gốc: <a href="https://www.taipeitimes.com/News/feat/archives/2015/11/25/2003633266" rel="noopener">Taipei Times</a> · Việt Nam 2012: <a href="https://en.vietnamplus.vn/vietnam-win-world-cup-woodball-gold/38617.vnp" rel="noopener">TTXVN</a>, <a href="https://dtinews.dantri.com.vn/vietnam-today/vietnams-first-gold-at-5th-world-cup-woodball-champs-20120904125419297.htm" rel="noopener">Dân trí</a> · Đà Nẵng 2016: <a href="https://en.wikipedia.org/wiki/Beach_woodball_at_the_2016_Asian_Beach_Games" rel="noopener">Wikipedia</a> · Luật: tài liệu của Đại học Trung văn Hồng Kông, <a href="https://en.wikipedia.org/wiki/Woodball" rel="noopener">Wikipedia</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/bong-go.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-bong-go.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

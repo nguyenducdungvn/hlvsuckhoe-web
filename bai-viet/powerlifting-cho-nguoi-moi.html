@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/powerlifting.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Powerlifting cho người mới: gánh đùi, nằm đẩy, kéo đất, luật ba đèn, ba tháng đầu | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Powerlifting cho người mới: squat, bench press, deadlift, thế nào là đủ sâu, vì sao phải chờ lệnh, cách cộng tổng, chương trình ba tháng đầu, tập an toàn.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Powerlifting: ba lần nâng, một con số">
+<meta property="og:description" content="Thanh đòn lên, hoặc không lên.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/powerlifting-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/powerlifting-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Powerlifting: ba lần nâng, một con số">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/powerlifting-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/powerlifting-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#phong-tap">← Phòng tập</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Phòng tập · Cho người mới</span>
+    <h1>Powerlifting: <em>ba lần nâng, một con số</em></h1>
+    <p class="dek">Một người phụ nữ nặng 44 ký nâng được tổng 352 ký rưỡi. Bài này nói ba động tác ấy là gì, trọng tài nhìn vào đâu, và bạn bắt đầu từ thanh đòn không như thế nào.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="powerlifting-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Trên bục nâng, nhìn ngang</h2><p>Dưới trái: chỗ trọng tài nhìn · Dưới phải: số ký</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Ba bài</span><button type="button" data-nang="ganh" aria-pressed="true">▶ Gánh đùi</button><button type="button" data-nang="namday" aria-pressed="false">▶ Nằm đẩy</button><button type="button" data-nang="keodat" aria-pressed="false">▶ Kéo đất</button></div><div class="row"><span class="lab">Lỗi</span><button type="button" data-loi="chuasau" aria-pressed="false" class="hot">▶ Chưa đủ sâu</button><button type="button" data-loi="nayta" aria-pressed="false" class="hot">▶ Nảy tạ</button></div><div class="row"><span class="lab">Hai kiểu kéo</span><button type="button" data-kieu="keohep" aria-pressed="false">▶ Chân hẹp</button><button type="button" data-kieu="keorong" aria-pressed="false">▶ Chân rộng</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="doanlan" aria-pressed="false" class="hot">▶ TP.HCM 2026</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Powerlifting: gánh đùi, nằm đẩy, kéo đất, mỗi bài ba lần nâng, lấy lần tốt nhất cộng lại. Gánh phải để nếp hông thấp hơn đầu gối. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: gần tám lần thân mình</h2><p>TP.HCM, 17/5/2026, giải tuyển chọn quốc gia. Một người phụ nữ nặng <b>44,3 kg</b> bước vào dưới thanh đòn 142,5 kg. Chị ngồi xuống. Chị đứng lên. </p></section><section><h2>Vẻ đẹp: không cãi được</h2><p>Không ai chấm điểm đẹp xấu. Thanh đòn lên, hoặc không lên. Có hôm tôi thấy điều đó <b>dễ chịu</b> lạ lùng.</p></section><section><h2>Bắt đầu</h2><ul><li>Phòng tập có <b>khung gánh</b> với thanh chặn hai bên.</li><li>Giày đế cứng, phẳng. Đừng mang giày chạy.</li><li>Một người biết chỉnh động tác.</li></ul></section><section><h2>Gánh đùi</h2><p>Vác đòn trên lưng, ngồi xuống tới khi <b>nếp hông thấp hơn đầu gối</b>, rồi đứng lên. </p></section><section><h2>Nằm đẩy</h2><p>Hạ đòn chạm ngực, <b>đứng yên</b>, chờ lệnh, rồi đẩy. </p></section><section><h2>Kéo đất</h2><p>Từ sàn, kéo tới khi đứng thẳng. Bài đơn giản nhất để hiểu, và là bài cuối ngày, khi ai cũng mệt. </p></section><section><h2>Ba tháng đầu</h2><p>Tuần ba buổi, mỗi buổi hai bài, <b>3 hiệp × 5 lần</b>. Bắt đầu bằng đòn không, 20 kg.</p></section><section><h2>Luật: ba bài, mỗi bài ba lần</h2><ol><li><b>Gánh đùi</b>. </li><li><b>Nằm đẩy</b>. </li><li><b>Kéo đất</b>. </li></ol><p>Lấy lần tốt nhất của mỗi bài, cộng lại. Ai tổng cao hơn trong hạng cân thì thắng.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Squat, bench, deadlift</b>: gánh đùi, nằm đẩy, kéo đất.</li><li><b>Total</b>: tổng ba bài.</li><li><b>1RM</b>: mức nặng nhất nâng được một lần.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh ở <b>Mỹ</b>, châu Âu, và rất nhiều ở mạng xã hội. Liên đoàn quốc tế có từ 1972, giải nữ từ 1980.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Cúp Đông Á và Đông Nam Á</td><td>27/2 – 3/3/2027</td><td>Bạch Sa, Hải Nam, Trung Quốc</td><td>trang của liên đoàn quốc tế</td></tr><tr><td>Vô địch thế giới Classic</td><td>4 – 12/6/2027</td><td>Sun City, Nam Phi</td><td>phát trực tiếp trên YouTube của liên đoàn quốc tế (thường lệ)</td></tr><tr><td>Vô địch châu Á</td><td>1 – 10/12/2027</td><td>Tashkent, Uzbekistan</td><td>trang của liên đoàn châu Á</td></tr><tr><td>Giải trong nước</td><td>tùy năm; 2026 là 17/5</td><td>TP.HCM và nơi khác</td><td>kết quả từng người trên OpenPowerlifting</td></tr></table></section><section><h2>Lời kết: chị Lan bước vào dưới đòn</h2><p>Trở lại TP.HCM. Trên lưng chị là hơn ba người bằng chị. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Đau lưng, thoát vị, bệnh tim, huyết áp cao, đang mang thai: hỏi bác sĩ trước.</li><li>Gánh và nằm đẩy phải có thanh chặn hai bên hoặc người đỡ.</li><li>Nằm đẩy một mình không có thanh chặn: đừng khóa đầu đòn, để còn nghiêng cho đĩa rơi ra.</li><li>Đau nhói ở khớp hay lưng thì dừng ngay buổi đó.</li><li>Đừng thử mức nặng nhất trong ba tháng đầu.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="powerlifting-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="bong-go-cho-nguoi-moi.html"><b>Bóng gỗ: quả cầu ở đầu tay vịn</b><span>Thể thao · bãi cỏ · cho người mới</span></a><a href="di-bo-duong-rung-cho-nguoi-moi.html"><b>Đi bộ đường rừng: giờ quay đầu</b><span>Thể thao · núi và biển · cho người mới</span></a><a href="sambo-kurash-cho-nguoi-moi.html"><b>Sambo và kurash: nắm áo nhau tử tế</b><span>Thể thao · võ đường · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Kết quả TP.HCM 17/5/2026: <a href="https://www.openpowerlifting.org/m/vpf/2601" rel="noopener">OpenPowerlifting</a> · Luật, lịch sử: <a href="https://en.wikipedia.org/wiki/Powerlifting" rel="noopener">Wikipedia</a> · Lịch 2027: <a href="https://www.powerlifting.sport/championships/calendar" rel="noopener">Liên đoàn Powerlifting quốc tế</a> · Lê Văn Công: <a href="https://en.wikipedia.org/wiki/L%C3%AA_V%C4%83n_C%C3%B4ng" rel="noopener">Wikipedia</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/powerlifting.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-powerlifting.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

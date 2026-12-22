@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/sambo-kurash.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sambo và kurash cho người mới: khác nhau thế nào, Halol, khóa chân, tập ở đâu | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Sambo và kurash cho người mới: hai môn vật mặc áo, một môn chỉ đánh đứng, một môn đánh cả dưới đất; cách tính điểm, Halol, Yonbosh, ghì 20 giây, lịch sử, Việt Nam.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Sambo và kurash: nắm áo nhau tử tế">
+<meta property="og:description" content="Hai môn, một cú xoay hông.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/sambo-kurash-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/sambo-kurash-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sambo và kurash: nắm áo nhau tử tế">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/sambo-kurash-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/sambo-kurash-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#vo-duong">← Võ đường</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Võ đường · Cho người mới</span>
+    <h1>Sambo và kurash: <em>nắm áo nhau tử tế</em></h1>
+    <p class="dek">Một cậu bé mồ côi học judo ở Tokyo rồi mang về Moskva. Một môn vật ở đám cưới Uzbekistan. Bài này đặt hai môn cạnh nhau, để bạn nhìn áo là biết, nhìn cú ngã là đoán được điểm.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="sambo-kurash-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Trên thảm</h2><p>Dưới trái: bảng điểm · Dưới phải: con số</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Nhìn áo</span><button type="button" data-mon="aokurash" aria-pressed="true">▶ Kurash</button><button type="button" data-mon="aosambo" aria-pressed="false">▶ Sambo</button></div><div class="row"><span class="lab">Quật</span><button type="button" data-quat="quattron" aria-pressed="false" class="hot">▶ Sambo: quật trọn</button><button type="button" data-quat="ngatheo" aria-pressed="false">▶ Ngã theo</button><button type="button" data-quat="halol" aria-pressed="false" class="hot">▶ Kurash: Halol</button><button type="button" data-quat="yonbosh" aria-pressed="false">▶ Yonbosh</button></div><div class="row"><span class="lab">Dưới đất</span><button type="button" data-dat="ghihai" aria-pressed="false">▶ Ghì 20 giây</button><button type="button" data-dat="khoachan" aria-pressed="false">▶ Khóa chân</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="oshchepkov" aria-pressed="false" class="hot">▶ Người thầy</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Kurash chỉ quật đứng, hai bả vai chạm thảm là Halol, thắng ngay; sambo có thêm ghì và khóa chân, không siết cổ. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: người mang judo về Moskva</h2><p>Tokyo, tháng 10/1911. Một cậu trai mồ côi sinh ở đảo Sakhalin, tên <b>Vasili Oshchepkov</b>, được nhận vào Kodokan, nhà của judo. Cậu học tới nhị đẳng, hiếm người nước ngoài nào khi ấy làm được. </p></section><section><h2>Vẻ đẹp: nắm áo nhau tử tế</h2><p>Hai người nắm cổ áo nhau mà không ai giận ai. Tôi nghĩ ngoài đời ta làm việc đầu rất giỏi, việc sau thì chưa. </p></section><section><h2>Hai luật, đặt cạnh nhau</h2><table><tr><th></th><th>Sambo</th><th>Kurash</th></tr><tr><td>Đánh đứng</td><td>có</td><td>có</td></tr><tr><td>Đánh dưới đất</td><td>có</td><td><b>không</b></td></tr><tr><td>Khóa chân, tay</td><td>có</td><td>không</td></tr><tr><td>Siết cổ</td><td>không</td><td>không</td></tr></table></section><section><h2>Quật thế nào thì thắng ngay</h2><p>Sambo: đối thủ <b>ngửa lưng</b>, còn mình <b>vẫn đứng</b>.  Mình ngã theo thì chỉ được điểm. </p></section><section><h2>Bắt đầu ở Việt Nam</h2><p>Kurash có đội tuyển quốc gia và nhiều tỉnh có lớp, thường chung thầy với <b>judo</b>. Hỏi trung tâm thể thao tỉnh.</p></section><section><h2>Dưới đất, chỉ sambo</h2><p>Ghì lưng họ trên thảm <b>20 giây</b>: hai điểm. </p></section><section><h2>Xem, nhìn vào đâu</h2><ul><li>Nhìn <b>hông</b>, đừng nhìn tay.</li><li>Ai kéo được người kia bước trước, người ấy sắp quật.</li></ul></section><section><h2>Hai cái tên</h2><p><b>Sambo</b> là chữ ghép tiếng Nga, nghĩa là tự vệ không vũ khí. <b>Kurash</b> là tiếng Uzbek, nghĩa quen hiểu là đạt tới đích bằng cách chính trực.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Halol</b>: thắng trọn trong kurash. </li><li><b>Yonbosh</b>: ngã sườn.</li><li><b>Chala</b>: gần được, điểm nhỏ.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Kurash mạnh nhất ở <b>Uzbekistan</b>, rồi Tajikistan, Turkmenistan, Iran, Ấn Độ. Sambo mạnh ở <b>Nga</b> và các nước quanh đó.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch thế giới sambo</td><td>5 – 7/11/2027</td><td>nơi tổ chức chưa thấy công bố chắc chắn</td><td>trang và YouTube của FIAS</td></tr><tr><td>Vô địch châu Á kurash</td><td>thường giữa năm; ngày 2027 chưa thấy công bố</td><td>châu Á</td><td>YouTube của liên đoàn</td></tr><tr><td>Vô địch kurash quốc gia</td><td>hằng năm</td><td>tùy tỉnh đăng cai</td><td>báo thể thao trong nước</td></tr></table></section><section><h2>Lời kết: tên người thầy</h2><p>Oshchepkov được minh oan năm 1957, hai mươi năm sau khi mất. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Không tập quật, khóa ở nhà hay trên nền cứng. Phải có thảm và thầy.</li><li>Học ngã trước, ít nhất một tháng.</li><li>Bị khóa thì đập tay sớm. Bạn tập đập tay thì nhả ngay.</li><li>Đau cổ, lưng, gối, từng mổ dây chằng: hỏi bác sĩ trước.</li><li>Choáng, đau đầu sau cú ngã: nghỉ tập và đi khám.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="sambo-kurash-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="vat-cho-nguoi-moi.html"><b>Vật: giữ lưng khỏi thảm</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Luật kurash: <a href="https://kurash-ika.org/2022/08/20/kurash-rules/" rel="noopener">IKA</a> · Sambo, Oshchepkov: <a href="https://en.wikipedia.org/wiki/Sambo_(martial_art)" rel="noopener">Wikipedia</a>, <a href="https://en.wikipedia.org/wiki/Vasili_Oshchepkov" rel="noopener">Wikipedia</a> · Châu Á 2025: <a href="https://tdtt.gov.vn/news/id/92864/vietnam-wins-3-golds-at-the-2025-asian-kurash-championship" rel="noopener">Cục Thể dục thể thao</a> · Dushanbe 2026: <a href="https://english.vov.vn/en/sports/vietnamese-athletes-secure-five-medals-at-asian-senior-kurash-championship-post1306842.vov" rel="noopener">VOV</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/sambo-kurash.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/san-vo.js"></script>
+<script src="../js/guides/stage-sambo-kurash.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

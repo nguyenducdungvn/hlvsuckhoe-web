@@ -124,6 +124,10 @@ LOAT = [
   ('korfball-cho-nguoi-moi', 'Korfball: bốn nam, bốn nữ, một cái giỏ', 'Thể thao · nhà thi đấu · cho người mới'),
   ('mo-to-nuoc-cho-nguoi-moi', 'Mô tô nước: buông ga là hết lái', 'Thể thao · bến thuyền · cho người mới'),
   ('co-vu-cho-nguoi-moi', 'Cổ vũ thể thao: ai đang đỡ mình', 'Thể thao · phòng tập · cho người mới'),
+  ('powerlifting-cho-nguoi-moi', 'Powerlifting: ba lần nâng, một con số', 'Thể thao · phòng tập · cho người mới'),
+  ('bong-go-cho-nguoi-moi', 'Bóng gỗ: quả cầu ở đầu tay vịn', 'Thể thao · bãi cỏ · cho người mới'),
+  ('di-bo-duong-rung-cho-nguoi-moi', 'Đi bộ đường rừng: giờ quay đầu', 'Thể thao · núi và biển · cho người mới'),
+  ('sambo-kurash-cho-nguoi-moi', 'Sambo và kurash: nắm áo nhau tử tế', 'Thể thao · võ đường · cho người mới'),
 ]
 BU = [('tennis-cho-nguoi-moi', 'Tennis: trận đấu không có đồng hồ', 'Thể thao · vợt · cho người mới'),
       ('cau-long-cho-nguoi-moi', 'Cầu lông: quả cầu biết phanh', 'Thể thao · vợt · cho người mới'),
@@ -1569,4 +1573,55 @@ TRANG = [
        +row('Xem', b('data-act','campbell','▶ Năm 1898',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
   noscript='Cổ vũ thể thao: hai người đế, một người sau, một người bay; lên từng bậc, học xuống trước; chỉ tập nâng khi có huấn luyện viên và thảm. Bật JavaScript để xem.',
   src='Nguồn: Johnny Campbell: <a href="https://www.euronews.com/2023/11/02/culture-re-view-how-a-male-student-in-1898-created-cheerleading" rel="noopener">Euronews</a> · Đội hình, chấn thương: <a href="https://en.wikipedia.org/wiki/Cheerleading" rel="noopener">Wikipedia</a> · Giải 2026, lịch 2027: <a href="https://cheerunion.org/icu-2026-junior-world-world-cheerleading-championships/" rel="noopener">ICU</a> · Giải ở TP.HCM 2020: <a href="https://uef.edu.vn/vdtqt-en/news-and-events/cheerleading-gymnastics-warriors-ready-to-explode-at-infinity-cheer-championships-2020-10155" rel="noopener">UEF</a> · SEA Games 34: VOV.'),
+ trang('powerlifting', pre=KHOP, back='#phong-tap', backtxt='← Phòng tập',
+  title='Powerlifting cho người mới: gánh đùi, nằm đẩy, kéo đất, luật ba đèn, ba tháng đầu | HLV Sức Khỏe',
+  desc='Powerlifting cho người mới: squat, bench press, deadlift, thế nào là đủ sâu, vì sao phải chờ lệnh, cách cộng tổng, chương trình ba tháng đầu, tập an toàn.',
+  ogt='Powerlifting: ba lần nâng, một con số', ogd='Thanh đòn lên, hoặc không lên.',
+  kicker='Thể thao · Phòng tập · Cho người mới', h1='Powerlifting: <em>ba lần nâng, một con số</em>',
+  dek='Một người phụ nữ nặng 44 ký nâng được tổng 352 ký rưỡi. Bài này nói ba động tác ấy là gì, trọng tài nhìn vào đâu, và bạn bắt đầu từ thanh đòn không như thế nào.',
+  read='Đọc và thử 6–12 phút', stitle='Trên bục nâng, nhìn ngang', ssub='Dưới trái: chỗ trọng tài nhìn · Dưới phải: số ký',
+  tools=row('Ba bài', b('data-nang','ganh','▶ Gánh đùi',True)+b('data-nang','namday','▶ Nằm đẩy')+b('data-nang','keodat','▶ Kéo đất'))
+       +row('Lỗi', b('data-loi','chuasau','▶ Chưa đủ sâu',cls='hot')+b('data-loi','nayta','▶ Nảy tạ',cls='hot'))
+       +row('Hai kiểu kéo', b('data-kieu','keohep','▶ Chân hẹp')+b('data-kieu','keorong','▶ Chân rộng'))
+       +row('Xem', b('data-act','doanlan','▶ TP.HCM 2026',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Powerlifting: gánh đùi, nằm đẩy, kéo đất, mỗi bài ba lần nâng, lấy lần tốt nhất cộng lại. Gánh phải để nếp hông thấp hơn đầu gối. Bật JavaScript để xem.',
+  src='Nguồn: Kết quả TP.HCM 17/5/2026: <a href="https://www.openpowerlifting.org/m/vpf/2601" rel="noopener">OpenPowerlifting</a> · Luật, lịch sử: <a href="https://en.wikipedia.org/wiki/Powerlifting" rel="noopener">Wikipedia</a> · Lịch 2027: <a href="https://www.powerlifting.sport/championships/calendar" rel="noopener">Liên đoàn Powerlifting quốc tế</a> · Lê Văn Công: <a href="https://en.wikipedia.org/wiki/L%C3%AA_V%C4%83n_C%C3%B4ng" rel="noopener">Wikipedia</a>.'),
+ trang('bong-go', pre=KHOP, back='#san-co', backtxt='← Bãi cỏ',
+  title='Bóng gỗ (woodball) cho người mới: luật, cú vung, ra biên, qua cổng, chơi ở đâu | HLV Sức Khỏe',
+  desc='Bóng gỗ (woodball) cho người mới: bóng gỗ 350 g, vồ hình chai, cổng hai chai một ly; 12 đường bóng, ra biên cộng một gậy, cách vung, cách tập ở nhà.',
+  ogt='Bóng gỗ: quả cầu ở đầu tay vịn', ogd='Tiếng gỗ gõ vào gỗ.',
+  kicker='Thể thao · Bãi cỏ · Cho người mới', h1='Bóng gỗ: <em>quả cầu ở đầu tay vịn</em>',
+  dek='Một người muốn chơi golf mà không tốn tiền như golf, nhìn cái cầu thang và một chai bia. Bài này kể môn ông làm ra, môn mà Việt Nam từng có huy chương vàng cúp thế giới.',
+  read='Đọc và thử 6–12 phút', stitle='Trên cỏ', ssub='Dưới trái: cổng nhìn thẳng · Dưới phải: số gậy',
+  tools=row('Cú đánh', b('data-cu','vungvo','▶ Cú vung',True)+b('data-cu','nhecong','▶ Qua cổng')+b('data-cu','dungchai','▶ Trúng chai',cls='hot'))
+       +row('Đường bóng', b('data-duong','motduong','▶ Một đường')+b('data-duong','rabien','▶ Ra biên',cls='hot')+b('data-duong','khucquanh','▶ Đường cong'))
+       +row('Xem', b('data-act','taycauthang','▶ Năm 1990',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Bóng gỗ: đánh bóng gỗ bằng vồ, lăn trên đường bóng tới cổng hai chai; chiếc ly lật là xong; ra biên cộng một gậy. Bật JavaScript để xem.',
+  src='Nguồn: Nguồn gốc: <a href="https://www.taipeitimes.com/News/feat/archives/2015/11/25/2003633266" rel="noopener">Taipei Times</a> · Việt Nam 2012: <a href="https://en.vietnamplus.vn/vietnam-win-world-cup-woodball-gold/38617.vnp" rel="noopener">TTXVN</a>, <a href="https://dtinews.dantri.com.vn/vietnam-today/vietnams-first-gold-at-5th-world-cup-woodball-champs-20120904125419297.htm" rel="noopener">Dân trí</a> · Đà Nẵng 2016: <a href="https://en.wikipedia.org/wiki/Beach_woodball_at_the_2016_Asian_Beach_Games" rel="noopener">Wikipedia</a> · Luật: tài liệu của Đại học Trung văn Hồng Kông, <a href="https://en.wikipedia.org/wiki/Woodball" rel="noopener">Wikipedia</a>.'),
+ trang('di-bo-duong-rung', pre=KHOP, back='#nui-bien', backtxt='← Núi và biển',
+  title='Đi bộ đường rừng, trekking cho người mới: tính giờ, giờ quay đầu, ba lô, lạc thì làm gì | HLV Sức Khỏe',
+  desc='Đi bộ đường rừng (trekking) cho người mới: tính giờ đi theo độ leo, hẹn giờ quay đầu, xếp ba lô, suối dâng, lạc rừng thì ngồi yên, tập trước một tháng.',
+  ogt='Đi bộ đường rừng: giờ quay đầu', ogd='Đi rừng là đi để rồi về.',
+  kicker='Thể thao · Núi và biển · Cho người mới', h1='Đi bộ đường rừng: <em>giờ quay đầu</em>',
+  dek='Tháng 4/2026, một sinh viên lạc trên Tam Đảo hơn 36 giờ rồi được tìm thấy. Bài này nói cách tính giờ, cách xếp ba lô, và điều bạn ấy đã làm đúng khi không còn biết đường.',
+  read='Đọc và thử 6–12 phút', stitle='Trên núi', ssub='Dưới trái: đồng hồ · Dưới phải: con số',
+  tools=row('Giờ đi', b('data-gio','bayh','▶ Đi lúc 7 giờ',True)+b('data-gio','muoih','▶ Đi lúc 10 giờ',cls='hot')+b('data-gio','quaydau','▶ Giờ quay đầu'))
+       +row('Lạc', b('data-lac','nhanhre','▶ Nhánh rẽ')+b('data-lac','ditiep','▶ Đi tiếp',cls='hot')+b('data-lac','ngoiyen','▶ Ngồi yên'))
+       +row('Đồ, nước', b('data-do','xepbalo','▶ Xếp ba lô')+b('data-do','suoidang','▶ Suối dâng',cls='hot'))
+       +row('Xem', b('data-act','tamdao','▶ Tam Đảo 2026',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Đi bộ đường rừng: 5 km một giờ, cộng một giờ cho mỗi 600 m leo, nhân 1,5; hẹn giờ quay đầu; lạc thì ngồi yên, thổi còi. Bật JavaScript để xem.',
+  src='Nguồn: Tam Đảo 4/2026: <a href="https://dtinews.dantri.com.vn/print/20260425205704524.htm" rel="noopener">Dân trí</a>, <a href="https://znews.vn/loi-ke-cua-nam-sinh-vien-mat-tich-o-tam-dao-post1645392.html" rel="noopener">Znews</a> · Tà Năng: <a href="https://tuoitre.vn/ta-nang-coi-vay-nhung-rat-de-lac-20180518091840543.htm" rel="noopener">Tuổi Trẻ</a> · Mùa mưa: <a href="https://baovanhoa.vn/du-lich/canh-bao-leo-nui-mua-mua-dung-tu-y-di-duong-mon-nguy-hiem-243133.html" rel="noopener">Báo Văn Hóa</a> · Tính giờ: <a href="https://en.wikipedia.org/wiki/Naismith%27s_rule" rel="noopener">Wikipedia</a>.'),
+ trang('sambo-kurash', pre=VO, back='#vo-duong', backtxt='← Võ đường',
+  title='Sambo và kurash cho người mới: khác nhau thế nào, Halol, khóa chân, tập ở đâu | HLV Sức Khỏe',
+  desc='Sambo và kurash cho người mới: hai môn vật mặc áo, một môn chỉ đánh đứng, một môn đánh cả dưới đất; cách tính điểm, Halol, Yonbosh, ghì 20 giây, lịch sử, Việt Nam.',
+  ogt='Sambo và kurash: nắm áo nhau tử tế', ogd='Hai môn, một cú xoay hông.',
+  kicker='Thể thao · Võ đường · Cho người mới', h1='Sambo và kurash: <em>nắm áo nhau tử tế</em>',
+  dek='Một cậu bé mồ côi học judo ở Tokyo rồi mang về Moskva. Một môn vật ở đám cưới Uzbekistan. Bài này đặt hai môn cạnh nhau, để bạn nhìn áo là biết, nhìn cú ngã là đoán được điểm.',
+  read='Đọc và thử 6–12 phút', stitle='Trên thảm', ssub='Dưới trái: bảng điểm · Dưới phải: con số',
+  tools=row('Nhìn áo', b('data-mon','aokurash','▶ Kurash',True)+b('data-mon','aosambo','▶ Sambo'))
+       +row('Quật', b('data-quat','quattron','▶ Sambo: quật trọn',cls='hot')+b('data-quat','ngatheo','▶ Ngã theo')+b('data-quat','halol','▶ Kurash: Halol',cls='hot')+b('data-quat','yonbosh','▶ Yonbosh'))
+       +row('Dưới đất', b('data-dat','ghihai','▶ Ghì 20 giây')+b('data-dat','khoachan','▶ Khóa chân'))
+       +row('Xem', b('data-act','oshchepkov','▶ Người thầy',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Kurash chỉ quật đứng, hai bả vai chạm thảm là Halol, thắng ngay; sambo có thêm ghì và khóa chân, không siết cổ. Bật JavaScript để xem.',
+  src='Nguồn: Luật kurash: <a href="https://kurash-ika.org/2022/08/20/kurash-rules/" rel="noopener">IKA</a> · Sambo, Oshchepkov: <a href="https://en.wikipedia.org/wiki/Sambo_(martial_art)" rel="noopener">Wikipedia</a>, <a href="https://en.wikipedia.org/wiki/Vasili_Oshchepkov" rel="noopener">Wikipedia</a> · Châu Á 2025: <a href="https://tdtt.gov.vn/news/id/92864/vietnam-wins-3-golds-at-the-2025-asian-kurash-championship" rel="noopener">Cục Thể dục thể thao</a> · Dushanbe 2026: <a href="https://english.vov.vn/en/sports/vietnamese-athletes-secure-five-medals-at-asian-senior-kurash-championship-post1306842.vov" rel="noopener">VOV</a>.'),
 ]

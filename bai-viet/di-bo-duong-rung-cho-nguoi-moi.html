@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/di-bo-duong-rung.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đi bộ đường rừng, trekking cho người mới: tính giờ, giờ quay đầu, ba lô, lạc thì làm gì | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Đi bộ đường rừng (trekking) cho người mới: tính giờ đi theo độ leo, hẹn giờ quay đầu, xếp ba lô, suối dâng, lạc rừng thì ngồi yên, tập trước một tháng.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Đi bộ đường rừng: giờ quay đầu">
+<meta property="og:description" content="Đi rừng là đi để rồi về.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/di-bo-duong-rung-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/di-bo-duong-rung-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Đi bộ đường rừng: giờ quay đầu">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/di-bo-duong-rung-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/di-bo-duong-rung-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nui-bien">← Núi và biển</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Núi và biển · Cho người mới</span>
+    <h1>Đi bộ đường rừng: <em>giờ quay đầu</em></h1>
+    <p class="dek">Tháng 4/2026, một sinh viên lạc trên Tam Đảo hơn 36 giờ rồi được tìm thấy. Bài này nói cách tính giờ, cách xếp ba lô, và điều bạn ấy đã làm đúng khi không còn biết đường.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="di-bo-duong-rung-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Trên núi</h2><p>Dưới trái: đồng hồ · Dưới phải: con số</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Giờ đi</span><button type="button" data-gio="bayh" aria-pressed="true">▶ Đi lúc 7 giờ</button><button type="button" data-gio="muoih" aria-pressed="false" class="hot">▶ Đi lúc 10 giờ</button><button type="button" data-gio="quaydau" aria-pressed="false">▶ Giờ quay đầu</button></div><div class="row"><span class="lab">Lạc</span><button type="button" data-lac="nhanhre" aria-pressed="false">▶ Nhánh rẽ</button><button type="button" data-lac="ditiep" aria-pressed="false" class="hot">▶ Đi tiếp</button><button type="button" data-lac="ngoiyen" aria-pressed="false">▶ Ngồi yên</button></div><div class="row"><span class="lab">Đồ, nước</span><button type="button" data-do="xepbalo" aria-pressed="false">▶ Xếp ba lô</button><button type="button" data-do="suoidang" aria-pressed="false" class="hot">▶ Suối dâng</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="tamdao" aria-pressed="false" class="hot">▶ Tam Đảo 2026</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Đi bộ đường rừng: 5 km một giờ, cộng một giờ cho mỗi 600 m leo, nhân 1,5; hẹn giờ quay đầu; lạc thì ngồi yên, thổi còi. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: ba mươi sáu giờ</h2><p>Tam Đảo, Chủ nhật 19/4/2026. Nhóm mười người lên đỉnh phía Bắc. Chừng 6 giờ chiều, trong rừng trúc, một sinh viên lạc khỏi nhóm. Rồi điện thoại hết pin. </p></section><section><h2>Vẻ đẹp: tới bằng chân</h2><p>Có những chỗ xe không tới được. Đó không phải thiếu sót của con đường. Đó là <b>món quà</b>.</p></section><section><h2>Chuyến đầu tiên</h2><ul><li><b>Trong ngày</b>, dưới 10 cây số, leo dưới 500 mét.</li><li>Đường được phép đi, có người dẫn.</li><li>Từ ba người trở lên.</li></ul></section><section><h2>Ba lô</h2><ul><li>Nước <b>2 tới 3 lít</b>.</li><li>Áo mưa, áo ấm mỏng, đèn đội đầu.</li><li>Đồ ăn, thuốc, <b>còi</b>, sạc dự phòng.</li></ul></section><section><h2>Tính giờ, đừng tính cây số</h2><p>Mỗi <b>5 km</b> là một giờ. Mỗi <b>600 mét leo lên</b>, cộng thêm một giờ. Rừng Việt Nam thì nhân 1,5. </p></section><section><h2>Tập trước một tháng</h2><p>Mỗi tuần: hai buổi đi bộ nhanh 45 phút, một buổi <b>leo cầu thang</b> 20 phút. Cuối tuần đi dài.</p></section><section><h2>Lạc thì làm gì</h2><p>Lối sai thường trông rất đường hoàng.  Thấy lạ: <b>dừng</b>, quay lại nhánh rẽ gần nhất. Không cắt rừng.</p></section><section><h2>Mưa, suối, sương</h2><p>Suối dâng nhanh hơn bạn nghĩ, kể cả khi chỗ bạn đứng <b>không mưa</b>. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Trekking</b>: đi bộ dài, đường tự nhiên, thường qua đêm.</li><li><b>Hiking</b>: đi bộ trong ngày trên đường mòn.</li><li><b>Porter</b>: người gùi đồ, thường kiêm dẫn đường.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Khắp nơi có núi: <b>Nepal, Thụy Sĩ, New Zealand, Nhật Bản</b>. Ở Việt Nam: Fansipan, Lảo Thẩn, Tà Xùa, Bidoup, Cúc Phương, Tà Năng – Phan Dũng. Tuyến nào cũng phải hỏi xem đang mở hay đóng.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Mùa khô Tây Nguyên</td><td>tháng 12 tới tháng 4</td><td>Lâm Đồng và lân cận</td><td>đi thật, có người dẫn, sau khi hỏi ban quản lý</td></tr><tr><td>Mùa săn mây Tây Bắc</td><td>tháng 10 tới tháng 4</td><td>Lào Cai, Sơn La, Lai Châu</td><td>đi thật, có người dẫn</td></tr><tr><td>Giải chạy địa hình trong nước</td><td>quanh năm</td><td>Sa Pa, Đà Lạt, Mộc Châu và nơi khác</td><td>có cự ly ngắn cho người đi bộ, trang của từng giải</td></tr></table></section><section><h2>Lời kết: trở lại Tam Đảo</h2><p>Sáng 21/4, hơn 7 giờ một chút, tổ tìm kiếm số 9 nhìn thấy một người ngồi trên tảng đá bên suối. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Không đi một mình, không đi tuyến bị cấm hay chưa được phép.</li><li>Báo cho người nhà tuyến đường và giờ phải có tin.</li><li>Cấp cứu, cứu nạn: <b>112</b>; công an <b>113</b>; cứu hỏa, cứu nạn <b>114</b>; y tế <b>115</b>.</li><li>Bệnh tim, khớp gối, đang mang thai: hỏi bác sĩ trước.</li><li>Không uống nước suối chưa đun hay lọc, không ăn nấm, quả lạ.</li><li>Không đốt lửa trong rừng mùa khô.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="di-bo-duong-rung-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="sambo-kurash-cho-nguoi-moi.html"><b>Sambo và kurash: nắm áo nhau tử tế</b><span>Thể thao · võ đường · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Tam Đảo 4/2026: <a href="https://dtinews.dantri.com.vn/print/20260425205704524.htm" rel="noopener">Dân trí</a>, <a href="https://znews.vn/loi-ke-cua-nam-sinh-vien-mat-tich-o-tam-dao-post1645392.html" rel="noopener">Znews</a> · Tà Năng: <a href="https://tuoitre.vn/ta-nang-coi-vay-nhung-rat-de-lac-20180518091840543.htm" rel="noopener">Tuổi Trẻ</a> · Mùa mưa: <a href="https://baovanhoa.vn/du-lich/canh-bao-leo-nui-mua-mua-dung-tu-y-di-duong-mon-nguy-hiem-243133.html" rel="noopener">Báo Văn Hóa</a> · Tính giờ: <a href="https://en.wikipedia.org/wiki/Naismith%27s_rule" rel="noopener">Wikipedia</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/di-bo-duong-rung.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-di-bo-duong-rung.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
