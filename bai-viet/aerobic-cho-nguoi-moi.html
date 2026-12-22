@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/aerobic.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aerobic cho người mới: bảy bước chân, đếm tám nhịp, bước bục, tập ở nhà và công viên | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Aerobic cho người mới: bảy bước chân cơ bản, đếm nhạc 32 nhịp, bước bục, chọn mức va chạm cho gối yếu, và thể dục aerobic thi đấu. Từ huy chương vàng thế giới của Việt Nam năm 2022.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Aerobic: ba chục người, một nhịp chân">
+<meta property="og:description" content="Từ công viên sáu giờ sáng tới ngôi vô địch thế giới.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/aerobic-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/aerobic-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aerobic: ba chục người, một nhịp chân">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/aerobic-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/aerobic-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#phong-tap">← Phòng tập</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Phòng tập · Cho người mới</span>
+    <h1>Aerobic: ba chục người, <em>một nhịp chân</em></h1>
+    <p class="dek">Các cô ở công viên và năm nhà vô địch thế giới người Việt dùng cùng bảy bước chân. Bài này cho bạn xem từng bước theo nhạc, đếm được 32 nhịp, và biết khi nào nên nhảy, khi nào nên thôi.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="aerobic-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Theo nhịp nhạc</h2><p>Dưới trái: 32 ô nhịp · Dưới phải: va chạm, calo hoặc điểm</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Bảy bước</span><button type="button" data-buoc="dihanh" aria-pressed="true">▶ Đi tại chỗ</button><button type="button" data-buoc="goi" aria-pressed="false">▶ Nâng gối</button><button type="button" data-buoc="lunge" aria-pressed="false">▶ Bước rộng</button><button type="button" data-buoc="buocnhay" aria-pressed="false">▶ Chạy gót</button><button type="button" data-buoc="skip" aria-pressed="false">▶ Đá nhỏ</button><button type="button" data-buoc="dacao" aria-pressed="false">▶ Đá cao</button><button type="button" data-buoc="jack" aria-pressed="false" class="hot">▶ Bật dang</button></div><div class="row"><span class="lab">Nhạc và bục</span><button type="button" data-nhip="vua" aria-pressed="true">120 nhịp</button><button type="button" data-nhip="nhanh" aria-pressed="false">140 nhịp</button><button type="button" data-buc="buc15" aria-pressed="false">▶ Bục 15 cm</button><button type="button" data-buc="buc20" aria-pressed="false">▶ Bục 20 cm</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="guimaraes" aria-pressed="false" class="hot">▶ Vô địch thế giới 2022</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Aerobic: vận động liên tục theo nhạc bằng bảy bước chân, đếm theo câu 32 nhịp; vừa sức là còn nói được một câu, 150 phút mỗi tuần. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: chưa tới hai phần mười điểm</h2><p>Guimarães, Bồ Đào Nha, tháng 6/2022. Năm người Việt Nam bước ra giữa sàn mười mét vuông vức. Nhạc nổi lên. Chừng <b>chín mươi giây</b> sau, họ đứng im, thở.</p><p>Bảng điểm: 20,738. Hungary: 20,572. <b>Việt Nam vô địch thế giới.</b> </p></section><section><h2>Vẻ đẹp: ba chục người, một nhịp chân</h2><p>Nhạc có nhịp. Chân rơi đúng nhịp. Ba chục bàn chân <b>chạm đất cùng một lúc</b>, và bạn nghe được nó trong ngực. </p></section><section><h2>Aerobic là gì</h2><p>Vận động <b>theo nhạc, liên tục</b>, đủ để thở nhanh mà chưa tới mức hết hơi. Nghĩa gốc của chữ là “có dưỡng khí”.</p></section><section><h2>Bảy bước chân</h2><p>Mọi bài đều ghép từ bảy bước. Học ba bước đầu trước.</p><ul><li><b>Đi tại chỗ</b>. </li><li><b>Nâng gối</b>. </li><li><b>Bước rộng</b>. </li><li><b>Chạy gót</b>. </li><li><b>Đá nhỏ</b>. </li><li><b>Đá cao</b>. </li><li><b>Bật dang</b>. </li></ul></section><section><h2>Đếm tám</h2><p>Nhạc tập chia thành từng <b>tám nhịp</b>. Bốn lần tám là một câu, 32 nhịp. Hết câu thì đổi bước. </p></section><section><h2>Bắt đầu</h2><ul><li>Giày có đế êm, <b>không tập chân trần trên gạch</b>.</li><li>Nước, khăn.</li><li>Đứng hàng giữa, hơi lệch: thấy cô giáo, không ai thấy bạn.</li></ul></section><section><h2>Bước bục</h2><p>Bước lên, bước lên, bước xuống, bước xuống. Bục cao <b>10 tới 20 cm</b>. Người mới dùng mức thấp nhất. </p></section><section><h2>Thể dục aerobic: khi có trọng tài</h2><p>Sàn 10 × 10 mét, một bài chừng 80 tới 90 giây. Có đơn, đôi, ba người, năm người, tám người. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Warm up, cool down</b>: khởi động, thả lỏng.</li><li><b>Low impact</b>: luôn có một chân dưới đất.</li><li><b>High impact</b>: có nhảy.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Tập phong trào thì ở <b>đâu cũng có</b>. Thi đấu thì mạnh ở Trung Quốc, Hungary, Ý, Hàn Quốc, Tây Ban Nha, Nhật Bản. Và Việt Nam.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Cúp thế giới Suzuki</td><td>thường tháng 4 hằng năm; ngày 2027 chưa thấy công bố</td><td>Tokyo, Nhật Bản</td><td>kênh của World Gymnastics</td></tr><tr><td>Vô địch thế giới</td><td>hai năm một lần, kỳ gần nhất 11–13/9/2026</td><td>Pamplona, Tây Ban Nha</td><td>xem lại trên Eurovision Sport</td></tr><tr><td>Giải trẻ, giải học sinh</td><td>hằng năm; lịch 2027 chưa thấy công bố</td><td>Việt Nam</td><td>trang Cục Thể dục thể thao</td></tr></table></section><section><h2>Lời kết: trở lại Guimarães</h2><p>Nhạc tắt. Năm người đứng im, chờ số hiện lên. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Đau ngực, choáng, khó thở bất thường: dừng, ngồi, gọi người. Không đỡ thì gọi 115.</li><li>Đau gối, cổ chân: bỏ các bước nhảy, hạ bục.</li><li>Sàn cứng và giày mòn là lý do phổ biến khiến người ta đau ống chân.</li><li>Có bệnh tim, huyết áp chưa ổn: hỏi bác sĩ trước khi vào lớp.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="aerobic-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="hyrox-cho-nguoi-moi.html"><b>HYROX: chạy một cây số, làm một việc, tám lần</b><span>Thể thao · phòng tập · cho người mới</span></a><a href="calisthenics-cho-nguoi-moi.html"><b>Calisthenics: phòng tập không có tường</b><span>Thể thao · phòng tập · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Vô địch thế giới 2022: <a href="https://news.tuoitre.vn/vietnam-strikes-gold-at-world-aerobic-competition-10367709.htm" rel="noopener">Tuổi Trẻ News</a> · 2024: <a href="https://en.sggp.org.vn/vietnam-wins-silver-at-18th-fig-aerobic-gymnastics-world-championships-post112820.html" rel="noopener">SGGP</a> · Cúp thế giới 2026: <a href="https://en.sggp.org.vn/vietnam-wins-3-golds-at-2026-aerobic-gymnastics-world-cup-post125599.html" rel="noopener">SGGP</a> · Bảy bước: <a href="https://www.fig-aerobic.com/APPENDIX-07-BASIC-STEPS-DESCRIPTION_a1648.html" rel="noopener">World Gymnastics</a> · Luật, bục bước: <a href="https://en.wikipedia.org/wiki/Aerobic_gymnastics" rel="noopener">Wikipedia</a>, <a href="https://en.wikipedia.org/wiki/Step_aerobics" rel="noopener">Wikipedia</a> · Calo: <a href="https://digital.library.txst.edu/items/17f4dd0f-41c1-4dca-b4d1-89a115c37240/full" rel="noopener">Grier, 2000</a> · Lịch sử: <a href="https://vnexpress.net/aerobic-ra-doi-nhu-the-nao-2260684.html" rel="noopener">VnExpress</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/aerobic.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-aerobic.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

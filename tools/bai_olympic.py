@@ -105,6 +105,10 @@ LOAT = [
   ('soft-tennis-cho-nguoi-moi', 'Soft tennis: quả bóng biết bẹp', 'Thể thao · nhà thi đấu · cho người mới'),
   ('bong-da-bai-bien-cho-nguoi-moi', 'Bóng đá bãi biển: đừng để bóng chạm đất', 'Thể thao · núi và biển · cho người mới'),
   ('rugby-15-cho-nguoi-moi', 'Rugby 15: những người làm ra khe hở', 'Thể thao · sân vận động · cho người mới'),
+  ('pilates-cho-nguoi-moi', 'Pilates: chậm mà run', 'Thể thao · phòng tập · cho người mới'),
+  ('aerobic-cho-nguoi-moi', 'Aerobic: ba chục người, một nhịp chân', 'Thể thao · phòng tập · cho người mới'),
+  ('hyrox-cho-nguoi-moi', 'HYROX: chạy một cây số, làm một việc, tám lần', 'Thể thao · phòng tập · cho người mới'),
+  ('calisthenics-cho-nguoi-moi', 'Calisthenics: phòng tập không có tường', 'Thể thao · phòng tập · cho người mới'),
 ]
 BU = [('tennis-cho-nguoi-moi', 'Tennis: trận đấu không có đồng hồ', 'Thể thao · vợt · cho người mới'),
       ('cau-long-cho-nguoi-moi', 'Cầu lông: quả cầu biết phanh', 'Thể thao · vợt · cho người mới'),
@@ -1323,4 +1327,54 @@ TRANG = [
        +row('Xem', b('data-act','kildunne','▶ Kildunne 2025',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
   noscript='Rugby 15: mỗi đội 15 người, 2 hiệp 40 phút, tay chỉ chuyền ngang hoặc lùi, try 5 điểm, đá thêm 2, đá phạt và đá rơi 3; chỉ ôm vật người cầm bóng. Bật JavaScript để xem.',
   src='Nguồn: Chung kết nữ 2025: <a href="https://www.skysports.com/rugby-union/news/12504/13439113/england-33-13-canada-red-roses-prove-clinical-in-history-making-womens-rugby-world-cup-final-at-twickenham" rel="noopener">Sky Sports</a> · Luật ôm vật 2026: <a href="https://www.world.rugby/news/1044753/world-rugby-lowers-legal-tackle-height-in-community-rugby" rel="noopener">World Rugby</a> · World Cup 2027: <a href="https://www.world.rugby/news/1017765/rugby-world-cup-2027-all-you-need-to-know-about-the-draw-format-pools-and-dates" rel="noopener">World Rugby</a>, <a href="https://en.wikipedia.org/wiki/2027_Rugby_World_Cup" rel="noopener">Wikipedia</a> · Ở Việt Nam: <a href="https://en.qdnd.vn/culture-sports/sports/measures-sought-to-boost-development-of-rugby-in-vietnam-582319" rel="noopener">Quân đội Nhân dân</a>, <a href="https://rugbyasia247.com/hanoi-10s-2025-everything-you-need-to-know" rel="noopener">Rugby Asia 247</a> · Luật chung: <a href="https://en.wikipedia.org/wiki/Rugby_union" rel="noopener">Wikipedia</a>.'),
+ trang('pilates', pre=KHOP, back='#phong-tap', backtxt='← Phòng tập',
+  title='Pilates cho người mới: khe dưới lưng, The Hundred, bốn bài tháng đầu, tập ở nhà | HLV Sức Khỏe',
+  desc='Pilates cho người mới: khác yoga chỗ nào, giữ khe dưới thắt lưng, thở và The Hundred, bốn bài cho tháng đầu, lớp thảm hay lớp máy, có giúp đau lưng không. Từ trại Knockaloe năm 1917.',
+  ogt='Pilates: chậm mà run', ogd='Nhìn thì như nằm chơi. Nhìn gần, bụng đang run.',
+  kicker='Thể thao · Phòng tập · Cho người mới', h1='Pilates: <em>chậm mà run</em>',
+  dek='Một người bị giữ sau hàng rào thép gai, và thứ duy nhất ông còn toàn quyền là cơ thể mình. Bài này cho bạn thấy cái khe nhỏ dưới thắt lưng, vì sao hạ chân xuống là bụng run, và bốn bài đủ cho tháng đầu.',
+  read='Đọc và thử 6–12 phút', stitle='Trên một tấm thảm', ssub='Dưới trái: khe dưới thắt lưng · Dưới phải: việc của bụng',
+  tools=row('Chân ở đâu', b('data-chan','chan90','▶ Gối co',True)+b('data-chan','chan45','▶ Chếch 45°')+b('data-chan','chan15','▶ Chếch 15°',cls='hot'))
+       +row('Bốn bài', b('data-bai','tram','▶ The Hundred',cls='hot')+b('data-bai','cau','▶ Cầu vai')+b('data-bai','boi','▶ Bơi')+b('data-bai','cuon','▶ Cuộn lên'))
+       +row('Đau lưng', b('data-so','sokhong','▶ So với không tập')+b('data-so','sokhac','▶ So với tập khác')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Pilates: các bài tập chậm trên thảm hoặc trên máy, giữ thân mình đứng yên trong khi tay chân di chuyển; người mới giữ gối co và tập 15 phút, hai ba buổi một tuần. Bật JavaScript để xem.',
+  src='Nguồn: Joseph Pilates: <a href="https://www.nationalgeographic.com/premium/article/exercise-prisoner-war-camp-pilates" rel="noopener">National Geographic</a>, <a href="https://knockaloe.im/profile_428812.html" rel="noopener">Knockaloe Charitable Trust</a>, <a href="https://www.popsci.com/health/how-pilates-started/" rel="noopener">Popular Science</a> · Đau lưng: <a href="https://www.cochrane.org/CD010265/BACK_pilates-low-back-pain" rel="noopener">Cochrane</a> · The Hundred: <a href="https://www.onepeloton.com/en-GB/blog/pilates-hundred" rel="noopener">Peloton</a> · Lịch sử: <a href="https://en.wikipedia.org/wiki/Joseph_Pilates" rel="noopener">Wikipedia</a>.'),
+ trang('aerobic', pre=KHOP, back='#phong-tap', backtxt='← Phòng tập',
+  title='Aerobic cho người mới: bảy bước chân, đếm tám nhịp, bước bục, tập ở nhà và công viên | HLV Sức Khỏe',
+  desc='Aerobic cho người mới: bảy bước chân cơ bản, đếm nhạc 32 nhịp, bước bục, chọn mức va chạm cho gối yếu, và thể dục aerobic thi đấu. Từ huy chương vàng thế giới của Việt Nam năm 2022.',
+  ogt='Aerobic: ba chục người, một nhịp chân', ogd='Từ công viên sáu giờ sáng tới ngôi vô địch thế giới.',
+  kicker='Thể thao · Phòng tập · Cho người mới', h1='Aerobic: ba chục người, <em>một nhịp chân</em>',
+  dek='Các cô ở công viên và năm nhà vô địch thế giới người Việt dùng cùng bảy bước chân. Bài này cho bạn xem từng bước theo nhạc, đếm được 32 nhịp, và biết khi nào nên nhảy, khi nào nên thôi.',
+  read='Đọc và thử 6–12 phút', stitle='Theo nhịp nhạc', ssub='Dưới trái: 32 ô nhịp · Dưới phải: va chạm, calo hoặc điểm',
+  tools=row('Bảy bước', b('data-buoc','dihanh','▶ Đi tại chỗ',True)+b('data-buoc','goi','▶ Nâng gối')+b('data-buoc','lunge','▶ Bước rộng')+b('data-buoc','buocnhay','▶ Chạy gót')+b('data-buoc','skip','▶ Đá nhỏ')+b('data-buoc','dacao','▶ Đá cao')+b('data-buoc','jack','▶ Bật dang',cls='hot'))
+       +row('Nhạc và bục', b('data-nhip','vua','120 nhịp',True)+b('data-nhip','nhanh','140 nhịp')+b('data-buc','buc15','▶ Bục 15 cm')+b('data-buc','buc20','▶ Bục 20 cm'))
+       +row('Xem', b('data-act','guimaraes','▶ Vô địch thế giới 2022',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Aerobic: vận động liên tục theo nhạc bằng bảy bước chân, đếm theo câu 32 nhịp; vừa sức là còn nói được một câu, 150 phút mỗi tuần. Bật JavaScript để xem.',
+  src='Nguồn: Vô địch thế giới 2022: <a href="https://news.tuoitre.vn/vietnam-strikes-gold-at-world-aerobic-competition-10367709.htm" rel="noopener">Tuổi Trẻ News</a> · 2024: <a href="https://en.sggp.org.vn/vietnam-wins-silver-at-18th-fig-aerobic-gymnastics-world-championships-post112820.html" rel="noopener">SGGP</a> · Cúp thế giới 2026: <a href="https://en.sggp.org.vn/vietnam-wins-3-golds-at-2026-aerobic-gymnastics-world-cup-post125599.html" rel="noopener">SGGP</a> · Bảy bước: <a href="https://www.fig-aerobic.com/APPENDIX-07-BASIC-STEPS-DESCRIPTION_a1648.html" rel="noopener">World Gymnastics</a> · Luật, bục bước: <a href="https://en.wikipedia.org/wiki/Aerobic_gymnastics" rel="noopener">Wikipedia</a>, <a href="https://en.wikipedia.org/wiki/Step_aerobics" rel="noopener">Wikipedia</a> · Calo: <a href="https://digital.library.txst.edu/items/17f4dd0f-41c1-4dca-b4d1-89a115c37240/full" rel="noopener">Grier, 2000</a> · Lịch sử: <a href="https://vnexpress.net/aerobic-ra-doi-nhu-the-nao-2260684.html" rel="noopener">VnExpress</a>.'),
+ trang('hyrox', pre=KHOP, back='#phong-tap', backtxt='← Phòng tập',
+  title='HYROX cho người mới: tám trạm, mức tạ, cách giữ sức, HYROX Hà Nội 2027 | HLV Sức Khỏe',
+  desc='HYROX cho người mới: chạy 1 km rồi làm một trạm, tám lần. Tám trạm, mức tạ nam nữ, vì sao đây là môn chạy, tập tám tuần, khác CrossFit chỗ nào, giải Hà Nội tháng 3/2027.',
+  ogt='HYROX: chạy một cây số, làm một việc, tám lần', ogd='Nhìn tưởng môn tạ. Đo ra là môn chạy.',
+  kicker='Thể thao · Phòng tập · Cho người mới', h1='HYROX: chạy một cây số, làm một việc, <em>tám lần</em>',
+  dek='Tháng 3/2027 giải này lần đầu tới Hà Nội. Bài này cho bạn thử từng trạm, xem đồng hồ thật của một người bình thường chạy hết một tiếng rưỡi, và kể lại một trăm lần ném bóng quyết định ngôi vô địch thế giới.',
+  read='Đọc và thử 6–12 phút', stitle='Tám trạm', ssub='Dưới trái: bản đồ tám và tám · Dưới phải: mức tạ hoặc đồng hồ',
+  tools=row('Trạm 1–4', b('data-tram','ski','▶ Trượt tuyết')+b('data-tram','dayxe','▶ Đẩy xe',cls='hot')+b('data-tram','keoxe','▶ Kéo xe')+b('data-tram','burpee','▶ Chống đẩy bật xa'))
+       +row('Trạm 5–8', b('data-tram','cheo','▶ Chèo')+b('data-tram','xach','▶ Xách tạ')+b('data-tram','vacbao','▶ Vác bao')+b('data-tram','nembong','▶ Ném bóng',cls='hot'))
+       +row('Mức tạ', b('data-hang','munu','Nữ')+b('data-hang','munam','Nam')+b('data-hang','mupro','Nam Pro'))
+       +row('Cả bài', b('data-act','cadoan','▶ Đi hết một lượt',cls='hot')+b('data-act','stockholm','▶ Stockholm 2026',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='HYROX: tám lần chạy 1 km, mỗi lần kèm một trạm: máy trượt tuyết, đẩy xe, kéo xe, chống đẩy bật xa, chèo, xách tạ, vác bao, ném bóng tường 100 lần. Bật JavaScript để xem.',
+  src='Nguồn: Chung kết 2026: <a href="https://www.boxrox.com/dylan-scott-wins-2026-elite-15-singles-men-hyrox-world-championships/" rel="noopener">BOXROX</a>, <a href="https://roxfit.app/blog/hyrox-2026-world-championships-elite-15-results/" rel="noopener">ROXFIT</a> · Mức tạ: <a href="https://eu.puma.com/lt/en/articles/hyrox-weights-repetitions-distance-division" rel="noopener">PUMA</a> · Thời gian, nhịp tim: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11994925/" rel="noopener">Frontiers in Physiology, 2025</a> · Hà Nội 2027: <a href="https://hyrox.com/event/hyrox-hanoi/" rel="noopener">HYROX</a>, <a href="https://cafebiz.vn/hyrox-chinh-thuc-den-viet-nam-ve-tu-37-trieu-thi-dau-2-ngay-tai-ha-noi-thang-3-nam-sau-moi-khoi-tranh-nhung-sap-chay-ve-176261023101750466.chn" rel="noopener">CafeBiz</a> · Vô địch thế giới 2027: <a href="https://www.aap.com.au/aapreleases/cision20260619ae87837/" rel="noopener">AAP</a> · Lịch sử: <a href="https://en.wikipedia.org/wiki/Hyrox" rel="noopener">Wikipedia</a>.'),
+ trang('calisthenics', pre=KHOP, back='#phong-tap', backtxt='← Phòng tập',
+  title='Calisthenics cho người mới: chống đẩy, kéo xà từ con số không, lên xà, treo ngang | HLV Sức Khỏe',
+  desc='Calisthenics, street workout cho người mới: bốn bậc chống đẩy, cách kéo được cái xà đầu tiên, muscle-up, front lever, lịch tập ba buổi một tuần. Từ thanh xà bố làm của Trần Hữu Huy.',
+  ogt='Calisthenics: phòng tập không có tường', ogd='Chưa kéo được cái nào? Bắt đầu từ treo.',
+  kicker='Thể thao · Phòng tập · Cho người mới', h1='Calisthenics: phòng tập <em>không có tường</em>',
+  dek='Một cậu bé lệch vai, một ông bố tự làm thanh xà, và sáu năm sau là một ngôi vô địch. Bài này cho bạn xem mỗi bậc chống đẩy nặng bao nhiêu, đường đi tới cái kéo xà đầu tiên, và vì sao duỗi một chân ra lại nặng thêm.',
+  read='Đọc và thử 6–12 phút', stitle='Thanh xà ở công viên', ssub='Dưới trái: sức nặng · Dưới phải: bậc thang',
+  tools=row('Đẩy', b('data-day','ban','▶ Tay trên bàn',cls='hot')+b('data-day','goi','▶ Chống gối')+b('data-day','san','▶ Dưới sàn')+b('data-day','kechan','▶ Chân kê cao'))
+       +row('Kéo', b('data-xa','treo','▶ Treo',True)+b('data-xa','hacham','▶ Hạ chậm',cls='hot')+b('data-xa','keoxa','▶ Kéo xà')+b('data-xa','lenxa1','▶ Lên xà'))
+       +row('Treo ngang', b('data-don','cuon','▶ Cuộn gối')+b('data-don','motchan','▶ Một chân')+b('data-don','thang','▶ Thẳng',cls='hot'))
+       +row('Xem', b('data-act','huy','▶ Chung kết 15 phút',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Calisthenics: tập bằng trọng lượng cơ thể. Chống đẩy từ tay kê cao xuống sàn, kéo xà theo thứ tự treo, hạ chậm, kéo; ba buổi mỗi tuần, cách ngày. Bật JavaScript để xem.',
+  src='Nguồn: Trần Hữu Huy: <a href="https://thanhnien.vn/chang-trai-6-nam-tap-the-hinh-ngoai-duong-pho-vo-dich-cuoc-thi-suc-ben-185260323143602651.htm" rel="noopener">Thanh Niên</a> · Phong trào ở Việt Nam: <a href="https://tienphong.vn/gen-z-chon-calisthenics-de-ren-the-chat-chinh-phuc-6-mui-voi-chi-phi-hat-de-post1859710.tpo" rel="noopener">Tiền Phong</a> · Chống đẩy: <a href="https://ojs.ub.uni-konstanz.de/cpa/article/view/4457" rel="noopener">Ebben và cộng sự, 2011</a> · Hannibal: <a href="https://www.amny.com/things-to-do/hannibal-for-king-chats-famous-video-favorite-move-ahead-of-ufl-world-cup-1.13767824" rel="noopener">amNewYork</a> · Kỷ lục: <a href="https://guinnessworldrecords.com/news/2025/6/student-completes-over-2000-muscle-ups-in-24-hours-to-raise-20000-for-charity" rel="noopener">Guinness</a>, <a href="https://calibase.org/skills/front-lever/" rel="noopener">Calibase</a> · Giải: <a href="https://wswcf.org/competitions/competition-types-and-differences" rel="noopener">WSWCF</a>.'),
 ]
