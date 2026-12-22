@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/chay-dinh-huong.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chạy định hướng cho người mới: đọc bản đồ, xoay bản đồ, chọn đường, không lạc | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Chạy định hướng (orienteering) cho người mới: đọc màu bản đồ, xoay bản đồ, chọn đường nhanh, điểm tựa, lạc thì làm gì, tự tổ chức trong công viên. Từ chung kết Kuopio 2025 cách nhau chín giây.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Chạy định hướng: một tờ giấy và khu rừng">
+<meta property="og:description" content="Thắng bằng chân. Thua bằng đầu.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/chay-dinh-huong-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/chay-dinh-huong-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chạy định hướng: một tờ giấy và khu rừng">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/chay-dinh-huong-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/chay-dinh-huong-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nui-bien">← Núi và biển</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Núi và biển · Cho người mới</span>
+    <h1>Chạy định hướng: <em>một tờ giấy</em> và khu rừng</h1>
+    <p class="dek">Sau một tiếng rưỡi trong rừng, hai người giỏi nhất thế giới cách nhau chín giây, vì một lần đi nhầm. Bài này cho bạn thử ba con đường giữa hai lá cờ, xoay bản đồ theo hướng chạy, và học cách lạc cho đàng hoàng.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="chay-dinh-huong-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Từ trạm 1 sang trạm 2</h2><p>Dưới trái: bản đồ trên tay · Dưới phải: thời gian từng đường</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Đường đi</span><button type="button" data-duong="thang" aria-pressed="false">▶ Trèo thẳng</button><button type="button" data-duong="theosuoi" aria-pressed="false">▶ Men suối</button><button type="button" data-duong="vongmon" aria-pressed="false" class="hot">▶ Vòng lối mòn</button></div><div class="row"><span class="lab">Kỹ năng</span><button type="button" data-ky="docmau" aria-pressed="false" class="hot">▶ Đọc màu</button><button type="button" data-ky="xoay" aria-pressed="false" class="hot">▶ Xoay bản đồ</button><button type="button" data-ky="diemtan" aria-pressed="false">▶ Điểm tựa</button><button type="button" data-ky="laclai" aria-pressed="false">▶ Lạc</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="kuopio" aria-pressed="false">▶ Kuopio 2025</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Chạy định hướng: nhận bản đồ lúc xuất phát, tìm đủ các trạm có cờ trắng cam đúng thứ tự, tự chọn đường, nhanh nhất thì thắng. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: chín giây sau một tiếng rưỡi</h2><p>Kuopio, Phần Lan, 10/7/2025. Tove Alexandersson chạy một mình trong rừng. Chị có tấm bản đồ, cái la bàn, và 13,3 cây số phải tự tìm đường. Chị là người giỏi nhất thế giới.</p><p>Tới trạm số 19, chị <b>đi nhầm</b>. </p></section><section><h2>Vẻ đẹp: khi tờ giấy khớp với khu rừng</h2><p>Bạn nhìn bản đồ: sau ngọn đồi này sẽ có một tảng đá. Bạn chạy qua đồi. <b>Có một tảng đá.</b></p></section><section><h2>Xoay bản đồ, đừng xoay đầu</h2><p>Quy tắc số một: <b>xoay tờ giấy</b> cho hướng bắc trên giấy trùng hướng bắc ngoài đời. Khi ấy thứ bên trái bản đồ nằm bên trái bạn. </p></section><section><h2>Bản đồ: màu trắng là rừng</h2><p>Điều lạ nhất: <b>trắng là rừng dễ chạy</b>, không phải chỗ trống. Vàng là đồng cỏ. Xanh lá là bụi rậm, càng đậm càng khó chui. Xanh dương là nước. </p></section><section><h2>Ba mẹo để không lạc</h2><ul><li><b>Tay vịn</b>: đi dọc suối, lối mòn, hàng rào. </li><li><b>Điểm tựa</b>: chỗ dễ thấy gần trạm, tới đó rồi mới chậm lại tìm. </li><li><b>Hàng rào chặn</b>: thứ báo cho bạn biết đã đi quá.</li></ul></section><section><h2>Luật: đủ cờ, đúng thứ tự, nhanh nhất</h2><ul><li>Bạn nhận bản đồ <b>đúng lúc xuất phát</b>.</li><li>Tìm các trạm có <b>cờ trắng cam</b>, đúng thứ tự.</li><li>Mỗi trạm chạm thẻ điện tử một cái.</li><li>Đi đường nào tùy bạn.</li><li>Thiếu một trạm là không có kết quả.</li></ul></section><section><h2>Chọn đường: ngắn chưa chắc nhanh</h2><p>Từ trạm này sang trạm kia có ba lối: trèo thẳng, men suối, vòng lối mòn. Lối vòng dài nhất. Và thường <b>nhanh nhất</b>.   </p></section><section><h2>Bắt đầu ở Việt Nam</h2><ul><li>Chúng tôi <b>chưa tìm thấy giải đều đặn</b> nào ở Việt Nam. Bạn có thể tự làm.</li><li>In bản đồ một công viên từ OpenStreetMap. Đánh dấu tám điểm.</li><li>Đi tìm, chụp ảnh từng điểm. Bấm giờ.</li></ul></section><section><h2>Thuật ngữ</h2><ul><li><b>Control</b>: trạm, có cờ trắng cam.</li><li><b>Leg</b>: đoạn giữa hai trạm.</li><li><b>Contour</b>: đường đồng mức. </li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Đây là môn của <b>Thụy Điển, Na Uy, Phần Lan, Thụy Sĩ</b>. Ở đó trẻ con học đọc bản đồ gần như cùng lúc học đạp xe.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch thế giới (rừng)</td><td>14 – 18/7/2027</td><td>Veszprém, Hungary</td><td>trang của Liên đoàn Định hướng Quốc tế</td></tr><tr><td>Xem lại cự ly dài nữ</td><td>10/7/2025, chín giây</td><td>Kuopio, Phần Lan</td><td>tìm “WOC 2025 long distance women”</td></tr><tr><td>Việt Nam</td><td>chưa thấy lịch giải đều đặn</td><td></td><td>tự tổ chức ở công viên, tám điểm là đủ</td></tr></table></section><section><h2>Lời kết: trở lại Kuopio</h2><p>Trong rừng không có bảng tỉ số. Tove không biết mình đang thua chín giây. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Người mới tập trong công viên, ban ngày, đi có đôi. Hẹn giờ quay về, quá giờ thì có người đi tìm.</li><li>Mang còi, nước, điện thoại sạc đầy bọc túi chống nước. Điện thoại để cứu mình, không để ăn gian.</li><li>Mặc quần dài khi vào chỗ rậm. Về nhà kiểm tra vắt, ve. Coi chừng rắn, tổ ong.</li><li>Mưa giông: ra khỏi đồi trống và gốc cây lớn. Suối đang dâng thì không lội qua.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="chay-dinh-huong-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="vat-tay-cho-nguoi-moi.html"><b>Vật tay: ván cờ trong lòng bàn tay</b><span>Thể thao · phòng tập · cho người mới</span></a><a href="polo-cho-nguoi-moi.html"><b>Polo: đường kẻ không ai được cắt</b><span>Thể thao · bãi cỏ · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Kuopio 2025: <a href="https://woc2025.fi/" rel="noopener">WOC 2025</a>, <a href="https://orienteering.sport/" rel="noopener">Liên đoàn Định hướng Quốc tế</a> · Luật, lịch sử: <a href="https://en.wikipedia.org/wiki/Orienteering" rel="noopener">Wikipedia</a> · Bản đồ: <a href="https://en.wikipedia.org/wiki/Orienteering_map" rel="noopener">Wikipedia</a> · Giải 2027: <a href="https://en.wikipedia.org/wiki/World_Orienteering_Championships" rel="noopener">Wikipedia</a> · Nghiên cứu ở Việt Nam: <a href="https://vjol.info.vn/index.php/tctbgd/article/view/124950" rel="noopener">Tạp chí Thiết bị Giáo dục</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/chay-dinh-huong.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-chay-dinh-huong.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
