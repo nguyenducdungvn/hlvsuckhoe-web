@@ -243,7 +243,6 @@ SELECT k, n FROM totals WHERE k LIKE 'view:%' OR k LIKE 'like:%' ORDER BY k;
 | Kính thiên văn | Ngắm sao (trăng, mưa sao băng, Xưởng kính) | `#bau-troi` |
 | Bình thủy tinh vàng | Phân kim (Phù thủy Phân kim) | `#goc-phan-kim` |
 | Chùm chìa khóa | Lái xe an toàn | `#goc-lai-xe` |
-| Máy tính có sóng siêu âm | Nghề nghiệp (The Invisible Flaw) | `#goc-nghe-nghiep` |
 | Giá sách | Đọc sách (sách hôm nay, bài viết) | `#bai-viet` |
 | Bàn cờ, rubik | Giải đố (câu đố hôm nay, Kiểm Đếm Ca Đêm Mùa 1 và Mùa 2; vòng tròn: Vòng xoắn Ulam) | `#goc-giai-do` |
 | Bảng đen nhỏ (vòng xoắn 9 × 9) | Toán học (trò “Đố mắt”, vòng tròn: Vòng xoắn Ulam) | `#goc-toan-hoc` |
@@ -264,7 +263,6 @@ SELECT k, n FROM totals WHERE k LIKE 'view:%' OR k LIKE 'like:%' ORDER BY k;
 | Xưởng kính thiên văn | https://thienvan.hlvsuckhoe.com/ | xuong-kinh-thien-van |
 | Tôi & Gia Đình | https://giadinh.hlvsuckhoe.com/ | giadinh (riêng tư, chạy trên Netlify) |
 | Phù thủy Phân kim | https://phankim.hlvsuckhoe.com/ | phu-thuy-phan-kim |
-| The Invisible Flaw | https://ndtvn.com/tro-choi/invisible-flaw/ | ndtvn-web |
 | Kiểm Đếm Ca Đêm | https://kiemdem.hlvsuckhoe.com/ | kiem-dem-ca-dem |
 | Kiểm Đếm Ca Đêm · Mùa 2 | https://kiemdem2.hlvsuckhoe.com/ | kiem-dem-mua-2 |
 
