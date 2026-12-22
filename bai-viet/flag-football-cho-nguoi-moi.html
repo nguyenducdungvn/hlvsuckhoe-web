@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/flag-football.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flag football cho người mới: luật 5 đấu 5, rút cờ, vùng cấm chạy, 1 hay 2 điểm | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Flag football (bóng bầu dục giật cờ) cho người chưa biết gì: bốn lần thử, rút cờ thế nào cho đúng, vì sao gần đích lại cấm chạy, lấy 1 hay 2 điểm. Thử ba bài tấn công với hai kiểu phòng thủ. Từ chung kết nữ thế giới 2026.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Flag football: ba giây trước vạch">
+<meta property="og:description" content="Ba bài tấn công, hai kiểu phòng thủ. Bài nào lọt?">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/flag-football-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/flag-football-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Flag football: ba giây trước vạch">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/flag-football-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/flag-football-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#san-bong">← Sân vận động</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Sân vận động · Cho người mới</span>
+    <h1>Flag football: <em>ba giây</em> trước vạch</h1>
+    <p class="dek">Bóng bầu dục không giáp, không vật ngã, lần đầu có mặt ở Olympic năm 2028. Bài này cho bạn chọn kiểu thủ, chọn bài đánh, học rút cờ, và đứng cùng đội Mỹ ở pha bóng cuối cùng trước Canada.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="flag-football-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Sân 64 × 23 mét · nhìn từ trên</h2><p>Đường chạy và kết quả từng pha là giả định · Dưới: rút cờ và chỗ thử lấy điểm thêm</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Bên đỏ thủ</span><button type="button" data-thu="kem" aria-pressed="true">Kèm người</button><button type="button" data-thu="vung" aria-pressed="false">Giữ vùng</button></div><div class="row"><span class="lab">Bên vàng đánh</span><button type="button" data-bai="cheo" aria-pressed="false">▶ Cắt chéo</button><button type="button" data-bai="sau" aria-pressed="false">▶ Chạy sâu</button><button type="button" data-bai="dua" aria-pressed="false">▶ Đưa tay rồi chạy</button></div><div class="row"><span class="lab">Cầm bóng mà</span><button type="button" data-co="thang" aria-pressed="true">Chạy thẳng</button><button type="button" data-co="xoay" aria-pressed="false">Xoay người</button><button type="button" data-co="che" aria-pressed="false">Che cờ</button></div><div class="row"><span class="lab">Điểm thêm</span><button type="button" data-them="mot" aria-pressed="true">1 điểm</button><button type="button" data-them="hai" aria-pressed="false">2 điểm</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="canada" aria-pressed="false" class="hot">▶ Pha cuối, chung kết 2026</button><button type="button" data-act="cam" aria-pressed="false">Vùng cấm chạy</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Flag football: năm đấu năm, bốn lần thử để qua giữa sân, bốn lần nữa để vào khu đích, touchdown 6 điểm, rút cờ thay cho vật ngã. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: còn ba giây</h2><p>Düsseldorf, 16/8/2026, chung kết nữ thế giới. Canada dẫn Mỹ 27-20. Mỹ đứng ngay trước vạch, <b>còn ba giây</b>, còn đúng một lần thử.</p></section><section><h2>Vẻ đẹp: hẹn nhau ở một chỗ chưa có ai</h2><p>Người ném thả bóng <b>trước khi</b> bạn mình quay đầu lại. </p></section><section><h2>Luật trong một phút</h2><p>Năm đấu năm. Mỗi người đeo hai dải cờ ở hông. Bị <b>rút cờ</b> khi đang cầm bóng là pha đó dừng. </p></section><section><h2>Dải cờ ở hông</h2><p>Được né, không được che.  </p></section><section><h2>Bắt đầu thế nào</h2><p>Mười người, một bãi cỏ, một quả bóng, và mười cái khăn <b>giắt hờ</b> vào cạp quần. Chơi được ngay.</p></section><section><h2>Ba bài và hai kiểu thủ</h2><p>Cùng một bài, gặp hai kiểu thủ khác nhau là hai kết quả.  </p></section><section><h2>Một hay hai điểm</h2><p>Sau mỗi touchdown có một pha thêm.  </p></section><section><h2>Năm yard không được chạy</h2><p>Ngay trước khu đích và trước vạch giữa sân có một dải <b>cấm chạy</b>. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Quarterback (QB)</b>: người ném.</li><li><b>Touchdown</b>: vào khu đích, 6 điểm.</li><li><b>Down</b>: một lần thử.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p><b>Mỹ, Canada, Mexico</b>, rồi tới Ý, Anh, Nhật, Panama. Ở Mỹ nhiều bang đã đưa bản nữ thành môn thi chính thức của trường trung học.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vòng loại Olympic, chặng Montréal</td><td>1–4/6/2028</td><td>Montréal, Canada</td><td>những suất Olympic cuối cùng</td></tr><tr><td>Vòng loại Olympic, chặng Orlando</td><td>8–11/6/2028</td><td>Orlando, Mỹ</td><td>những suất Olympic cuối cùng</td></tr><tr><td>Olympic 2028</td><td>15–22/7/2028</td><td>Exposition Park, Los Angeles, Mỹ</td><td>chung kết nam 21/7, nữ 22/7; đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại ba giây cuối</h2><p>Xem lại pha ấy lần cuối, lần này nhìn năm người <b>áo đỏ</b>. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Không vật không có nghĩa là không va. <b>Đụng đầu</b> khi hai người cùng nhảy bắt bóng là chuyện hay gặp. Choáng, buồn nôn, lơ mơ thì ra sân, không chơi lại trong ngày, đi khám.</li><li>Khởi động kỹ cổ chân, gối, đùi sau trước khi chạy nước rút.</li><li>Tháo nhẫn, đồng hồ. Quần <b>không túi</b>: ngón tay mắc vào túi lúc rút cờ rất dễ gãy.</li><li>Đeo bảo vệ răng. Giày đinh nhựa, không đinh sắt.</li><li>Dọn sân trước khi chơi: đá, chai, hố nhỏ.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="flag-football-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="vat-cho-nguoi-moi.html"><b>Vật: giữ lưng khỏi thảm</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: giải thế giới 2026: <a href="https://www.adn.com/sports/national-sports/2026/08/17/us-men-and-canada-women-win-flag-football-world-titles-as-spots-earned-for-the-los-angeles-olympics/" rel="noopener">AP / ADN</a>, <a href="https://justwomenssports.com/reads/usa-womens-flag-football-olympics-2026/" rel="noopener">Just Women's Sports</a> · Luật: <a href="https://olympics.com/en/news/flag-football-rules-players-origins-things-to-know" rel="noopener">Olympics.com</a>, <a href="https://nflflag.com/flag-football-rules/how-to-play-flag-football" rel="noopener">NFL Flag</a> · Lịch: <a href="https://www.teamgb.com/article/flag-football-los-angeles-2028/4u43DOvGgexMyICIRAkNeG" rel="noopener">Team GB</a> · Hà Nội: <a href="https://betaen.vietnamplus.vn/hanoi-to-host-first-international-flag-football-tournament-this-weekend-post244002.vnp" rel="noopener">VietnamPlus</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/flag-football.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-flag-football.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

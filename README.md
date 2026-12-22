@@ -7,11 +7,12 @@ Từ bản 3.0.0, trang chủ là **tổ hợp thể thao – văn hoá**: bấm
 
 | Toà nhà | Địa chỉ | Bài viết |
 |---|---|---|
-| Sân bóng, Bể bơi, Sân golf | `#san-bong`, `#be-boi`, `#san-golf` | bong-da, bong-bau-duc-my, khuc-con-cau, boi-loi, nhay-cau, golf |
+| Sân bóng, Bể bơi, Sân golf | `#san-bong`, `#be-boi`, `#san-golf` | bong-da, bong-bau-duc-my, khuc-con-cau, boi-loi, nhay-cau, bong-nuoc, golf |
 | Nhà thi đấu (cầu lông, tennis, bóng bàn, pickleball, bóng chuyền, bóng rổ, bóng ném) | `#nha-thi-dau` | cau-long, tennis, bong-ban, pickleball, bong-chuyen, bong-ro, bong-nem |
 | Võ đường | `#vo-duong` | quyen-anh, taekwondo, judo, vat, dau-kiem |
-| Núi và biển (dù lượn, lướt sóng, trượt tuyết) | `#nui-bien` | du-luon, luot-song, truot-tuyet |
-| Trường đua | `#truong-dua` | dua-mo-to, dua-o-to |
+| Băng và tuyết | `#bang-tuyet` | truot-bang-nghe-thuat, truot-bang-toc-do, truot-bang-cu-ly-ngan, curling, biathlon, truot-tuyet-bang-dong, nhay-tuyet, xe-truot-long-mang, luge-va-skeleton, truot-tuyet-tu-do, van-truot-tuyet, leo-nui-truot-tuyet, the-duc-nhip-dieu, trampoline, boi-nghe-thuat, boi-duong-dai, canoe-vuot-thac, bong-chuyen-bai-bien, rugby-7, squash, xe-dap-dia-hinh, bmx, bong-mem, cricket, lacrosse, flag-football, ba-mon, nam-mon, vuot-rao, di-bo, muoi-mon |
+| Núi và biển (dù lượn, lướt sóng, trượt tuyết) | `#nui-bien` | du-luon, luot-song, truot-tuyet, leo-nui, truot-van |
+| Trường đua | `#truong-dua` | dua-mo-to, dua-o-to, xe-dap-duong-truong, xe-dap-long-chao |
 | Bãi cỏ | `#san-co` | ban-cung, cuoi-ngua, bi-sat |
 | Bến thuyền | `#ben-thuyen` | dua-thuyen-buom, dua-thuyen |
 | Phòng tập | `#phong-tap` | the-hinh, tap-ta, co-lon-len-the-nao, an-de-len-co, the-hinh-sach-va-duong-tat |
@@ -28,6 +29,14 @@ Từ bản 3.0.0, trang chủ là **tổ hợp thể thao – văn hoá**: bấm
 - Bản 2.9.0 (căn phòng mỗi ngày) vẫn còn trong lịch sử git và các tệp `css/home.css`, `js/home.js`.
 
 ## Phiên bản (mới)
+- **3.15.0** (22/12/2026): các môn phối hợp và đường chạy, đủ bộ các môn Olympic – **Ba môn phối hợp**, **Năm môn phối hợp hiện đại**, **Vượt rào và chướng ngại**, **Đi bộ thể thao**, **Mười và bảy môn phối hợp**.
+- **3.14.0** (22/12/2026): các môn trở lại hoặc mới có ở Olympic 2028, khu Sân vận động – **Bóng mềm**, **Cricket**, **Lacrosse**, **Flag football**.
+- **3.13.0** (22/12/2026): các môn Olympic mùa hè, đợt năm – **Bóng chuyền bãi biển** (Núi và biển), **Rugby 7** (Sân vận động), **Squash** (Nhà thi đấu), **Xe đạp địa hình**, **BMX** (Trường đua). Hình xe đạp nhìn ngang dùng chung: `js/guides/xe-dap-khop.js`.
+- **3.12.0** (22/12/2026): các môn Olympic mùa hè, đợt bốn – **Thể dục nhịp điệu**, **Trampoline** (Phòng tập), **Bơi nghệ thuật**, **Bơi đường dài** (Bể bơi), **Canoe vượt thác** (Bến thuyền).
+- **3.11.0** (22/12/2026): các môn Olympic mùa đông, đợt ba, đủ bộ (Băng và tuyết) – **Trượt tuyết tự do**, **Ván trượt tuyết**, **Leo núi trượt tuyết**.
+- **3.10.0** (22/12/2026): các môn Olympic mùa đông, đợt hai (Băng và tuyết) – **Trượt tuyết băng đồng**, **Nhảy tuyết** (kèm phối hợp Bắc Âu), **Xe trượt lòng máng**, **Luge và skeleton**.
+- **3.9.0** (22/12/2026): các môn Olympic mùa đông, đợt đầu – khu mới **Băng và tuyết** (`#bang-tuyet`) với **Trượt băng nghệ thuật**, **Trượt băng tốc độ**, **Trượt băng cự ly ngắn**, **Curling**, **Biathlon**.
+- **3.8.0** (22/12/2026): năm bài tiếp của loạt môn Olympic – **Leo núi thể thao**, **Trượt ván** (Núi và biển), **Xe đạp đường trường**, **Xe đạp lòng chảo** (Trường đua), **Bóng nước** (Bể bơi).
 - **3.7.0** (22/12/2026): mười bài đầu của loạt **các môn Olympic còn thiếu** – **Bóng rổ**, **Bóng bàn** (Nhà thi đấu); **Quyền Anh**, **Taekwondo**, **Judo**, **Vật**, **Đấu kiếm** (khu mới **Võ đường**, `#vo-duong`); **Cử tạ**, **Thể dục dụng cụ** (Phòng tập); **Bắn súng** (Bãi cỏ). Trang của loạt này khai ở `tools/bai_olympic.py`, `make_guides.py` tự nạp. Hình người có khớp dùng chung: `js/guides/nguoi-khop.js`.
 - **3.6.0** (22/12/2026): khu mới **Sân điền kinh** (`#san-dien-kinh`) với tám bài: **Đẩy tạ**, **Ném đĩa**, **Ném lao**, **Ném tạ xích**, **Nhảy sào**, **Nhảy cao**, **Nhảy xa**, **Nhảy ba bước**. Khung chung `js/guides/stage-dien-kinh.js` (hình người khớp nối, đường bay có sức cản, thước so thành tích), nạp sau `stage-chung.js`; `pre=` trong `make_guides.py` nay nhận nhiều tệp cách nhau bằng dấu cách.
 - **3.5.0** (22/12/2026): khu mới **Phòng tập** (`#phong-tap`) với năm bài: **Thể hình thi đấu**, **Tập tạ**, **Cơ lớn lên thế nào**, **Ăn để lên cơ**, **Thể hình sạch và cái giá của đường tắt**. `stage-chung.js` thêm tùy chọn `chuaCho`: nhãn kết luận có chỗ riêng, không che tiêu đề hình.

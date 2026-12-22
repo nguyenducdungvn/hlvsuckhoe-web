@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/bmx.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BMX cho người mới: đua, biểu diễn, nhún qua ụ đất, khúc cua đầu tiên | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="BMX cho người chưa biết gì: đua khác biểu diễn thế nào, vì sao nhún nhanh hơn bay, ba trò trên không, vì sao khúc cua đầu quyết định. Từ tấm vàng của Saya Sakakibara và 94,82 điểm của Jose Torres Gil ở Paris 2024.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="BMX: chiếc xe nhỏ và khúc cua đầu tiên">
+<meta property="og:description" content="Nhún, bay hay để trôi: cách nào qua ụ đất nhanh nhất?">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/bmx-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/bmx-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BMX: chiếc xe nhỏ và khúc cua đầu tiên">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/bmx-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/bmx-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#truong-dua">← Trường đua</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Trường đua · Cho người mới</span>
+    <h1>BMX: chiếc xe nhỏ và <em>khúc cua đầu tiên</em></h1>
+    <p class="dek">Một môn chưa đầy 40 giây, một môn đúng 60 giây, chung một chiếc xe bánh 20 inch. Bài này cho bạn thử ba cách qua ụ đất, ba trò trên không, và xem tám người giành nhau một khúc cua.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="bmx-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Đường đua · nhìn ngang</h2><p>Đường rút ngắn, giờ chạy là giả định · Dưới: trò trên không và khúc cua đầu</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Qua ụ đất</span><button type="button" data-qua="nhun" aria-pressed="false">▶ Nhún</button><button type="button" data-qua="bay" aria-pressed="false">▶ Bay</button><button type="button" data-qua="troi" aria-pressed="false">▶ Để trôi</button></div><div class="row"><span class="lab">Trên không</span><button type="button" data-tro="lon" aria-pressed="true">Lộn ngược</button><button type="button" data-tro="quat" aria-pressed="false">Quật xe</button><button type="button" data-tro="buongtay" aria-pressed="false">Buông tay</button></div><div class="row"><span class="lab">Paris 2024</span><button type="button" data-act="saya" aria-pressed="false" class="hot">▶ Đua nữ</button><button type="button" data-act="ket" aria-pressed="false" class="hot">▶ Biểu diễn nam</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>BMX đua: tám người, dốc xuất phát tám mét, ai về trước thắng. BMX biểu diễn: hai lượt 60 giây, trọng tài chấm tới 100 điểm. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: người suýt bỏ cuộc</h2><p>Tokyo 2021, Saya Sakakibara của Úc ngã trên đường đua, chấn động não. Trong năm ấy, chị ngã thêm lần nữa. “Sau lần thứ hai, tôi thật sự nghĩ <b>vậy là hết</b>.”</p></section><section><h2>Vẻ đẹp: người đứng yên trên mặt đất nhấp nhô</h2><p>Nhìn từ xa, chiếc xe trồi lên thụt xuống liên hồi. Nhưng <b>cái đầu</b> của người giỏi đi gần như một đường thẳng. </p></section><section><h2>Tám người, một cánh cổng</h2><p>Dốc xuất phát cao <b>8 mét</b>. Bánh trước tựa vào cánh cổng sắt. Cổng sập, tất cả lao xuống, có người tới 60 km/giờ.</p></section><section><h2>Bắt đầu thế nào</h2><p>Mũ trùm cả hàm nếu tập nhảy hoặc đua, găng, bảo vệ gối và khuỷu. Xe BMX cũ, phanh ăn, lốp căng.</p></section><section><h2>Nhún, bay hay trôi</h2><p>Giữa đường là hàng dài ụ đất. Có ba cách qua.   </p></section><section><h2>Luật trong một phút</h2><p>Hai môn khác hẳn nhau, chung một chiếc xe bánh <b>20 inch</b>, một tốc độ, không giảm xóc.</p></section><section><h2>Xem thi đấu, nhìn vào đâu</h2><p>Đua: nhìn <b>khúc cua đầu</b>, đừng chớp mắt. Người dẫn ở đó thường thắng. </p></section><section><h2>Sáu mươi giây trên trời</h2><ul><li><b>Lộn ngược</b> (backflip): cả người và xe lộn ra sau. </li><li><b>Quật xe</b> (tailwhip): chỉ chiếc xe quay. </li><li><b>Buông tay</b> (no-hander). </li></ul></section><section><h2>Thuật ngữ</h2><ul><li><b>Gate</b>: cổng xuất phát.</li><li><b>Pump</b>: nhún lấy đà. </li><li><b>Berm</b>: khúc cua có bờ nghiêng.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p><b>Mỹ, Úc, Pháp, Anh, Hà Lan, Thụy Sĩ, Colombia</b> mạnh ở phần đua. Biểu diễn có thêm Argentina, Nhật Bản, Trung Quốc.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Giải thế giới 2027, đua</td><td>chung kết 27/8/2027</td><td>Haute-Savoie, Pháp</td><td>kênh của UCI</td></tr><tr><td>Giải thế giới 2027, biểu diễn</td><td>chung kết 4/9/2027</td><td>Cluses, Pháp</td><td>kênh của UCI</td></tr><tr><td>Olympic 2028, đua</td><td>15–16/7/2028</td><td>Sepulveda Basin, Los Angeles</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Olympic 2028, biểu diễn</td><td>28–29/7/2028</td><td>Sepulveda Basin, Los Angeles</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại cánh cổng</h2><p>Xem lại khúc cua ấy lần cuối. Chấm vàng, số 1. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Mũ bảo hiểm luôn cài. Đua hoặc nhảy: mũ trùm hàm, găng, bảo vệ gối, khuỷu, cổ.</li><li>Đập đầu mà choáng, buồn nôn, lú lẫn, dù chỉ thoáng qua: <b>nghỉ hẳn, đi khám</b>. Chấn động lần hai khi chưa khỏi lần đầu rất nguy hiểm.</li><li>Đau cổ, tê tay chân: nằm yên, gọi 115.</li><li>Không tập lộn khi chưa có hố mút và người dạy.</li><li>Trên sân chung: nhìn trước khi xuống dốc, từng người một, không đứng ở chỗ người khác đáp.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="bmx-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="vat-cho-nguoi-moi.html"><b>Vật: giữ lưng khỏi thảm</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: đua, Paris 2024: <a href="https://uci.org/article/olympic-games-paris-2024-sakakibara-and-daudet-win-bmx-racing-gold/01gLJoZZbZ3x3pEbdhnxqx" rel="noopener">UCI</a>, <a href="https://wtop.com/sports/2024/08/saya-sakakibara-of-australia-wins-olympic-gold-in-bmx-racing-at-the-paris-games" rel="noopener">AP / WTOP</a> · Biểu diễn: <a href="https://www.uci.org/article/olympic-games-paris-2024-bmx-freestyle-gold-for-argentinas-jose-torres-gil/72Br9ZbOIxnsFQ2KoQZEJi" rel="noopener">UCI</a> · Đường đua: <a href="https://www.uci.org/article/what-is-bmx-racing/2B94rIBNgZIOMAqiFx9C3l" rel="noopener">UCI</a> · Thể thức: <a href="https://www.nbcnewyork.com/paris-2024-summer-olympics/bmx-racing-rules-competition-format-2024-olympics/" rel="noopener">NBC</a> · Giải thế giới 2027: <a href="https://www.uci.org/pressrelease/discover-the-calendar-for-the-2027-uci-cycling-world-championships-in-haute-savoie-mont-blanc/1tEIUtEoRq13aaef4p3bdx" rel="noopener">UCI</a> · Lịch Olympic 2028: <a href="https://www.nbcsports.com/olympics/news/2028-olympic-schedule-la28-los-angeles" rel="noopener">NBC Sports</a>, địa điểm: <a href="https://www.cbsnews.com/losangeles/news/la28-summer-olympics-games-venue-plans" rel="noopener">CBS</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/bmx.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/xe-dap-khop.js"></script>
+<script src="../js/guides/stage-bmx.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

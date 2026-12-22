@@ -2,6 +2,42 @@
 <!-- HLV Sức Khỏe – sơ đồ trang cho Google. Thêm bài mới: chép một khối <url> và đổi đường link, ngày. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://hlvsuckhoe.com/</loc><lastmod>2026-11-25</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/ba-mon-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/nam-mon-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/vuot-rao-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/di-bo-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/muoi-mon-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/bong-mem-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/cricket-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/lacrosse-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/flag-football-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/bong-chuyen-bai-bien-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/rugby-7-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/squash-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/xe-dap-dia-hinh-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/bmx-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/the-duc-nhip-dieu-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/trampoline-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/boi-nghe-thuat-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/boi-duong-dai-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/canoe-vuot-thac-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/truot-tuyet-tu-do-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/van-truot-tuyet-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/leo-nui-truot-tuyet-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/truot-tuyet-bang-dong-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/nhay-tuyet-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/xe-truot-long-mang-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/luge-va-skeleton-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/truot-bang-nghe-thuat-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/truot-bang-toc-do-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/truot-bang-cu-ly-ngan-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/curling-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/biathlon-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/leo-nui-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/truot-van-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/xe-dap-duong-truong-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/xe-dap-long-chao-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hlvsuckhoe.com/bai-viet/bong-nuoc-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
   <url><loc>https://hlvsuckhoe.com/bai-viet/vat-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
   <url><loc>https://hlvsuckhoe.com/bai-viet/dau-kiem-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
   <url><loc>https://hlvsuckhoe.com/bai-viet/cu-ta-cho-nguoi-moi.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>

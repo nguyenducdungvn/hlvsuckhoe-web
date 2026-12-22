@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/xe-dap-duong-truong.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Xe đạp đường trường cho người mới: núp gió, bứt phá, đồng đội | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Đua xe đạp đường trường cho người chưa biết gì: vì sao phải núp gió, bao giờ thì đuổi nhóm bứt phá, đồng đội làm gì, xem Tour de France sao cho hiểu. Từ 3 km cuối của Kristen Faulkner ở Paris 2024.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Xe đạp đường trường: trốn gió">
+<meta property="og:description" content="Đổi chỗ trong đoàn, xem tốn bao nhiêu oát. Rồi chọn lúc đuổi nhóm bứt phá.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/xe-dap-duong-truong-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/xe-dap-duong-truong-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Xe đạp đường trường: trốn gió">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/xe-dap-duong-truong-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/xe-dap-duong-truong-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#truong-dua">← Trường đua</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Tốc độ · Cho người mới</span>
+    <h1>Xe đạp đường trường: <em>trốn gió</em></h1>
+    <p class="dek">Nhìn thì là trăm rưỡi người đạp xe cạnh nhau suốt bốn tiếng. Thật ra họ đang trốn cùng một thứ, và thay nhau chịu trận. Hiểu được gió thì hiểu vì sao người khỏe nhất thường không thắng.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="xe-dap-duong-truong-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Đoàn đua · nhìn từ trực thăng</h2><p>Xe vàng là bạn · Đỏ: chịu gió, lục: được che · Dưới: đường tới đích · tốc độ đuổi là giả định</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Chỗ đứng</span><button type="button" data-cho="mot" aria-pressed="true">▶ Một mình</button><button type="button" data-cho="sau" aria-pressed="false">▶ Bám sau một người</button><button type="button" data-cho="dau" aria-pressed="false">▶ Dẫn đầu đoàn</button><button type="button" data-cho="giua" aria-pressed="false">▶ Giữa đoàn</button></div><div class="row"><span class="lab">Tốc độ</span><button type="button" data-v="v30" aria-pressed="false">30 km/giờ</button><button type="button" data-v="v40" aria-pressed="true">40 km/giờ</button><button type="button" data-v="v50" aria-pressed="false">50 km/giờ</button></div><div class="row"><span class="lab">Đuổi khi còn</span><button type="button" data-duoi="40km" aria-pressed="false" class="hot">▶ 40 km</button><button type="button" data-duoi="30km" aria-pressed="false" class="hot">▶ 30 km</button><button type="button" data-act="paris" aria-pressed="false" class="hot">▶ Paris 2024</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Đua xe đạp đường trường: ở 40 km/giờ, đi một mình tốn khoảng 300 oát, giữa đoàn chỉ chừng 55. Vì vậy nhóm bứt phá thường bị bắt lại, mỗi 10 km đoàn lớn lấy lại chừng một phút. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: ba người nhìn nhau</h2><p>Paris, 4/8/2024. Đã gần bốn giờ và hơn 150 cây số. Bốn người phụ nữ dẫn đầu, ba tấm huy chương, còn <b>3 km</b>. Kristen Faulkner, 31 tuổi, người Alaska, đứng lên bàn đạp và đi luôn.</p><p>Ba người kia nhìn nhau. </p></section><section><h2>Vẻ đẹp: một đàn chim biết tính toán</h2><p>Nhìn từ trực thăng, một đoàn đua trăm rưỡi người thở như một con vật: phình ra trên đường rộng, kéo thành sợi khi gió ngang, dồn lại trước khúc cua. </p></section><section><h2>Luật trong một phút</h2><ul><li><b>Đua đồng hàng</b>: cùng xuất phát, ai qua vạch trước thì thắng.</li><li><b>Tính giờ cá nhân</b>: xuất phát lần lượt, một mình với đồng hồ, <b>cấm núp gió</b>.</li><li><b>Đua nhiều chặng</b>: cộng thời gian các ngày. Ít nhất thì mặc áo vàng.</li></ul></section><section><h2>Gió: đối thủ thật sự</h2><p>Ở 40 km/giờ, một mình tốn chừng <b>300 oát</b>.  Bám sau một người còn khoảng hai phần ba.  Giữa đoàn thì gần như đi dạo. </p></section><section><h2>Bứt phá: canh bạc năm tiếng</h2><p>Vài người lao đi từ sớm. Đoàn lớn <b>cố ý</b> để họ đi. Câu hỏi là khi nào thì đuổi.  </p></section><section><h2>Xem thi đấu, nhìn vào đâu</h2><p>Nhìn hai con số ở góc màn hình: <b>còn bao nhiêu km</b> và <b>cách nhau bao lâu</b>. Lấy số phút nhân mười. Lớn hơn số km còn lại thì nhóm trước có cửa thắng.</p></section><section><h2>Mỗi đội là một cỗ máy</h2><ul><li><b>Đội trưởng</b>: người được cả đội giữ sức cho.</li><li><b>Người phục vụ</b> (domestique): chắn gió, lấy nước. </li><li><b>Chuyên nước rút</b>: 200 mét cuối.</li><li><b>Leo núi</b>: nhẹ cân, sống trên dốc.</li></ul></section><section><h2>Bắt đầu đạp đường trường</h2><ul><li>Xe <b>vừa khổ</b> quan trọng hơn xe đắt.</li><li>Yên cao vừa đủ để gối còn hơi cong khi chân ở điểm thấp nhất.</li><li>Mũ, đèn trước sau, hai chai nước.</li><li>Tuần đầu: 3 buổi, mỗi buổi 45 phút, nói chuyện được.</li></ul></section><section><h2>Thuật ngữ</h2><ul><li><b>Peloton</b>: đoàn lớn. </li><li><b>Breakaway</b>: nhóm bứt phá. </li><li><b>Sprint</b>: nước rút.</li><li><b>Áo vàng</b>: dẫn đầu tổng thời gian.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Quê ở <b>Pháp, Bỉ, Ý, Tây Ban Nha, Hà Lan</b>. Lớn mạnh thêm có Slovenia, Anh, Đan Mạch, Mỹ, Colombia.</p><p>Ở <b>Việt Nam</b>, Cúp Truyền hình TP.HCM mỗi tháng Tư kéo người ra đứng dọc quốc lộ. Năm 2026 giải có hơn hai mươi chặng.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Cúp Truyền hình TP.HCM</td><td>thường vào tháng 4</td><td>nhiều tỉnh thành Việt Nam</td><td>truyền hình trong nước, hoặc ra đứng bên đường</td></tr><tr><td>Tour de France</td><td>từ 2/7/2027</td><td>xuất phát ở Edinburgh, Scotland</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Tour de France nữ</td><td>từ 30/7/2027</td><td>xuất phát ở Leeds, Anh</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Vô địch thế giới</td><td>nam 29/8, nữ 5/9/2027</td><td>Sallanches, Haute-Savoie, Pháp</td><td>kênh YouTube của UCI, đài có bản quyền</td></tr><tr><td>Olympic Los Angeles</td><td>19, 22 và 23/7/2028 (dự kiến)</td><td>xuất phát ở bãi biển Venice</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại 3 km cuối</h2><p>Giờ xem lại, đừng nhìn Faulkner. Nhìn chấm màu lục, ba người phía sau. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Mũ, đèn, áo sáng màu. Đi hàng một khi có xe.</li><li>Đừng núp gió sau xe tải hay xe máy: phanh xe đạp thua xa.</li><li>Xuống dốc: phanh cả hai bánh <b>trước</b> khi vào cua.</li><li>Đau ngực, choáng, hồi hộp bất thường khi gắng sức: dừng và đi khám. Trên 40 tuổi, lâu không vận động thì nên khám trước khi tập nặng.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="xe-dap-duong-truong-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="xe-dap-long-chao-cho-nguoi-moi.html"><b>Xe đạp lòng chảo: đi chậm mới khó</b><span>Thể thao · tốc độ · cho người mới</span></a><a href="bong-nuoc-cho-nguoi-moi.html"><b>Bóng nước: không ai chạm đáy</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Paris 4/8/2024: <a href="https://en.wikipedia.org/wiki/Cycling_at_the_2024_Summer_Olympics_%E2%80%93_Women%27s_individual_road_race" rel="noopener">Wikipedia</a>, <a href="https://www.cyclingnews.com/races/olympic-games-2024/road-cycling-women-s-road-race/results" rel="noopener">Cyclingnews</a>, <a href="https://abcnews.go.com/Sports/wireStory/knibbs-resigns-spot-us-cycling-team-paris-olympics-111790772" rel="noopener">ABC News</a> · Lực cản trong đoàn: <a href="https://cursor.tue.nl/en/news/2018/juni/week-4/a-cyclist-in-a-peloton-experiences-considerably-less-air-resistance-than-assumed" rel="noopener">Đại học Eindhoven</a> · Nguyễn Thị Thật: <a href="https://en.wikipedia.org/wiki/Thi_That_Nguyen" rel="noopener">Wikipedia</a>, <a href="http://vov.vn/the-thao/truc-tiep-asiad-2026-ngay-thi-dau-229-the-thao-viet-nam-gianh-hcv-mon-karate-post1334666.vov" rel="noopener">VOV</a> · Tour 2027: <a href="https://www.bikeradar.com/racing/2027-tour-de-france-great-britain-grand-depart" rel="noopener">BikeRadar</a> · Giải thế giới 2027: <a href="https://www.uci.org/pressrelease/discover-the-calendar-for-the-2027-uci-cycling-world-championships-in-haute-savoie-mont-blanc/1tEIUtEoRq13aaef4p3bdx" rel="noopener">UCI</a> · LA 2028: <a href="https://www.nbcolympics.com/news/cycling-2028-los-angeles-olympics" rel="noopener">NBC Olympics</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/xe-dap-duong-truong.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-xe-dap-duong-truong.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

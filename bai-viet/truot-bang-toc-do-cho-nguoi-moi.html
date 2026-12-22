@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/truot-bang-toc-do.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trượt băng tốc độ cho người mới: đổi làn, giày khớp mở, vòng cuối | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Trượt băng tốc độ cho người chưa biết gì: sân 400 mét, vì sao phải đổi làn và ai phải nhường, giày khớp mở, tư thế lưng thấp. Xem lại vòng cuối 1000 mét của Jordan Stolz ở Milano 2026 theo giờ thật.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Trượt băng tốc độ: vòng cuối">
+<meta property="og:description" content="Cuộc đua 1000 mét ở Milano theo giờ thật, chỗ đổi làn, và đôi giày kêu tách tách.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/truot-bang-toc-do-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/truot-bang-toc-do-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Trượt băng tốc độ: vòng cuối">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/truot-bang-toc-do-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/truot-bang-toc-do-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#bang-tuyet">← Băng và tuyết</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Băng và tuyết · Cho người mới</span>
+    <h1>Trượt băng tốc độ: <em>vòng cuối</em></h1>
+    <p class="dek">Người dẫn đầu nghe tiếng đối thủ tới gần ở mét 800, và biết là muộn rồi. Bài này nói vì sao ở môn này, thắng không phải là nhanh lên, mà là chậm lại ít hơn.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="truot-bang-toc-do-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Sân 400 m · nhìn từ trên</h2><p>Mốc giờ của cuộc đua là số thật, làn chạy là giả định · Dưới: tư thế và lưỡi giày</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Cuộc đua</span><button type="button" data-act="stolz" aria-pressed="false" class="hot">▶ 1000 m, Milano 2026</button><button type="button" data-act="doilan" aria-pressed="false">▶ Đổi làn đúng</button><button type="button" data-act="vuong" aria-pressed="false" class="hot">▶ Không nhường</button></div><div class="row"><span class="lab">Tư thế</span><button type="button" data-tuthe="thap" aria-pressed="true">Lưng thấp</button><button type="button" data-tuthe="cao" aria-pressed="false">Lưng cao</button></div><div class="row"><span class="lab">Lưỡi giày</span><button type="button" data-giay="lap" aria-pressed="true">Khớp mở</button><button type="button" data-giay="cung" aria-pressed="false">Gắn cứng</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Trượt băng tốc độ: hai người mỗi lượt trên sân 400 mét, mỗi vòng đổi làn một lần, người từ làn ngoài vào được ưu tiên, xếp hạng theo đồng hồ. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: nghe tiếng người phía sau</h2><p>Milano, 11/2/2026, cuộc đua 1000 mét nam. Jenning de Boo của Hà Lan đang dẫn trước. Bên cạnh anh là Jordan Stolz, người Mỹ, 21 tuổi. Còn một vòng. </p></section><section><h2>Vẻ đẹp: nhanh mà không vội</h2><p>Không có người nào chạy nhanh được như thế bằng chính đôi chân mình trên đường bằng. Người giỏi nhất đi 500 mét với tốc độ trung bình <b>53 km/giờ</b>, mà tay lại để sau lưng. </p></section><section><h2>Sân và cuộc đua</h2><ul><li>Một vòng <b>400 mét</b>, hai làn.</li><li>Hai người mỗi lượt, đi ngược chiều kim đồng hồ.</li><li>Xếp hạng theo <b>đồng hồ</b>, không theo ai về trước trong lượt.</li></ul></section><section><h2>Xem thi đấu, nhìn vào đâu</h2><p>Nhìn <b>thời gian từng vòng</b> trên màn hình. Con số tăng chậm là khỏe. Tăng vọt là hết sức. </p></section><section><h2>Đổi làn: luật quan trọng nhất</h2><p>Làn ngoài dài hơn, nên mỗi vòng hai người <b>đổi làn một lần</b> ở đoạn thẳng bên kia. </p></section><section><h2>Kẻ thù là gió</h2><p>Băng rất trơn, nên thứ cản người trượt nhiều nhất là <b>không khí</b>. Cúi thấp là để trốn nó.  </p></section><section><h2>Đôi giày kêu tách tách</h2><p>Lưỡi giày dài và phẳng, dài hơn hẳn bàn chân. Gót <b>không gắn</b> vào lưỡi: khi đạp hết chân, gót nhấc lên mà lưỡi vẫn nằm trên băng. </p></section><section><h2>Tập được gì ở Việt Nam</h2><p>Việt Nam chưa có sân 400 mét. Nhưng <b>patin tốc độ</b> thì có, ở công viên và sân patin. Tư thế, nhịp đạp, cách vào cua gần giống nhau.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Lap</b>: một vòng.</li><li><b>Clap skate</b>: giày khớp mở. </li><li><b>Crossing</b>: đoạn đổi làn. </li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p><b>Hà Lan</b> mê môn này như người Việt mê bóng đá. Rồi tới Na Uy, Mỹ, Ý, Nhật Bản, Canada, Trung Quốc.</p><p><b>Việt Nam</b> chưa có sân 400 mét. Vận động viên trong nước thi ở cự ly ngắn.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch châu Âu</td><td>8–10/1/2027</td><td>Heerenveen, Hà Lan</td><td>kênh của ISU, tùy bản quyền từng nước</td></tr><tr><td>Vô địch thế giới các cự ly</td><td>25–28/2/2027</td><td>Bắc Kinh, Trung Quốc</td><td>đài có bản quyền tại Việt Nam, kênh của ISU</td></tr><tr><td>Olympic mùa đông 2030</td><td>1–17/2/2030</td><td>Hà Lan (sân đề xuất: Heerenveen)</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại vòng cuối</h2><p>Xem lại, và nhìn chấm cam. Nó không hề đi dở. Nó chỉ chậm lại nhiều hơn. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Patin tốc độ: đội mũ, bảo vệ cổ tay, khuỷu, gối. Tập ở chỗ không có xe.</li><li>Lưng dưới mỏi là chuyện thường, đau nhói hay tê xuống chân thì dừng và đi khám.</li><li>Trên sân băng công cộng: không trượt nhanh giữa chỗ đông, không đi ngược chiều.</li><li>Người có bệnh tim, huyết áp chưa ổn định: hỏi bác sĩ trước khi tập gắng sức.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="truot-bang-toc-do-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="truot-bang-cu-ly-ngan-cho-nguoi-moi.html"><b>Trượt băng cự ly ngắn: người còn đứng</b><span>Thể thao · băng và tuyết · cho người mới</span></a><a href="curling-cho-nguoi-moi.html"><b>Curling: sau khi đã buông tay</b><span>Thể thao · băng và tuyết · cho người mới</span></a><a href="biathlon-cho-nguoi-moi.html"><b>Biathlon: thở gấp, tay yên</b><span>Thể thao · băng và tuyết · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: 1000 m nam 11/2/2026: <a href="https://isu-skating.com/speed-skating/news/stolzs-signature-last-lap-jet-engine-secures-1000m-gold/" rel="noopener">ISU</a>, <a href="https://www.nbcolympics.com/news/olympic-speed-skating-mens-1000m-results" rel="noopener">NBC</a>, <a href="https://www.npr.org/2026/02/12/g-s1-109752/jordan-stolz-gold-1000-meters" rel="noopener">NPR</a> · Luật nhường đường và chạy lại: <a href="https://www.isu-skating.com/news/speed-skating-the-rules-of-the-backstretch" rel="noopener">ISU</a>, <a href="https://www.scmp.com/sport/china/article/3343275/dutch-world-champ-says-games-dream-ripped-apart-after-collision-chinese-speed-skater" rel="noopener">SCMP</a> · Giày khớp mở: <a href="https://www.isu-skating.com/news/speed-skating-and-the-clap-skate-revolution" rel="noopener">ISU</a> · Sân: <a href="https://en.wikipedia.org/wiki/Speed_skating_rink" rel="noopener">Wikipedia</a> · Kỷ lục thế giới: <a href="https://www.schaatsen.nl/documents/17403/Langebaan_records_20260318.pdf" rel="noopener">Schaatsen.nl</a> · Các môn khác ở Milano: <a href="https://www.nbcolympics.com/news/olympic-speed-skating-milan-cortina-2026-biggest-stories-highlights-replays-medal-results-and-top-athletes" rel="noopener">NBC</a>, <a href="https://en.wikipedia.org/wiki/Francesca_Lollobrigida" rel="noopener">Wikipedia</a> · Lịch 2027: <a href="https://en.wikipedia.org/wiki/2027_World_Single_Distances_Speed_Skating_Championships" rel="noopener">Wikipedia</a>, <a href="https://isu-skating.com/news/isu-speed-skating-event-calendar-202627/" rel="noopener">ISU</a> · Olympic 2030: <a href="https://www.thestar.com.my/sport/others/2026/06/23/olympics-speed-skating-moves-to-netherlands-lyon-to-host-ice-sports-in-2030-winter-games" rel="noopener">The Star</a>, <a href="https://www.si.com/olympics/winter-olympics-2030-locations-dates-broadcast-info" rel="noopener">SI</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/truot-bang-toc-do.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-truot-bang-toc-do.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/xe-truot-long-mang.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Xe trượt lòng máng (bobsleigh) cho người mới: đẩy, lái, cân nặng | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Xe trượt lòng máng (bobsleigh) cho người chưa biết gì: vì sao phải đẩy nhanh, vào cua nặng gấp mấy lần, vì sao phải gắn thêm chì. Thử đổi từng thứ một trên cùng đường trượt. Từ 0,04 giây của Meyers Taylor ở Cortina 2026.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Xe trượt lòng máng: bốn phần trăm giây">
+<meta property="og:description" content="Đẩy nhanh hơn 0,1 giây, nhẹ hơn 20 kg, quệt thành một cái: mỗi thứ đổi được bao nhiêu?">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/xe-truot-long-mang-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/xe-truot-long-mang-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Xe trượt lòng máng: bốn phần trăm giây">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/xe-truot-long-mang-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/xe-truot-long-mang-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#bang-tuyet">← Băng và tuyết</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Băng và tuyết · Cho người mới</span>
+    <h1>Xe trượt lòng máng: bốn phần trăm <em>giây</em></h1>
+    <p class="dek">Bốn lượt, gần bốn phút, hơn nhau 0,04 giây. Bài này đi tìm xem từng phần trăm giây ấy kiếm được ở đâu: lúc đẩy, lúc vào cua, hay trên bàn cân.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="xe-truot-long-mang-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Đường trượt · 16 khúc cua</h2><p>Đường vẽ giản lược, giờ từng lượt là số thật · Dưới: khúc cua và phép thử với số giả định</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Cuộc đua</span><button type="button" data-act="bon" aria-pressed="false" class="hot">▶ Lượt cuối, Cortina 2026</button></div><div class="row"><span class="lab">Vào cua</span><button type="button" data-v="k90" aria-pressed="false">90 km/giờ</button><button type="button" data-v="k120" aria-pressed="true">120 km/giờ</button><button type="button" data-v="k140" aria-pressed="false">140 km/giờ</button></div><div class="row"><span class="lab">Phép thử</span><button type="button" data-thu="day" aria-pressed="false">▶ Đẩy nhanh hơn 0,1 giây</button><button type="button" data-thu="nhe" aria-pressed="false">▶ Nhẹ hơn 20 kg</button><button type="button" data-thu="cham" aria-pressed="false">▶ Quệt thành</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Xe trượt lòng máng: đẩy xe, nhảy lên, trượt xuống đường băng, cộng giờ bốn lượt, ít giờ nhất thì thắng. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: bốn phần trăm giây</h2><p>Cortina, 16/2/2026, xe trượt một người nữ. Sau ba lượt, Laura Nolte của Đức dẫn đầu. Elana Meyers Taylor của Mỹ, 41 tuổi, mẹ của ba đứa con, kém 0,15 giây. Còn một lượt. </p></section><section><h2>Vẻ đẹp: cái ầm rồi mất hút</h2><p>Đứng cạnh đường trượt, bạn nghe trước khi thấy. Băng rung lên, một tiếng ầm, một vệt màu, rồi im. Cả chiếc xe đi ngang qua bạn trong <b>nửa giây</b>.</p></section><section><h2>Luật chơi trong nửa phút</h2><ul><li>Đẩy xe, nhảy lên, trượt xuống đường băng.</li><li>Nhiều lượt, <b>cộng giờ</b> lại. Ít giờ nhất thì thắng.</li><li>Xe không có động cơ. Phanh chỉ để dùng <b>sau khi qua đích</b>.</li></ul></section><section><h2>Xem thi đấu, nhìn vào đâu</h2><p>Nhìn ba thứ theo thứ tự: <b>giờ xuất phát</b>, màu <b>xanh hay đỏ</b> ở từng mốc, và <b>tốc độ</b> ở cuối đường. </p></section><section><h2>Năm giây đầu: đẩy</h2><p>Cả đội chạy đà đẩy xe chừng 50 mét rồi nhảy lên. Đó là lúc duy nhất <b>sức người</b> có tác dụng. </p></section><section><h2>Khúc cua: nặng gấp bốn</h2><p>Vào cua, xe tự leo lên vách băng. Càng nhanh càng leo cao, và người bị <b>đè</b> xuống ghế.  </p></section><section><h2>Cân nặng: chuyện công khai</h2><p>Xe càng nặng thì xuống dốc càng nhanh, vì gió khó hãm hơn.  Nên luật đặt <b>mức tối đa</b> cho cả xe lẫn người.</p></section><section><h2>Người Việt với môn này</h2><p>Việt Nam không có đường trượt, nhưng <b>có đội</b>. Tháng 3/2023, Trần Thị Đoan Trang giành huy chương đồng xe một người nữ ở giải vô địch châu Á, tại PyeongChang, Hàn Quốc. Trước đó chị là tay đua mô tô nữ hàng đầu trong nước.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Bobsleigh, bobsled</b>: xe trượt lòng máng.</li><li><b>Pilot</b>: người lái.</li><li><b>Brakeman</b>: người đẩy sau cùng, kéo phanh khi đã qua đích.</li><li><b>Monobob</b>: xe một người. </li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p><b>Đức</b> đứng riêng một góc. Rồi tới Thụy Sĩ, Mỹ, Canada, Áo, Ý, Anh, Hàn Quốc.</p><p>Cả thế giới chỉ có chưa tới hai mươi đường trượt nhân tạo, nên ai có đường ở nhà thì lợi rất nhiều.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch thế giới</td><td>15–28/2/2027</td><td>Lillehammer, Na Uy</td><td>kênh của IBSF, tùy bản quyền từng nước</td></tr><tr><td>Cúp thế giới</td><td>cuối tháng 11 tới tháng 2</td><td>châu Âu, Bắc Mỹ, châu Á</td><td>kênh của IBSF</td></tr><tr><td>Olympic mùa đông 2030</td><td>1–17/2/2030</td><td>Dãy Alps, Pháp</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại lượt cuối</h2><p>Xem lại lượt thứ tư, và nhìn con số màu đỏ đếm ngược về không. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Không tự trượt xe, thùng, phao xuống đường dốc có xe cộ hay có vật cản. Trò này gây tai nạn nặng ở xứ tuyết mỗi mùa đông.</li><li>Đẩy vật nặng: khởi động kỹ gân kheo và bắp chân, lưng thẳng. Đau nhói ở đùi sau thì dừng ngay.</li><li>Đi xe taxi lòng máng: không đi nếu đau cổ, đau lưng, bệnh tim, tăng huyết áp chưa ổn định, mang thai. Sau đó đau đầu, buồn nôn, lú lẫn thì đi khám.</li><li>Đứng xem: không thò tay, điện thoại qua thành đường trượt.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="xe-truot-long-mang-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="luge-va-skeleton-cho-nguoi-moi.html"><b>Luge và skeleton: nằm yên mà lái</b><span>Thể thao · băng và tuyết · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: monobob nữ 16/2/2026: <a href="https://en.wikipedia.org/wiki/Bobsleigh_at_the_2026_Winter_Olympics_%E2%80%93_Women%27s_monobob" rel="noopener">Wikipedia</a>, <a href="https://www.nbcolympics.com/news/elana-meyers-taylor-wins-olympic-gold-last-storybook-womens-monobob-triumph?chrcontext=WCAU" rel="noopener">NBC</a> · Các nội dung khác: <a href="https://www.nbcolympics.com/news/olympic-bobsled-milan-cortina-2026-biggest-stories-highlights-replays-medal-results-and-top-athletes" rel="noopener">NBC</a> · Cân nặng: <a href="https://nbcolympics.com/post/220876" rel="noopener">NBC</a> · Đường trượt: <a href="https://en.wikipedia.org/wiki/Cortina_Sliding_Centre" rel="noopener">Wikipedia</a> · Lực đè và cách lái: <a href="https://www.smithsonianmag.com/science-nature/the-high-speed-physics-of-olympic-bobsled-luge-and-skeleton-180979529/" rel="noopener">Smithsonian</a> · Chấn động não: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6153360" rel="noopener">tổng quan trên PMC, 2018</a> · Đội Việt Nam: <a href="https://e.vnexpress.net/news/sports/vietnam-s-bobsled-team-wins-medal-at-asian-championships-4581035.html" rel="noopener">VnExpress 2023</a>, <a href="https://e.vnexpress.net/news/sports/bobsleigh-athlete-contracts-covid-loses-winter-olympics-chance-4417947.html" rel="noopener">VnExpress 2022</a> · Vô địch thế giới 2027: <a href="https://www.olympiaparken.no/en/arrangementer/vm2027" rel="noopener">Olympiaparken</a> · Olympic 2030: <a href="https://www.si.com/olympics/winter-olympics-2030-locations-dates-broadcast-info" rel="noopener">SI</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/xe-truot-long-mang.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-xe-truot-long-mang.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

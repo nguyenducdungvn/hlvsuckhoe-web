@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/truot-bang-nghe-thuat.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trượt băng nghệ thuật cho người mới: cú nhảy, cách tính điểm | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Trượt băng nghệ thuật cho người chưa biết gì: vì sao phải khép tay, nhận ra cú Axel, điểm gốc và điểm chất lượng, bài ngắn và bài tự do. Thử bốn cú nhảy ở ba độ cao. Từ bài thi của Malinin và Shaidorov ở Milano 2026.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Trượt băng nghệ thuật: bốn vòng trong hơn nửa giây">
+<meta property="og:description" content="Chọn cú nhảy, độ cao, lúc khép tay. Rồi xem có đủ vòng không.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/truot-bang-nghe-thuat-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/truot-bang-nghe-thuat-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Trượt băng nghệ thuật: bốn vòng trong hơn nửa giây">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/truot-bang-nghe-thuat-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/truot-bang-nghe-thuat-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#bang-tuyet">← Băng và tuyết</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Băng và tuyết · Cho người mới</span>
+    <h1>Trượt băng nghệ thuật: <em>bốn vòng</em> trong hơn nửa giây</h1>
+    <p class="dek">Người dẫn đầu Olympic rơi xuống hạng tám chỉ sau một bài thi bốn phút. Bài này cho bạn thử chính cú nhảy ấy, tính điểm cho nó, rồi quay lại với cái ôm ở mép sân.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="truot-bang-nghe-thuat-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Một cú nhảy, quay chậm bốn lần</h2><p>Chiều cao và thời gian bay đúng công thức · Tốc độ xoay là giả định · Dưới: số vòng và điểm</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Cú nhảy</span><button type="button" data-cu="c2a" aria-pressed="false">Axel hai</button><button type="button" data-cu="c3a" aria-pressed="false">Axel ba</button><button type="button" data-cu="c4t" aria-pressed="true">Toe loop bốn</button><button type="button" data-cu="c4a" aria-pressed="false">Axel bốn</button></div><div class="row"><span class="lab">Cách nhảy</span><button type="button" data-cao="h40" aria-pressed="false">40 cm</button><button type="button" data-cao="h50" aria-pressed="true">50 cm</button><button type="button" data-cao="h60" aria-pressed="false">60 cm</button><button type="button" data-tay="khep" aria-pressed="true">Khép tay ngay</button><button type="button" data-tay="tre" aria-pressed="false">Khép muộn</button></div><div class="row"><span class="lab">Chất lượng</span><button type="button" data-goe="xau" aria-pressed="false">Xấu, −4 bậc</button><button type="button" data-goe="vua" aria-pressed="true">Bình thường</button><button type="button" data-goe="dep" aria-pressed="false">Đẹp, +4 bậc</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="nhay" aria-pressed="false" class="hot">▶ Nhảy</button><button type="button" data-act="milano" aria-pressed="false" class="hot">▶ Milano 2026</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Trượt băng nghệ thuật: nhảy cao 50 cm thì ở trên không 0,64 giây. Muốn đủ bốn vòng phải khép tay chân thật nhanh. Điểm gồm điểm gốc của từng phần tử, cộng hoặc trừ theo chất lượng, và điểm chung cho cả bài. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: cái ôm ở mép sân</h2><p>Milano, 13/2/2026. Ilia Malinin, 21 tuổi, người Mỹ, thắng liền 14 giải trước đó. Anh dẫn đầu sau bài ngắn. Ai cũng chờ anh làm cú nhảy chưa ai làm được ở Olympic: Axel bốn vòng. </p></section><section><h2>Vẻ đẹp: chỗ khó giấu trong chỗ mềm</h2><p>Nhìn từ khán đài, họ như không có trọng lượng. Đứng sát sân, bạn sẽ nghe tiếng lưỡi giày nghiến băng, tiếng thở, và tiếng <b>phập</b> khi họ tiếp băng. </p></section><section><h2>Xem thi đấu, nhìn vào đâu</h2><p>Nhìn <b>chỗ tiếp băng</b>. Một chân, đi lùi, chân kia duỗi ra sau, trôi êm: tốt. Chống tay, chạm chân kia, khựng lại: mất điểm. </p></section><section><h2>Cách tính điểm: khó, rồi đẹp</h2><p>Mỗi phần tử có <b>điểm gốc</b>. Trọng tài cho thêm từ −5 tới +5 bậc, tùy làm đẹp hay xấu.  </p></section><section><h2>Hai bài thi và bốn nội dung</h2><p>Mỗi người thi hai lần: <b>bài ngắn</b> rồi <b>bài tự do</b>, cộng điểm lại. Bài tự do nặng điểm hơn hẳn. </p></section><section><h2>Cú nhảy: xoay được bao nhiêu trong hơn nửa giây</h2><p>Rời băng rồi thì không còn gì để đẩy. Muốn xoay nhanh hơn chỉ có một cách: <b>thu tay chân sát người</b>.  </p></section><section><h2>Sáu kiểu nhảy, nhận ra một kiểu là đủ</h2><p>Chỉ cần nhớ <b>Axel</b>: cú duy nhất bật lên khi mặt đang nhìn về phía trước. Năm kiểu kia đều đi lùi mà bật. </p></section><section><h2>Bắt đầu từ đâu</h2><p>Ra sân băng, thuê giày, <b>buộc chặt ở cổ chân</b>. Buổi đầu học ba việc: ngã, đứng dậy, dừng lại. Mang găng tay. Đội mũ cũng không ai cười.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Quad</b>: cú nhảy bốn vòng. </li><li><b>Axel</b>: nhảy khi nhìn tới. </li><li><b>Spin</b>: xoay tại chỗ.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất: <b>Nhật Bản, Mỹ, Hàn Quốc, Canada, Pháp, Ý</b>. Từ Milano, thêm <b>Kazakhstan</b>.</p><p><b>Việt Nam</b> có giải trẻ quốc gia hằng năm. Giải 2026 ở Hà Nội lập kỷ lục 112 vận động viên, gồm cả trượt tốc độ.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Bốn châu lục</td><td>9–14/2/2027</td><td>Astana, Kazakhstan</td><td>kênh YouTube của ISU, tùy bản quyền từng nước</td></tr><tr><td>Vô địch thế giới</td><td>15–21/3/2027</td><td>Tampere, Phần Lan</td><td>đài có bản quyền tại Việt Nam, kênh của ISU</td></tr><tr><td>Olympic mùa đông 2030</td><td>1–17/2/2030</td><td>Lyon, Pháp (môn trên băng)</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại cái ôm</h2><p>Bây giờ xem lại hai cột điểm ấy. Bạn biết mỗi milimét màu vàng tốn những gì. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Ngã chống tay dễ gãy cổ tay: rút tay lại, ngã nghiêng sang hông. Mang găng để lưỡi giày người khác không cứa vào ngón.</li><li>Đập đầu xuống băng: dừng ngay. Đau đầu tăng, nôn, lơ mơ, nói lẫn thì đi cấp cứu.</li><li>Trẻ em chưa nên tập nhảy nhiều vòng dày đặc. Đau gót, đau cẳng chân kéo dài thì nghỉ và đi khám.</li><li>Lưỡi giày cứa sâu: ép chặt bằng khăn sạch, gọi 115.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="truot-bang-nghe-thuat-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="truot-bang-toc-do-cho-nguoi-moi.html"><b>Trượt băng tốc độ: vòng cuối</b><span>Thể thao · băng và tuyết · cho người mới</span></a><a href="truot-bang-cu-ly-ngan-cho-nguoi-moi.html"><b>Trượt băng cự ly ngắn: người còn đứng</b><span>Thể thao · băng và tuyết · cho người mới</span></a><a href="curling-cho-nguoi-moi.html"><b>Curling: sau khi đã buông tay</b><span>Thể thao · băng và tuyết · cho người mới</span></a><a href="biathlon-cho-nguoi-moi.html"><b>Biathlon: thở gấp, tay yên</b><span>Thể thao · băng và tuyết · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: đơn nam Milano 13/2/2026: <a href="https://www.olympedia.org/results/15000400" rel="noopener">Olympedia</a>, <a href="https://www.nbcnewyork.com/olympics/2026-milan-cortina/quad-god-ilia-malinin-finish-figure-skating/6461385/" rel="noopener">NBC New York</a>, <a href="https://www.nbcchicago.com/olympics/2026-milan-cortina/ilia-malinin-did-something-incredible-moments-after-his-devastating-skate-and-you-might-have-missed-it/3892941/?amp=1" rel="noopener">NBC Chicago</a>, <a href="https://thesun.my/sports/shaidorov-malinin-olympic-figure-skating-gold/" rel="noopener">The Sun</a> · Điểm gốc 2025 – 26: <a href="https://krigorstudio.com/blog/figure-skating-scoring-explained-goe-pcs-ijs" rel="noopener">Krigor Studio</a> · Cách chấm: <a href="https://en.wikipedia.org/wiki/ISU_Judging_System" rel="noopener">Wikipedia</a> · Luật 2026 – 27: <a href="https://www.nbcsports.com/figure-skating/news/figure-skating-rules-continue-to-be-moving-target-headed-into-2026-27-grand-prix-season" rel="noopener">NBC Sports</a>, <a href="https://www.goldenskate.com/?p=88711" rel="noopener">Golden Skate</a> · Cơ học: <a href="https://acsm.org/the-science-of-figure-skating-jumps/" rel="noopener">ACSM</a> · Giải trẻ quốc gia: <a href="https://vietnamnews.vn/sports/1802239/viet-nam-national-youth-ice-skating-championships-attract-record-112-athletes.html" rel="noopener">Việt Nam News</a> · SEA Games 33: <a href="https://thethaovietnamplus.vn/mon-truot-bang-nghe-thuat-sea-games-33-huu-hoang-va-ha-mi-xuat-tran-a48747.html" rel="noopener">Thể thao VietnamPlus</a> · Lịch 2027: <a href="https://en.wikipedia.org/wiki/2027_World_Figure_Skating_Championships" rel="noopener">Wikipedia</a>, <a href="https://astanatimes.com/2026/06/astana-to-host-2027-four-continents-figure-skating-championships/" rel="noopener">Astana Times</a> · Olympic 2030: <a href="https://www.thestar.com.my/sport/others/2026/06/23/olympics-speed-skating-moves-to-netherlands-lyon-to-host-ice-sports-in-2030-winter-games" rel="noopener">The Star</a>, <a href="https://www.si.com/olympics/winter-olympics-2030-locations-dates-broadcast-info" rel="noopener">SI</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/truot-bang-nghe-thuat.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-truot-bang-nghe-thuat.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

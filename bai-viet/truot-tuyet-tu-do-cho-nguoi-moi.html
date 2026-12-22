@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/truot-tuyet-tu-do.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trượt tuyết tự do cho người mới: mô tuyết, nhảy trên không, cách chấm điểm | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Trượt tuyết tự do cho người chưa biết gì: sáu môn nhỏ, cách chấm mô tuyết, vì sao đầu gối quyết định, vì sao phải đáp lên dốc. Đếm lại hai con số 83,71 của Woods và Kingsbury ở Milano Cortina 2026.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Trượt tuyết tự do: 83,71 và 83,71">
+<meta property="og:description" content="Hai người bằng điểm tới hàng phần trăm. Ai vàng, và vì sao đầu gối quyết định?">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/truot-tuyet-tu-do-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/truot-tuyet-tu-do-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Trượt tuyết tự do: 83,71 và 83,71">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/truot-tuyet-tu-do-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/truot-tuyet-tu-do-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#bang-tuyet">← Băng và tuyết</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Băng và tuyết · Cho người mới</span>
+    <h1>Trượt tuyết tự do: <em>83,71</em> và 83,71</h1>
+    <p class="dek">Bằng điểm tới hàng phần trăm, vậy mà chỉ một người lấy vàng. Bài này cho bạn đếm lại điểm, thử gối mềm với gối cứng, và xem vì sao cùng một cú rơi mà đáp chỗ này thì đứng, chỗ kia thì không.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="truot-tuyet-tu-do-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Mô tuyết · nhìn ngang</h2><p>Mô tuyết vẽ to hơn thật, điểm và giờ là số thật · Dưới: bảng điểm và chỗ đáp</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Mô tuyết</span><button type="button" data-goi="mem" aria-pressed="true">▶ Gối mềm</button><button type="button" data-goi="cung" aria-pressed="false">▶ Gối cứng</button></div><div class="row"><span class="lab">Chung kết</span><button type="button" data-act="woods" aria-pressed="false" class="hot">▶ Đếm điểm, Livigno 2026</button></div><div class="row"><span class="lab">Nhảy trên không, đáp</span><button type="button" data-dap="doc" aria-pressed="true">▶ Lên dốc</button><button type="button" data-dap="bang" aria-pressed="false">▶ Chỗ phẳng</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Mô tuyết chấm ngoặt 60, nhảy 20, tốc độ 20 điểm; bằng nhau thì xét điểm ngoặt. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: 83,71 và 83,71</h2><p>Livigno, nước Ý, 12/2/2026, chung kết mô tuyết nam. Cooper Woods của Úc xuống tới đích: 83,71 điểm. Mikaël Kingsbury của Canada xuống tới đích: <b>83,71 điểm</b>. </p></section><section><h2>Vẻ đẹp: nửa trên đứng yên</h2><p>Nhìn người giỏi xuống dốc mô tuyết, bạn sẽ thấy hai con người ghép lại. Từ hông trở xuống thì điên cuồng. Từ hông trở lên thì như đang <b>ngồi tàu hỏa</b>. </p></section><section><h2>Một cái tên, nhiều môn</h2><ul><li><b>Mô tuyết</b> (moguls): dốc đầy mô, hai cú nhảy. </li><li><b>Nhảy trên không</b> (aerials): một cú nhào lộn từ bệ cao. </li><li><b>Vượt địa hình</b> (ski cross): nhiều người đua cùng lúc.</li></ul></section><section><h2>Cách chấm điểm</h2><p>Mô tuyết: <b>ngoặt 60</b>, <b>nhảy 20</b>, <b>tốc độ 20</b>. Cộng lại tối đa khoảng 100. </p></section><section><h2>Xem thi đấu, nhìn vào đâu</h2><p>Mô tuyết: che nửa dưới màn hình, chỉ nhìn đầu và hai tay. Yên là giỏi. Rồi che nửa trên, nhìn hai gối có <b>khép</b> không. </p></section><section><h2>Mô tuyết: hai đầu gối</h2><p>Gặp mô thì <b>co</b>, qua mô thì <b>duỗi</b>. Hông đi một đường gần thẳng.  </p></section><section><h2>Nhảy trên không: cái dốc cứu mạng</h2><p>Họ bay cao bằng nhà bốn, năm tầng rồi rơi xuống mà vẫn đứng. Nhờ <b>đáp lên dốc</b>.  </p></section><section><h2>Bắt đầu thế nào</h2><p>Phải biết trượt tuyết thường đã. Rồi mới tới mô nhỏ, đi chậm. Ở Việt Nam, tập <b>gối</b> trước.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Moguls</b>: mô tuyết. </li><li><b>Aerials</b>: nhảy trên không. </li><li><b>Grab</b>: nắm vào ván khi bay.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p><b>Canada, Mỹ, Úc, Na Uy, Thụy Sĩ</b> và ở châu Á là <b>Trung Quốc, Nhật Bản</b>.</p><p>Úc ít tuyết mà nhiều vàng, vì họ dựng bể nước để tập nhảy quanh năm.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch thế giới</td><td>6–21/3/2027</td><td>Montafon, Áo</td><td>kênh của FIS, tùy bản quyền từng nước</td></tr><tr><td>Cúp thế giới</td><td>tháng 12 tới tháng 3</td><td>châu Âu, Bắc Mỹ, châu Á</td><td>kênh của FIS</td></tr><tr><td>Olympic mùa đông 2030</td><td>1–17/2/2030</td><td>Dãy Alps, Pháp</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại hai con số</h2><p>Đếm lại một lần nữa, chậm thôi. Hai thanh màu dừng ở cùng một chỗ, mà bên trong thì khác nhau. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Không tự tập lộn trên tuyết, cỏ hay đệm nhà. Chỉ tập ở nơi có bạt nhún, bể xốp và người dạy.</li><li>Đi trượt tuyết: luôn đội mũ bảo hiểm, chọn dốc đúng sức, không vào khu nhảy nếu chưa được hướng dẫn.</li><li>Gối sưng, lỏng, có tiếng “bụp” khi xoay: dừng, chườm lạnh, đi khám. Đừng thử lại xem còn đau không.</li><li>Tập nhảy: tối đa hai, ba buổi mỗi tuần, có ngày nghỉ. Trẻ em đau dưới xương bánh chè thì giảm nhảy.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="truot-tuyet-tu-do-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="van-truot-tuyet-cho-nguoi-moi.html"><b>Ván trượt tuyết: lượt thứ ba</b><span>Thể thao · băng và tuyết · cho người mới</span></a><a href="leo-nui-truot-tuyet-cho-nguoi-moi.html"><b>Leo núi trượt tuyết: ba lần thay đồ</b><span>Thể thao · băng và tuyết · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: mô tuyết nam 12/2/2026: <a href="https://www.fis-ski.com/freestyle/news/moguls-aerials-2025-26/fairy-tale-olympic-gold-for-woods-as-kingsbury-settles-for-silver-on-tiebreaker" rel="noopener">FIS</a> · Luật chấm: <a href="https://www.fis-ski.com/freestyle/news/moguls-aerials-2025-26/moguls-101-understanding-moguls-and-dual-moguls" rel="noopener">FIS</a> · Các nội dung khác: <a href="https://www.nbcolympics.com/post/327106" rel="noopener">NBC</a> · Nhảy trên không: <a href="https://www.thestar.com.my/news/world/2026/02/21/feature-two-titles-one-family-in-olympic-aerials/" rel="noopener">The Star</a> · Vô địch thế giới 2027: <a href="https://www.montafon.at/fis-ski-snowboard-wm-2027/en" rel="noopener">Montafon</a> · Nội dung mới năm 2030: <a href="https://olympics.com/ioc/news/alpes-2030-to-be-first-gender-equal-olympic-winter-games-freeride-ski-and-snowboard-and-synchro9-figure-skating-athletes-to-debut" rel="noopener">IOC</a> · Olympic 2030: <a href="https://www.si.com/olympics/winter-olympics-2030-locations-dates-broadcast-info" rel="noopener">SI</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/truot-tuyet-tu-do.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-truot-tuyet-tu-do.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/truot-tuyet-bang-dong.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trượt tuyết băng đồng cho người mới: hai kiểu trượt, ván, con dốc cuối | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Trượt tuyết băng đồng cho người chưa biết gì: cổ điển và tự do khác nhau thế nào, vì sao ván vừa bám vừa trôi, bung sức ở đâu thì lời nhất. Từ con dốc cuối của cuộc đua 50 km và tấm vàng thứ sáu của Klæbo ở Milano Cortina 2026.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Trượt tuyết băng đồng: con dốc cuối">
+<meta property="og:description" content="Bung thêm 20% sức ở đường bằng, lên dốc hay xuống dốc: chỗ nào lời nhiều giây nhất?">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/truot-tuyet-bang-dong-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/truot-tuyet-bang-dong-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Trượt tuyết băng đồng: con dốc cuối">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/truot-tuyet-bang-dong-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/truot-tuyet-bang-dong-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#bang-tuyet">← Băng và tuyết</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Băng và tuyết · Cho người mới</span>
+    <h1>Trượt tuyết băng đồng: <em>con dốc</em> cuối</h1>
+    <p class="dek">Hơn hai giờ trượt, và thắng thua gói lại trong một con dốc. Bài này cho bạn thử bung sức ở ba chỗ khác nhau, xem ba kiểu đi, và chiếc ván cong như cây cung vừa biết bám vừa biết trôi.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="truot-tuyet-bang-dong-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Đường đua · nhìn ngang</h2><p>Độ dốc vẽ phóng đại, tốc độ là phép tính giả định · Dưới: kiểu đi và chiếc ván</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Cuộc đua</span><button type="button" data-act="cuoi" aria-pressed="false" class="hot">▶ Dốc cuối 50 km, 2026</button></div><div class="row"><span class="lab">Bung sức lúc</span><button type="button" data-act="bang" aria-pressed="false">▶ Đường bằng</button><button type="button" data-act="len" aria-pressed="false" class="hot">▶ Lên dốc</button><button type="button" data-act="xuong" aria-pressed="false">▶ Xuống dốc</button></div><div class="row"><span class="lab">Kiểu đi</span><button type="button" data-kieu="cheo" aria-pressed="true">Đi chéo</button><button type="button" data-kieu="day" aria-pressed="false">Đẩy đôi</button><button type="button" data-kieu="truot" aria-pressed="false">Chữ V</button></div><div class="row"><span class="lab">Ván</span><button type="button" data-van="luot" aria-pressed="true">Trôi</button><button type="button" data-van="nen" aria-pressed="false">Bám</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Trượt tuyết băng đồng: đường vòng có dốc lên, dốc xuống, đoạn bằng; hai kiểu cổ điển và tự do; ai qua đích trước hoặc ít giờ nhất thì thắng. Bật JavaScript để thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: chỉnh lại dây gậy</h2><p>Tesero, nước Ý, 21/2/2026. Cuộc đua 50 km đã qua hơn hai giờ. Phía trước còn hai người Na Uy và một con dốc. </p></section><section><h2>Vẻ đẹp: vừa chạy vừa trôi</h2><p>Mỗi bước chân được trả thêm vài mét trôi không mất tiền. Người trượt giỏi trông như lúc nào cũng đang nghỉ, cho tới khi bạn nhìn đồng hồ. </p></section><section><h2>Đường đua và các nội dung</h2><ul><li>Đường vòng trên tuyết, có dốc lên, dốc xuống, đoạn bằng.</li><li>Ai qua đích trước, hoặc ít giờ nhất, thì thắng.</li><li>Dùng ván dài, hẹp, gót giày <b>không gắn chặt</b>.</li></ul></section><section><h2>Xem thi đấu, nhìn vào đâu</h2><p>Nhìn ai đi <b>đầu</b>, và ai đang giấu mình ở vị trí thứ hai, thứ ba. Người dẫn suốt cuộc hiếm khi là người thắng. </p></section><section><h2>Vì sao thắng thua ở con dốc</h2><p>Cùng một sức, lên dốc chậm chỉ bằng nửa đường bằng. Chậm thì ở đó lâu. Bung sức ở chỗ ấy là lời nhất. </p></section><section><h2>Hai kiểu trượt</h2><p><b>Cổ điển</b>: hai ván song song trong rãnh, đi như chạy bộ. <br><b>Tự do</b>: ván mở chữ V, đạp ngang như patin. </p></section><section><h2>Chiếc ván biết bám và biết trôi</h2><p>Leo dốc phải bám. Xuống dốc phải trôi. Một chiếc ván làm được cả hai vì nó <b>cong như cây cung</b>.  </p></section><section><h2>Tập được gì ở Việt Nam</h2><p>Không cần tuyết. <b>Đi bộ nhanh với hai cây gậy</b> trên đường dốc tập đúng kiểu tay chân đi chéo. </p></section><section><h2>Thuật ngữ</h2><ul><li><b>Classic</b>: cổ điển. </li><li><b>Free, skate</b>: tự do. </li><li><b>Double poling</b>: đẩy đôi. </li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p><b>Na Uy</b> và <b>Thụy Điển</b>, <b>Phần Lan</b> coi đây là môn của cả nước. Rồi tới Ý, Pháp, Đức, Thụy Sĩ, Mỹ.</p><p><b>Việt Nam</b> không có tuyết đủ dày để tập, nên môn này còn rất lạ.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch thế giới các môn Bắc Âu</td><td>24/2–7/3/2027</td><td>Falun, Thụy Điển</td><td>đài có bản quyền tại Việt Nam, kênh của FIS</td></tr><tr><td>Cúp thế giới</td><td>cuối tháng 11 tới tháng 3</td><td>châu Âu là chính</td><td>kênh của FIS, tùy bản quyền từng nước</td></tr><tr><td>Olympic mùa đông 2030</td><td>1–17/2/2030</td><td>Dãy Alps, Pháp</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: trở lại chân dốc</h2><p>Xem lại, và chờ lúc hai chấm tới chân dốc. Trước đó, họ gần như không khác gì nhau. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Rollerski không có phanh. Người mới chỉ tập chỗ bằng, không có xe, đội mũ, đeo găng và bảo vệ gối, khuỷu.</li><li>Trời lạnh: mặc nhiều lớp mỏng, che tai và ngón tay. Đầu ngón tái trắng, tê là dấu hiệu tê cóng, vào chỗ ấm ngay.</li><li>Không đi một mình vào đường rừng có tuyết. Báo cho người khác biết giờ về.</li><li>Đây là môn gắng sức cao. Người có bệnh tim, huyết áp hay hen do lạnh: hỏi bác sĩ trước.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="truot-tuyet-bang-dong-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Chuyện xương, khớp, tim mạch khi vận động: góc <a href="https://gieomamsuckhoe.com/#than" rel="noopener">Thân ở Gieo Mầm</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="nhay-tuyet-cho-nguoi-moi.html"><b>Nhảy tuyết: nằm trên không khí</b><span>Thể thao · băng và tuyết · cho người mới</span></a><a href="xe-truot-long-mang-cho-nguoi-moi.html"><b>Xe trượt lòng máng: bốn phần trăm giây</b><span>Thể thao · băng và tuyết · cho người mới</span></a><a href="luge-va-skeleton-cho-nguoi-moi.html"><b>Luge và skeleton: nằm yên mà lái</b><span>Thể thao · băng và tuyết · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: 50 km nam 21/2/2026: <a href="https://fasterskier.com/2026/02/six-for-six-klaebo-makes-history-in-50-k-classic/" rel="noopener">FasterSkier</a>, <a href="https://www.nbcolympics.com/news/klaebo-endures-50km-achieves-historic-6-6-gold-medal-games" rel="noopener">NBC</a> · Luật: <a href="https://www.nbcolympics.com/news/cross-country-skiing-101-rules" rel="noopener">NBC</a> · Nội dung thi: <a href="https://www.nbcolympics.com/news/cross-country-skiing-2026-winter-olympics?chrcontext=WNBC" rel="noopener">NBC</a> · Đẩy đôi và kiểu cổ điển: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6430595" rel="noopener">nghiên cứu trên PMC</a> · Vasaloppet: <a href="https://vasaloppet.se/en/ski/vasaloppet/" rel="noopener">vasaloppet.se</a> · Falun 2027: <a href="https://www.visitdalarna.se/en/events/world-ski-championships-2027" rel="noopener">Visit Dalarna</a> · Olympic 2030: <a href="https://www.si.com/olympics/winter-olympics-2030-locations-dates-broadcast-info" rel="noopener">SI</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/truot-tuyet-bang-dong.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/stage-truot-tuyet-bang-dong.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
