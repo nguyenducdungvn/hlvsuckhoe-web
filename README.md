@@ -23,7 +23,7 @@ Từ bản 3.0.0, trang chủ là **tổ hợp thể thao – văn hoá**: bấm
 | Khu trò chơi, Ga ra công nghệ | `#khu-tro-choi`, `#ga-ra` | Kiểm Đếm 1–2, fsd-v15 |
 
 - Địa chỉ cũ của bản 2.x (`#am-nhac`, `#goc-the-thao`…) tự mở đúng toà mới; các góc sức khoẻ cũ (`#thien`, `#goc-an-toan`…) mở thông báo "đã chuyển sang Gieo Mầm".
-- `nha-chung/` – bộ khung dùng chung ba nhà (dải ba nhà, tờ lịch + thời tiết, bộ đếm, tim + chia sẻ, cà phê, phòng toả ra, nút lên đầu trang).
+- `nha-chung/` – bộ khung dùng chung ba nhà (dải ba nhà, tờ lịch + thời tiết, bộ đếm, tim + chia sẻ, lời mời chia sẻ cho bạn, phòng toả ra, nút lên đầu trang).
 - Bộ đếm giữ tên trang `home` nên số cộng dồn cũ được giữ nguyên.
 - 9 bài sức khoẻ trong `bai-viet/` vẫn để nguyên tới khi gieomamsuckhoe.com chạy; sau đó thay bằng trang chuyển hướng + quy tắc chuyển hướng Cloudflare.
 - Bản 2.9.0 (căn phòng mỗi ngày) vẫn còn trong lịch sử git và các tệp `css/home.css`, `js/home.js`.
