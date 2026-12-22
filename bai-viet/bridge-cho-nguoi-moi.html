@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/bridge.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bridge cho người mới: luật, đếm điểm, đấu thầu, luồn bài, chơi thử với máy | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Bridge cho người mới: 13 nước bài, theo chất, đếm điểm Át 4 K 3 Q 2 J 1, đấu thầu, không chủ, chất chủ, luồn bài; có ván rút gọn chơi với máy ngay trên trang.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bridge: nói mà không được nói">
+<meta property="og:description" content="Có ván chơi được với máy.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/bridge-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/bridge-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bridge: nói mà không được nói">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/bridge-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/bridge-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#khu-tro-choi">← Khu trò chơi</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Khu trò chơi · Cho người mới</span>
+    <h1>Bridge: <em>nói mà không được nói</em></h1>
+    <p class="dek">Vận động viên lớn tuổi nhất ASIAD 2018 là một ông cụ 85 tuổi, tới để đánh bài. Bài này giải thích vì sao người ta chơi môn này cả đời, và cho bạn đánh thử một ván ngay.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>22/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="bridge-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Bàn bridge</h2><p>Bấm một lá bài sáng để đánh</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Học</span><button type="button" data-bai="motnuoc" aria-pressed="true">▶ Một nước bài</button><button type="button" data-bai="tinhbai" aria-pressed="false">▶ Đếm điểm</button><button type="button" data-bai="dauthau" aria-pressed="false">▶ Đấu thầu</button><button type="button" data-bai="luonbai" aria-pressed="false">▶ Luồn</button><button type="button" data-bai="catchu" aria-pressed="false">▶ Cắt bằng chủ</button></div><div class="row"><span class="lab">Chơi</span><button type="button" data-act="vanbai" aria-pressed="false" class="hot">▶ Chơi một ván</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Bridge: bốn người, hai phe, mỗi người 13 lá; đấu thầu rồi đánh 13 nước, phải theo chất, lá lớn nhất ăn. Bật JavaScript để chơi thử.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: vận động viên 85 tuổi</h2><p>Jakarta, tháng 8/2018. Đại hội Thể thao châu Á có hơn mười nghìn người dự. Người <b>lớn tuổi nhất</b> là một ông cụ Philippines, Kong Te Yang, 85 tuổi. Ông tới để đánh bài.</p></section><section><h2>Vẻ đẹp: nói mà không được nói</h2><p>Bạn có một người cùng phe ngồi đối diện. Bạn không được cho họ biết bài. Bạn chỉ được nói những câu như <b>“một không chủ”</b>. </p></section><section><h2>Một ván, ba việc</h2><ol><li>Bốn người, hai phe, mỗi người <b>13 lá</b>.</li><li><b>Đấu thầu</b>: phe nào hứa ăn nhiều hơn thì được chơi.</li><li><b>Đánh bài</b>: giữ lời hứa.</li></ol></section><section><h2>Đánh bài</h2><p>Trước khi ra lá đầu tiên của bàn ngửa, dừng lại. Đếm: <b>chắc chắn ăn mấy nước?</b> Còn thiếu mấy? Lấy ở đâu? </p></section><section><h2>Đếm điểm trên tay</h2><p>Át 4, K 3, Q 2, J 1.  Cả bộ bài có 40 điểm, chia đều thì mỗi người 10.</p></section><section><h2>Chất chủ</h2><p>Nếu hợp đồng có chất chủ, lá chủ nhỏ nhất cũng <b>lớn hơn Át chất khác</b>. Nhưng chỉ được cắt khi hết chất đang đánh. </p></section><section><h2>Đấu thầu</h2><p>Mỗi lời gồm một con số và một chất.  Số cộng với 6 là số nước hứa ăn. <b>“3 không chủ”</b> nghĩa là: 9 nước, không có chất chủ.</p></section><section><h2>Bắt đầu</h2><ul><li>Một bộ bài 52 lá, bốn người.</li><li>Tuần đầu bỏ đấu thầu, chỉ tập ăn nước.</li><li>Chơi thử với máy ngay trên trang này. </li></ul></section><section><h2>Thuật ngữ</h2><ul><li><b>Nước</b> (trick): bốn lá, mỗi người một lá. </li><li><b>Không chủ</b> (no trump): không chất nào hơn chất nào.</li><li><b>Nhà ngửa</b> (dummy): bài mở trên bàn.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh ở <b>Mỹ, Trung Quốc, Ý, Ba Lan, Hà Lan, Na Uy</b>. ASIAD 2018 có hơn 200 người từ 14 nước dự bridge.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Vô địch đồng đội thế giới</td><td>24/8 – 4/9/2027</td><td>Bridgetown, Barbados</td><td>trang của Liên đoàn Bridge thế giới</td></tr><tr><td>Vô địch trẻ thế giới</td><td>tháng 8/2027</td><td>Herning, Đan Mạch</td><td>trang của Liên đoàn Bridge thế giới</td></tr><tr><td>Các bàn chơi trực tuyến</td><td>mỗi ngày</td><td>trên mạng</td><td>vào xem miễn phí ở nhiều trang bridge</td></tr></table></section><section><h2>Lời kết: còn nhiều thứ để học</h2><p>Trở lại ông cụ 85 tuổi. Bóng đá thì tuổi ấy ngồi khán đài. Bơi lội thì bơi cho khỏe. Còn ông thì <b>đứng trong đoàn vận động viên</b>, dẫn đội nước mình.</p></section><div class="warn"><p><b>Chơi cho lành</b></p><ul><li>Bridge thi đấu tính điểm, không cần tiền. Có tiền vào là thành chuyện khác, và ở Việt Nam đánh bạc là phạm luật.</li><li>Ngồi lâu: mỗi tiếng đứng dậy đi vài phút.</li><li>Đừng dạy đồng đội giữa ván. Chờ xong hãy nói, và hỏi trước khi nói.</li><li>Chơi tới khuya thì khó ngủ, đầu cứ đánh lại ván vừa rồi.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="bridge-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="vuot-chuong-ngai-cho-nguoi-moi.html"><b>Vượt chướng ngại vật: hai người, một con số</b><span>Thể thao · sân điền kinh · cho người mới</span></a><a href="arnis-cho-nguoi-moi.html"><b>Arnis: hai cây gậy trò chuyện</b><span>Thể thao · võ đường · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: ASIAD 2018: <a href="https://www.gmanetwork.com/news/sports/othersports/665223/85-year-old-pinoy-athlete-debuts-as-oldest-asian-games-competitor/story" rel="noopener">GMA News</a>, <a href="https://olympics.com/en/news/bridge-at-the-2018-asian-games-a-sport-or-not-a-sport" rel="noopener">Olympics.com</a>, <a href="https://sports.inquirer.net/317151/asian-games-billionaire-bridge-player-holds-cards" rel="noopener">Inquirer</a> · Luật, điểm: <a href="https://en.wikipedia.org/wiki/Contract_bridge" rel="noopener">Wikipedia</a> · Việt Nam: <a href="https://news.tuoitre.vn/first-ever-bridge-and-poker-championship-organized-in-vietnam-1037389.htm" rel="noopener">Tuổi Trẻ News</a> · Lịch: <a href="https://www.worldbridge.org" rel="noopener">Liên đoàn Bridge thế giới</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/bridge.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/stage-bridge.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
