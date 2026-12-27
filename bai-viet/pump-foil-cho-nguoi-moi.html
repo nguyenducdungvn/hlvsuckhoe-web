@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/pump-foil.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pump foil là gì: lịch sử ván foil, vì sao nhún mà bay, bí quyết tập cho người mới | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Pump foil (nhún ván cánh ngầm) cho người mới: lịch sử từ 1906, vì sao nhún mà đi được, cách rời cầu, nhịp nhún, cách ngã xa cánh, chọn cỡ cánh, giá và chỗ tập ở Việt Nam.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Pump foil: nhún cho ván bay">
+<meta property="og:description" content="97 km, không sóng, không gió, không máy.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/pump-foil-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/pump-foil-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pump foil: nhún cho ván bay">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/pump-foil-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/pump-foil-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#ben-thuyen">← Bến thuyền</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Bến thuyền · Cho người mới</span>
+    <h1>Pump foil: <em>nhún cho ván bay</em></h1>
+    <p class="dek">Một người Thụy Sĩ nhún trên tấm ván ngắn 97 cây số quanh hồ, sáu tiếng không chạm nước. Bài này kể cái cánh dưới nước từ đâu ra, vì sao nhún mà đi được, và ba bí quyết cho vài trăm lần ngã đầu tiên.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>28/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="pump-foil-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Trên mặt hồ lặng</h2><p>Dưới trái: điều cần nhớ · Dưới phải: con số</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Tập</span><button type="button" data-bay="nhunnhip" aria-pressed="true">▶ Nhịp nhún</button><button type="button" data-bay="roicau" aria-pressed="false">▶ Rời cầu</button><button type="button" data-loi="chuimui" aria-pressed="false">▶ Chúi mũi</button><button type="button" data-loi="canhtroi" aria-pressed="false">▶ Cánh trồi</button></div><div class="row"><span class="lab">Hiểu</span><button type="button" data-do="cocanh" aria-pressed="false">▶ Cỡ cánh</button><button type="button" data-act="suviec" aria-pressed="false">▶ Lịch sử</button><button type="button" data-act="chinvong" aria-pressed="false" class="hot">▶ 97 km quanh hồ</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Pump foil: ván có cánh ngầm; đạp xuống thì cánh lao tới, nhả ra thì cánh nâng lên; rời cầu bằng chân sau trước, đáp êm, nhún ngay; ngã về phía trước, xa cánh; đội mũ, nước đủ sâu. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: sáu tiếng không chạm nước</h2><p>Hồ Ägeri, Thụy Sĩ, mùa thu 2026. Không sóng, không gió, không máy. Một người đứng trên tấm ván ngắn, nhún đều đều. Ván bay cách mặt nước chừng nửa mét. </p></section><section><h2>Vẻ đẹp: bỗng dưng im lặng</h2><p>Lúc ván rời mặt nước, tiếng nước vỗ dưới ván tắt hẳn. Người chơi nào cũng kể về khoảnh khắc ấy.</p></section><section><h2>Foil là gì</h2><p><b>Foil</b> là cái cánh chìm dưới nước, nối với ván bằng một cây trụ. Ván đi đủ nhanh thì cánh nâng cả người lên khỏi mặt nước, giống cánh máy bay.</p></section><section><h2>Bí quyết 1: rời cầu</h2><p>Chạy ba tới năm bước, đẩy ván đi, <b>chân sau lên trước</b>, chân trước theo ngay, rồi nhún liền. </p></section><section><h2>Bí quyết 2: nhịp nhún</h2><p><b>Đạp, nhả, lướt.</b> Lúc nhả phải nhẹ hẳn người, như sắp bước lên bậc thang. </p></section><section><h2>Bí quyết 3: ngã xa cái cánh</h2><p>Ngã <b>về phía ván đang đi</b>, càng xa cánh càng tốt. Đừng ôm, đừng cứu ván. </p></section><section><h2>Chọn đồ cho người mới</h2><ul><li><b>Cánh trước</b> quanh 2.000 cm². </li><li><b>Trụ</b> 70 tới 80 cm.</li><li><b>Ván</b> ngắn, cứng, chừng 80 tới 100 cm.</li><li><b>Mũ</b> và <b>áo đỡ va đập</b>.</li></ul></section><section><h2>Lộ trình và chuyện ở Việt Nam</h2><ol><li>Bơi giỏi. Học ngã.</li><li>Tập bước lên ván trên cạn.</li><li>Rời cầu, đứng được một giây.</li><li>Ba nhịp, rồi <b>mười nhịp liền</b>.</li><li>Một phút.</li></ol></section><section><h2>Vì sao nhún mà đi được</h2><p>Đạp xuống, cánh hơi chúi và <b>lao tới</b>. Nhả chân, cánh đang có đà nên <b>tự nổi lên</b>. Lên rồi lại đạp xuống. </p></section><section><h2>Lịch sử: hơn một thế kỷ</h2><ul><li><b>1906</b>: Enrico Forlanini, người Ý, cho thuyền bay trên cánh ngầm.</li><li><b>1972</b>: Mike Murphy và Bob Woolley gắn cánh dưới ván quỳ.</li><li><b>Khoảng 2000</b>: Laird Hamilton đem foil ra sóng lớn.</li><li><b>2016</b>: Kai Lenny làm cả thế giới chú ý.</li></ul> </section><section><h2>Thuật ngữ</h2><ul><li><b>Pump</b>: nhún. </li><li><b>Dock start</b>: xuất phát từ cầu. </li><li><b>Mast</b>: cây trụ.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Mạnh nhất ở <b>Thụy Sĩ, Đức, Áo, Pháp</b>, những nơi nhiều hồ, nhiều cầu gỗ. Ở <b>Việt Nam</b>: nhóm nhỏ ở TP.HCM tập tại Đồng Nai, có người dạy ở Cát Bà.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>Cúp thế giới eFoil và Pump Foil (SFT)</td><td>13–15/8/2027</td><td>Munich, Đức · khu đua thuyền Olympic</td><td>surffoilworldtour.com</td></tr><tr><td>Chặng cuối mùa</td><td>năm 2026 là đầu tháng 9</td><td>hồ Traunsee, Áo</td><td>chờ lịch 2027 trên surffoilworldtour.com</td></tr><tr><td>Nicolas Iten và mốc 100 km</td><td>chưa hẹn ngày</td><td>các hồ ở Thụy Sĩ</td><td>YouTube, tìm “Nicolas Iten pump foil”</td></tr></table></section><section><h2>Lời kết: còn thiếu 2,8 cây số</h2><p>Trước mùa hè, Iten nói lần sau muốn vượt 100 km. Tháng 10 anh dừng ở 97,2. Anh viết: chưa được 100, nhưng rất vui được khép lại mùa giải này như thế. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Phải bơi tốt. Không tập một mình. Có người trên bờ, có điện thoại.</li><li>Mũ, áo đỡ va đập, đồ dài che da. Bọc mép cánh khi mang vác.</li><li>Đo độ sâu trước, soi gầm cầu tìm cọc, xích, dây neo.</li><li>Tránh xa người bơi, thuyền, chỗ cấm. Hỏi người quản lý hồ, bến.</li><li>Buổi đầu nên có thầy. Vết cắt sâu, đập đầu: lên bờ và đi cấp cứu ngay.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="pump-foil-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="tuong-leo-cho-nguoi-moi.html"><b>Tường leo nhân tạo: cái hành lang ở Leeds</b><span>Thể thao · núi và biển · cho người mới</span></a><a href="mau-leo-cho-nguoi-moi.html"><b>Mấu leo: bảy cái bắt tay</b><span>Thể thao · núi và biển · cho người mới</span></a><a href="boulder-cho-nguoi-moi.html"><b>Boulder: hãy học rơi trước</b><span>Thể thao · núi và biển · cho người mới</span></a><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Kỷ lục: <a href="https://axisfoils.com/blogs/news/nicolas-iten-97-km-nonstop-pump-lake-agerisee" rel="noopener">AXIS Foils</a>, <a href="https://www.galaxus.ch/en/page/what-the-pump-foiling-world-record-holder-loves-about-the-new-sport-34027" rel="noopener">Galaxus</a> · Lịch sử: <a href="https://www.yachtingworld.com/features/foiling-the-history-of-the-hydrofoiler-135741" rel="noopener">Yachting World</a>, <a href="https://en.wikipedia.org/wiki/Sit-down_hydrofoil" rel="noopener">Wikipedia</a>, <a href="https://en.wikipedia.org/wiki/Human-powered_hydrofoil" rel="noopener">Trampofoil</a>, <a href="https://en.wikipedia.org/wiki/Foilboard" rel="noopener">Foilboard</a>, <a href="https://www.hawaiimagazine.com/watch-maui-native-kai-lenny-revolutionize-the-stand-up-paddleboard/" rel="noopener">HAWAIʻI Magazine</a>, <a href="https://www.foilingfreaks.com/htm/disciplines/dockstart.htm" rel="noopener">Foiling Freaks</a> · Kỹ thuật: <a href="https://www.mackiteboarding.com/news/how-to-dockstart-a-foil-a-stepbystep-pump-foiling-guide/" rel="noopener">MACkite</a>, <a href="https://srokacompany.com/en/blogs/actualites/comment-debuter-le-dockstart-en-foil" rel="noopener">Sroka</a>, <a href="https://uni-foil.com/blogs/knowledge-base/beginners-guide-to-pumping" rel="noopener">Unifoil</a>, <a href="https://www.realwatersports.com/blogs/news/how-to-dock-start-on-your-foil" rel="noopener">REAL</a> · Mô hình: <a href="https://arxiv.org/abs/2603.14434" rel="noopener">arXiv</a> · Việt Nam: <a href="https://muctim.tuoitre.vn/nhun-nhay-tren-mat-nuoc-cung-pumpfoil-101260518150512841.htm" rel="noopener">Mực Tím</a> · Giải: <a href="https://www.surffoilworldtour.com/2026-sft-pump-foil-world-champions-crowned-in-traunsee-austria/" rel="noopener">SFT</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/pump-foil.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/khung-ba-o.js"></script>
+<script src="../js/guides/stage-pump-foil.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

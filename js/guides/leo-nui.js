@@ -43,7 +43,7 @@ window.GUIDE = {
     ] },
     batdau: { title: 'Buổi đầu ở phòng leo', t: [
       '<p>Các thành phố lớn ở Việt Nam đã có phòng leo trong nhà. Buổi đầu chỉ cần quần áo co giãn, <b>thuê giày</b>, và cắt móng tay.</p><ul><li>Bắt đầu với boulder dễ nhất.</li><li>Học <b>cách rơi</b> trước: hai chân chạm đệm, gối gập, lăn ra sau, tay ôm ngực.</li><li>Leo xuống nửa đường rồi hẵng nhảy.</li></ul>',
-      '<ul><li>Tháng 1: mỗi tuần 2 buổi, cách nhau ít nhất hai ngày.</li><li>Tháng 2: tập xoay hông, tập đứng bằng mũi giày.' + C('sat', 'Hông sát') + '</li><li>Tháng 3: học buộc nút số tám và giữ dây, có người dạy và kiểm tra.</li></ul><p>Bắp tay khỏe lên sau vài tuần. <b>Gân ngón tay</b> thì chậm hơn nhiều.</p>',
+      '<ul><li>Tháng 1: mỗi tuần 2 buổi, cách nhau ít nhất hai ngày.</li><li>Tháng 2: tập xoay hông, tập đứng bằng mũi giày.' + C('sat', 'Hông sát') + '</li><li>Tháng 3: học buộc nút số tám và giữ dây, có người dạy và kiểm tra.</li></ul><p>Bắp tay khỏe lên sau vài tuần. <b>Gân ngón tay</b> thì chậm hơn nhiều.</p><p>Ba bài đi kèm: <a href="tuong-leo-cho-nguoi-moi.html">bên trong bức tường leo</a>, <a href="mau-leo-cho-nguoi-moi.html">bảy dạng mấu và cách bám</a>, <a href="boulder-cho-nguoi-moi.html">buổi boulder đầu tiên</a>.</p>',
       '<p>Vì thế người mới tiến nhanh trong ba tháng rồi đau ngón tay ở tháng thứ tư. Đừng treo ván tập ngón (hangboard) trong năm đầu. Với tuổi thiếu niên thì càng phải kiêng: ngón tay còn sụn tăng trưởng, và Hội Leo núi Anh khuyên <b>đợi tới 18 tuổi</b> mới tập bật hai tay trên ván campus.</p>'
     ] },
     thuatngu: { title: 'Thuật ngữ', t: [
