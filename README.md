@@ -11,10 +11,10 @@ Từ bản 3.0.0, trang chủ là **tổ hợp thể thao – văn hoá**: bấm
 | Nhà thi đấu (cầu lông, tennis, bóng bàn, pickleball, bóng chuyền, bóng rổ, bóng ném) | `#nha-thi-dau` | cau-long, tennis, bong-ban, pickleball, bong-chuyen, bong-ro, bong-nem |
 | Võ đường | `#vo-duong` | quyen-anh, taekwondo, judo, vat, dau-kiem |
 | Băng và tuyết | `#bang-tuyet` | truot-bang-nghe-thuat, truot-bang-toc-do, truot-bang-cu-ly-ngan, curling, biathlon, truot-tuyet-bang-dong, nhay-tuyet, xe-truot-long-mang, luge-va-skeleton, truot-tuyet-tu-do, van-truot-tuyet, leo-nui-truot-tuyet, the-duc-nhip-dieu, trampoline, boi-nghe-thuat, boi-duong-dai, canoe-vuot-thac, bong-chuyen-bai-bien, rugby-7, squash, xe-dap-dia-hinh, bmx, bong-mem, cricket, lacrosse, flag-football, ba-mon, nam-mon, vuot-rao, di-bo, muoi-mon, co-vay, nhay-du, nhay-day, rubik, yoyo, phi-tieu, cheo-kayak-va-sup, di-bo-hang-ngay, da-cau, bida, yoga, cau-may, futsal, karate, vovinam, muay-thai, jiu-jitsu, wushu, pencak-silat, padel, bowling, breaking, parkour, patin, chay-dia-hinh, lan, keo-co, day-gay, ban-no, dua-thuyen-rong, sumo, kendo, aikido, kabaddi, teqball, netball, floorball, ultimate, chay-dinh-huong, vat-tay, polo, mma, kickboxing, vo-co-truyen, vat-dan-toc, thai-cuc-quyen, bong-cua, soft-tennis, bong-da-bai-bien, rugby-15, pilates, aerobic, hyrox, calisthenics, lan-su-rong, ca-kheo, danh-quay, tha-dieu, van-dieu-van-buom, luot-van-keo, cau-ca, the-thao-dien-tu, co-caro, boccia-goalball, disc-golf, bong-chuyen-hoi, korfball, mo-to-nuoc, co-vu, powerlifting, bong-go, di-bo-duong-rung, sambo-kurash, o-an-quan, bong-da-uc, bong-ne, roundnet, nem-con, bridge, vuot-chuong-ngai, arnis, bi-lac, capoeira, slackline, ban-sung-son |
-| Núi và biển (dù lượn, lướt sóng, trượt tuyết) | `#nui-bien` | du-luon, luot-song, truot-tuyet, leo-nui, truot-van |
+| Núi và biển (dù lượn, lướt sóng, trượt tuyết) | `#nui-bien` | du-luon, luot-song, truot-tuyet, leo-nui, truot-van, tuong-leo, mau-leo, boulder |
 | Trường đua | `#truong-dua` | dua-mo-to, dua-o-to, xe-dap-duong-truong, xe-dap-long-chao |
 | Bãi cỏ | `#san-co` | ban-cung, cuoi-ngua, bi-sat |
-| Bến thuyền | `#ben-thuyen` | dua-thuyen-buom, dua-thuyen |
+| Bến thuyền | `#ben-thuyen` | dua-thuyen-buom, dua-thuyen, pump-foil |
 | Phòng tập | `#phong-tap` | the-hinh, tap-ta, co-lon-len-the-nao, an-de-len-co, the-hinh-sach-va-duong-tat, lich-12-tuan, nghi-12-tuan, an-12-tuan, tap-nguc, tap-lung, tap-vai, tap-tay, tap-dui, tap-mong, tap-bung |
 | Sân điền kinh | `#san-dien-kinh` | day-ta, nem-dia, nem-lao, nem-ta-xich, nhay-sao, nhay-cao, nhay-xa, nhay-ba-buoc |
 | Đường chạy – chạy, marathon, trước khi vào sân, NhịpKhỏe | `#duong-chay` | chay-cac-cu-ly, marathon-cac-cu-ly, khoi-dong-va-gian-co |
@@ -29,6 +29,7 @@ Từ bản 3.0.0, trang chủ là **tổ hợp thể thao – văn hoá**: bấm
 - Bản 2.9.0 (căn phòng mỗi ngày) vẫn còn trong lịch sử git và các tệp `css/home.css`, `js/home.js`.
 
 ## Phiên bản (mới)
+- **3.36.0** (28/12/2026): bốn bài mới – **Tường leo nhân tạo**, **Mấu leo**, **Boulder** (Núi và biển), **Pump foil** (Bến thuyền); khung dùng chung js/guides/khung-ba-o.js và người leo js/guides/nguoi-leo.js.
 - **3.35.0** (22/12/2026): bốn bài mới – **Bi lắc** (Khu trò chơi), **Capoeira** (Võ đường), **Slackline** (Núi và biển), **Bắn súng sơn** (Bãi cỏ).
 - **3.34.0** (22/12/2026): bốn bài mới – **Ném còn** (Bãi cỏ), **Bridge** chơi được với máy (Khu trò chơi), **Vượt chướng ngại vật** (Sân điền kinh), **Arnis** (Võ đường).
 - **3.33.0** (22/12/2026): bốn bài mới – **Ô ăn quan** chơi được với máy (Khu trò chơi), **Bóng đá Úc** (Sân vận động), **Bóng né** (Nhà thi đấu), **Roundnet** (Bãi cỏ).

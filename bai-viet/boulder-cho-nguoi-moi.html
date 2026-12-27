@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- HLV – bài tương tác (24/11/2026). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/boulder.js -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boulder cho người mới: cách rơi đúng, đặt chân, tay thẳng, đọc bài, lịch tập 8 tuần | HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="Leo boulder trong nhà cho người mới: tập rơi trước, chân đặt im, tay thẳng gối chùng, cờ chân khi người bật ra như cánh cửa, đọc bài, lịch 8 tuần và phép lịch sự ở phòng leo.">
+<meta name="theme-color" content="#1D4E9E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Boulder: hãy học rơi trước">
+<meta property="og:description" content="Buổi leo đầu tiên bắt đầu từ cái đệm.">
+<meta property="og:url" content="https://hlvsuckhoe.com/bai-viet/boulder-cho-nguoi-moi.html">
+<meta property="og:image" content="https://hlvsuckhoe.com/img/og/boulder-cho-nguoi-moi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Boulder: hãy học rơi trước">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/boulder-cho-nguoi-moi.jpg">
+<link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/boulder-cho-nguoi-moi.html">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/bai-viet.css">
+<link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
+    <a class="back" href="../#nui-bien">← Núi và biển</a>
+  </div>
+</header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">Thể thao · Núi và biển · Cho người mới</span>
+    <h1>Boulder: <em>hãy học rơi trước</em></h1>
+    <p class="dek">Tường thấp, không dây, và chắc chắn bạn sẽ rơi. Bài này bắt đầu từ cú rơi, rồi mới tới bàn chân im lặng, cánh tay thẳng, cánh cửa bật ra, và tám tuần đầu ở phòng leo.</p>
+    <div class="meta"><span>Nguyễn Đức Dũng</span><span>28/12/2026</span><span>Đọc và thử 6–12 phút</span></div>
+    <div class="post-actions" data-slug="boulder-cho-nguoi-moi"></div>
+  </div>
+
+  <div class="lensbar" id="lensBar" aria-label="Góc nhìn và tầng nội dung"></div>
+
+  <section class="stage" id="stage" aria-labelledby="stageH">
+    <div class="stage-head"><h2 id="stageH">Trên tường, trên đệm</h2><p>Dưới trái: điều cần nhớ · Dưới phải: con số</p></div>
+    <div class="view" id="view"></div>
+    <div class="tools" id="tools">
+      <div class="row"><span class="lab">Leo khéo</span><button type="button" data-ky="chanim" aria-pressed="true">▶ Chân im</button><button type="button" data-ky="taythang" aria-pressed="false">▶ Tay thẳng</button><button type="button" data-ky="cocheo" aria-pressed="false">▶ Cờ chân</button></div><div class="row"><span class="lab">Rơi</span><button type="button" data-nga="ngadung" aria-pressed="false">▶ Rơi đúng</button><button type="button" data-nga="ngachong" aria-pressed="false">▶ Chống tay</button><button type="button" data-nga="leoxuong" aria-pressed="false">▶ Leo xuống</button></div><div class="row"><span class="lab">Xem</span><button type="button" data-act="giaibai" aria-pressed="false" class="hot">▶ Đọc rồi leo</button><button type="button" data-spd="1" aria-pressed="true">1×</button><button type="button" data-spd="0.4" aria-pressed="false">Chậm</button></div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <article class="guide">
+    <noscript><p>Boulder: rơi bằng hai chân, gối gập, ngồi xuống rồi lăn ra sau, tay ôm ngực; đặt chân bằng ngón cái và nhìn tới khi chạm; tay thẳng khi nghỉ; lên đỉnh thì leo xuống. Bật JavaScript để xem.</p></noscript>
+    <div id="guide"><!-- tinh:bat-dau --><section><h2>Mở đầu: hãy học rơi trước</h2><p>Môn nào cũng dạy cách làm trước, cách hỏng sau. Boulder nên học ngược lại.</p><p>Tường cao chừng bốn mét, không dây, bên dưới là đệm. Bạn <b>sẽ rơi</b>, ngay buổi đầu, nhiều lần. Vậy bài một là rơi. </p></section><section><h2>Vẻ đẹp: ngồi nhìn cũng là tập</h2><p>Phòng boulder có một cảnh lạ: phần lớn mọi người đang ngồi. Họ leo hai mươi giây rồi nghỉ ba phút, nhìn lên, chỉ trỏ.</p></section><section><h2>Rơi cho đúng</h2><p><b>Chân, mông, lưng. Tay ôm ngực.</b> </p><p>Đừng chống tay ra sau. </p></section><section><h2>Bàn chân im lặng</h2><p>Đứng bằng <b>ngón cái</b>, không bằng giữa bàn chân. Mắt nhìn mấu cho tới khi chân chạm hẳn vào nó. </p></section><section><h2>Tay thẳng, gối chùng</h2><p>Khi đứng nghỉ, nhìn đường, đổi chân: <b>tay duỗi thẳng</b>, hạ người bằng đầu gối. </p></section><section><h2>Tám tuần đầu</h2><ul><li>Tuần 1–2: tập rơi, chân im, bài dễ nhất.</li><li>Tuần 3–4: tay thẳng, hông gần tường.</li><li>Tuần 5–6: cờ chân, đọc bài.</li><li>Tuần 7–8: mỗi buổi thử một bài khó hơn sức.</li></ul></section><section><h2>Đọc bài trước khi chạm tường</h2><p>Tìm mấu bắt đầu, mấu đỉnh. Lấy tay múa trong không khí theo thứ tự trái, phải. </p></section><section><h2>Cánh cửa bật ra</h2><p>Đang bám tay phải, đứng chân phải mà nhấc tay trái: người xoay ra như <b>cánh cửa</b>. Sửa bằng cách vắt chân trái sang phải. </p></section><section><h2>Đồ dùng và phép lịch sự</h2><p><b>Giày thuê</b>: vừa khít, ngón chạm mũi, không đau. Quần áo co giãn. Phấn thì mượn trước, mua sau. Đừng đi giày leo vào nhà vệ sinh.</p></section><section><h2>Thuật ngữ</h2><ul><li><b>Boulder</b>: leo thấp, không dây.</li><li><b>Problem</b>: một bài.</li><li><b>Beta</b>: lời giải.</li><li><b>Top</b>: đỉnh.</li></ul></section><section><h2>Phổ biến ở đâu – giải nào để xem</h2><p>Các thành phố lớn ở Việt Nam đều có phòng leo; tên và giá tham khảo có ở <a href="tuong-leo-cho-nguoi-moi.html">bài về tường leo</a>.</p><table><tr><th>Giải đấu</th><th>Khi nào</th><th>Ở đâu</th><th>Tìm xem thế nào</th></tr><tr><td>World Climbing Series</td><td>tháng 4 tới tháng 9/2027</td><td>nhiều chặng, có boulder</td><td>kênh YouTube của World Climbing</td></tr><tr><td>Vô địch thế giới</td><td>13–21/8/2027</td><td>Brno, Cộng hòa Séc</td><td>kênh YouTube của World Climbing</td></tr><tr><td>SEA Games 34</td><td>18–29/9/2027</td><td>Malaysia</td><td>đài có bản quyền tại Việt Nam</td></tr><tr><td>Olympic Los Angeles</td><td>tháng 7/2028</td><td>Long Beach</td><td>đài có bản quyền tại Việt Nam</td></tr></table></section><section><h2>Lời kết: xuống bằng đường đã lên</h2><p>Buổi đầu, ai cũng nhìn đỉnh. Rồi tới đỉnh, quay đầu lại, và nhận ra chưa ai dạy mình <b>xuống</b>. </p></section><div class="warn"><p><b>An toàn</b></p><ul><li>Bị đau cổ chân, gối, khuỷu sau cú rơi mà không chống chân được, biến dạng, tê: đi cấp cứu, đừng tự nắn.</li><li>Rơi đập đầu, cổ: nằm yên, gọi 115.</li><li>Đang có thai, loãng xương, mới mổ, bệnh tim: hỏi bác sĩ trước khi leo.</li><li>Trẻ em luôn có người lớn trông, và không chơi trên đệm dưới tường.</li></ul></div><!-- tinh:het --></div>
+    <p class="ask">Bài viết có ích? Bấm <b>Thích</b> và <b>Chia sẻ</b> cho người bạn cùng sở thích.</p>
+    <div class="post-actions" data-slug="boulder-cho-nguoi-moi"></div>
+    <div class="banha" style="margin:1.6em 0;padding:14px 16px;border-radius:14px;background:rgba(15,138,95,.07);border:1px solid rgba(15,138,95,.25)"><b>Ba nhà gợi ý</b><p class="s" style="margin:.4em 0 0">Tập đều thì có cần uống thêm vi chất không? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/van-dong-nhieu-co-can-them-vi-chat.html" rel="noopener">Tập luyện nhiều có cần bổ sung vi chất nhiều hơn?</a> ở Gieo Mầm Sức Khỏe. Bữa sau buổi tập cần đạm dễ nấu: <a href="https://bepcoky.com/kien-thuc/chon-va-nau-trung.html" rel="noopener">Bếp Cô Kỹ chỉ cách chọn và luộc trứng</a>.</p></div>
+    <h3 style="margin-top:2em">Đọc tiếp</h3>
+    <div class="more"><a href="bong-ro-cho-nguoi-moi.html"><b>Bóng rổ: phép nhân của cú ba điểm</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="bong-ban-cho-nguoi-moi.html"><b>Bóng bàn: quả bóng nói dối</b><span>Thể thao · vợt · cho người mới</span></a><a href="quyen-anh-cho-nguoi-moi.html"><b>Quyền Anh: đếm đòn trúng</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="taekwondo-cho-nguoi-moi.html"><b>Taekwondo: đòn sáu điểm và cái giá của nó</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="judo-cho-nguoi-moi.html"><b>Judo: kéo trước, ném sau</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="vat-cho-nguoi-moi.html"><b>Vật: giữ lưng khỏi thảm</b><span>Thể thao · đối kháng · cho người mới</span></a><a href="tennis-cho-nguoi-moi.html"><b>Tennis: trận đấu không có đồng hồ</b><span>Thể thao · vợt · cho người mới</span></a><a href="cau-long-cho-nguoi-moi.html"><b>Cầu lông: quả cầu biết phanh</b><span>Thể thao · vợt · cho người mới</span></a><a href="bong-nem-cho-nguoi-moi.html"><b>Bóng ném: bay qua vạch 6 mét</b><span>Thể thao · đồng đội · cho người mới</span></a><a href="khoi-dong-va-gian-co-dung-cach.html"><b>Khởi động và giãn cơ đúng cách</b><span>Thể thao · nên đọc trước khi ra sân</span></a></div>
+    <div class="src">
+      <p>Nguồn: Chấn thương (PubMed): <a href="https://doi.org/10.1016/j.wem.2021.02.002" rel="noopener">Auer 2021</a>, <a href="https://doi.org/10.3389/fspor.2025.1609133" rel="noopener">Beurienne 2025</a>, <a href="https://doi.org/10.1007/s00402-024-05397-0" rel="noopener">Müller 2024</a>, <a href="https://doi.org/10.1016/j.injury.2026.113359" rel="noopener">Jemmett 2026</a> · Bài tập chân: <a href="https://www.climbing.com/skills/how-to-improve-footwork-climbing/" rel="noopener">Climbing</a> · Nhập môn: <a href="https://services.thebmc.co.uk/the-basics-climbing-indoors" rel="noopener">BMC</a>.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+</footer>
+
+<script>
+(function(){var bar=document.getElementById('progress');function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+<script src="../js/guides/boulder.js"></script>
+<script src="../js/guide.js"></script>
+<script src="../js/guides/stage-chung.js"></script>
+<script src="../js/guides/nguoi-khop.js"></script>
+<script src="../js/guides/khung-ba-o.js"></script>
+<script src="../js/guides/nguoi-leo.js"></script>
+<script src="../js/guides/stage-boulder.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/post-actions.js" defer></script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

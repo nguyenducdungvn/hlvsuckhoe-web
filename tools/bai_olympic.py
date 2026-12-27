@@ -140,6 +140,10 @@ LOAT = [
   ('capoeira-cho-nguoi-moi', 'Capoeira: đá nhau mà như hỏi thăm', 'Thể thao · võ đường · cho người mới'),
   ('slackline-cho-nguoi-moi', 'Slackline: còn tám mươi mét', 'Thể thao · núi và biển · cho người mới'),
   ('ban-sung-son-cho-nguoi-moi', 'Bắn súng sơn: người thắng không bắn phát nào', 'Thể thao · bãi cỏ · cho người mới'),
+  ('pump-foil-cho-nguoi-moi', 'Pump foil: nhún cho ván bay', 'Thể thao · bến thuyền · cho người mới'),
+  ('tuong-leo-cho-nguoi-moi', 'Tường leo nhân tạo: cái hành lang ở Leeds', 'Thể thao · núi và biển · cho người mới'),
+  ('mau-leo-cho-nguoi-moi', 'Mấu leo: bảy cái bắt tay', 'Thể thao · núi và biển · cho người mới'),
+  ('boulder-cho-nguoi-moi', 'Boulder: hãy học rơi trước', 'Thể thao · núi và biển · cho người mới'),
 ]
 BU = [('tennis-cho-nguoi-moi', 'Tennis: trận đấu không có đồng hồ', 'Thể thao · vợt · cho người mới'),
       ('cau-long-cho-nguoi-moi', 'Cầu lông: quả cầu biết phanh', 'Thể thao · vợt · cho người mới'),
@@ -151,6 +155,7 @@ def doc_tiep(slug):
 
 SAN, KHOP = ['stage-chung.js'], ['stage-chung.js', 'nguoi-khop.js']
 VO = KHOP + ['san-vo.js']
+BAO, LEO = ['stage-chung.js', 'khung-ba-o.js'], ['stage-chung.js', 'khung-ba-o.js', 'nguoi-leo.js']
 def trang(ten, pre=KHOP, back='#vo-duong', backtxt='← Võ đường', date='22/12/2026', **k):
     slug = ten + '-cho-nguoi-moi'
     return dict(slug=slug, date=date, data=ten, stage=f'stage-{ten}.js', pre=pre, three=False, back=back, backtxt=backtxt, more=k.pop('more', None) or doc_tiep(slug), **k)
@@ -1773,4 +1778,50 @@ TRANG = [
        +row('Xem', b('data-act','ritchie','▶ Trận năm 1981',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
   noscript='Bắn súng sơn: viên sơn vỡ và để lại vệt mới tính là trúng; trong sân luôn đeo mặt nạ; nấp lùi sau vật che một bước. Bật JavaScript để xem.',
   src='Nguồn: Trận năm 1981: <a href="https://www.mentalfloss.com/fun/games/history-of-paintball" rel="noopener">Mental Floss</a> · Luật, an toàn: <a href="https://en.wikipedia.org/wiki/Paintball" rel="noopener">Wikipedia</a> · Luật Việt Nam: <a href="https://hoatieu.vn/phap-luat/luat-quan-ly-su-dung-vu-khi-vat-lieu-no-va-cong-cu-ho-tro-225806" rel="noopener">Luật 42/2024/QH15</a> · Giá, sân: <a href="https://vinwonders.com/vi/wonderpedia/news/ban-sung-son-ha-noi/" rel="noopener">VinWonders</a>.'),
+ trang('tuong-leo', date='28/12/2026', pre=LEO, back='#nui-bien', backtxt='← Núi và biển',
+  title='Tường leo nhân tạo: lịch sử, cấu tạo, độ ngả, cách dựng tường leo ở nhà | HLV Sức Khỏe',
+  desc='Tường leo núi nhân tạo từ hành lang Leeds năm 1964 tới Olympic: ai nghĩ ra mấu tháo được, bên trong bức tường có gì, độ ngả và chỗ rơi, dựng tường nhỏ ở nhà, phòng leo ở Việt Nam.',
+  ogt='Tường leo nhân tạo: cái hành lang ở Leeds', ogd='Ngọn núi trong nhà, tháng nào cũng viết lại.',
+  kicker='Thể thao · Núi và biển · Cho người mới', h1='Tường leo nhân tạo: <em>cái hành lang ở Leeds</em>',
+  dek='Năm 1964, một thầy thể dục trát mấy hòn đá vào tường hành lang. Hai mươi năm sau, một kỹ sư làm ra cái mấu tháo được. Bài này kể vì sao ngọn núi dọn được vào trong nhà, và bên trong nó có gì.',
+  read='Đọc và thử 6–12 phút', stitle='Trước bức tường', ssub='Dưới trái: điều cần nhớ · Dưới phải: con số',
+  tools=row('Bức tường', b('data-canh','thaoduoc','▶ Đổi đường',True)+b('data-canh','matcat','▶ Mặt cắt')+b('data-canh','dogoc','▶ Độ ngả'))
+       +row('Chuyện cũ', b('data-canh','leeds1964','▶ Leeds 1964')+b('data-act','dongthoigian','▶ Dòng thời gian',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Tường leo nhân tạo: ván ép dày từ 19 mm, sau mỗi lỗ có đai ốc chữ T, mấu bắt bằng bu lông nên tháo ra đổi đường được; tường càng ngả thì chỗ rơi càng xa chân tường. Bật JavaScript để xem.',
+  src='Nguồn: Lịch sử: <a href="https://en.wikipedia.org/wiki/Climbing_wall" rel="noopener">Wikipedia</a>, <a href="https://www.ukclimbing.com/gear/review.php?id=10122" rel="noopener">UKClimbing</a>, <a href="https://www.climbing.com/places/history-of-climbing-gym/" rel="noopener">Climbing</a>, <a href="https://epclimbing.com/ep40-year-innnovation-book-en/inc/html/12.html" rel="noopener">Entre-Prises</a> · Tường nhà: <a href="https://www.rei.com/learn/expert-advice/build-home-climbing-wall.html" rel="noopener">REI</a> · Phòng leo, giá 2023: <a href="https://www.decathlon.vn/blog/leo-nui-trong-nha-tp-hcm" rel="noopener">Decathlon TP.HCM</a>, <a href="https://www.decathlon.vn/blog/leo-nui-trong-nha-ha-noi/" rel="noopener">Hà Nội</a>.'),
+ trang('mau-leo', date='28/12/2026', pre=BAO, back='#nui-bien', backtxt='← Núi và biển',
+  title='Các loại mấu leo núi và cách bám: jug, crimp, sloper, pinch, pocket, undercling, volume | HLV Sức Khỏe',
+  desc='Bảy dạng mấu leo núi trong nhà và cách bám từng loại: quai to, gờ nhỏ, mấu dốc, mấu kẹp, mấu lỗ, mấu ngửa, khối lớn. Vì sao tay trượt, vì sao nên mở bàn tay để giữ ngón.',
+  ogt='Mấu leo: bảy cái bắt tay', ogd='Quai to, gờ nhỏ, mấu dốc… mỗi cái một kiểu nắm.',
+  kicker='Thể thao · Núi và biển · Cho người mới', h1='Mấu leo: <em>bảy cái bắt tay</em>',
+  dek='Người mới nhìn bức tường thấy một đống cục nhựa đủ màu. Người leo lâu thấy bảy kiểu bắt tay. Bài này chỉ cách bám từng loại, vì sao mấu trơn vẫn giữ được người, và cách giữ ngón tay cho lâu.',
+  read='Đọc và thử 6–12 phút', stitle='Bàn tay và cái mấu', ssub='Chấm sáng: chỗ da chạm mấu',
+  tools=row('Dễ gần', b('data-mau','quai','▶ Quai to',True)+b('data-mau','kepngon','▶ Mấu kẹp')+b('data-mau','khoilon','▶ Khối lớn'))
+       +row('Khó hơn', b('data-mau','gobe','▶ Gờ nhỏ')+b('data-mau','macdoc','▶ Mấu dốc')+b('data-mau','lothung','▶ Mấu lỗ')+b('data-mau','maungua','▶ Mấu ngửa'))
+       +row('Hiểu thêm', b('data-tay','taymo','▶ Mở hay bấu kín')+b('data-act','truottay','▶ Khi nào trượt',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Bảy dạng mấu: quai to móc cả bàn tay; gờ nhỏ đặt đầu ngón, bàn tay mở; mấu dốc úp lòng bàn tay, người treo thấp; mấu kẹp dùng ngón cái; mấu lỗ hai ba ngón; mấu ngửa kéo ngược lên; khối lớn áp tay hoặc đứng chân. Bật JavaScript để xem.',
+  src='Nguồn: Dạng mấu, vật liệu: <a href="https://en.wikipedia.org/wiki/Climbing_hold" rel="noopener">Wikipedia</a> · Cách bám: <a href="https://www.rei.com/learn/expert-advice/climbing-holds.html" rel="noopener">REI</a> · Lực lên gân: <a href="https://doi.org/10.1016/j.jbiomech.2005.08.027" rel="noopener">Vigouroux 2006, PubMed</a>.'),
+ trang('boulder', date='28/12/2026', pre=KHOP + ['khung-ba-o.js', 'nguoi-leo.js'], back='#nui-bien', backtxt='← Núi và biển',
+  title='Boulder cho người mới: cách rơi đúng, đặt chân, tay thẳng, đọc bài, lịch tập 8 tuần | HLV Sức Khỏe',
+  desc='Leo boulder trong nhà cho người mới: tập rơi trước, chân đặt im, tay thẳng gối chùng, cờ chân khi người bật ra như cánh cửa, đọc bài, lịch 8 tuần và phép lịch sự ở phòng leo.',
+  ogt='Boulder: hãy học rơi trước', ogd='Buổi leo đầu tiên bắt đầu từ cái đệm.',
+  kicker='Thể thao · Núi và biển · Cho người mới', h1='Boulder: <em>hãy học rơi trước</em>',
+  dek='Tường thấp, không dây, và chắc chắn bạn sẽ rơi. Bài này bắt đầu từ cú rơi, rồi mới tới bàn chân im lặng, cánh tay thẳng, cánh cửa bật ra, và tám tuần đầu ở phòng leo.',
+  read='Đọc và thử 6–12 phút', stitle='Trên tường, trên đệm', ssub='Dưới trái: điều cần nhớ · Dưới phải: con số',
+  tools=row('Leo khéo', b('data-ky','chanim','▶ Chân im',True)+b('data-ky','taythang','▶ Tay thẳng')+b('data-ky','cocheo','▶ Cờ chân'))
+       +row('Rơi', b('data-nga','ngadung','▶ Rơi đúng')+b('data-nga','ngachong','▶ Chống tay')+b('data-nga','leoxuong','▶ Leo xuống'))
+       +row('Xem', b('data-act','giaibai','▶ Đọc rồi leo',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Boulder: rơi bằng hai chân, gối gập, ngồi xuống rồi lăn ra sau, tay ôm ngực; đặt chân bằng ngón cái và nhìn tới khi chạm; tay thẳng khi nghỉ; lên đỉnh thì leo xuống. Bật JavaScript để xem.',
+  src='Nguồn: Chấn thương (PubMed): <a href="https://doi.org/10.1016/j.wem.2021.02.002" rel="noopener">Auer 2021</a>, <a href="https://doi.org/10.3389/fspor.2025.1609133" rel="noopener">Beurienne 2025</a>, <a href="https://doi.org/10.1007/s00402-024-05397-0" rel="noopener">Müller 2024</a>, <a href="https://doi.org/10.1016/j.injury.2026.113359" rel="noopener">Jemmett 2026</a> · Bài tập chân: <a href="https://www.climbing.com/skills/how-to-improve-footwork-climbing/" rel="noopener">Climbing</a> · Nhập môn: <a href="https://services.thebmc.co.uk/the-basics-climbing-indoors" rel="noopener">BMC</a>.'),
+ trang('pump-foil', date='28/12/2026', pre=KHOP + ['khung-ba-o.js'], back='#ben-thuyen', backtxt='← Bến thuyền',
+  title='Pump foil là gì: lịch sử ván foil, vì sao nhún mà bay, bí quyết tập cho người mới | HLV Sức Khỏe',
+  desc='Pump foil (nhún ván cánh ngầm) cho người mới: lịch sử từ 1906, vì sao nhún mà đi được, cách rời cầu, nhịp nhún, cách ngã xa cánh, chọn cỡ cánh, giá và chỗ tập ở Việt Nam.',
+  ogt='Pump foil: nhún cho ván bay', ogd='97 km, không sóng, không gió, không máy.',
+  kicker='Thể thao · Bến thuyền · Cho người mới', h1='Pump foil: <em>nhún cho ván bay</em>',
+  dek='Một người Thụy Sĩ nhún trên tấm ván ngắn 97 cây số quanh hồ, sáu tiếng không chạm nước. Bài này kể cái cánh dưới nước từ đâu ra, vì sao nhún mà đi được, và ba bí quyết cho vài trăm lần ngã đầu tiên.',
+  read='Đọc và thử 6–12 phút', stitle='Trên mặt hồ lặng', ssub='Dưới trái: điều cần nhớ · Dưới phải: con số',
+  tools=row('Tập', b('data-bay','nhunnhip','▶ Nhịp nhún',True)+b('data-bay','roicau','▶ Rời cầu')+b('data-loi','chuimui','▶ Chúi mũi')+b('data-loi','canhtroi','▶ Cánh trồi'))
+       +row('Hiểu', b('data-do','cocanh','▶ Cỡ cánh')+b('data-act','suviec','▶ Lịch sử')+b('data-act','chinvong','▶ 97 km quanh hồ',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Pump foil: ván có cánh ngầm; đạp xuống thì cánh lao tới, nhả ra thì cánh nâng lên; rời cầu bằng chân sau trước, đáp êm, nhún ngay; ngã về phía trước, xa cánh; đội mũ, nước đủ sâu. Bật JavaScript để xem.',
+  src='Nguồn: Kỷ lục: <a href="https://axisfoils.com/blogs/news/nicolas-iten-97-km-nonstop-pump-lake-agerisee" rel="noopener">AXIS Foils</a>, <a href="https://www.galaxus.ch/en/page/what-the-pump-foiling-world-record-holder-loves-about-the-new-sport-34027" rel="noopener">Galaxus</a> · Lịch sử: <a href="https://www.yachtingworld.com/features/foiling-the-history-of-the-hydrofoiler-135741" rel="noopener">Yachting World</a>, <a href="https://en.wikipedia.org/wiki/Sit-down_hydrofoil" rel="noopener">Wikipedia</a>, <a href="https://en.wikipedia.org/wiki/Human-powered_hydrofoil" rel="noopener">Trampofoil</a>, <a href="https://en.wikipedia.org/wiki/Foilboard" rel="noopener">Foilboard</a>, <a href="https://www.hawaiimagazine.com/watch-maui-native-kai-lenny-revolutionize-the-stand-up-paddleboard/" rel="noopener">HAWAIʻI Magazine</a>, <a href="https://www.foilingfreaks.com/htm/disciplines/dockstart.htm" rel="noopener">Foiling Freaks</a> · Kỹ thuật: <a href="https://www.mackiteboarding.com/news/how-to-dockstart-a-foil-a-stepbystep-pump-foiling-guide/" rel="noopener">MACkite</a>, <a href="https://srokacompany.com/en/blogs/actualites/comment-debuter-le-dockstart-en-foil" rel="noopener">Sroka</a>, <a href="https://uni-foil.com/blogs/knowledge-base/beginners-guide-to-pumping" rel="noopener">Unifoil</a>, <a href="https://www.realwatersports.com/blogs/news/how-to-dock-start-on-your-foil" rel="noopener">REAL</a> · Mô hình: <a href="https://arxiv.org/abs/2603.14434" rel="noopener">arXiv</a> · Việt Nam: <a href="https://muctim.tuoitre.vn/nhun-nhay-tren-mat-nuoc-cung-pumpfoil-101260518150512841.htm" rel="noopener">Mực Tím</a> · Giải: <a href="https://www.surffoilworldtour.com/2026-sft-pump-foil-world-champions-crowned-in-traunsee-austria/" rel="noopener">SFT</a>.'),
 ]
