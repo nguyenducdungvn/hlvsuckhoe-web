@@ -129,7 +129,7 @@ document.addEventListener('click',function(e){var b=e.target.closest('[data-copy
    FAM_URL    : địa chỉ ứng dụng Tôi & Gia Đình (đã ra mắt 22/11/2026)
    ===================================================================== */
 var COUNTER_URL = (window.HLV_CONFIG && HLV_CONFIG.counterUrl) || '';  /* sửa địa chỉ trong js/config.js (dùng chung cho mọi bài viết) */
-var FAM_URL = 'https://giadinh.hlvsuckhoe.com/';
+var FAM_URL = 'https://giapha.nguyenducdung.com/'; /* 30/12/2026: ứng dụng chuyển sang giapha.nguyenducdung.com */
 
 /* thẻ Tôi & Gia Đình: để trống FAM_URL thì nút quay về "Báo cho tôi khi ra mắt" */
 (function(){
