@@ -38,6 +38,13 @@ function allowedOrigin(origin) {
   } catch (e) { return false; }
 }
 
+// Kho D1: có liên kết DEM thì dùng kho chung my-webs-traffic-db, bảng mang tiền tố hlv_;
+// chưa có thì dùng kho riêng cũ (DB). Gỡ liên kết DEM là quay về kho cũ.
+const kho = (env) => !env.DEM ? env.DB : {
+  prepare: (s) => env.DEM.prepare(s.replace(/\b(FROM|INTO|UPDATE|EXISTS)\s+(visits|totals|online|post_marks)\b/g, '$1 hlv_$2')),
+  batch: (x) => env.DEM.batch(x),
+};
+
 const ONLINE_WINDOW = 5 * 60 * 1000; // 5 phút
 
 // Ngày theo giờ Việt Nam (UTC+7), dạng 2026-11-22
@@ -123,7 +130,7 @@ export default {
       if (request.method === 'GET' && url.pathname === '/stats') {
         const site = url.searchParams.get('site') || 'home';
         if (!SITES.includes(site)) return json({ error: 'site' }, origin, 400);
-        return json(await readStats(env.DB, site, now), origin);
+        return json(await readStats(kho(env), site, now), origin);
       }
 
       // ----- Bài viết: lượt xem, lượt thích -----
@@ -132,7 +139,7 @@ export default {
         const vid = url.searchParams.get('vid') || '';
         const ok = /^[a-z0-9]{8,40}$/i.test(vid) ? vid : '';
         const out = {};
-        for (const sl of slugs) out[sl] = await postStats(env.DB, sl, ok);
+        for (const sl of slugs) out[sl] = await postStats(kho(env), sl, ok);
         return json(out, origin);
       }
 
@@ -143,22 +150,22 @@ export default {
         const add = 'INSERT INTO totals (k, n) VALUES (?, ?) ON CONFLICT(k) DO UPDATE SET n = MAX(0, n + excluded.n)';
 
         if (url.pathname === '/post/view') {
-          const ins = await env.DB.prepare(
+          const ins = await kho(env).prepare(
             "INSERT OR IGNORE INTO post_marks (slug, vid, kind, ts) VALUES (?, ?, 'v', ?)"
           ).bind(b.slug, b.vid, now).run();
-          if (ins.meta && ins.meta.changes > 0) await env.DB.prepare(add).bind('view:' + b.slug, 1).run();
+          if (ins.meta && ins.meta.changes > 0) await kho(env).prepare(add).bind('view:' + b.slug, 1).run();
         } else if (b.on) {
-          const ins = await env.DB.prepare(
+          const ins = await kho(env).prepare(
             "INSERT OR IGNORE INTO post_marks (slug, vid, kind, ts) VALUES (?, ?, 'l', ?)"
           ).bind(b.slug, b.vid, now).run();
-          if (ins.meta && ins.meta.changes > 0) await env.DB.prepare(add).bind('like:' + b.slug, 1).run();
+          if (ins.meta && ins.meta.changes > 0) await kho(env).prepare(add).bind('like:' + b.slug, 1).run();
         } else {
-          const del = await env.DB.prepare(
+          const del = await kho(env).prepare(
             "DELETE FROM post_marks WHERE slug = ? AND vid = ? AND kind = 'l'"
           ).bind(b.slug, b.vid).run();
-          if (del.meta && del.meta.changes > 0) await env.DB.prepare(add).bind('like:' + b.slug, -1).run();
+          if (del.meta && del.meta.changes > 0) await kho(env).prepare(add).bind('like:' + b.slug, -1).run();
         }
-        return json(await postStats(env.DB, b.slug, b.vid), origin);
+        return json(await postStats(kho(env), b.slug, b.vid), origin);
       }
 
       if (request.method === 'POST' && (url.pathname === '/hit' || url.pathname === '/ping')) {
@@ -169,19 +176,19 @@ export default {
         const day = vnDay(now);
 
         // Luôn cập nhật "đang xem"
-        const upOnline = env.DB.prepare(
+        const upOnline = kho(env).prepare(
           'INSERT INTO online (site, vid, ts) VALUES (?, ?, ?) ' +
           'ON CONFLICT(site, vid) DO UPDATE SET ts = excluded.ts'
         ).bind(b.site, b.vid, now);
 
         if (url.pathname === '/ping') {
           await upOnline.run();
-          const s = await readStats(env.DB, b.site, now);
+          const s = await readStats(kho(env), b.site, now);
           return json({ online: s.online }, origin);
         }
 
         // /hit: máy này đã được đếm hôm nay chưa?
-        const ins = await env.DB.prepare(
+        const ins = await kho(env).prepare(
           'INSERT OR IGNORE INTO visits (day, site, vid) VALUES (?, ?, ?)'
         ).bind(day, b.site, b.vid).run();
 
@@ -189,11 +196,11 @@ export default {
         if (ins.meta && ins.meta.changes > 0) {
           // Lần đầu trong ngày → cộng 1 vào "hôm nay" và "cộng dồn"
           const add = 'INSERT INTO totals (k, n) VALUES (?, 1) ON CONFLICT(k) DO UPDATE SET n = n + 1';
-          stmts.push(env.DB.prepare(add).bind('all:' + b.site));
-          stmts.push(env.DB.prepare(add).bind('day:' + b.site + ':' + day));
+          stmts.push(kho(env).prepare(add).bind('all:' + b.site));
+          stmts.push(kho(env).prepare(add).bind('day:' + b.site + ':' + day));
         }
-        await env.DB.batch(stmts);
-        return json(await readStats(env.DB, b.site, now), origin);
+        await kho(env).batch(stmts);
+        return json(await readStats(kho(env), b.site, now), origin);
       }
 
       if (url.pathname === '/') {
@@ -213,9 +220,9 @@ export default {
   async scheduled(event, env) {
     const now = Date.now();
     const keepFrom = vnDay(now - 2 * 86400 * 1000);
-    await env.DB.batch([
-      env.DB.prepare('DELETE FROM visits WHERE day < ?').bind(keepFrom),
-      env.DB.prepare('DELETE FROM online WHERE ts < ?').bind(now - 3600 * 1000)
+    await kho(env).batch([
+      kho(env).prepare('DELETE FROM visits WHERE day < ?').bind(keepFrom),
+      kho(env).prepare('DELETE FROM online WHERE ts < ?').bind(now - 3600 * 1000)
     ]);
   }
 };
